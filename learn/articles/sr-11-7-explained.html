@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SR 11-7 for AI agents &middot; KYE Learn&trade;</title>
+  <meta name="description" content="The 2011 Fed model risk guidance is back because agents take actions banks can't unwind. How the three-line model maps, what 'effective challenge' means, where Replay-Proof™ slots in." />
+  <link rel="canonical" href="https://kyeprotocol.com/learn/articles/sr-11-7-explained.html" />
+  <link rel="stylesheet" href="../../styles.css?v=1779503354" />
+  <meta name="kye-graph-parent"  content="learn" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="learn" />
+  <meta name="kye-graph-related" content="ai-governance,frameworks,model-risk" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="How does SR 11-7 model risk guidance apply to AI agents — the four classic categories extended to action risk, the three-line model, documentation expectations, KYE Protocol mapping." />
+  <meta name="keywords" content="SR 11-7, model risk, AI agents, model risk management, Fed model risk, AI governance banking" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="SR 11-7 for AI agents — what model risk means when the model can act" />
+  <meta property="og:description" content="Model risk extends to action risk when AI agents are in the loop." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/learn/articles/sr-11-7-explained.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SR 11-7 for AI agents" />
+  <meta name="twitter:description" content="Model risk extends to action risk when agents act." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "SR 11-7 for AI agents — what model risk means when the model can act",
+    "description": "How the 2011 Fed model risk guidance applies to AI agents.",
+    "author": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com" },
+    "publisher": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com", "logo": { "@type": "ImageObject", "url": "https://kyeprotocol.com/og.png" } },
+    "datePublished": "2026-05-19",
+    "dateModified": "2026-05-19",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://kyeprotocol.com/learn/articles/sr-11-7-explained.html" },
+    "image": "https://kyeprotocol.com/og.png"
+  }
+  </script>
+</head>
+<body data-page="learn-sr-11-7-explained">
+<header class="top-bar" role="banner" data-kye-header data-active="learn"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Learn&trade; &middot; Frameworks</span>
+    <h1 style="margin-top:18px">SR 11-7 for AI agents<span class="accent">.</span></h1>
+    <p class="lede">The Fed's 2011 model risk guidance is the most useful AI-agent governance framework that already exists in US banking — because it was already about decisions, not just predictions. Here's how it maps when the model can act.</p>
+    <p class="lede" style="margin-top:12px;color:#94a3b8">Published 2026-05-19 &middot; reviewed 2026-05-19 &middot; ~6-min read</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>The four classic model risk categories — extended</h2>
+    <table class="wp-table">
+      <thead><tr><th style="width:28%">SR 11-7 category</th><th>What it meant (2011)</th><th>What it means for agents (2026)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Methodology error</strong></td><td>Wrong math, wrong assumption set</td><td>Wrong tool selection, wrong prompt strategy, wrong RAG corpus</td></tr>
+        <tr><td><strong>Implementation error</strong></td><td>Code bug, data pipeline bug</td><td>Adapter bug, system-prompt drift, schema mismatch</td></tr>
+        <tr><td><strong>Use error</strong></td><td>Model used outside its scope</td><td>Agent used beyond delegated authority — the canonical authority gap</td></tr>
+        <tr><td><strong>Output error</strong></td><td>Bad answer accepted into a decision</td><td>Bad answer + bad action — and the action has happened</td></tr>
+        <tr><td><strong>Action error (new)</strong></td><td>n/a</td><td>The agent did the right thing for the wrong reason / wrong principal / wrong scope. Replay-Proof™ exists because of this category.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>The three-line model</h2>
+    <p>SR 11-7 §VI organises model risk governance into three lines of defence. For AI agents:</p>
+    <ul style="line-height:1.7">
+      <li><strong>First line</strong> — the business unit owning the agent. Designs the workflow, runs it day-to-day, owns the authority bindings.</li>
+      <li><strong>Second line</strong> — independent model risk management. Reviews methodology, validates outputs, monitors drift, owns the Assurance Card.</li>
+      <li><strong>Third line</strong> — internal audit. Re-derives decisions from Replay-Proof™ evidence packs. Tests effective challenge.</li>
+    </ul>
+    <p>Effective challenge — the §IV cornerstone — is impossible without reproducible decisions. For non-AI models you could re-run the regression. For agents you need the evidence pack + the spec + the signatures. That's what Replay-Proof™ is.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Documentation expectations</h2>
+    <p>SR 11-7 §V demands documented inventory, ongoing monitoring, change management. For agents the document set extends to:</p>
+    <ul style="line-height:1.7">
+      <li><strong>Authority lattice</strong> &mdash; what each agent may do, granted by whom, with what purpose, until when.</li>
+      <li><strong>Guard set</strong> &mdash; the runtime constraints that the agent runs under.</li>
+      <li><strong>Shadow-mode baseline</strong> &mdash; the known-good comparison metric before enforcement.</li>
+      <li><strong>Action log</strong> &mdash; every action taken by the agent, signed, hash-linked.</li>
+      <li><strong>Authority-gap report</strong> &mdash; periodic review of where the agent acted outside its authority and why.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>How KYE Protocol&trade; maps</h2>
+    <p>See the <a href="/frameworks/sr-11-7.html">SR 11-7 clause-by-clause control mapping</a>. Highlights:</p>
+    <ul>
+      <li>§III — Model inventory &rarr; Entity Engine (every model is a KYEID).</li>
+      <li>§IV — Effective challenge &rarr; Decision Engine + Replay-Proof™.</li>
+      <li>§V — Documentation + change &rarr; Operating Model + signed state-transition events.</li>
+      <li>§V — Outcomes + monitoring &rarr; Drift cascade + Reconciliation Engine.</li>
+      <li>§VI — Governance + roles &rarr; GovernedUI™ Action Approval (two-person + two-person-with-legal).</li>
+    </ul>
+    <p><strong>Next:</strong> <a href="iso-42001-explained.html">ISO/IEC 42001 — AI management system, in 8 minutes</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer" role="contentinfo" data-kye-footer></footer>
+<script defer src="../../assets/components.js?v=1779503354"></script>
+</body>
+</html>

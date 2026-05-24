@@ -15,16 +15,17 @@ Two layers, one source of truth each:
 ## Tokens
 
 ### Colour
+
 | Token | Light | Dark |
 |---|---|---|
-| `--kye-color-brand` | `#1A8754` (Google green) | `#81C995` |
-| `--kye-color-brand-2` (hover) | `#137333` | `#A8DAB5` |
+| `--kye-color-brand` | `#6366f1` (Google green) | `#81C995` |
+| `--kye-color-brand-2` (hover) | `#4338ca` | `#A8DAB5` |
 | `--kye-color-brand-soft` | 10% brand | 16% brand |
 | `--kye-color-brand-line` | 22% brand | 30% brand |
 | `--kye-color-danger` | `#EA4335` | `#EA4335` |
 | `--kye-color-warning` | `#F4B400` | `#F4B400` |
-| `--kye-color-info` | `#1A73E8` | `#1A73E8` |
-| `--kye-color-success` | `#1A8754` | `#81C995` |
+| `--kye-color-info` | `#6366f1` | `#6366f1` |
+| `--kye-color-success` | `#6366f1` | `#81C995` |
 | `--kye-color-bg` | `#fcfcfd` | `#0a0e1a` |
 | `--kye-color-surface` | `#ffffff` | `#161c30` |
 | `--kye-color-paper-2` | `#f8f9fa` | `#1a2138` |
@@ -35,6 +36,7 @@ Two layers, one source of truth each:
 | `--kye-color-text-dim` | `#8993b0` | `#AAB2CC` |
 
 ### Type
+
 | Token | Value |
 |---|---|
 | `--kye-type-hero` | `clamp(40px, 6vw, 72px)` |
@@ -47,46 +49,56 @@ Two layers, one source of truth each:
 | `--kye-type-mono` | `12.5px` |
 
 ### Spacing (8-pt rhythm)
+
 `--kye-space-1` (4px), `--kye-space-2` (8px), `--kye-space-3` (12px),
 `--kye-space-4` (16px), `--kye-space-5` (20px), `--kye-space-6` (24px),
 `--kye-space-8` (32px), `--kye-space-10` (40px), `--kye-space-12` (48px),
 `--kye-space-16` (64px).
 
 ### Radius
+
 `--kye-radius-1` (4px), `--kye-radius-2` (6px), `--kye-radius-3` (10px),
 `--kye-radius-4` (14px), `--kye-radius-pill` (999px).
 
 ### Shadow / motion / layout / z-index
+
 See the `:root` block at the top of `styles.css`.
 
 ## Components
 
 ### Top-bar header
+
 ```html
 <header data-kye-header data-active="developers"></header>
 ```
+
 `mountKyeComponents()` injects the canonical top-bar markup with the brand
 mark, primary nav (8 audience tabs), GitHub CTA, theme toggle and drawer
 toggle. `data-active` highlights the matching tab. If `<body data-page="X">`
 is set instead, it's used as the fallback.
 
 ### Universal footer
+
 ```html
 <footer data-kye-footer></footer>
 ```
+
 Injects the universal trademark notice (16 protected marks + ™ on each)
 and the standard footer-links row (Home / Whitepaper / Legal / Legal FAQ /
 Talk to us). Use `data-kye-year` inside any element to get the current year
 stamp for free.
 
 ### Scroll-to-top
+
 ```html
 <button data-kye-scroll-top></button>
 ```
+
 Injects the SVG progress ring + arrow markup. Behaviour comes from
 `assets/scroll-top.js` which is wired by the existing `initScrollTop()`.
 
 ### Contact modal (Talk to us / sales)
+
 Any element with `data-contact-trigger` triggers the contact modal. The modal
 markup is built once and reused; required fields, role dropdown, and
 mailto-only submission are documented in `assets/main.js`'s

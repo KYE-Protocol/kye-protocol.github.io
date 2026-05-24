@@ -46,7 +46,7 @@ const ROLES = [
     you:   'You want a runtime authority API your agents call before acting on behalf of a customer or business.',
     ctas: [
       { href: 'build.html',     label: 'Build with KYE' },
-      { href: 'mcp.html',       label: 'KYE MCP Server™' },
+      { href: 'mcp.html',       label: 'KYE™ MCP Server' },
       { href: 'developers.html', label: 'Developer quickstart' },
     ],
   },

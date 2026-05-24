@@ -59,6 +59,48 @@
       "description": "Rotate Gateway signing keys. Requires a valid X-Break-Glass-Grant-Id header.",
       "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/rotate-keys.json",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-register-data-use-manifest",
+      "type": "tool",
+      "description": "§31 KYE Data Governance Pack — register a kye.data_use_manifest.v1 declaring what data may an actor touch, for what purpose, under what restrictions. Signed Ed25519. Loaded by the data_use PDP stage at decision-time.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/register-data-use-manifest.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-list-data-use-manifests",
+      "type": "tool",
+      "description": "§31 — list active data_use_manifests, optionally filtered by tenant_id / subject / active=true.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/list-data-use-manifests.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-revoke-data-use-manifest",
+      "type": "tool",
+      "description": "§31 — revoke a data_use_manifest by id. Subsequent decisions deny with manifest_revoked.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/revoke-data-use-manifest.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-register-data-asset",
+      "type": "tool",
+      "description": "§31 — register a kye.data_asset.v1 (db_table / object_store_path / api_endpoint / ckan_dataset / message_topic / vector_collection / file / stream). Invariant: personal_data + special_category_data require data_subject_ref_field so the DSAR agent can join evidence rows back to a subject.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/register-data-asset.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-list-data-assets",
+      "type": "tool",
+      "description": "§31 — list registered data_assets, optionally filtered by tenant_id / classification / owner.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/list-data-assets.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "kye-assemble-dsar-evidence-pack",
+      "type": "tool",
+      "description": "§31 — invoke the kye-dsar-evidence-agent to assemble a signed kye.dsar_evidence_pack.v1 for a named data subject across a configured window. Applies dsar-handling rule pack (inclusion → confidence threshold → classification excluded → third-party redact → require signed). Returns delivered=true only when Ed25519 signature attached.",
+      "url": "https://kye-protocol.github.io/.well-known/agent-skills/skills/assemble-dsar-evidence-pack.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
     }
   ],
   "documentation": "https://kye-protocol.github.io/whitepaper.html",

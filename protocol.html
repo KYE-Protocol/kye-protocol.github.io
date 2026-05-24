@@ -1,43 +1,57 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture</title>
-  <meta name="description" content="Technical overview of KYE Protocol™ — Authority Graph™, Decision Map™, taxonomy & metadata, runtime & state model, profile inventory, coverage matrix, 16 protocol-core principles. Apache 2.0." />
+  <meta name="description" content="Technical overview of KYE Protocol™ — Authority Graph™, Decision Map™, taxonomy & metadata, runtime & state model, profile inventory, coverage matrix, 16…" />
   <meta name="keywords" content="KYE Protocol, Authority Graph, Decision Map, state model, profiles, taxonomy, metadata, conformance, AI agent governance" />
-  <link rel="canonical" href="https://kye-protocol.github.io/protocol.html" />
+  <link rel="canonical" href="https://kyeprotocol.com/protocol.html" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Protocol™ — Protocol overview" />
   <meta property="og:description" content="Authority Graph™, Decision Map™, runtime & state model, profile inventory, coverage matrix, and the 16 protocol-core principles." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/protocol.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/protocol.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Protocol overview","item":"https://kye-protocol.github.io/protocol.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Protocol overview","item":"https://kyeprotocol.com/protocol.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="operating-model" />
+  <meta name="kye-graph-related" content="concepts,operating-model,value" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye:answers" content="what is the KYE Protocol — the open standard, schemas, rails, and engines that produce signed evidence of every AI-agent action?" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Protocol overview" />
+  <meta name="twitter:description" content="Authority Graph™, Decision Map™, runtime & state model, profile inventory, coverage matrix, and the 16 protocol-core principles." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
 </head>
-<body>
+<body data-page="protocol">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="protocol"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Protocol overview &middot; technical layer</span>
-    <h1 id="hero-title" style="margin-top:18px">The <span class="accent">technical layer</span> behind Authority Finality<span class="tm">™</span>.</h1>
-    <p class="lede">Authority Graph<span class="tm">™</span>, Decision Map<span class="tm">™</span>, taxonomy &amp; metadata, runtime &amp; state model, profile inventory, coverage matrix, and the 16 protocol-core principles. Each section links back to the JSON Schemas, OpenAPI, and conformance fixtures that ship in <code>github.com/KYE-Protocol</code>.</p>
+    <h1 id="hero-title" style="margin-top:18px">The <span class="accent">technical layer</span> behind KYE Protocol™ &mdash; schemas, rails, and engines.</h1>
+    <p class="lede">Authority Graph™, Decision Map™, taxonomy &amp; metadata, runtime &amp; state model, profile inventory, coverage matrix, and the 16 protocol-core principles. Each section links back to the JSON Schemas, OpenAPI, and conformance fixtures that ship in <code>github.com/KYE-Protocol</code>.</p>
     <div class="cn-quick" style="margin-top:18px">
-      <a href="#authority-graph" class="cn-pill"><span class="ms">account_tree</span> Authority Graph<span class="tm">™</span></a>
+      <a href="#authority-graph" class="cn-pill"><span class="ms">account_tree</span> Authority Graph™</a>
       <a href="#how"             class="cn-pill"><span class="ms">play_arrow</span> How it works</a>
-      <a href="#decision-map"    class="cn-pill"><span class="ms">balance</span> Decision Map<span class="tm">™</span></a>
+      <a href="#decision-map"    class="cn-pill"><span class="ms">balance</span> Decision Map™</a>
       <a href="#signals"         class="cn-pill"><span class="ms">send</span> Signal Bus</a>
       <a href="#state-model"     class="cn-pill"><span class="ms">timeline</span> State model</a>
       <a href="#lifecycle"       class="cn-pill"><span class="ms">science</span> Lifecycle simulator</a>
-      <a href="#profiles"        class="cn-pill"><span class="ms">grid_view</span> 50 v1.0 profiles</a>
+      <a href="#profiles"        class="cn-pill"><span class="ms">grid_view</span> 10 canonical profiles</a>
       <a href="#coverage"        class="cn-pill"><span class="ms">layers</span> Coverage</a>
       <a href="#architecture"    class="cn-pill"><span class="ms">architecture</span> 16 principles</a>
       <a href="#cmp"             class="cn-pill"><span class="ms">compare_arrows</span> vs MCP / OAuth</a>
@@ -45,11 +59,16 @@
   </div>
 </section>
 
+<div class="container">
+  <div data-kye-adoption-ladder="all"
+       data-lede="The Protocol is foundational at every rung. Whether the customer is observing AI-agent actions on day 1, enforcing Guards in production on day 90, or expanding coverage to partner-issued authority chains in year 2, the same Authority Graph, Decision Map, Evidence Pack and Signal Bus contracts apply."></div>
+</div>
+
 <nav class="protocol-toc" aria-label="Section index">
   <div class="container">
-    <a href="#authority-graph" class="cn-pill">Authority Graph<span class="tm">™</span></a>
+    <a href="#authority-graph" class="cn-pill">Authority Graph™</a>
     <a href="#how"             class="cn-pill">How</a>
-    <a href="#decision-map"    class="cn-pill">Decision Map<span class="tm">™</span></a>
+    <a href="#decision-map"    class="cn-pill">Decision Map™</a>
     <a href="#signals"         class="cn-pill">Signal Bus</a>
     <a href="#state-model"     class="cn-pill">State model</a>
     <a href="#lifecycle"       class="cn-pill">Lifecycle</a>
@@ -60,43 +79,44 @@
   </div>
 </nav>
 
+<a id="authority" class="anchor-offset" aria-hidden="true"></a>
 <section id="authority-graph" class="section alt" aria-labelledby="h-ag">
         <span class="eyebrow">Graph-first &middot; explainable by default</span>
-    <h2 id="h-ag" class="h-section">Every decision comes with a <span class="accent">Decision Map<span class="tm">™</span></span>.</h2>
+    <h2 id="h-ag" class="h-section">Every decision comes with a <span class="accent">Decision Map™</span>.</h2>
   <div class="section-body" id="authority-graph-body">
     <div class="container">
-    <p class="lede"><strong>KYE<span class="tm">™</span> is graph-first because authority is relational.</strong> Every entity, delegation, capability, credential, policy, state, decision, and evidence object is a node; every authority relationship is a typed edge. The runtime traverses, projects, and explains &mdash; so an auditor, regulator, dispute panel, or developer can answer <em>why</em> without rebuilding the chain by hand.</p>
+    <p class="lede"><strong>KYE™ is graph-first because authority is relational.</strong> Every entity, delegation, capability, credential, policy, state, decision, and evidence object is a node; every authority relationship is a typed edge. The runtime traverses, projects, and explains &mdash; so an auditor, regulator, dispute panel, or developer can answer <em>why</em> without rebuilding the chain by hand.</p>
 
     <div class="ag-grid">
       <article class="ag-card">
-        <span class="ag-tag">Authority Graph<span class="tm">™</span></span>
+        <span class="ag-tag">Authority Graph™</span>
         <h3 class="ag-h">Who or what can act &mdash; for whom, using which capability, under which scope, in which state.</h3>
         <p class="ag-b">Trace delegation paths, identify risky authority chains, detect stale grants, and prove accountability. <code>GET /v1/graph/authority-path</code>.</p>
       </article>
       <article class="ag-card ag-feature">
-        <span class="ag-tag">Decision Map<span class="tm">™</span></span>
+        <span class="ag-tag">Decision Map™</span>
         <h3 class="ag-h">Replayable graph of <em>one</em> decision.</h3>
         <p class="ag-b">Actor &rarr; principal &rarr; delegation &rarr; capability &rarr; authority &rarr; scope &rarr; state &rarr; policy &rarr; decision &rarr; audit &rarr; evidence. <code>GET /v1/decisions/{id}/map</code>.</p>
       </article>
       <article class="ag-card">
-        <span class="ag-tag">Evidence Graph<span class="tm">™</span></span>
+        <span class="ag-tag">Evidence Graph™</span>
         <h3 class="ag-h">Decision &harr; evidence linkage.</h3>
         <p class="ag-b">Every decision references the authority grants, capability manifests, payloads, audit events, and evidence packs that prove it. <code>GET /v1/evidence-packs/{id}/graph</code>.</p>
       </article>
       <article class="ag-card">
-        <span class="ag-tag">Blast Radius Map<span class="tm">™</span></span>
+        <span class="ag-tag">Blast Radius Map™</span>
         <h3 class="ag-h">What breaks if this is compromised.</h3>
         <p class="ag-b">Show every capability, agent, payload, and decision affected by a compromised credential, capability, or entity &mdash; before you revoke. <code>GET /v1/graph/blast-radius</code>.</p>
       </article>
       <article class="ag-card">
-        <span class="ag-tag">Compliance Map<span class="tm">™</span></span>
+        <span class="ag-tag">Compliance Map™</span>
         <h3 class="ag-h">Projection to framework controls.</h3>
-        <p class="ag-b">Map every entity, authority, capability, decision, and evidence pack to EU AI Act, ISO 42001, SOC 2, DORA, NIS2 controls via <strong>KYE Compliance Mapping Rail<span class="tm">™</span></strong>. <code>GET /v1/graph/compliance-map</code>.</p>
+        <p class="ag-b">Map every entity, authority, capability, decision, and evidence pack to EU AI Act, ISO 42001, SOC 2, DORA, NIS2 controls via <strong>KYE Compliance Mapping Rail™</strong>. <code>GET /v1/graph/compliance-map</code>.</p>
       </article>
       <article class="ag-card">
         <span class="ag-tag">Knowledge graph projection</span>
         <h3 class="ag-h">Storage substrate is your choice.</h3>
-        <p class="ag-b">KYE<span class="tm">™</span> objects project into Postgres, Neo4j, Neptune, Memgraph, TigerGraph, ArangoDB, or an RDF store &mdash; the protocol defines node + edge contracts, never the database.</p>
+        <p class="ag-b">KYE™ objects project into Postgres, Neo4j, Neptune, Memgraph, TigerGraph, ArangoDB, or an RDF store &mdash; the protocol defines node + edge contracts, never the database.</p>
       </article>
     </div>
   </div>
@@ -105,10 +125,10 @@
 
 <section id="taxonomy" class="section alt" aria-labelledby="h-taxonomy">
         <span class="eyebrow">Entities vs. evidence</span>
-    <h2 id="h-taxonomy" class="h-section">KYE<span class="tm">™</span> governs <span class="accent">entities and the evidence they produce</span> &mdash; never confuses one for the other.</h2>
+    <h2 id="h-taxonomy" class="h-section">KYE™ governs <span class="accent">entities and the evidence they produce</span> &mdash; never confuses one for the other.</h2>
   <div class="section-body" id="taxonomy-body">
     <div class="container">
-    <p class="lede"><strong>KYE<span class="tm">™</span> governs acting entities, principal entities, capability entities, and evidence artefacts.</strong> Payloads are <em>evidence artefacts</em> that bind signed requests to authority decisions and audit trails &mdash; they carry state but never authority.</p>
+    <p class="lede"><strong>KYE™ governs acting entities, principal entities, capability entities, and evidence artefacts.</strong> Payloads are <em>evidence artefacts</em> that bind signed requests to authority decisions and audit trails &mdash; they carry state but never authority.</p>
     <div class="table-wrap">
       <table class="ps-table">
         <thead><tr><th>Concept</th><th>Role</th><th>Examples</th></tr></thead>
@@ -123,8 +143,8 @@
         </tbody>
       </table>
     </div>
-    <p class="af-foot" style="margin-top:24px"><strong>KYE<span class="tm">™</span> Payload Trust Profile<span class="tm">™</span></strong> &mdash; payloads are signed, hashed, replay-resistant <em>artefacts</em>. The runtime verifies them, binds the resulting decision back to the artefact, and emits replayable audit evidence. <a href="#profiles" style="color:var(--accent)">See profile inventory &rarr;</a></p>
-    <p class="lede" style="margin-top:8px;color:var(--text-muted)">KYE<span class="tm">™</span> binds signed payloads to entity authority, capability state, policy decisions, and replayable audit evidence.</p>
+    <p class="af-foot" style="margin-top:24px"><strong>KYE™ Payload Trust Profile™</strong> &mdash; payloads are signed, hashed, replay-resistant <em>artefacts</em>. The runtime verifies them, binds the resulting decision back to the artefact, and emits replayable audit evidence. <a href="#profiles">See profile inventory &rarr;</a></p>
+    <p class="lede" style="margin-top:8px">KYE™ binds signed payloads to entity authority, capability state, policy decisions, and replayable audit evidence.</p>
   </div>
   </div>
 </section>
@@ -134,7 +154,7 @@
     <h2 id="h-how" class="h-section">Three steps, every time. <span class="accent">Identify. Authorize. Prove.</span></h2>
   <div class="section-body" id="how-body">
     <div class="container">
-    <p class="lede">A KYE<span class="tm">™</span>-governed action is the same shape whether the actor is a human pressing a button, a service account hitting an API, or an AI agent running a tool. That uniformity is the whole point.</p>
+    <p class="lede">A KYE™-governed action is the same shape whether the actor is a human pressing a button, a service account hitting an API, or an AI agent running a tool. That uniformity is the whole point.</p>
 
     <div class="how-grid">
       <article class="how-card">
@@ -155,7 +175,7 @@
         <div class="how-num">2</div>
         <h3 class="how-h">Authorize</h3>
         <p class="how-b">Run the request through the PDP (or the low-latency embedded ePDP, or a sector-specialised sPDP). Return a standard decision with reasons, obligations and stop conditions.</p>
-        <p class="how-b" style="margin-top:8px;font-size:13px;color:var(--text-muted)"><strong>PDP variants.</strong> <code data-code="endpoint">PDP</code> &mdash; central decision point. <code data-code="endpoint">ePDP</code> &mdash; embedded library, in-process, &lt; 1ms p99, ideal for hot paths. <code data-code="endpoint">sPDP</code> &mdash; sector PDP: a profile-aware variant that bakes in the constraints of a regulated rail (e.g. payments sPDP enforces PSD3 SCA obligations + amount caps + corridor whitelists before the policy bundle ever runs). Same wire contract, same evidence-pack output.</p>
+        <p class="how-b" style="margin-top:8px; font-size: var(--type-13)"><strong>PDP variants.</strong> <code data-code="endpoint">PDP</code> &mdash; central decision point. <code data-code="endpoint">ePDP</code> &mdash; embedded library, in-process, &lt; 1ms p99, ideal for hot paths. <code data-code="endpoint">sPDP</code> &mdash; sector PDP: a profile-aware variant that bakes in the constraints of a regulated rail (e.g. payments sPDP enforces PSD3 SCA obligations + amount caps + corridor whitelists before the policy bundle ever runs). Same wire contract, same evidence-pack output.</p>
         <ul class="how-outcomes">
           <li><span class="how-pill is-allow">allow_with_constraints</span> &mdash; your app proceeds. It MUST honour the obligations attached (e.g.&nbsp;<code>audit.emit</code>, <code>redaction.required</code>) and abort if a stop_condition fires before completion.</li>
           <li><span class="how-pill is-approve">require_approval</span> &mdash; your app pauses, queues a human or system approver, and re-asks the PDP after the approval is recorded. The original request keeps the same <code>policy_decision_id</code>.</li>
@@ -180,23 +200,24 @@
   </div>
 </section>
 
+<a id="decisions" class="anchor-offset" aria-hidden="true"></a>
 <section id="decision-map" class="section technical-only" aria-labelledby="h-dm">
-        <span class="eyebrow">Decision Map<span class="tm">™</span><span class="tm">&trade;</span> &middot; the chain that produced the verdict</span>
+        <span class="eyebrow">Decision Map™™ &middot; the chain that produced the verdict</span>
     <h2 id="h-dm" class="h-section">Every decision <span class="accent">comes with a map</span>.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">The runtime emits a signed Decision Map<span class="tm">™</span><span class="tm">&trade;</span> with every <code data-code="endpoint">/v1/runtime/authorize</code> response. The map shows which inputs led to the verdict &mdash; the principal, the delegation, the actor, the capability, the scope, the state, and the policy &mdash; bound to the audit-chain entry and the evidence pack. Verifiable offline with public keys alone.</p>
+    <p class="lede">The runtime emits a signed Decision Map™™ with every <code data-code="endpoint">/v1/runtime/authorize</code> response. The map shows which inputs led to the verdict &mdash; the principal, the delegation, the actor, the capability, the scope, the state, and the policy &mdash; bound to the audit-chain entry and the evidence pack. Verifiable offline with public keys alone.</p>
     <div data-decision-map style="margin-top:18px"></div>
-    <p class="lede" style="margin-top:14px;font-size:13px;color:var(--kye-color-text-muted)">Try the live version on the <a href="agent-purchasing.html#simulator" style="color:var(--accent);text-decoration:underline">agent-backed purchasing simulator</a> &mdash; change any input and watch the chain recompute.</p>
+    <p class="lede" style="margin-top:14px; font-size: var(--type-13)">Try the live version on the <a href="agent-purchasing.html#simulator" style="text-decoration:underline">agent-backed purchasing simulator</a> &mdash; change any input and watch the chain recompute.</p>
   </div></div>
 </section>
 
 <section id="signals" class="section technical-only" aria-labelledby="h-signals">
-        <span class="eyebrow">KYE Signal Bus<span class="tm">™</span> &middot; runtime, not registry</span>
+        <span class="eyebrow">KYE Signal Bus™ &middot; runtime, not registry</span>
     <h2 id="h-signals" class="h-section">Every authority change, <span class="accent">delivered as a signed event</span>.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">A registry is passive. KYE Protocol<span class="tm">™</span> is a <em>runtime authority layer</em> &mdash; when authority changes, downstream systems must know before the next request lands. The <strong>KYE Signal Bus<span class="tm">™</span></strong> emits signed, replayable events for every grant, revocation, state transition, decision, approval, recovery action and evidence-pack lifecycle. Subscribers verify with public keys alone, deduplicate by event id, and bind every signal back to the audit chain.</p>
+    <p class="lede">A registry is passive. KYE Protocol™ is a <em>runtime authority layer</em> &mdash; when authority changes, downstream systems must know before the next request lands. The <strong>KYE Signal Bus™</strong> emits signed, replayable events for every grant, revocation, state transition, decision, approval, recovery action and evidence-pack lifecycle. Subscribers verify with public keys alone, deduplicate by event id, and bind every signal back to the audit chain.</p>
 
-    <h3 class="arch-tier-h" style="margin-top:22px">24 event families &middot; 79 well-known types <em style="font-weight:400;color:var(--kye-color-text-muted)">(nine highlighted below)</em></h3>
+    <h3 class="arch-tier-h" style="margin-top:22px">24 event families &middot; 79 well-known types <em style="font-weight:400">(nine highlighted below)</em></h3>
     <div class="prim-grid" style="margin-top:14px">
       <div class="prim-card"><span class="ms">person</span><strong>Entity</strong><span><code data-code="field">created</code> &middot; <code data-code="field">verified</code> &middot; <code data-code="field">state_changed</code> &middot; <code data-code="field">suspended</code> &middot; <code data-code="field">quarantined</code> &middot; <code data-code="field">revoked</code> &middot; <code data-code="field">recovered</code> &middot; <code data-code="field">tombstoned</code></span></div>
       <div class="prim-card"><span class="ms">verified_user</span><strong>Authority</strong><span><code data-code="field">granted</code> &middot; <code data-code="field">updated</code> &middot; <code data-code="field">limited</code> &middot; <code data-code="field">elevated</code> &middot; <code data-code="field">frozen</code> &middot; <code data-code="field">revoked</code> &middot; <code data-code="field">expired</code></span></div>
@@ -210,7 +231,7 @@
     </div>
 
     <h3 class="arch-tier-h" style="margin-top:26px">Canonical envelope &middot; one shape across every event</h3>
-    <p class="arch-b">Schema: <code data-code="path">https://kye-protocol.github.io/schemas/signal.json</code>. Signing covers the full envelope; subscribers verify with the publisher's published JWKS.</p>
+    <p class="arch-b">Schema: <code data-code="path">https://kyeprotocol.com/schemas/signal.json</code>. Signing covers the full envelope; subscribers verify with the publisher's published JWKS.</p>
 <div class="code-snippet"><pre id="snippet-webhook-envelope" class="codeblock" style="margin-top:10px"><code>{
   "schema_version":  "kye.webhook.v1",
   "event_id":        "kye:event:01HX...",
@@ -239,7 +260,7 @@
       <li><code data-code="endpoint">POST /v1/webhook-endpoints/{id}:test</code> &middot; <code data-code="endpoint">:rotate-secret</code> &mdash; synthetic-event smoke test, signing-key rotation</li>
       <li><code data-code="endpoint">GET /v1/webhook-deliveries</code> &middot; <code data-code="endpoint">POST .../{id}:replay</code> &mdash; delivery log + per-delivery replay</li>
       <li><code data-code="endpoint">GET /v1/events</code> &middot; <code data-code="endpoint">GET .../{id}</code> &middot; <code data-code="endpoint">POST .../{id}:replay</code> &middot; <code data-code="endpoint">GET /v1/event-types</code></li>
-      <li><code data-code="endpoint">POST /v1/signals</code> &middot; <code data-code="endpoint">POST /v1/signals/subscribe</code> &middot; <code data-code="endpoint">GET /v1/signals/replay</code> &middot; <code data-code="endpoint">GET /v1/signals/{id}</code> &mdash; KYE Signal Bus<span class="tm">™</span> publisher side</li>
+      <li><code data-code="endpoint">POST /v1/signals</code> &middot; <code data-code="endpoint">POST /v1/signals/subscribe</code> &middot; <code data-code="endpoint">GET /v1/signals/replay</code> &middot; <code data-code="endpoint">GET /v1/signals/{id}</code> &mdash; KYE Signal Bus™ publisher side</li>
     </ul>
 
     <h3 class="arch-tier-h" style="margin-top:26px">Delivery guarantees</h3>
@@ -251,7 +272,7 @@
       <li><strong>Replayable</strong> &mdash; ≥ 24-hour replay window via <code data-code="endpoint">/v1/signals/replay</code>; subscribers refetch missed events without involving the publisher.</li>
       <li><strong>Audit-bound</strong> &mdash; every publish, delivery, and retry is recorded as an audit event linked via <code data-code="field">audit_ref</code> + <code data-code="field">evidence_refs</code>.</li>
       <li><strong>Three transports</strong> &mdash; HTTPS webhook (REQUIRED), SSE / WebSocket (OPTIONAL), Kafka-compatible topic (OPTIONAL).</li>
-      <li><strong>SSF / CAEP boundary adapter</strong> &mdash; KYE<span class="tm">™</span> event types translate to OpenID Shared Signals Framework + CAEP at trust-domain boundaries; lossless for the in-scope families.</li>
+      <li><strong>SSF / CAEP boundary adapter</strong> &mdash; KYE™ event types translate to OpenID Shared Signals Framework + CAEP at trust-domain boundaries; lossless for the in-scope families.</li>
     </ul>
 
     <h3 class="arch-tier-h" style="margin-top:26px">What ships today</h3>
@@ -263,18 +284,18 @@
 </section>
 
 <section id="self-govern" class="section alt" aria-labelledby="h-sg">
-        <span class="eyebrow">KYE<span class="tm">™</span>-on-KYE<span class="tm">™</span> &middot; the engine governs itself</span>
-    <h2 id="h-sg" class="h-section">The KYE Reference Gateway<span class="tm">™</span> uses its own primitives <span class="accent">to govern itself</span>.</h2>
+        <span class="eyebrow">KYE™-on-KYE™ &middot; the engine governs itself</span>
+    <h2 id="h-sg" class="h-section">The KYE Reference Gateway™ uses its own primitives <span class="accent">to govern itself</span>.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Eat-your-own-dog-food is the credibility test for any authority infrastructure. The KYE Reference Gateway<span class="tm">™</span> boots <em>itself</em> as a KYE<span class="tm">™</span> tenant: registers a self-entity (<code>kye:gateway:&lt;trust-domain&gt;:reference:01</code>), the canonical operator-action capability catalogue (<code>kye.gateway.key.rotate</code>, <code>profile.activate</code>, <code>capability.register</code>, <code>rate.set</code>, <code>audit.checkpoint</code>, <code>conformance.run</code>, <code>self_audit.run</code>, <code>cascade.replay</code>, <code>tenant.create</code>, <code>tenant.suspend</code>), and a bootstrap-operator root grant. Every operator action against the running Gateway routes through <code>POST /v1/runtime/authorize</code> on the same engine, hits the same audit chain, and emits the same Decision Map<span class="tm">™</span> + Evidence Pack<span class="tm">™</span> any external decision produces.</p>
+    <p class="lede">Eat-your-own-dog-food is the credibility test for any authority infrastructure. The KYE Reference Gateway™ boots <em>itself</em> as a KYE™ tenant: registers a self-entity (<code>kye:gateway:&lt;trust-domain&gt;:reference:01</code>), the canonical operator-action capability catalogue (<code>kye.gateway.key.rotate</code>, <code>profile.activate</code>, <code>capability.register</code>, <code>rate.set</code>, <code>audit.checkpoint</code>, <code>conformance.run</code>, <code>self_audit.run</code>, <code>cascade.replay</code>, <code>tenant.create</code>, <code>tenant.suspend</code>), and a bootstrap-operator root grant. Every operator action against the running Gateway routes through <code>POST /v1/runtime/authorize</code> on the same engine, hits the same audit chain, and emits the same Decision Map™ + Evidence Pack™ any external decision produces.</p>
     <div class="prim-grid" style="margin-top:14px">
       <div class="prim-card"><span class="ms">key</span><strong>Key rotation</strong><span><code>POST /v1/keys:rotate</code> goes through <code>kye.gateway.key.rotate</code>; response carries <code>self_governed.decision_id</code>, <code>audit_event_id</code>, <code>evidence_pack_id</code>.</span></div>
-      <div class="prim-card"><span class="ms">verified_user</span><strong>Self-audit run</strong><span><code>POST /v1/self-audit:run</code> enumerates open authorities, expired credentials, stale delegations, compromised entities, audit checkpoints, conformance pass-rate; emits a signed <code>SelfAuditRunRecord</code> per <em>kye-self-audit-attestation-v1</em>.</span></div>
+      <div class="prim-card"><span class="ms">verified_user</span><strong>Self-audit run</strong><span><code>POST /v1/self-audit:run</code> enumerates open authorities, expired credentials, stale delegations, compromised entities, audit checkpoints, conformance pass-rate; emits a signed <code>SelfAuditRunRecord</code> per the canonical Self-Audit Attestation contract (<code data-code="profile">evidence-replay</code> + <code data-code="rule-pack">compliance-evidence</code>).</span></div>
       <div class="prim-card"><span class="ms">history</span><strong>Run history</strong><span><code>GET /v1/self-audit/runs</code> &middot; <code>GET /v1/self-govern/registry</code> &mdash; replayable audit of every self-governed action.</span></div>
-      <div class="prim-card"><span class="ms">science</span><strong>Tested in CI</strong><span>9 unit tests + 5 wiring integration tests pass on every commit. Ships in the v1.0 commercial-track KYE Reference Gateway<span class="tm">™</span>.</span></div>
+      <div class="prim-card"><span class="ms">science</span><strong>Tested in CI</strong><span>9 unit tests + 5 wiring integration tests pass on every commit. Ships in the v1.0 commercial-track KYE Reference Gateway™.</span></div>
     </div>
     <p class="lede" style="margin-top:14px">Why this matters for procurement: a regulator can replay an external decision against the Gateway and replay the Gateway&rsquo;s own key rotations using the same JWKS, the same evidence-pack format, the same audit-chain primitives. Misbehaving operators are bounded by the same scope + state-vector + cascade primitives that bound external agents.</p>
-    <p class="lede" style="margin-top:14px"><strong>Public proof of mechanism &mdash;</strong> three signed fixture artefacts (run record, engine health, audit-chain integrity) live at <a href="trust-self-audit.html" style="color:var(--accent);text-decoration:underline">/trust-self-audit</a> with a published JWKS and a 90-line verifier anyone can run in Node 18+.</p>
+    <p class="lede" style="margin-top:14px"><strong>Public proof of mechanism &mdash;</strong> three signed fixture artefacts (run record, engine health, audit-chain integrity) live at <a href="trust-self-audit.html" style="text-decoration:underline">/trust-self-audit</a> with a published JWKS and a 90-line verifier anyone can run in Node 18+.</p>
     <div class="hero-cta" style="margin-top:10px">
       <a href="trust-self-audit.html" class="btn btn-primary"><span class="ms">verified</span> Verify the self-audit fixture &rarr;</a>
     </div>
@@ -286,8 +307,8 @@
     <h2 id="h-state-model" class="h-section">An entity isn&rsquo;t one state. It&rsquo;s a <span class="accent">six-dimension state vector</span>, all auditable.</h2>
   <div class="section-body" id="state-model-body">
     <div class="container">
-    <p class="lede">Most systems collapse identity, authority and risk into one boolean. KYE Protocol<span class="tm">™</span> keeps them separate so a single failure mode &mdash; expired credential, suspicious behaviour, lost key &mdash; changes the right dimension without nuking the rest.</p>
-    <p class="lede" style="margin-top:8px;font-size:14px;color:var(--text-muted,#6b7280)"><strong>Quick map:</strong> the state vector has <strong>6 dimensions</strong> below (each transitions independently). The <code>entity_state</code> dimension &mdash; the lifecycle of the actor itself &mdash; takes <strong>15 well-defined values</strong> (see the simulator below). The other five dimensions have smaller value sets shown on each card.</p>
+    <p class="lede">Most systems collapse identity, authority and risk into one boolean. KYE Protocol™ keeps them separate so a single failure mode &mdash; expired credential, suspicious behaviour, lost key &mdash; changes the right dimension without nuking the rest.</p>
+    <p class="lede" style="margin-top:8px; font-size: var(--type-14)"><strong>Quick map:</strong> the state vector has <strong>6 dimensions</strong> below (each transitions independently). The <code>entity_state</code> dimension &mdash; the lifecycle of the actor itself &mdash; takes <strong>15 well-defined values</strong> (see the simulator below). The other five dimensions have smaller value sets shown on each card.</p>
     <div class="state-grid">
       <div class="state-card">
         <div class="state-h">entity_state</div>
@@ -338,7 +359,7 @@
         <div class="state-emit">emits: <code>risk.elevated</code> · <code>risk.cleared</code></div>
       </div>
     </div>
-    <p style="margin-top:22px;font-size:12px;color:var(--text-dim)">Each dimension cascades independently. Stop the entity? Authority freezes, delegations &amp; capabilities revoke, credentials stay valid (so post-mortem keeps working), risk locks at last-known. The vocabulary is open and pinned in the conformance pack.</p>
+    <p style="margin-top:22px; font-size: var(--type-12)">Each dimension cascades independently. Stop the entity? Authority freezes, delegations &amp; capabilities revoke, credentials stay valid (so post-mortem keeps working), risk locks at last-known. The vocabulary is open and pinned in the conformance pack.</p>
   </div>
   </div>
 </section>
@@ -352,20 +373,20 @@
     <div class="lc-wrap">
       <div>
         <div class="lc-card">
-          <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--text-dim)">Current state</div>
+          <div style="font-size: var(--type-11); text-transform:uppercase; letter-spacing:.12em">Current state</div>
           <div id="lc-state" class="lc-state">&mdash;</div>
           <div id="lc-status" class="lc-status">status: &mdash;</div>
-          <div style="margin-top:14px"><button id="lc-reset" class="btn btn-ghost" style="font-size:12px;padding:7px 12px">Reset entity</button></div>
+          <div style="margin-top:14px"><button id="lc-reset" class="btn btn-ghost" style="font-size: var(--type-12);padding:7px 12px">Reset entity</button></div>
         </div>
         <div class="lc-card lc-cascade" style="margin-top:14px">
-          <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--text-dim)">Cascaded effects</div>
+          <div style="font-size: var(--type-11); text-transform:uppercase; letter-spacing:.12em">Cascaded effects</div>
           <ul id="lc-cascade-list"></ul>
         </div>
       </div>
       <div>
         <div id="lc-transitions" class="lc-transitions"></div>
         <div class="lc-card" style="margin-top:18px">
-          <div style="font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--text-dim);margin-bottom:8px">Signal log</div>
+          <div style="font-size: var(--type-11); text-transform:uppercase; letter-spacing:.12em; margin-bottom:8px">Signal log</div>
           <ol id="lc-log" class="lc-log" style="list-style:none;padding:0;margin:0"></ol>
         </div>
       </div>
@@ -379,19 +400,19 @@
     <h2 id="h-profiles" class="h-section">Banking, healthcare, custody &mdash; <span class="accent">no rewrites required</span>.</h2>
   <div class="section-body" id="profiles-body">
     <div class="container">
-    <p class="lede">50 v1.0 profiles structured in three tiers: <strong>Core (18)</strong> &mdash; every conformant Gateway implements all 18; <strong>Sector overlays (25)</strong> &mdash; adopt only those that match your sector; <strong>Operational (7)</strong> &mdash; multi-tenant + service primitives. Core handles ~90% of the contract; overlays add domain specialisation. The Core surface never shifts.</p>
-    <div class="cta-callout" style="margin-top:18px;padding:18px;border:1px solid var(--kye-color-line);border-radius:var(--kye-radius-3);background:color-mix(in srgb, var(--kye-color-brand) 4%, var(--kye-color-paper-2))">
-      <strong>Tier-1 evaluation path:</strong> 10 Core profiles to read end-to-end before deciding to pilot &mdash; <code>kye-core-v1</code> &middot; <code>kye-gateway-v1</code> &middot; <code>kye-conformance-v1</code> &middot; <code>kye-payments-v1</code> &middot; <code>kye-credentials-v1</code> &middot; <code>kye-attestation-v1</code> &middot; <code>kye-signals-v1</code> &middot; <code>kye-transparency-v1</code> &middot; <code>kye-recovery-v1</code> &middot; <code>kye-capability-v1</code>. Add the EU AI Act + Payments-EU + Payments-Card overlays for your jurisdiction. Everything else composes on top.
+    <p class="lede"><strong>10 canonical profiles</strong> &#43; <strong>23 rule packs</strong> &#43; <strong>17 sector packs</strong> &#43; <strong>27 dictionaries</strong> + <strong>5 manifests</strong>, structured by responsibility. The 10 profiles define conformance modes (core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay) and never shift. Rule packs &middot; sector packs &middot; dictionaries layer on top deterministically through <a href="rules-gateway.html">KYE Rules Gateway&trade;</a>.</p>
+    <div class="cta-callout" style="margin-top:18px; padding:18px; border:1px solid var(--kye-color-line); border-radius:var(--kye-radius-3)">
+      <strong>Tier-1 evaluation path:</strong> read the 10 canonical profiles end-to-end before deciding to pilot &mdash; <a href="profiles.html"><code>core</code> &middot; <code>connector</code> &middot; <code>manifest</code> &middot; <code>conformance</code> &middot; <code>pdp</code> &middot; <code>epdp</code> &middot; <code>spdp</code> &middot; <code>pep</code> &middot; <code>runtime-authority</code> &middot; <code>evidence-replay</code></a>. Then layer the rule packs your sector needs from <a href="rule-packs.html">23 rule packs</a> (eu-ai-act, financial-services, cargo-routing, compliance-evidence, &hellip;) and the sector pack overlays for your jurisdiction. The 12 canonical <a href="dictionaries.html">dictionaries</a> and <a href="manifests.html">5 manifests</a> compose on top. <a href="rules-gateway.html">KYE Rules Gateway&trade;</a> evaluates the chosen stack deterministically.
     </div>
     <div id="profile-tabs" class="profile-tabs" role="tablist" aria-label="Profile inventory tabs"></div>
     <div id="profile-detail" class="profile-detail" role="tabpanel" aria-live="polite"></div>
     <noscript>
-      <p class="lede" style="margin-top:14px">Profile inventory: <strong>Core, Gateway, Payments, Federation, Credentials, Attestation, Signals, Transparency, Conformance, Treasury, Custody, Healthcare, Telemetry, Capability, Recovery</strong> &mdash; 57 v1.0 normative profiles in total, including sector overlays. The interactive tabbed inventory requires JavaScript; the canonical inventory is in <a href="https://github.com/KYE-Protocol/examples" target="_blank" rel="noopener">github.com/KYE-Protocol/examples</a>.</p>
+      <p class="lede" style="margin-top:14px">Canonical inventory: <strong>core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay</strong> &mdash; 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries in total. The interactive tabbed inventory requires JavaScript; the canonical inventory lives at <a href="profiles.html">profiles.html</a> &middot; <a href="rule-packs.html">rule-packs.html</a> &middot; <a href="dictionaries.html">dictionaries.html</a> &middot; <a href="manifests.html">manifests.html</a>.</p>
     </noscript>
-    <div class="cta-callout" style="margin-top:24px;padding:18px;border:1px solid var(--kye-color-line);border-radius:var(--kye-radius-3);background:var(--kye-color-paper-2)">
-      <strong>Run the 41-fixture conformance pack:</strong>
+    <div class="cta-callout" style="margin-top:24px; padding:18px; border:1px solid var(--kye-color-line); border-radius:var(--kye-radius-3)">
+      <strong>Run the 129-fixture conformance pack:</strong>
       <code data-code="path">github.com/KYE-Protocol/examples</code>
-      &mdash; <a href="https://github.com/KYE-Protocol/examples" target="_blank" rel="noopener" style="color:var(--kye-color-brand);text-decoration:underline">clone &amp; run <code data-code="endpoint">npm test</code> &rarr;</a>
+      &mdash; <a href="https://github.com/KYE-Protocol/examples" target="_blank" rel="noopener" style="text-decoration:underline">clone &amp; run <code data-code="endpoint">npm test</code> &rarr;</a>
     </div>
   </div>
   </div>
@@ -402,7 +423,7 @@
     <h2 id="h-coverage" class="h-section">One protocol. <span class="accent">Every actor, every action, every state.</span></h2>
   <div class="section-body" id="coverage-body">
     <div class="container">
-    <p class="lede">KYE Protocol<span class="tm">™</span> is deliberately scoped to the <strong>identity, authority, scope, state, and audit</strong> layer &mdash; not custody, not settlement, not a policy engine. That makes it horizontal across vendors and vertical across regulators.</p>
+    <p class="lede">KYE Protocol™ is deliberately scoped to the <strong>identity, authority, scope, state, and audit</strong> layer &mdash; not custody, not settlement, not a policy engine. That makes it horizontal across vendors and vertical across regulators.</p>
 
     <div class="cov-wrap">
       <div class="cov-card">
@@ -489,21 +510,21 @@
     <h2 id="h-arch" class="h-section">From <span class="accent">authority to audit</span> &mdash; backed by schemas, taxonomies, metadata, and a traversable graph.</h2>
   <div class="section-body" id="architecture-body">
     <div class="container">
-    <p class="lede">KYE Protocol<span class="tm">™</span> has three layers. <strong>Runtime Governance</strong> &mdash; authority, state, decisions, policy, evidence, audit. <strong>Protocol Design</strong> &mdash; schemas, dictionaries, taxonomies, metadata, graph, profiles, registries, conformance. <strong>Developer Adoption</strong> &mdash; APIs and SDKs. The separation matters: what the protocol <em>decides</em> is independent from how it <em>ships</em>, which is independent from how you <em>use</em> it.</p>
+    <p class="lede">KYE Protocol™ has three layers. <strong>Runtime Governance</strong> &mdash; authority, state, decisions, policy, evidence, audit. <strong>Protocol Design</strong> &mdash; schemas, dictionaries, taxonomies, metadata, graph, profiles, registries, conformance. <strong>Developer Adoption</strong> &mdash; APIs and SDKs. The separation matters: what the protocol <em>decides</em> is independent from how it <em>ships</em>, which is independent from how you <em>use</em> it.</p>
 
-    <h3 class="arch-tier-h">Tier A &middot; Runtime governance &mdash; <em>what KYE<span class="tm">™</span> decides</em></h3>
+    <h3 class="arch-tier-h">Tier A &middot; Runtime governance &mdash; <em>what KYE™ decides</em></h3>
     <div class="arch-grid">
       <article class="arch-card">
         <div class="arch-num">1</div>
         <h3 class="arch-h">Authority-first</h3>
-        <p class="arch-b">KYE<span class="tm">™</span>&rsquo;s centre is not identity, it is <strong>authority</strong>. Every action answers <em>who or what is acting, on behalf of whom, using which capability, under what authority, in what state, with what audit trail</em>. <code>KYEAuthorityGrant</code>, <code>KYEAuthorityScope</code>, <code>KYEDelegation</code>, <code>KYEActingOnBehalfOf</code>, <code>KYEAuthorityState</code>, <code>KYEAuthorityDecision</code>, <code>KYEAuthorityRevocation</code>, <code>KYEAuthorityEvidence</code>.</p>
+        <p class="arch-b">KYE™&rsquo;s centre is not identity, it is <strong>authority</strong>. Every action answers <em>who or what is acting, on behalf of whom, using which capability, under what authority, in what state, with what audit trail</em>. <code>KYEAuthorityGrant</code>, <code>KYEAuthorityScope</code>, <code>KYEDelegation</code>, <code>KYEActingOnBehalfOf</code>, <code>KYEAuthorityState</code>, <code>KYEAuthorityDecision</code>, <code>KYEAuthorityRevocation</code>, <code>KYEAuthorityEvidence</code>.</p>
         <code class="arch-path">authority-grant.json &middot; delegation.json &middot; scope.json</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">2</div>
         <h3 class="arch-h">State-first</h3>
-        <p class="arch-b">Authority is meaningless without state. Every authorize call composes <code>entity_state</code>, <code>authority_state</code>, <code>delegation_state</code>, <code>credential_state</code>, <code>capability_state</code>, <code>payload_state</code>, <code>recovery_state</code>, <code>risk_state</code>. <strong>KYE<span class="tm">™</span> is state-aware authority infrastructure.</strong></p>
+        <p class="arch-b">Authority is meaningless without state. Every authorize call composes <code>entity_state</code>, <code>authority_state</code>, <code>delegation_state</code>, <code>credential_state</code>, <code>capability_state</code>, <code>payload_state</code>, <code>recovery_state</code>, <code>risk_state</code>. <strong>KYE™ is state-aware authority infrastructure.</strong></p>
         <code class="arch-path">state-composition.json &middot; 6+ dimensions &middot; 10 illegal compositions</code>
       </article>
 
@@ -517,15 +538,15 @@
       <article class="arch-card">
         <div class="arch-num">4</div>
         <h3 class="arch-h">Policy-bound</h3>
-        <p class="arch-b"><strong>Policy-bound, not policy-bloated.</strong> KYE<span class="tm">™</span> defines binding schema, decision result, obligations, reason codes, the PEP/PDP flow &mdash; not a new policy language. Integrate with the engines you already run: Cerbos, OPA, AWS Cedar, custom enterprise PDPs, IAM, API gateways, agent runtimes.</p>
+        <p class="arch-b"><strong>Policy-bound, not policy-bloated.</strong> KYE™ defines binding schema, decision result, obligations, reason codes, the PEP/PDP flow &mdash; not a new policy language. Integrate with the engines you already run: Cerbos, OPA, AWS Cedar, custom enterprise PDPs, IAM, API gateways, agent runtimes.</p>
         <code class="arch-path">policy bundles (rego / cerbos / cedar) &middot; policy-decision.json</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">5</div>
         <h3 class="arch-h">Evidence-first</h3>
-        <p class="arch-b"><strong>KYE<span class="tm">™</span> turns authority into evidence.</strong> Every decision produces validation results, audit events, transparency receipts, signals &mdash; all bound by a <code>policy_decision_id</code> and aggregable into a signed <code>evidence_pack</code> a regulator can verify with public keys alone.</p>
-        <code class="arch-path">evidence-pack.json &middot; KYE Compliance Mapping Rail<span class="tm">™</span></code>
+        <p class="arch-b"><strong>KYE™ turns authority into evidence.</strong> Every decision produces validation results, audit events, transparency receipts, signals &mdash; all bound by a <code>policy_decision_id</code> and aggregable into a signed <code>evidence_pack</code> a regulator can verify with public keys alone.</p>
+        <code class="arch-path">evidence-pack.json &middot; KYE Compliance Mapping Rail™</code>
       </article>
 
       <article class="arch-card">
@@ -536,40 +557,40 @@
       </article>
     </div>
 
-    <h3 class="arch-tier-h">Tier B &middot; Protocol design &mdash; <em>how KYE<span class="tm">™</span> classifies and ships</em></h3>
+    <h3 class="arch-tier-h">Tier B &middot; Protocol design &mdash; <em>how KYE™ classifies and ships</em></h3>
     <div class="arch-grid">
       <article class="arch-card">
         <div class="arch-num">7</div>
         <h3 class="arch-h">Schema-first</h3>
-        <p class="arch-b">Every entity, authority grant, delegation, scope, capability manifest, validation result, audit event, evidence pack, payload artefact, taxonomy term, metadata binding, and compliance mapping is a canonical JSON Schema 2020-12 with an absolute <code>$id</code> at <code>kye-protocol.github.io/schemas</code>. OpenAPI, SDKs, validators, docs, and conformance tests are derived from schemas &mdash; not hand-written.</p>
-        <code class="arch-path">KYE-Protocol/schemas &middot; 82 schemas &middot; 87 validated examples</code>
+        <p class="arch-b">Every entity, authority grant, delegation, scope, capability manifest, validation result, audit event, evidence pack, payload artefact, taxonomy term, metadata binding, and compliance mapping is a canonical JSON Schema 2020-12 with an absolute <code>$id</code> at <code>kyeprotocol.com/schemas</code>. OpenAPI, SDKs, validators, docs, and conformance tests are derived from schemas &mdash; not hand-written.</p>
+        <code class="arch-path">KYE-Protocol/schemas &middot; 276 schemas &middot; 282 validated examples</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">8</div>
         <h3 class="arch-h">Dictionary-first</h3>
-        <p class="arch-b">Authority decisions need shared vocabulary, or every implementation invents different words for the same thing. KYE<span class="tm">™</span> ships canonical dictionaries for entity types, all state dimensions, decisions, reason codes, capability kinds, side-effect levels, data classes, signal types, redaction fields, taxonomies.</p>
+        <p class="arch-b">Authority decisions need shared vocabulary, or every implementation invents different words for the same thing. KYE™ ships canonical dictionaries for entity types, all state dimensions, decisions, reason codes, capability kinds, side-effect levels, data classes, signal types, redaction fields, taxonomies.</p>
         <code class="arch-path">public/vocabulary/*.md &middot; 19 dictionary files</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">9</div>
         <h3 class="arch-h">Taxonomy-first</h3>
-        <p class="arch-b">Authority decisions depend on classification. KYE<span class="tm">™</span> ships <strong>16 canonical V1 taxonomies</strong> &mdash; entity_type, capability_type, action_type, resource_type, data_class, side_effect_level, risk_state, environment, decision, reason_code, evidence_type, compliance_framework, sector, jurisdiction, and the two state taxonomies. Versioned, status-bound, mappable to framework controls.</p>
+        <p class="arch-b">Authority decisions depend on classification. KYE™ ships <strong>16 canonical V1 taxonomies</strong> &mdash; entity_type, capability_type, action_type, resource_type, data_class, side_effect_level, risk_state, environment, decision, reason_code, evidence_type, compliance_framework, sector, jurisdiction, and the two state taxonomies. Versioned, status-bound, mappable to framework controls.</p>
         <code class="arch-path">taxonomy-term.json &middot; taxonomies-v1.md &middot; 16 taxonomies</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">10</div>
         <h3 class="arch-h">Metadata-first</h3>
-        <p class="arch-b">Metadata is not decorative &mdash; it influences decisions. Every KYE<span class="tm">™</span> object carries a normative metadata block: <code>labels</code>, <code>classifications</code>, <code>ownership</code>, <code>lineage</code>, <code>compliance</code>. Field values draw from registered taxonomies. The runtime exposes metadata to the policy layer as <code>request.{actor,capability,resource,authority}.metadata</code>.</p>
+        <p class="arch-b">Metadata is not decorative &mdash; it influences decisions. Every KYE™ object carries a normative metadata block: <code>labels</code>, <code>classifications</code>, <code>ownership</code>, <code>lineage</code>, <code>compliance</code>. Field values draw from registered taxonomies. The runtime exposes metadata to the policy layer as <code>request.{actor,capability,resource,authority}.metadata</code>.</p>
         <code class="arch-path">metadata-binding.json &middot; KYEMetadataSchema &middot; KYEMetadataPolicyRule</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">11</div>
         <h3 class="arch-h">Graph-first</h3>
-        <p class="arch-b"><strong>Authority is relational.</strong> KYE<span class="tm">™</span> maps every entity, delegation, capability, credential, policy, state, decision, and evidence object into a traversable <strong>Authority Graph<span class="tm">™</span></strong>. Every decision returns a <strong>Decision Map<span class="tm">™</span></strong>; compromise produces a <strong>Blast Radius Map<span class="tm">™</span></strong>; compliance projects to a <strong>Compliance Map<span class="tm">™</span></strong>. Storage substrate is implementation choice (Postgres, Neo4j, Neptune, Memgraph, TigerGraph, ArangoDB, RDF).</p>
+        <p class="arch-b"><strong>Authority is relational.</strong> KYE™ maps every entity, delegation, capability, credential, policy, state, decision, and evidence object into a traversable <strong>Authority Graph™</strong>. Every decision returns a <strong>Decision Map™</strong>; compromise produces a <strong>Blast Radius Map™</strong>; compliance projects to a <strong>Compliance Map™</strong>. Storage substrate is implementation choice (Postgres, Neo4j, Neptune, Memgraph, TigerGraph, ArangoDB, RDF).</p>
         <code class="arch-path">graph-node.json &middot; graph-edge.json &middot; decision-map.json</code>
       </article>
 
@@ -577,7 +598,7 @@
         <div class="arch-num">12</div>
         <h3 class="arch-h">Profile-first</h3>
         <p class="arch-b">Core stays small. Domain extensions live in profiles &mdash; Capability, Recovery, Healthcare, Payments, Payload Trust, Taxonomy &amp; Metadata, Graph, EU AI Act, ISO 42001, Defence, Energy, Manufacturing, and more. Profiles never modify Core; they add vocabulary, schemas, endpoints, and conformance fixtures. Adopt only what you need.</p>
-        <code class="arch-path">kye-*-v1 profile specs &middot; 57 v1.0 normative profiles</code>
+        <code class="arch-path">kye-*-v1 profile specs &middot; 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries</code>
       </article>
 
       <article class="arch-card">
@@ -590,24 +611,24 @@
       <article class="arch-card">
         <div class="arch-num">14</div>
         <h3 class="arch-h">Conformance-first</h3>
-        <p class="arch-b">A protocol without conformance is marketing language. KYE<span class="tm">™</span> publishes a black-box fixture pack that any conformant Gateway must pass &mdash; the same pack tests vendor stacks, internal stacks, and the reference Gateway, byte-for-byte the same.</p>
-        <code class="arch-path">41 conformance fixtures &middot; 41/41 pass &middot; conformance-report.json normative</code>
+        <p class="arch-b">A protocol without conformance is marketing language. KYE™ publishes a black-box fixture pack that any conformant Gateway must pass &mdash; the same pack tests vendor stacks, internal stacks, and the reference Gateway, byte-for-byte the same.</p>
+        <code class="arch-path">133 conformance fixtures &middot; 133/133 pass &middot; conformance-report.json normative</code>
       </article>
     </div>
 
-    <h3 class="arch-tier-h">Tier C &middot; Developer adoption &mdash; <em>how KYE<span class="tm">™</span> reaches developers</em></h3>
+    <h3 class="arch-tier-h">Tier C &middot; Developer adoption &mdash; <em>how KYE™ reaches developers</em></h3>
     <div class="arch-grid">
       <article class="arch-card">
         <div class="arch-num">15</div>
         <h3 class="arch-h">API-first</h3>
         <p class="arch-b">Validation happens at runtime. The headline endpoint <code>POST /v1/runtime/authorize</code> answers <em>can this entity perform this action, on behalf of this principal, using this capability, under this scope, in this state?</em> &mdash; in milliseconds, with a signed decision. Graph queries (authority path, delegation path, capability dependencies, blast radius) are first-class.</p>
-        <code class="arch-path">193 OpenAPI operations &middot; 87+ runtime endpoints &middot; redocly-lint clean</code>
+        <code class="arch-path">174 OpenAPI operations &middot; 87+ runtime endpoints &middot; redocly-lint clean</code>
       </article>
 
       <article class="arch-card">
         <div class="arch-num">16</div>
         <h3 class="arch-h">SDK-first</h3>
-        <p class="arch-b">Developers should not implement protocol validation by hand. KYE<span class="tm">™</span> ships TypeScript, Python, and Go SDKs with schema types, local validators, decision clients, signing/verification helpers, policy adapters, audit emitters, capability-manifest builders, evidence-pack helpers, taxonomy resolvers, metadata classifiers, graph traversal clients, decision-map renderers.</p>
+        <p class="arch-b">Developers should not implement protocol validation by hand. KYE™ ships TypeScript, Python, and Go SDKs with schema types, local validators, decision clients, signing/verification helpers, policy adapters, audit emitters, capability-manifest builders, evidence-pack helpers, taxonomy resolvers, metadata classifiers, graph traversal clients, decision-map renderers.</p>
         <code class="arch-path">KYE-Protocol/sdk-{typescript,python,go} &middot; 67 + 51 + go-pass</code>
       </article>
     </div>
@@ -618,23 +639,36 @@
 
 <section id="cmp" class="section alt" aria-labelledby="h-cmp">
         <span class="eyebrow">Where it sits in your stack</span>
-    <h2 id="h-cmp" class="h-section">MCP and OAuth solve <em>parts</em>. KYE<span class="tm">™</span> solves the <span class="accent">whole identity-authority-audit problem</span>.</h2>
+    <h2 id="h-cmp" class="h-section">MCP and OAuth solve <em>parts</em>. KYE™ solves the <span class="accent">whole identity-authority-audit problem</span>.</h2>
   <div class="section-body" id="cmp-body">
     <div class="container">
-    <p class="lede">MCP and A2A handle agent communication. OAuth and GNAP do human authorization. SPIFFE does workload identity. SCITT does transparency. KYE Protocol<span class="tm">™</span> is the contract layer that <em>composes</em> them &mdash; one URN, one delegation chain, one decision vocabulary, one cascade, one audit chain.</p>
+    <p class="lede">MCP and A2A handle agent communication. OAuth and GNAP do human authorization. SPIFFE does workload identity. SCITT does transparency. KYE Protocol™ is the contract layer that <em>composes</em> them &mdash; one URN, one delegation chain, one decision vocabulary, one cascade, one audit chain.</p>
     <div class="cmp-scroll-wrap">
       <div class="cmp-wrap">
         <table class="cmp" id="cmp-table"></table>
       </div>
-      <p style="font-size:12px;color:var(--text-dim);margin-top:10px">↔ scroll horizontally to see all columns</p>
+      <p style="font-size: var(--type-12); margin-top:10px">↔ scroll horizontally to see all columns</p>
     </div>
   </div>
   </div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

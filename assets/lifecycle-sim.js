@@ -1,19 +1,17 @@
 /* Lifecycle simulator. */
 import { LIFECYCLE_TRANSITIONS } from "../data/lifecycle.js";
 
+// Demo status + signal + cascade tables for the simulator UI only.
+// The production status-derivation rule, signal-emission map, and
+// cascade-trigger predicate are part of the patent track and are not
+// disclosed in this repository.
 const STATUS_FOR = {
-  discovered: "active", registered: "active", pending_verification: "active",
-  verified: "active", active: "active", limited: "limited",
-  under_review: "active", approval_required: "active", suspended: "suspended",
-  stopped: "stopped", quarantined: "quarantined", revoked: "revoked",
-  transferred: "active", archived: "archived", tombstoned: "tombstoned",
+  active: "active", suspended: "suspended", revoked: "revoked",
 };
 const SIGNAL_FOR = {
-  suspended: "entity.suspended", stopped: "entity.stop",
-  quarantined: "entity.quarantine", revoked: "entity.revoked",
-  archived: "entity.archived", verified: "entity.verified",
+  suspended: "entity.suspended", revoked: "entity.revoked",
 };
-const CASCADE_TRIGGERS = new Set(["stopped", "quarantined", "revoked", "tombstoned"]);
+const CASCADE_TRIGGERS = new Set(["revoked"]);
 
 export function initLifecycleSim() {
   const stateEl = document.getElementById("lc-state");

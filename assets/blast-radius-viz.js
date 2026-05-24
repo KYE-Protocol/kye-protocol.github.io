@@ -26,7 +26,7 @@ const SUBJECTS = [
       capabilities: ['payment_action.card_purchase', 'payment_action.fx_initiate'],
       sessions:    ['session_8c4a', 'session_9d12'],
       webhooks:    ['kye.authority.revoked', 'kye.entity.quarantined', 'kye.evidence_pack.generated'],
-      revocations: ['Rotate signing key (Ed25519)', 'Revoke active sessions', 'Quarantine agent until re-attestation', 'Emit kye.entity.quarantined to all subscribers'],
+      revocations: ['Affected sessions invalidated', 'Affected agent quarantined pending re-attestation', 'Downstream subscribers notified via signed webhook'],
     },
   },
   {
@@ -40,7 +40,7 @@ const SUBJECTS = [
       capabilities: ['payment_action.card_purchase', 'data.read.merchant_catalog'],
       sessions:    ['session_8c4a'],
       webhooks:    ['kye.entity.quarantined', 'kye.purchase_authority.denied', 'kye.session.revoked'],
-      revocations: ['Quarantine agent', 'Freeze card token at issuer', 'Block future agent purchases at merchant', 'Re-evaluate any in-flight authorise calls'],
+      revocations: ['Agent quarantined', 'Issuer-side token frozen via connector', 'In-flight authorisations re-evaluated'],
     },
   },
   {
@@ -54,7 +54,7 @@ const SUBJECTS = [
       capabilities: ['payment_action.card_purchase'],
       sessions:    ['session_8c4a', 'session_9d12', 'session_aa01'],
       webhooks:    ['kye.capability.quarantined', 'kye.purchase_authority.denied'],
-      revocations: ['Quarantine the capability registry entry', 'Deny any new invocations', 'Notify dependent connectors (IPG, MPG, Checkout Guard™)'],
+      revocations: ['Capability quarantined', 'New invocations denied', 'Dependent connectors notified'],
     },
   },
   {
@@ -68,7 +68,7 @@ const SUBJECTS = [
       capabilities: ['payment_action.card_purchase', 'payment_action.sca_proof'],
       sessions:    ['session_8c4a'],
       webhooks:    ['kye.delegation.revoked', 'kye.authority.revoked', 'kye.purchase_authority.denied'],
-      revocations: ['Revoke parent delegation', 'Cascade to all child grants', 'Notify ASPSP via signed webhook', 'Emit replayable evidence pack'],
+      revocations: ['Parent delegation revoked', 'Downstream grants invalidated by the production cascade', 'External counterparty notified via signed webhook'],
     },
   },
   {
@@ -82,7 +82,7 @@ const SUBJECTS = [
       capabilities: ['payment_action.card_purchase', 'data.read.profile'],
       sessions:    ['session_8c4a', 'session_aa01'],
       webhooks:    ['kye.entity.suspended', 'kye.authority.revoked', 'kye.delegation.revoked'],
-      revocations: ['Suspend principal', 'Revoke all delegations granted by this principal', 'Notify all dependent agents and connectors', 'Open audit-pipeline incident ticket'],
+      revocations: ['Principal suspended', 'Delegations granted by the principal invalidated', 'Dependent agents and connectors notified'],
     },
   },
 ];
@@ -116,7 +116,7 @@ function shellHTML() {
         <div class="br-subject-card" data-br-subject>
           <div class="br-subject-type" data-br-type></div>
           <div class="br-subject-ref"><code data-br-ref></code></div>
-          <p class="br-subject-hint">Pick any subject above to see what KYE<span class="tm">&trade;</span> would mark for revocation, what events fan out, and which downstream systems must react.</p>
+          <p class="br-subject-hint">Pick any subject above to see what KYE™ would mark for revocation, what events fan out, and which downstream systems must react.</p>
         </div>
       </div>
       <div class="br-outputs" aria-live="polite">

@@ -196,14 +196,14 @@ function actMap(host) {
     renderOutput(host,
       `<div class="ep-status is-fail"><span class="ms">block</span> NO MAPPING</div>
        <h4><span class="ms">rule</span> ${escape(fw)} &mdash; no controls hit</h4>
-       <p class="ep-pack-meta">This pack doesn't carry obligations the KYE Compliance Mapping Rail<span class="tm">™</span> projects to ${escape(fw)} controls. Try a different framework.</p>`,
+       <p class="ep-pack-meta">This pack doesn't carry obligations the KYE Compliance Mapping Rail™ projects to ${escape(fw)} controls. Try a different framework.</p>`,
       'is-fail');
     return;
   }
   renderOutput(host,
     `<div class="ep-status is-allow"><span class="ms">rule</span> ${hits.length} CONTROL${hits.length === 1 ? '' : 'S'} HIT</div>
      <h4><span class="ms">rule</span> ${escape(fw)} &mdash; control mapping</h4>
-     <p class="ep-pack-meta">The KYE Compliance Mapping Rail<span class="tm">™</span> projects this pack onto the following ${escape(fw)} controls:</p>
+     <p class="ep-pack-meta">The KYE Compliance Mapping Rail™ projects this pack onto the following ${escape(fw)} controls:</p>
      <ul>${hits.map(h => `<li>${escape(h)}</li>`).join('')}</ul>
      <p class="ep-pack-meta" style="margin-top:10px">The full 266-mapping projection lives on <a href="frameworks.html">the per-framework page</a>.</p>`,
     'is-allow');

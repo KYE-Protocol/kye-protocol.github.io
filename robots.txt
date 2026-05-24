@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kye-protocol.github.io/sitemap.xml
+Sitemap: https://kyeprotocol.com/sitemap.xml
 
 # Content Signals (https://contentsignals.org). KYE Protocol™ is an open
 # standard; we invite agents to read, link, and crawl the public surface

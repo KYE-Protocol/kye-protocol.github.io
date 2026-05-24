@@ -1,6 +1,6 @@
 # `public/site/` — KYE Protocol™ landing page
 
-Source for **<https://kye-protocol.github.io/>**.
+Source for **<https://kyeprotocol.com/>**.
 
 Single-page static site (no build step). Tailwind via CDN, Mermaid via CDN, vanilla JS.
 

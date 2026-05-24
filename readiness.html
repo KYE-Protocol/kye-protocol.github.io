@@ -1,35 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Readiness self-test | 12-question Authority Finality™ assessment</title>
-  <meta name="description" content="A 12-question interactive self-assessment that scores your AI-agent stack 0–100 on KYE Protocol™ readiness — entity registry, delegation chain, capability scoping, signed audit, recovery posture, evidence freshness — and lists the profile that closes each gap." />
+  <meta name="description" content="A 12-question interactive self-assessment that scores your AI-agent stack 0–100 on KYE Protocol™ readiness" />
   <meta name="keywords" content="AI agent readiness assessment, AI governance readiness, AI compliance readiness, EU AI Act readiness, AI audit readiness, KYE Protocol readiness, Authority Finality readiness" />
-  <link rel="canonical" href="https://kye-protocol.github.io/readiness.html" />
+  <link rel="canonical" href="https://kyeprotocol.com/readiness.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Protocol™ — Readiness self-test" />
   <meta property="og:description" content="A 12-question interactive self-assessment scoring your AI-agent stack on Authority Finality™ readiness." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/readiness.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/readiness.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Readiness self-test","item":"https://kye-protocol.github.io/readiness.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Readiness self-test","item":"https://kyeprotocol.com/readiness.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="directory" />
+  <meta name="kye-graph-surface" content="directory" />
+  <meta name="kye-graph-rail"    content="directory-assurance" />
+  <meta name="kye-graph-related" content="trust,risk,compliance" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="A 12-question interactive self-assessment that scores your AI-agent stack 0–100 on KYE Protocol™ readiness — entity registry, delegation chain, capability scoping, signed audit, recovery posture" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Readiness self-test" />
+  <meta name="twitter:description" content="A 12-question interactive self-assessment scoring your AI-agent stack on Authority Finality™ readiness." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
 </head>
-<body>
+<body data-page="readiness">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="readiness"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Readiness self-test &middot; 12 questions, ~3 minutes</span>
     <h1 id="hero-title" style="margin-top:18px">How <span class="accent">audit-ready</span> is your agent stack?</h1>
-    <p class="lede">Twelve yes/no/partial questions across the six Authority Finality<span class="tm">™</span> dimensions: identity, delegation, capability, decision, audit, recovery. Each answer scores 0&ndash;10 points (max 120). The result is a 0&ndash;100 readiness band plus the named KYE Protocol<span class="tm">™</span> profile that closes each gap. Nothing is sent over the wire &mdash; the test runs entirely in your browser.</p>
+    <p class="lede">Twelve yes/no/partial questions across the six Authority Finality™ dimensions: identity, delegation, capability, decision, audit, recovery. Each answer scores 0&ndash;10 points (max 120). The result is a 0&ndash;100 readiness band plus the named KYE Protocol™ profile that closes each gap. Nothing is sent over the wire &mdash; the test runs entirely in your browser.</p>
   </div>
 </section>
 
@@ -196,16 +210,29 @@
   <div class="section-body"><div class="container">
     <div class="hero-cta" style="margin-top:8px">
       <a href="risk.html" class="btn btn-secondary"><span class="ms">shield</span> Threat model &amp; mitigations</a>
-      <a href="compliance-card.html" class="btn btn-secondary"><span class="ms">badge</span> AI System Compliance Card<span class="tm">™</span></a>
+      <a href="compliance-card.html" class="btn btn-secondary"><span class="ms">badge</span> AI System Compliance Card™</a>
       <a href="oscal.html" class="btn btn-secondary"><span class="ms">integration_instructions</span> OSCAL compatibility</a>
       <a href="frameworks.html" class="btn btn-secondary"><span class="ms">fact_check</span> Per-framework reference</a>
     </div>
   </div></div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

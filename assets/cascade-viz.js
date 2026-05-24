@@ -53,17 +53,17 @@ function makeStage(host) {
     c.setAttribute("opacity", "1");
     c.setAttribute("stroke", "rgba(15, 23, 42, 0.55)");
     c.setAttribute("stroke-width", "1.6");
-    c.setAttribute("filter", "drop-shadow(0 4px 10px rgba(15,23,42,0.18))");
+    c.setAttribute("filter", "drop-shadow(0 4px 10px color-mix(in srgb, var(--color-line-strong) 18%, transparent))");
     g.appendChild(c);
     const t = document.createElementNS(ns, "text");
     t.setAttribute("y", n.id === "actor" ? 36 : 28);
     t.setAttribute("text-anchor", "middle");
-    t.setAttribute("fill", "#0b0f1c");
+    t.setAttribute("fill", "var(--color-neutral-900)");
     t.setAttribute("font-size", "11");
     t.setAttribute("font-weight", "600");
     t.setAttribute("font-family", "JetBrains Mono, monospace");
     t.setAttribute("paint-order", "stroke");
-    t.setAttribute("stroke", "rgba(255,255,255,0.95)");
+    t.setAttribute("stroke", "color-mix(in srgb, var(--color-paper) 95%, transparent)");
     t.setAttribute("stroke-width", "3");
     t.setAttribute("stroke-linejoin", "round");
     t.textContent = n.label;
@@ -137,21 +137,21 @@ export function initCascadeViz() {
   function fire() {
     reset();
     const actor = NODES.find((n) => n.id === "actor");
-    feed(list, "signal", "<code style='color:#fca5a5'>entity.stop</code> targeting <code>actor</code>");
-    feed(list, "audit", "audit append <code>signal.entity.stop</code>");
+    feed(list, "signal", "stop signal targeting <code>actor</code>");
+    feed(list, "audit", "audit append");
     killNode(stage, "actor");
     let i = 0;
     const targets = LINKS.map((l) => l.to);
+    // The production cascade event taxonomy + per-event-type ordering
+    // is part of the patent track. This visual deliberately shows
+    // only the abstract "downstream authority invalidated" outcome.
     const tick = setInterval(() => {
       ripple(stage, actor.x, actor.y);
       const t = targets[i];
       if (t) {
         const node = NODES.find((n) => n.id === t);
-        const cascadeKind = node.role === "delegation" ? "delegation.suspended"
-                          : node.role === "payment_authority" ? "payment_authority.revoked"
-                          : "access_right.revoked";
-        feed(list, "cascade", `<code>${cascadeKind}</code> via cascade → <code>${node.label}</code>`);
-        feed(list, "audit", `audit append <code>${cascadeKind}</code> (correlation_id matches root)`);
+        feed(list, "cascade", `downstream authority invalidated &rarr; <code>${node.label}</code>`);
+        feed(list, "audit", "audit append");
         killNode(stage, t);
       }
       i++;

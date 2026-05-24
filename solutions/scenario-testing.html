@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Scenario Testing™ — Future-state testing for delegated AI actions</title>
+  <meta name="description" content="KYE Scenario Testing™ runs a proposed agent action through a deterministic stress evaluator before it executes" />
+  <link rel="canonical" href="https://kyeprotocol.com/solutions/scenario-testing.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Scenario Testing™ — Future-state testing for delegated AI actions" />
+  <meta property="og:description" content="Pre-execution simulation: target_object + stressors → deterministic risk_level + recommended_decision + recommended_controls. Schema-conformant kye.scenario_run.v1." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/solutions/scenario-testing.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="action-admissibility,formal-rules,evidence-pack" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="KYE Scenario Testing™ runs a proposed agent action through a deterministic stress evaluator before it executes — surfacing risk, recommended controls" />
+  <style>
+    /* All values use canonical token variables — never hardcoded colours.
+       Mirrors the dark-mode-safe pattern used across solution pages. */
+    .st-kpi-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 24px;
+    }
+    .st-kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-1);
+      color: var(--text);
+    }
+    .st-kpi strong {
+      display: block;
+      font-size: var(--type-22);
+      font-family: var(--font-ui);
+      letter-spacing: -0.01em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .st-kpi span {
+      color: var(--text-muted);
+      font-size: var(--type-13);
+    }
+    .st-flow {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 20px;
+    }
+    .st-flow-step {
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--text);
+    }
+    .st-flow-step h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-ui);
+      font-size: var(--type-15);
+      color: var(--text);
+    }
+    .st-flow-step p {
+      margin: 0;
+      font-size: var(--type-14);
+      color: var(--text-muted);
+    }
+    .st-stressor-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      margin-top: 18px;
+      background: var(--surface-solid);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-1);
+    }
+    .st-stressor-table th,
+    .st-stressor-table td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .st-stressor-table thead th {
+      background: var(--surface-3, var(--surface));
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: var(--type-13);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .st-stressor-table tbody tr:last-child td { border-bottom: 0; }
+    .st-callout {
+      border: 1px solid var(--line-strong);
+      background: var(--accent-soft);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: var(--type-14);
+      margin-top: 18px;
+    }
+    .st-callout strong { color: var(--text); }
+    .st-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+      justify-content: center;
+    }
+  </style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Scenario Testing™ — Future-state testing for delegated AI actions" />
+  <meta name="twitter:description" content="Pre-execution simulation: target_object + stressors → deterministic risk_level + recommended_decision + recommended_controls. Schema-conformant kye.scenario_run.v1." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Scenario Testing™, AI actions KYE Scenario Testing™" />
+</head>
+<body data-page="solutions-scenario-testing">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="solutions"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Scenario Testing™ &middot; <code>kye.scenario_run.v1</code></span>
+    <h1 id="hero-title" style="margin-top:18px">Future-state testing for <span class="accent">delegated AI actions.</span></h1>
+    <p class="lede">Before an AI agent acts, KYE Scenario Testing™ runs the proposed action through a deterministic stress evaluator. The output: a signed <code>kye.scenario_run.v1</code> with a risk level, a recommended decision, and a list of recommended controls — emitted to the PEP, the approval pipeline, and the Evidence Pack™. No surprises at execution time.</p>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="#what"      class="cn-pill"><span class="ms">science</span> What it is</a>
+      <a href="#flow"      class="cn-pill"><span class="ms">play_circle</span> The flow</a>
+      <a href="#stressors" class="cn-pill"><span class="ms">tune</span> Stressors</a>
+      <a href="#use"       class="cn-pill"><span class="ms">terminal</span> Use it</a>
+      <a href="informed-approval.html" class="cn-pill"><span class="ms">verified_user</span> Informed Approval</a>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="section" aria-labelledby="h-what">
+  <div class="container">
+    <span class="eyebrow">1 &middot; What it is</span>
+    <h2 id="h-what" class="h-section">Pre-execution simulation, <span class="accent">deterministic</span>, replay-safe.</h2>
+    <p class="lede">A scenario is a target object (an agent action, a delegation, a policy change) plus a list of stressors — perturbations that ask "what if this dimension moves?" The scenario engine evaluates each stressor against a small lookup table, aggregates the bumps, and emits a single deterministic outcome: <code>risk_level</code> &middot; <code>recommended_decision</code> &middot; <code>recommended_controls[]</code>.</p>
+
+    <div class="st-kpi-grid">
+      <div class="st-kpi"><strong>4</strong><span>Risk levels (low / medium / high / critical)</span></div>
+      <div class="st-kpi"><strong>4</strong><span>Recommended decisions (allow → deny)</span></div>
+      <div class="st-kpi"><strong>12+</strong><span>Stressor kinds in the V1 lookup</span></div>
+      <div class="st-kpi"><strong>same input → same output</strong><span>Deterministic, replay-CI gated</span></div>
+    </div>
+
+    <ul class="biz-list" style="margin-top:22px">
+      <li><strong>Schema-conformant.</strong> Every run validates against <code>kye.scenario_run.v1</code> — same artefact whether emitted by the V1 heuristic engine or the V1.1 rich engine.</li>
+      <li><strong>Banking-grade hardening.</strong> Injectable structured logger, <code>latency_ms</code> on every result, no <code>Math.random</code>, no internal-error message leak.</li>
+      <li><strong>Composable.</strong> The output feeds the Approval Brief™ composer and the Consequence Mapping™ engine without translation — the brief carries the <code>scenario_run_id</code> so the approver sees the simulation evidence inline.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="flow" class="section alt" aria-labelledby="h-flow">
+  <div class="container">
+    <span class="eyebrow">2 &middot; The flow</span>
+    <h2 id="h-flow" class="h-section">From action request to <span class="accent">recommended decision.</span></h2>
+    <div class="st-flow">
+      <div class="st-flow-step">
+        <h4><span class="ms">arrow_forward</span> 1. Action request</h4>
+        <p>Agent or PEP describes the target object — id + object_type + summary.</p>
+      </div>
+      <div class="st-flow-step">
+        <h4><span class="ms">tune</span> 2. Stressor list</h4>
+        <p>Caller (or Stress Test™ profile) supplies the list of perturbations to evaluate.</p>
+      </div>
+      <div class="st-flow-step">
+        <h4><span class="ms">science</span> 3. Engine evaluation</h4>
+        <p><code>runScenario()</code> aggregates per-stressor bumps from the V1 heuristic table; intensity multipliers apply.</p>
+      </div>
+      <div class="st-flow-step">
+        <h4><span class="ms">verified</span> 4. Scenario run emitted</h4>
+        <p><code>kye.scenario_run.v1</code> with a deterministic <code>scenario_run_id</code>, risk_level, recommended_decision, recommended_controls, latency_ms.</p>
+      </div>
+      <div class="st-flow-step">
+        <h4><span class="ms">forum</span> 5. Hand-off</h4>
+        <p>Run is referenced by the Approval Brief™ and sealed into the Approval Evidence Pack™ — auditable end-to-end.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stressors" class="section" aria-labelledby="h-stressors">
+  <div class="container">
+    <span class="eyebrow">3 &middot; Stressor kinds (V1)</span>
+    <h2 id="h-stressors" class="h-section">A small lookup, <span class="accent">auditable end-to-end.</span></h2>
+    <p class="lede">V1 ships an intentionally small set of stressor kinds — enough to cover the highest-blast-radius shapes a banking-grade tenant sees. Each entry maps to a numeric risk-bump and a list of controls the bump implies. Unknown stressor kinds contribute zero risk by safe default; the rich engine (V1.1) replaces this with a learned + counterfactual evaluator.</p>
+
+    <table class="st-stressor-table" aria-label="V1 stressor kinds and their implied controls">
+      <thead>
+        <tr><th>Stressor kind</th><th>Bump</th><th>Implied control(s)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>amount_above_threshold</code></td><td>2</td><td><code>dual_control:second_approver_required</code></td></tr>
+        <tr><td><code>novel_counterparty</code></td><td>2</td><td><code>enhanced_due_diligence</code></td></tr>
+        <tr><td><code>authority_chain_long</code></td><td>1</td><td><code>chain_replay</code></td></tr>
+        <tr><td><code>cross_border_transfer</code></td><td>2</td><td><code>sanctions_screening</code></td></tr>
+        <tr><td><code>outside_business_hours</code></td><td>1</td><td><code>business_hours_alert</code></td></tr>
+        <tr><td><code>sub_processor_first_use</code></td><td>2</td><td><code>sub_processor_review</code></td></tr>
+        <tr><td><code>scope_widening</code></td><td>3</td><td><code>scope_freeze</code>, <code>human_review</code></td></tr>
+        <tr><td><code>off_policy_action</code></td><td>3</td><td><code>policy_owner_review</code></td></tr>
+        <tr><td><code>recently_revoked_grant</code></td><td>3</td><td><code>block_until_reissue</code></td></tr>
+        <tr><td><code>bulk_action</code></td><td>1</td><td><code>batch_size_cap</code></td></tr>
+        <tr><td><code>velocity_spike</code></td><td>2</td><td><code>rate_cap</code></td></tr>
+        <tr><td><code>privacy_high_class_data</code></td><td>2</td><td><code>dp_review</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="st-callout">
+      <strong>Aggregation.</strong> Per-stressor bumps are summed (multiplied by intensity: low=1, medium=2, high=3). A score of 0&ndash;2 maps to <code>low/allow</code>; 3&ndash;5 to <code>medium/allow_with_constraints</code>; 6&ndash;8 to <code>high/require_approval</code>; 9+ to <code>critical/deny</code>. Same input → same output, every time.
+    </div>
+  </div>
+</section>
+
+<section id="use" class="section alt" aria-labelledby="h-use">
+  <div class="container">
+    <span class="eyebrow">4 &middot; Use it</span>
+    <h2 id="h-use" class="h-section">One call from your <span class="accent">PEP-Express</span> or gateway.</h2>
+    <p class="lede">The engine is a TypeScript Cloudflare Worker library — mounted directly by PEP-Express and the runtime gateway in front of high-blast-radius agent actions. Library, not a deployed worker.</p>
+    <code class="an-code">import { runScenario } from "@kye/scenario-engine";
+
+const result = await runScenario({
+  scenario_id:  "kye:scenario:payment-agent-scope-expansion",
+  tenant_id:    "kye:tenant:acme-bank",
+  target_object: {
+    id:           "kye:agent-action:expand-payment-limit-50k",
+    object_type:  "agent_action",
+    summary:      "Expand per-transaction limit from $10k to $50k on FedNow."
+  },
+  stressors: [
+    { id: "s1", kind: "scope_widening",          intensity: "high"   },
+    { id: "s2", kind: "amount_above_threshold",  intensity: "high"   },
+    { id: "s3", kind: "novel_counterparty",      intensity: "medium" }
+  ],
+  evaluated_at: "2026-05-14T09:30:00.000Z"
+}, { logger });
+
+// result.risk_level             === "critical"
+// result.recommended_decision   === "deny"
+// result.recommended_controls   === ["dual_control:second_approver_required",
+//                                    "enhanced_due_diligence",
+//                                    "human_review",
+//                                    "scope_freeze"]
+// result.scenario_run_id        === "kye:scenario-run:..."  (deterministic)
+// result.latency_ms             === 0.42</code>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">5 &middot; Next</span>
+    <h2 id="h-cta" class="h-section">Pair with <span class="accent">Informed Approval</span> for human sign-off.</h2>
+    <p class="lede" style="max-width:640px;margin:0 auto 8px">A scenario run is the input to the Approval Brief™ — the structured, signed pack a human approver sees at decision time. No blind approvals.</p>
+    <div class="st-cta-row">
+      <a href="informed-approval.html" class="cta-primary"><span class="ms">verified_user</span> Informed Approval</a>
+      <a href="../evidence-pack.html" class="cta-secondary"><span class="ms">inventory_2</span> Evidence Pack™</a>
+      <a href="../decision-engine.html" class="cta-secondary"><span class="ms">policy</span> Decision Engine</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+
+<script type="module" src="../assets/components.js?v=1779503354"></script>
+<script type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

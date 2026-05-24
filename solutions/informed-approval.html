@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Informed Approval™ — No blind approvals for AI-agent actions</title>
+  <meta name="description" content="KYE Approval Brief™ assembles actor, principal, authority, scope, state, and risk into a structured, signed brief — so human approvers decide informed" />
+  <link rel="canonical" href="https://kyeprotocol.com/solutions/informed-approval.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Informed Approval™ — No blind approvals for AI-agent actions" />
+  <meta property="og:description" content="Approval Brief™, Approver Knowledge Snapshot, Consequence Map, Approval Decision, Approval Evidence Pack™ — bundled, signed, replay-safe." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/solutions/informed-approval.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="action-admissibility,evidence-pack,assurance-card" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="No blind approvals for AI-agent actions — KYE Approval Brief™ assembles actor, principal, authority, scope, state, and risk into a structured, signed brief — so human approvers decide informed" />
+  <style>
+    /* All values use canonical token variables — never hardcoded colours. */
+    .ia-knowledge-grid {
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 18px;
+    }
+    .ia-knowledge-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--text);
+    }
+    .ia-knowledge-card strong {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: var(--type-15);
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .ia-knowledge-card span {
+      color: var(--text-muted);
+      font-size: var(--type-13);
+    }
+    .ia-pipeline {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+    }
+    .ia-pipeline-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 14px;
+      color: var(--text);
+    }
+    .ia-pipeline-row code {
+      color: var(--accent);
+    }
+    .ia-pipeline-row .ms {
+      color: var(--text-muted);
+    }
+    .ia-callout {
+      border: 1px solid var(--line-strong);
+      background: var(--accent-soft);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: var(--type-14);
+      margin-top: 18px;
+    }
+    .ia-sample {
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      color: var(--text);
+    }
+    .ia-sample summary {
+      cursor: pointer;
+      font-family: var(--font-ui);
+      font-size: var(--type-15);
+      color: var(--text);
+      padding: 4px 0;
+    }
+    .ia-sample summary:hover {
+      color: var(--accent);
+    }
+    .ia-sample pre {
+      margin: 12px 0 0;
+      padding: 14px 16px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      line-height: 1.55;
+    }
+    .ia-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+      justify-content: center;
+    }
+  </style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Informed Approval™ — No blind approvals for AI-agent actions" />
+  <meta name="twitter:description" content="Approval Brief™, Approver Knowledge Snapshot, Consequence Map, Approval Decision, Approval Evidence Pack™ — bundled, signed, replay-safe." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Informed Approval™, KYE Approval Brief™" />
+</head>
+<body data-page="solutions-informed-approval">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="solutions"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Approval Brief™ &middot; <code>kye.approval_brief.v1</code></span>
+    <h1 id="hero-title" style="margin-top:18px">No <span class="accent">blind approvals</span> for AI-agent actions.</h1>
+    <p class="lede">When an AI agent's action needs human sign-off, the approver receives a structured, signed KYE Approval Brief™ — actor, principal, authority chain, scope, state, risk, recommended decision, recommended controls, consequence map, and the supporting scenario runs. Thirteen knowledge slots, every time. The decision is sealed into a KYE Approval Evidence Pack™ any auditor or regulator verifies offline.</p>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="#why"        class="cn-pill"><span class="ms">help</span> Why a brief</a>
+      <a href="#brief"      class="cn-pill"><span class="ms">description</span> The brief</a>
+      <a href="#pipeline"   class="cn-pill"><span class="ms">timeline</span> Pipeline</a>
+      <a href="#sample"     class="cn-pill"><span class="ms">code</span> Sample</a>
+      <a href="scenario-testing.html" class="cn-pill"><span class="ms">science</span> Scenario Testing</a>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="section" aria-labelledby="h-why">
+  <div class="container">
+    <span class="eyebrow">1 &middot; Why a brief</span>
+    <h2 id="h-why" class="h-section">Approvers were <span class="accent">guessing.</span> Now they know.</h2>
+    <p class="lede">An approver presented with "Approve agent action #42" without context can only rubber-stamp or block. Both outcomes carry liability — and neither produces audit-grade evidence of what the approver knew at decision time. KYE Informed Approval™ ships a complete, structured brief: every fact the approver needs, captured in a snapshot, sealed alongside the decision.</p>
+    <ul class="biz-list" style="margin-top:14px">
+      <li><strong>Closes the audit gap.</strong> The Approver Knowledge Snapshot records what was shown — facts, sources, and any questions asked.</li>
+      <li><strong>Schema-conformant.</strong> Brief, snapshot, decision, consequence map, and evidence pack all validate against their <code>v1</code> schemas.</li>
+      <li><strong>Composer, not magic.</strong> The V1 brief engine assembles the parts upstream callers (PEP-Express, gateway) supply. No hidden inference, no opinion — pure composition.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="brief" class="section alt" aria-labelledby="h-brief">
+  <div class="container">
+    <span class="eyebrow">2 &middot; The 13 required-knowledge items</span>
+    <h2 id="h-brief" class="h-section">Every brief carries the <span class="accent">same 13 slots.</span></h2>
+    <p class="lede">Composition is deterministic — same inputs, same brief, same canonical bytes. The 13 slots cover the full who/what/why/where/when an approver needs to render a defensible decision.</p>
+
+    <div class="ia-knowledge-grid">
+      <div class="ia-knowledge-card"><strong>Actor</strong><span>Acting party (agent / principal / service)</span></div>
+      <div class="ia-knowledge-card"><strong>Actor kind</strong><span>agent · principal · service</span></div>
+      <div class="ia-knowledge-card"><strong>Principal</strong><span>Entity on whose behalf the actor is acting</span></div>
+      <div class="ia-knowledge-card"><strong>Authority chain</strong><span>Grant chain that authorises the action</span></div>
+      <div class="ia-knowledge-card"><strong>Scope</strong><span>Bounded scope of the proposed action</span></div>
+      <div class="ia-knowledge-card"><strong>State</strong><span>Tenant / principal / resource lifecycle states</span></div>
+      <div class="ia-knowledge-card"><strong>Proposed action</strong><span>Schema, id, summary</span></div>
+      <div class="ia-knowledge-card"><strong>Risk level</strong><span>From Scenario Testing™</span></div>
+      <div class="ia-knowledge-card"><strong>Recommended decision</strong><span>allow / allow_with_constraints / require_approval / deny</span></div>
+      <div class="ia-knowledge-card"><strong>Recommended controls</strong><span>Controls implied by stressor evaluation</span></div>
+      <div class="ia-knowledge-card"><strong>Consequence map</strong><span>Intended + possible-unintended consequences</span></div>
+      <div class="ia-knowledge-card"><strong>Knowledge snapshot</strong><span>Facts shown to the approver, captured</span></div>
+      <div class="ia-knowledge-card"><strong>Validity window</strong><span>not_before / not_after for the brief</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="pipeline" class="section" aria-labelledby="h-pipeline">
+  <div class="container">
+    <span class="eyebrow">3 &middot; The pipeline</span>
+    <h2 id="h-pipeline" class="h-section">From action request to <span class="accent">sealed evidence.</span></h2>
+    <div class="ia-pipeline">
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Action Request</strong><span class="ms">arrow_forward</span><strong>Scenario / Stress Check</strong> — risk_level + recommended_decision</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Consequence Map</strong> — intended + possible-unintended (<code>kye.consequence_map.v1</code>)</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Approval Brief</strong> — composer assembles 13 slots (<code>kye.approval_brief.v1</code>)</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Knowledge Snapshot</strong> — facts shown to approver (<code>kye.approver_knowledge_snapshot.v1</code>)</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Approval Decision</strong> — approver decides (<code>kye.approval_decision.v1</code>)</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>Evidence Pack™</strong> — sealed + ed25519-signed (<code>kye.approval_evidence_pack.v1</code>)</div>
+      <div class="ia-pipeline-row"><span class="ms">arrow_forward</span><strong>PDP</strong> — decision flows back to enforcement</div>
+    </div>
+
+    <div class="ia-callout">
+      <strong>Why this order.</strong> Scenario before consequence; consequence before brief; brief before snapshot; snapshot before decision; decision before seal. Each stage feeds the next via canonical references — no stage receives information the prior stage did not authorise.
+    </div>
+  </div>
+</section>
+
+<section id="sample" class="section alt" aria-labelledby="h-sample">
+  <div class="container">
+    <span class="eyebrow">4 &middot; Sample Approval Brief</span>
+    <h2 id="h-sample" class="h-section">A real, schema-valid <span class="accent">approval brief.</span></h2>
+    <p class="lede">Below: a real <code>kye.approval_brief.v1</code> example for a payment-agent scope-expansion approval. Click to expand. The brief carries references to the knowledge snapshot, the consequence map, and the supporting scenario run — all sealed into the evidence pack at decision time.</p>
+
+    <details class="ia-sample">
+      <summary><span class="ms" aria-hidden="true">expand_more</span> Sample <code>kye.approval_brief.v1</code></summary>
+<pre>{
+  "schema": "kye.approval_brief.v1",
+  "id": "kye:approval-brief:payment-agent-scope-expansion.2026-05-14",
+  "version": 1,
+  "proposed_action": {
+    "action_id": "kye:proposed-action:expand-payment-agent-limit-50k",
+    "action_schema": "kye.proposed_action.v1",
+    "summary": "Expand acme-bank payment orchestrator per-transaction limit from $10k to $50k on FedNow rail, effective 2026-06-01."
+  },
+  "approver": "kye:person:acme-bank.cro",
+  "knowledge_snapshot_id": "kye:approver-knowledge-snapshot:payment-agent-scope-expansion.cro.2026-05-14",
+  "consequence_map_id":    "kye:consequence-map:payment-agent-scope-expansion.2026-05-14",
+  "supporting_scenario_runs": [
+    "kye:scenario-run:payment-agent-scope-expansion.2026-05-14"
+  ],
+  "recommended_decision": "approved_with_restrictions",
+  "validity": {
+    "not_before": "2026-05-14T10:00:00Z",
+    "not_after":  "2026-05-21T10:00:00Z"
+  },
+  "issued_at": "2026-05-14T09:30:00Z",
+  "issued_by": "kye:agent:approval-brief-assembler",
+  "signature": {
+    "alg": "EdDSA",
+    "kid": "kye:key:approval-brief-2026-05",
+    "value_b64": "TG9yZW1hcHByb3ZhbEJyaWVmU2lnbmF0dXJlRXhhbXBsZV8x"
+  }
+}</pre>
+    </details>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">5 &middot; Next</span>
+    <h2 id="h-cta" class="h-section">Run the <span class="accent">scenario</span>, then issue the brief.</h2>
+    <p class="lede" style="max-width:640px;margin:0 auto 8px">Scenario Testing™ emits the risk evidence the brief composes from. Together they close the loop between simulation and sign-off.</p>
+    <div class="ia-cta-row">
+      <a href="scenario-testing.html" class="cta-primary"><span class="ms">science</span> Scenario Testing™</a>
+      <a href="../evidence-pack.html" class="cta-secondary"><span class="ms">inventory_2</span> Evidence Pack™</a>
+      <a href="../assurance-card.html" class="cta-secondary"><span class="ms">badge</span> Assurance Card™</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+
+<script type="module" src="../assets/components.js?v=1779503354"></script>
+<script type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

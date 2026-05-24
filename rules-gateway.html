@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol&trade; &mdash; Rules Gateway&trade; &mdash; runtime enforcement</title>
+  <meta name="description" content="Every delegated AI action passes through the Rules Gateway&trade;™. The gateway loads the applicable rule packs + dictionaries + manifests for the tenant…" />
+  <link rel="canonical" href="https://kyeprotocol.com/rules-gateway.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Protocol&trade; &mdash; Rules Gateway&trade; &mdash; runtime enforcement" />
+  <meta property="og:description" content="Every delegated AI action passes through the Rules Gateway&trade;™. The gateway loads the applicable rule packs + dictionaries + manifests for the tenant, evaluates the action context against every rule, and returns a verdict — allow / deny / require-human-approval / advisory-warn / rate-limit / quarantine — with a reason code, an evidence requirement, and optional approval routing." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/rules-gateway.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%236366F1'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Rules Gateway","item":"https://kyeprotocol.com/rules-gateway.html"}]}</script>
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="rules" />
+  <meta name="kye-graph-related" content="profiles,rule-packs,dictionaries,sectors,manifests,rules-gateway" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye:answers" content="Every delegated AI action passes through the Rules Gateway&trade;™. The gateway loads the applicable rule packs + dictionaries + manifests for the tenant" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol&trade; &mdash; Rules Gateway&trade; &mdash; runtime enforcement" />
+  <meta name="twitter:description" content="Every delegated AI action passes through the Rules Gateway&trade;™. The gateway loads the applicable rule packs + dictionaries + manifests for the tenant, evaluates the action context against every rule, and returns a verdict — allow / deny / require-human-approval / advisory-warn / rate-limit / qua" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, rule pack" />
+</head>
+<body data-page="rules-gateway">
+<header class="top-bar" role="banner" data-kye-header data-active="rules-gateway"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<a href="#main" class="skip-link">Skip to main content</a>
+<main id="main" role="main">
+
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Protocol&trade; &middot; §29 architecture</span>
+    <h1 id="hero-title">KYE Rules Gateway&trade; &mdash; runtime enforcement boundary</h1>
+    <p class="lede">Every AI action goes through the gateway. The gateway checks rules. You get one of six verdicts — with proof.</p>
+  
+        <div class="hero-cta" style="margin-top:18px">
+          <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+          <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+        </div>
+      </div>
+</section>
+  <section class="section" id="plain-take" aria-labelledby="pt-title">
+  <div class="container">
+    <span class="eyebrow">Plain take</span>
+    <h2 id="pt-title">Plain take</h2>
+    <p class="lede">Every call. One check. One verdict. With proof.</p>
+    <ul class="kt-list">
+      <li>Allow. Deny. Approve. Warn. Quarantine. Limit.</li>
+      <li>Each verdict cites a rule.</li>
+      <li>Each rule cites a control.</li>
+      <li>Each call gets an evidence pack.</li>
+    </ul>
+    </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <h2>Architecture</h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
+    <p>The Rules Gateway&trade; is the canonical enforcement boundary for delegated AI. The pre-existing <a href="protocol.html">KYE Runtime Gateway™</a> (the seven-question contract from §0.3) is a specialisation of the Rules Gateway&trade; for AI-inference calls — same enforcement boundary, AI-specific rule pack loaded.</p>
+    <pre style="background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto;color:var(--text);font-family:var(--font-mono,monospace);font-size:13px">AI agent / app / workflow / MCP tool
+                ↓
+        KYE Rules Gateway™
+                ↓
+   loads applicable manifests
+   loads applicable dictionaries
+   loads applicable rule pack(s)
+   calls Authority / Purpose / State / Decision engines
+                ↓
+   allow | deny | review | evidence_required | quarantine
+                ↓
+   emits Evidence Pack + Replay Proof
+                ↓
+   packages into Authority Proof Bundle (Phase 6)</pre>
+
+    <h2>Canonical verdict precedence (locked)</h2>
+    <p>Effects from matching rules reduce by canonical precedence. <strong>deny wins absolutely</strong> regardless of priority — the safety floor.</p>
+    <ol>
+      <li><strong>deny</strong> — safety floor</li>
+      <li><strong>require_human_approval</strong></li>
+      <li><strong>require_revalidation</strong></li>
+      <li><strong>quarantine</strong></li>
+      <li><strong>rate_limit</strong></li>
+      <li><strong>require_evidence_pack</strong></li>
+      <li><strong>advisory_warn</strong></li>
+      <li><strong>audit_route_*</strong> (side effects, no verdict change)</li>
+      <li><strong>allow</strong></li>
+    </ol>
+
+    <h2>11 condition operators</h2>
+    <p>Rules express condition trees using <code>all_of</code> / <code>any_of</code> / <code>not</code> combinators and these leaf comparators: <code>eq · ne · gt · gte · lt · lte · in · not_in · matches · exists · older_than</code>. Field paths use JSONPath-style accessors into the action context.</p>
+
+    <h2>Runtime</h2>
+    <p>Library: <code>@kye/rules-gateway</code> — pure deterministic evaluator + loader; 12 passing unit tests against the real Financial Services rule pack. Worker wrapper ships at <code>private/runtime/rules-gateway-worker/</code>.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Companion surfaces</h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
+    <p>Inside KYE Protocol&trade; the layers are these: profiles define <em>is</em>; rule packs define <em>does</em>; dictionaries define <em>means</em>; manifests define <em>installable / verifiable / sellable</em>; engines execute; the <a href="rules-gateway.html">Rules Gateway&trade;</a> enforces.</p>
+    <ul>
+      <li><a href="profiles.html">Profiles &mdash; the 10 canonical conformance modes</a></li>
+      <li><a href="rule-packs.html">Rule packs &mdash; behavioural logic</a></li>
+      <li><a href="dictionaries.html">Dictionaries &mdash; canonical vocabulary</a></li>
+      <li><a href="sectors.html">Sector packs &mdash; sector bundles</a></li>
+      <li><a href="manifests.html">Manifests &mdash; installable / verifiable units</a></li>
+      <li><a href="rules-gateway.html">Rules Gateway&trade; &mdash; runtime enforcement</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<script src="main.js?v=1779503354" type="module" defer></script>
+</body>
+</html>

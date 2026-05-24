@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auditor firm onboarding — KYE Protocol™</title>
+  <meta name="description" content="Onboard your audit firm to KYE Protocol™. Replay signed evidence packs offline; map controls to SR 11-7, EU AI Act, DORA, ISO 42001, PCI DSS." />
+  <link rel="canonical" href="https://kyeprotocol.com/auditors/onboard.html" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <meta name="kye-graph-parent"  content="auditors" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="evidence-replay" />
+  <meta name="kye-graph-related" content="auditors,evidence-pack,frameworks,whitepaper" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="Audit-firm onboarding for KYE Protocol™. Submit your firm registry ID; we onboard your team to replay signed Evidence Packs&trade; offline." />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, audit firm, PCAOB, ICAEW, SR 11-7, EU AI Act, DORA, ISO 42001" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Auditor firm onboarding — KYE Protocol™" />
+  <meta property="og:description" content="Onboard your audit firm to replay KYE Protocol™ Evidence Packs&trade; offline." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/auditors/onboard.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Auditor firm onboarding — KYE Protocol™" />
+  <meta name="twitter:description" content="Onboard your audit firm to KYE Protocol™." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+</head>
+<body data-page="auditors-onboard">
+<header class="top-bar" role="banner" data-kye-header data-active="role-auditor"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Audit firms &middot; replay signed evidence offline</span>
+    <h1 style="margin-top:18px">Onboard your <span class="accent">audit firm</span> to KYE Protocol™.</h1>
+    <p class="lede">Audit firms use KYE Protocol™ to verify signed Evidence Packs&trade; offline, replay bound decisions, walk audit chains, and project to SR 11-7, EU AI Act Art. 14–15, DORA, ISO 42001, PCI DSS, and SOC 2. Submit the form below; we onboard your team to the auditor surface within 2 business days.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>What audit firms get</h2>
+    <ul class="biz-list">
+      <li><strong>Auditor Console™</strong> — a read-only view across your audit clients' Evidence Packs&trade; (with their consent), replay surface, and control mappings.</li>
+      <li><strong>Downloadable sample Evidence Pack™ + JWKS</strong> — verify offline before you onboard a real client.</li>
+      <li><strong>Per-framework control-row tables</strong> — SR 11-7, EU AI Act Art. 14–15, DORA, ISO 42001, PCI DSS, NIS2, GDPR — every row binds back to a canonical KYE™ artefact.</li>
+      <li><strong>Replay Proof™ verification</strong> — re-run any sealed decision offline using only the publisher's JWKS. No back-channel to KYE™ project.</li>
+      <li><strong>Auditor training pack</strong> — train your assurance team on KYE™ evidence semantics.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="apply" class="section alt">
+  <div class="container">
+    <h2>Onboard your firm</h2>
+    <p>Submit the firm registry ID below — PCAOB (US), ICAEW (UK), IFAC member-body, equivalent. We respond within 2 business days with onboarding credentials + sample Evidence Pack™.</p>
+    <article class="prim-card" style="margin-top:20px;max-width:720px">
+      <form id="auditor-onboard-form" novalidate>
+        <div class="kye-hp" aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave empty: <input type="text" name="website" autocomplete="off" tabindex="-1" /></label></div>
+        <div class="kye-modal-grid">
+          <div><label>Lead auditor name <span class="kye-req">*</span><input type="text" name="name" required /></label></div>
+          <div><label>Work email <span class="kye-req">*</span><input type="email" name="email" required /></label></div>
+          <div><label>Firm name <span class="kye-req">*</span><input type="text" name="organisation" required /></label></div>
+          <div><label>Phone<input type="tel" name="phone" /></label></div>
+          <div><label>Role <span class="kye-req">*</span>
+            <select name="role" required>
+              <option value="">Select role…</option>
+              <option value="partner">Audit partner</option>
+              <option value="senior-manager">Senior manager</option>
+              <option value="manager">Manager</option>
+              <option value="director-tech-assurance">Director — tech assurance</option>
+              <option value="risk-officer">Risk officer</option>
+              <option value="other">Other</option>
+            </select>
+          </label></div>
+          <div><label>Firm registry body <span class="kye-req">*</span>
+            <select name="firm_registry_body" required>
+              <option value="">Select…</option>
+              <option value="pcaob">PCAOB (US)</option>
+              <option value="icaew">ICAEW (UK)</option>
+              <option value="ifac">IFAC member body</option>
+              <option value="afm">AFM (NL)</option>
+              <option value="other">Other / national body</option>
+            </select>
+          </label></div>
+          <div><label>Firm registry ID <span class="kye-req">*</span><input type="text" name="firm_registry_id" required placeholder="e.g. PCAOB ID 5471" /></label></div>
+          <div><label>Firm tier <span class="kye-req">*</span>
+            <select name="firm_tier" required>
+              <option value="">Select tier…</option>
+              <option value="big-4">Big 4 (Deloitte / EY / KPMG / PwC)</option>
+              <option value="bdo-grant-mazars">BDO / Grant Thornton / Mazars / RSM</option>
+              <option value="mid-tier">Mid-tier firm</option>
+              <option value="boutique-tech-assurance">Boutique / tech-assurance specialist</option>
+              <option value="independent">Independent / sole practitioner</option>
+            </select>
+          </label></div>
+          <div><label>Sectors served (optional)<input type="text" name="sectors_served" placeholder="banking, healthcare, payments, …" /></label></div>
+        </div>
+        <label style="margin-top:12px;display:block">Tell us about your engagement <span class="kye-req">*</span>
+          <textarea name="message" rows="5" required placeholder="What client(s) you're auditing, which frameworks matter to your engagement, what evidence you need to verify."></textarea>
+        </label>
+        <label class="kye-modal-accept" style="margin-top:12px;display:flex;gap:8px;align-items:flex-start">
+          <input type="checkbox" name="consent" required />
+          <span>I confirm my firm registry ID is accurate, and I accept the <a href="../legal/tos.html" target="_blank" rel="noopener">terms</a> and <a href="../legal/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span>
+        </label>
+        <div style="margin-top:16px;display:flex;gap:10px;align-items:center">
+          <button type="submit" class="btn btn-primary" data-submit>Onboard firm</button>
+          <span data-status></span>
+        </div>
+      </form>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Adjacent paths</h2>
+    <ul class="biz-list">
+      <li><a href="../auditors.html">Auditors overview</a> — what an audit firm does with KYE Protocol™.</li>
+      <li><a href="../evidence-pack-demo.html">Sample Evidence Pack™ viewer</a> — verify offline in your browser.</li>
+      <li><a href="../frameworks.html">Frameworks</a> — control mappings.</li>
+      <li><a href="../whitepaper.html">Whitepaper</a> — the technical foundation.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<script>
+(function(){
+  const form = document.getElementById('auditor-onboard-form');
+  if (!form) return;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const status = form.querySelector('[data-status]');
+    const submitBtn = form.querySelector('[data-submit]');
+    submitBtn.disabled = true; status.textContent = 'Submitting…';
+    const fd = new FormData(form);
+    const body = Object.fromEntries(fd);
+    body.consent_accepted = !!fd.get('consent');
+    try {
+      const r = await fetch('/api/auditor-onboard', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const data = await r.json().catch(() => ({}));
+      if (r.ok && data.ok) {
+        status.textContent = 'Submitted. Reply within 2 business days with onboarding credentials.';
+        form.reset(); submitBtn.disabled = true;
+      } else {
+        status.textContent = data.error ? `Error: ${data.error}` : 'Submission failed; opening mailto fallback.';
+        const subject = encodeURIComponent(`Auditor onboarding — ${body.organisation}`);
+        const text = encodeURIComponent(Object.entries(body).map(([k, v]) => `${k}: ${v}`).join('\n'));
+        setTimeout(() => window.open(`mailto:info@kyeprotocol.com?subject=${subject}&body=${text}`), 600);
+        submitBtn.disabled = false;
+      }
+    } catch (_) {
+      status.textContent = 'Network error; opening mailto fallback.';
+      submitBtn.disabled = false;
+    }
+  });
+})();
+</script>
+<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

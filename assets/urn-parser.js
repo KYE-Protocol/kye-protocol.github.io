@@ -57,7 +57,7 @@ function render(value, out) {
   copy.type = "button";
   copy.textContent = "copy URN";
   copy.setAttribute("aria-label", "Copy URN to clipboard");
-  copy.style.cssText = "margin-top:14px;background:rgba(124,58,237,0.10);color:var(--accent);border:1px solid rgba(124,58,237,0.25);padding:6px 12px;font-size:11px;font-family:var(--font-mono);border-radius:6px;cursor:pointer";
+  copy.style.cssText = "margin-top:14px;background:rgba(99,102,241,0.10);color:var(--accent);border:1px solid rgba(99,102,241,0.25);padding:6px 12px;font-size:11px;font-family:var(--font-mono);border-radius:6px;cursor:pointer";
   copy.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(value);

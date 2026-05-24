@@ -1,26 +1,41 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Developer portal</title>
-  <meta name="description" content="Developer portal for KYE Protocol™. Install in 60 seconds, hit /v1/runtime/authorize, verify a webhook, ship. Schemas, OpenAPI, three SDKs (TypeScript / Python / Go), reference Gateway, sandbox, conformance pack." />
-  <link rel="canonical" href="https://kye-protocol.github.io/developers.html" />
+  <meta name="description" content="Developer portal for KYE Protocol™. Install in 60 seconds, hit /v1/runtime/authorize, verify a webhook, ship" />
+  <link rel="canonical" href="https://kyeprotocol.com/developers.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="KYE Protocol™ — For developers" />
   <meta property="og:description" content="Schemas, OpenAPI, three reference SDKs (TypeScript / Python / Go), reference Gateway, conformance pack — what to build with KYE Protocol™." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/developers.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/developers.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"For developers","item":"https://kye-protocol.github.io/developers.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"For developers","item":"https://kyeprotocol.com/developers.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="dev-tools" />
+  <meta name="kye-graph-surface" content="dev-tools" />
+  <meta name="kye-graph-rail"    content="evidence-replay" />
+  <meta name="kye-graph-related" content="build,sandbox,gateway" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="builder: how do you wire AI-agent authorisation, evidence, and replay into your stack with an open SDK in hours instead of weeks?" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — For developers" />
+  <meta name="twitter:description" content="Schemas, OpenAPI, three reference SDKs (TypeScript / Python / Go), reference Gateway, conformance pack — what to build with KYE Protocol™." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, Developer portal for KYE Protocol™" />
 </head>
-<body>
+<body data-page="developers">
 <header class="top-bar" role="banner" data-kye-header data-active="developers"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 
 <a href="#main" class="skip-link">Skip to main content</a>
 
@@ -29,14 +44,14 @@
 <section id="top" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Developer portal &middot; install, authorise, verify, ship</span>
-    <h1 id="hero-title" style="margin-top:18px">Install in <span class="accent">60 seconds</span>. Authorise in <span class="accent">five</span>.</h1>
-    <p class="lede">Schema-first. Three SDKs. KYE Reference Gateway<span class="tm">™</span>. 41/41 conformance fixtures. Every entity, authority, decision, audit event, evidence pack, payload, taxonomy term, metadata binding, graph node &mdash; canonical JSON Schema you can implement against.</p>
+    <h1 id="hero-title" style="margin-top:18px">Wire AI-agent <span class="accent">authorisation and evidence</span> into your stack in hours.</h1>
+    <p class="lede">Three signed SDKs, one open gateway, 133/133 conformance fixtures. You install once, authorise every action through the protocol, and stop hand-rolling audit code.</p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#install"    class="cn-pill"><span class="ms">terminal</span> Install</a>
       <a href="#quickstart" class="cn-pill"><span class="ms">play_arrow</span> Quickstart</a>
       <a href="sandbox.html" class="cn-pill"><span class="ms">science</span> Sandbox</a>
       <a href="#refimpl"    class="cn-pill"><span class="ms">extension</span> SDKs &amp; Gateway</a>
-      <a href="#webhooks"   class="cn-pill"><span class="ms">send</span> KYE Signal Bus<span class="tm">™</span></a>
+      <a href="#webhooks"   class="cn-pill"><span class="ms">send</span> KYE Signal Bus™</a>
       <a href="#principles" class="cn-pill"><span class="ms">architecture</span> 16 principles</a>
       <a href="#refs"       class="cn-pill"><span class="ms">menu_book</span> References</a>
     </div>
@@ -47,35 +62,37 @@
 <section id="install" class="section" aria-labelledby="h-install"><div class="container">
   <span class="eyebrow">Install</span>
   <h2 id="h-install" class="h-section">Pick a language. <span class="accent">One command.</span></h2>
-  <pre style="background:#0e1116;color:#e6edf3;padding:16px 18px;border-radius:8px;font-size:13.5px;line-height:1.7;overflow-x:auto"><span style="color:#8b949e"># TypeScript / Node</span>
+  <pre style="padding:16px 18px; border-radius:8px; font-size: var(--type-13); line-height:1.7; overflow-x:auto"><span># TypeScript / Node</span>
 npm install @kye-protocol/sdk
 
-<span style="color:#8b949e"># Python</span>
+<span># Python</span>
 pip install kye-sdk
 
-<span style="color:#8b949e"># Go</span>
+<span># Go</span>
 go get github.com/KYE-Protocol/sdk-go
 
-<span style="color:#8b949e"># Run the reference Gateway locally (docker)</span>
-docker run --rm -p 4000:4000 ghcr.io/kye-protocol/gateway:v1.0</pre>
-  <p class="lede" style="margin-top:14px">Try it without installing anything &mdash; <a href="sandbox.html" style="color:var(--accent);text-decoration:underline">in-browser sandbox</a> sends real <code>/v1/runtime/authorize</code> calls to a hosted Gateway and shows the signed Decision Map<span class="tm">™</span>.</p>
+<span># Run the reference Gateway locally (Cloudflare-native)</span>
+cd private/runtime/gateway-worker &amp;&amp; npx wrangler dev</pre>
+  <p class="lede" style="margin-top:14px">Try it without installing anything &mdash; <a href="sandbox.html" style="text-decoration:underline">in-browser sandbox</a> sends real <code>/v1/runtime/authorize</code> calls to a hosted Gateway and shows the signed Decision Map™.</p>
 </div></section>
 
+<a id="schemas" class="anchor-offset" aria-hidden="true"></a>
 <section id="approach" class="section alt" aria-labelledby="h-approach"><div class="container">
   <span class="eyebrow">Developers</span>
   <h2 id="h-approach" class="h-section">A protocol you can <span class="accent">implement</span> &mdash; not just read.</h2>
-  <p class="lede">KYE Protocol<span class="tm">™</span> is schema-first. Every entity, authority grant, delegation, scope, capability manifest, validation result, audit event, evidence pack, payload artefact, taxonomy term, metadata binding, and compliance mapping is a canonical JSON Schema 2020-12. OpenAPI, three SDKs, validators, conformance fixtures &mdash; all derived.</p>
+  <p class="lede">KYE Protocol™ is schema-first. Every entity, authority grant, delegation, scope, capability manifest, validation result, audit event, evidence pack, payload artefact, taxonomy term, metadata binding, and compliance mapping is a canonical JSON Schema 2020-12. OpenAPI, three SDKs, validators, conformance fixtures &mdash; all derived.</p>
 </div></section>
 
+<a id="sdks" class="anchor-offset" aria-hidden="true"></a>
 <section id="refimpl" class="section" aria-labelledby="h-refimpl"><div class="container">
   <span class="eyebrow">Reference impl</span>
-  <h2 id="h-refimpl" class="h-section">Three SDKs. One reference Gateway. <span class="accent">41/41 conformance.</span></h2>
+  <h2 id="h-refimpl" class="h-section">Three SDKs. One reference Gateway. <span class="accent">129/133 conformance.</span></h2>
   <ul class="biz-list">
     <li><strong>TypeScript SDK</strong> &mdash; <a href="https://github.com/KYE-Protocol/sdk-typescript" target="_blank" rel="noopener"><code>github.com/KYE-Protocol/sdk-typescript</code></a> &mdash; schema types, local validators, decision client, signing helpers, evidence-pack builder, taxonomy resolver, metadata classifier, graph traversal client, decision-map renderer. <code>npm install @kye-protocol/sdk</code>.</li>
     <li><strong>Python SDK</strong> &mdash; <a href="https://github.com/KYE-Protocol/sdk-python" target="_blank" rel="noopener"><code>github.com/KYE-Protocol/sdk-python</code></a> &mdash; same surface, dataclass-based. <code>pip install kye-protocol</code>.</li>
     <li><strong>Go SDK</strong> &mdash; <a href="https://github.com/KYE-Protocol/sdk-go" target="_blank" rel="noopener"><code>github.com/KYE-Protocol/sdk-go</code></a> &mdash; core surface complete (entity, delegation, capability, runtime, audit, signals, evidence-pack); extension surface (graph, OSCAL, compliance-card, self-audit) rolling out across v1.0.x. <code>go get github.com/KYE-Protocol/sdk-go</code>.</li>
-    <li><strong>KYE Reference Gateway<span class="tm">™</span></strong> &mdash; Node.js, Express PEP middleware, embedded PDP library (ePDP), conformance runner.</li>
-    <li><strong>OpenAPI</strong> &mdash; Core (<code>kye-core-v1.yaml</code>) + Payments (<code>kye-payments-v1.yaml</code>) + Extensions (<code>kye-extensions-v1.yaml</code>) covering taxonomy / metadata / graph / decision-map / payload-trust / PAP endpoints.</li>
+    <li><strong>KYE Reference Gateway™</strong> &mdash; Node.js, Express PEP middleware, embedded PDP library (ePDP), conformance runner.</li>
+    <li><strong>OpenAPI</strong> &mdash; <code>core.openapi.yaml</code> + <code>admin.yaml</code> + <code>app.yaml</code> + <code>consultant-programme.openapi.yaml</code> + <code>scenario-testing.openapi.yaml</code> + <code>reality-coupling.openapi.yaml</code> + <code>state-library.openapi.yaml</code> + <code>state.openapi.yaml</code> &mdash; 174 public operations covering taxonomy / metadata / graph / decision-map / payload-trust / PAP / scenario testing / reality coupling endpoints.</li>
     <li><strong>Policy engines</strong> &mdash; OPA/Rego, Cerbos, Cedar bundles for Core authz + Payments sPDP + healthcare + financial-services + capability + custody.</li>
   </ul>
 </div></section>
@@ -89,13 +106,13 @@ docker run --rm -p 4000:4000 ghcr.io/kye-protocol/gateway:v1.0</pre>
 <section id="webhooks" class="section technical-only" aria-labelledby="h-webhooks-dev">
   <div class="container">
     <h2 id="h-webhooks-dev" class="h-section">Subscribe to <span class="accent">signed signals</span> in 10 minutes.</h2>
-    <p class="lede">KYE Protocol<span class="tm">™</span> is event-driven. The KYE Signal Bus<span class="tm">™</span> emits signed, replayable events for every authority, decision, recovery and evidence-pack lifecycle. Build a verifier:</p>
+    <p class="lede">KYE Protocol™ is event-driven. The KYE Signal Bus™ emits signed, replayable events for every authority, decision, recovery and evidence-pack lifecycle. Build a verifier:</p>
     <ol class="eg-steps" style="margin-top:14px">
       <li>Install the SDK &mdash; <code data-code="path">npm i @kye-protocol/sdk</code> &middot; <code data-code="path">pip install kye-sdk</code> &middot; <code data-code="path">go get github.com/KYE-Protocol/sdk-go</code></li>
-      <li>Stand up a <code data-code="endpoint">POST</code> receiver that accepts the canonical JSON envelope (schema: <code data-code="path">https://kye-protocol.github.io/schemas/signal.json</code>).</li>
+      <li>Stand up a <code data-code="endpoint">POST</code> receiver that accepts the canonical JSON envelope (schema: <code data-code="path">https://kyeprotocol.com/schemas/signal.json</code>).</li>
       <li>On receive: <code data-code="field">verifyWebhook(envelope, headers)</code> against the publisher's published JWKS. Multiple signing-suite bindings are supported per the conformance pack.</li>
       <li>Deduplicate by <code data-code="field">event_id</code> using the SDK's idempotency helper or your store. Replays carry the same id.</li>
-      <li>Switch on <code data-code="field">event_type</code> &mdash; <code data-code="field">kye.authority.revoked</code>, <code data-code="field">kye.decision.requires_approval</code>, <code data-code="field">kye.capability.quarantined</code>, <code data-code="field">kye.evidence_pack.generated</code>, etc. (see <a href="protocol.html#signals" style="color:var(--accent);text-decoration:underline">24 event families</a>).</li>
+      <li>Switch on <code data-code="field">event_type</code> &mdash; <code data-code="field">kye.authority.revoked</code>, <code data-code="field">kye.decision.requires_approval</code>, <code data-code="field">kye.capability.quarantined</code>, <code data-code="field">kye.evidence_pack.generated</code>, etc. (see <a href="protocol.html#signals" style="text-decoration:underline">24 event families</a>).</li>
       <li>Ack with <code data-code="field">2xx</code> within the publisher's timeout. Anything else &rarr; retry with exponential backoff &rarr; eventual DLQ.</li>
       <li>Subscribe via <code data-code="endpoint">POST /v1/webhook-endpoints</code> with your URL + filter expression + retry policy. Test via <code data-code="endpoint">:test</code>.</li>
     </ol>
@@ -208,22 +225,35 @@ curl -X POST https://gw.example/v1/runtime/authorize \
   <span class="eyebrow">References</span>
   <h2 id="h-refs" class="h-section">Canonical artefacts you can implement against.</h2>
   <div class="prim-grid" style="margin-top:14px">
-    <a href="https://github.com/KYE-Protocol/schemas" target="_blank" rel="noopener" class="prim-card"><span class="ms">schema</span><strong>JSON Schemas</strong><span>69 schemas, 2020-12. Every entity, authority, decision, audit event, payload artefact, taxonomy term, graph node.</span></a>
-    <a href="https://github.com/KYE-Protocol/openapi" target="_blank" rel="noopener" class="prim-card"><span class="ms">api</span><strong>OpenAPI</strong><span>193 ops across Core + Payments + Extensions. Code-gen targets, redocly-validated.</span></a>
-    <a href="https://github.com/KYE-Protocol/conformance" target="_blank" rel="noopener" class="prim-card"><span class="ms">workspace_premium</span><strong>Conformance pack</strong><span>41 black-box scenarios. The same pack tested the reference Gateway. Run against your Gateway; emit conformance-report.json.</span></a>
+    <a href="https://github.com/KYE-Protocol/app/tree/main/private/specs/schemas" target="_blank" rel="noopener" class="prim-card"><span class="ms">schema</span><strong>JSON Schemas</strong><span>276 schemas, 2020-12. Every entity, authority, decision, audit event, payload artefact, taxonomy term, graph node.</span></a>
+    <a href="https://github.com/KYE-Protocol/app/tree/main/private/specs/openapi" target="_blank" rel="noopener" class="prim-card"><span class="ms">api</span><strong>OpenAPI</strong><span>193 ops across Core + Payments + Extensions. Code-gen targets, redocly-validated.</span></a>
+    <a href="https://github.com/KYE-Protocol/app/tree/main/private/specs/conformance" target="_blank" rel="noopener" class="prim-card"><span class="ms">workspace_premium</span><strong>Conformance pack</strong><span>133 black-box scenarios. The same pack tested the reference Gateway. Run against your Gateway; emit conformance-report.json.</span></a>
     <a href="vocabulary.html" class="prim-card"><span class="ms">menu_book</span><strong>Vocabulary</strong><span>Entity types, capability kinds, decision codes, reason codes, signal types, taxonomies.</span></a>
     <a href="protocol.html" class="prim-card"><span class="ms">architecture</span><strong>Protocol reference</strong><span>16 principles, state model, lifecycle, profile inventory, coverage matrix.</span></a>
     <a href="changelog.html" class="prim-card"><span class="ms">history</span><strong>Changelog</strong><span>Dated release notes. v1.0 frozen April 2026; v1.1 preview profiles in flight.</span></a>
   </div>
 </div></section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<aside class="container" data-kye-related></aside>
 
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
 
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

@@ -1,71 +1,71 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety</title>
-  <meta name="description" content="The added value of KYE Protocol™ across five lenses: people (end user, citizen, employee, agent, developer), value chain (buyer / vendor / merchant / auditor / regulator / SI / court / civil society), lifecycle (8 stages from provisioning to decommission), safety (8 properties from pre-action enforcement to break-glass), and society (transparency, anti-corruption, public accountability)." />
+  <meta name="description" content="The added value of KYE Protocol™ across five lenses: people (end user, citizen, employee, agent, developer), value chain (buyer / vendor / merchant /…" />
   <meta name="keywords" content="KYE value, AI authority value chain, KYE lifecycle, KYE safety, AI agent accountability, replayable proof, cascade revocation, blast radius" />
-  <link rel="canonical" href="https://kye-protocol.github.io/value.html" />
+  <link rel="canonical" href="https://kyeprotocol.com/value.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Protocol™ — Value across people, chain, lifecycle, safety" />
   <meta property="og:description" content="Interactive view: who benefits, where it composes, when it engages, and what it prevents." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/value.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/value.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Value","item":"https://kye-protocol.github.io/value.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Value","item":"https://kyeprotocol.com/value.html"}]}</script>
   <style>
     /* ============== Persona switcher ============== */
     .vl-persona-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); }
-    .vl-persona-tab { appearance: none; background: transparent; border: 0; padding: 10px 14px; font: inherit; font-size: 13.5px; color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 8px 8px 0 0; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .12s, border-color .12s, background .12s; }
-    .vl-persona-tab:hover { color: var(--text, #111); background: color-mix(in srgb, var(--accent, #1a8754) 6%, transparent); }
-    .vl-persona-tab[aria-selected="true"] { color: var(--accent, #1a8754); border-bottom-color: var(--accent, #1a8754); font-weight: 600; }
+    .vl-persona-tab { appearance: none; background: transparent; border: 0; padding: 10px 14px; font: inherit; font-size: var(--type-13); color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 8px 8px 0 0; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .12s, border-color .12s, background .12s; }
+    .vl-persona-tab:hover { color: var(--text, #111); background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 6%, transparent); }
+    .vl-persona-tab[aria-selected="true"] { color: var(--accent, var(--color-brand-500)); border-bottom-color: var(--accent, var(--color-brand-500)); font-weight: 600; }
     .vl-persona-panel { display: none; padding-top: 14px; }
     .vl-persona-panel[data-active] { display: block; }
     .vl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     @media (max-width: 720px) { .vl-grid { grid-template-columns: 1fr; } }
-    .vl-card { background: var(--paper, #fff); border-radius: 10px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
-    .vl-card h4 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--accent, #1a8754); font-weight: 700; }
-    .vl-card p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text, #111); }
+    .vl-card { background: var(--paper, var(--color-paper)); border-radius: 10px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .vl-card h4 { margin: 0 0 6px; font-size: var(--type-13); text-transform: uppercase; letter-spacing: 0.5px; color: var(--accent, var(--color-brand-500)); font-weight: 700; }
+    .vl-card p { margin: 0; font-size: var(--type-14); line-height: 1.55; color: var(--text, #111); }
 
     /* ============== Value-chain SVG diagram (radial, animated) ============== */
     .vc-toggle { display: inline-flex; gap: 0; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); border-radius: 8px; padding: 2px; margin: 12px 0; }
-    .vc-toggle-btn { appearance: none; background: transparent; border: 0; padding: 8px 16px; font: inherit; font-size: 13px; color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 6px; transition: background .2s, color .2s; }
-    .vc-toggle-btn[aria-selected="true"] { background: var(--accent, #1a8754); color: #fff; font-weight: 600; }
-    .vc-stage { background: var(--paper, #fff); border-radius: 12px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .vc-toggle-btn { appearance: none; background: transparent; border: 0; padding: 8px 16px; font: inherit; font-size: var(--type-13); color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 6px; transition: background .2s, color .2s; }
+    .vc-toggle-btn[aria-selected="true"] { background: var(--accent, var(--color-brand-500)); color: var(--color-paper); font-weight: 600; }
+    .vc-stage { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
     .vc-svg { width: 100%; height: auto; max-width: 760px; aspect-ratio: 800 / 540; margin: 0 auto; display: block; }
     .vc-node { cursor: pointer; transition: transform .25s ease; transform-origin: center; }
     .vc-node:hover { transform: scale(1.06); }
-    .vc-node-rect { fill: var(--paper-2, #f1f5f9); stroke: color-mix(in srgb, var(--text-muted, #888) 28%, transparent); stroke-width: 1.5; transition: fill .25s, stroke .25s, stroke-width .25s; }
-    .vc-node[data-active="true"] .vc-node-rect { fill: color-mix(in srgb, var(--accent, #1a8754) 22%, transparent); stroke: var(--accent, #1a8754); stroke-width: 2.5; }
-    .vc-node-label { font-size: 12.5px; font-weight: 600; font-family: var(--font, system-ui, sans-serif); fill: var(--text, #111); pointer-events: none; }
+    .vc-node-rect { fill: var(--paper-2, var(--color-neutral-100)); stroke: color-mix(in srgb, var(--text-muted, #888) 28%, transparent); stroke-width: 1.5; transition: fill .25s, stroke .25s, stroke-width .25s; }
+    .vc-node[data-active="true"] .vc-node-rect { fill: color-mix(in srgb, var(--accent, var(--color-brand-500)) 22%, transparent); stroke: var(--accent, var(--color-brand-500)); stroke-width: 2.5; }
+    .vc-node-label { font-size: var(--type-12); font-weight: 600; font-family: var(--font, system-ui, sans-serif); fill: var(--text, #111); pointer-events: none; }
     .vc-edge { stroke: color-mix(in srgb, var(--text-muted, #888) 26%, transparent); stroke-width: 1; fill: none; transition: stroke .25s, stroke-width .25s, opacity .35s; }
-    .vc-edge[data-active="true"] { stroke: var(--accent, #1a8754); stroke-width: 2.5; }
+    .vc-edge[data-active="true"] { stroke: var(--accent, var(--color-brand-500)); stroke-width: 2.5; }
     .vc-edges-group { transition: opacity .4s ease; }
     .vc-edges-group[data-hidden="true"] { opacity: 0; pointer-events: none; }
-    .vc-hub-circle { fill: var(--accent, #1a8754); transition: r .4s ease, fill-opacity .4s ease; }
-    .vc-hub-pulse { fill: var(--accent, #1a8754); fill-opacity: 0; }
+    .vc-hub-circle { fill: var(--accent, var(--color-brand-500)); transition: r .4s ease, fill-opacity .4s ease; }
+    .vc-hub-pulse { fill: var(--accent, var(--color-brand-500)); fill-opacity: 0; }
     .vc-hub[data-mode="after"] .vc-hub-pulse { animation: vc-pulse 1.6s ease-out infinite; }
     @keyframes vc-pulse { 0% { r: 44; fill-opacity: 0.45; } 100% { r: 78; fill-opacity: 0; } }
-    .vc-hub-label { font-size: 14px; font-weight: 700; fill: #fff; pointer-events: none; letter-spacing: 0.5px; }
+    .vc-hub-label { font-size: var(--type-14); font-weight: 700; fill: var(--color-paper); pointer-events: none; letter-spacing: 0.5px; }
     .vc-hub[data-mode="before"] .vc-hub-circle { r: 0; }
     .vc-hub[data-mode="before"] .vc-hub-label { opacity: 0; }
     .vc-hub-label { transition: opacity .3s ease; }
-    .vc-detail { background: var(--paper-2, #f1f5f9); border-radius: 10px; padding: 14px; margin-top: 12px; min-height: 80px; }
-    .vc-detail h4 { margin: 0 0 4px; font-size: 14.5px; color: var(--accent, #1a8754); }
+    .vc-detail { background: var(--paper-2, var(--color-neutral-100)); border-radius: 10px; padding: 14px; margin-top: 12px; min-height: 80px; }
+    .vc-detail h4 { margin: 0 0 4px; font-size: var(--type-14); color: var(--accent, var(--color-brand-500)); }
     .vc-detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; }
-    .vc-detail dt { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.5px; padding-top: 2px; }
+    .vc-detail dt { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.5px; padding-top: 2px; }
     .vc-detail dt.before { color: #C5221F; font-weight: 600; }
-    .vc-detail dt.after  { color: var(--accent, #1a8754); font-weight: 600; }
-    .vc-detail dd { margin: 0; font-size: 14px; line-height: 1.55; }
+    .vc-detail dt.after  { color: var(--accent, var(--color-brand-500)); font-weight: 600; }
+    .vc-detail dd { margin: 0; font-size: var(--type-14); line-height: 1.55; }
     /* Mobile: shrink labels so they fit inside the rounded boxes when SVG scales down. */
     @media (max-width: 600px) {
-      .vc-node-label { font-size: 10.5px; font-weight: 700; }
+      .vc-node-label { font-size: var(--type-11); font-weight: 700; }
       .vc-stage { padding: 10px; }
     }
 
@@ -73,41 +73,55 @@
     .lc-steps { display: flex; gap: 0; overflow-x: auto; padding: 6px 0 16px; scrollbar-width: thin; }
     .lc-step { flex: 0 0 auto; appearance: none; background: transparent; border: 0; padding: 12px 16px 16px; font: inherit; cursor: pointer; color: var(--text-muted, #6b7280); border-bottom: 3px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); white-space: nowrap; }
     .lc-step:hover { color: var(--text, #111); }
-    .lc-step[aria-selected="true"] { color: var(--accent, #1a8754); border-bottom-color: var(--accent, #1a8754); font-weight: 600; }
-    .lc-step-num { display: inline-block; font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; opacity: 0.7; }
-    .lc-step-name { display: block; font-size: 14px; }
-    .lc-detail { background: var(--paper, #fff); border-radius: 12px; padding: 18px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
-    .lc-detail h3 { margin: 0 0 6px; font-size: 17px; }
-    .lc-detail .lc-prim { display: inline-block; background: color-mix(in srgb, var(--accent, #1a8754) 14%, transparent); color: var(--accent, #1a8754); font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
-    .lc-detail p { margin: 0; font-size: 14.5px; line-height: 1.6; }
+    .lc-step[aria-selected="true"] { color: var(--accent, var(--color-brand-500)); border-bottom-color: var(--accent, var(--color-brand-500)); font-weight: 600; }
+    .lc-step-num { display: inline-block; font-family: var(--font-mono, ui-monospace, monospace); font-size: var(--type-11); opacity: 0.7; }
+    .lc-step-name { display: block; font-size: var(--type-14); }
+    .lc-detail { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 18px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .lc-detail h3 { margin: 0 0 6px; font-size: var(--type-16); }
+    .lc-detail .lc-prim { display: inline-block; background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 14%, transparent); color: var(--accent, var(--color-brand-500)); font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.4px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+    .lc-detail p { margin: 0; font-size: var(--type-14); line-height: 1.6; }
 
     /* ============== Safety property accordion ============== */
-    .sf-item { background: var(--paper, #fff); border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); margin-bottom: 8px; overflow: hidden; }
+    .sf-item { background: var(--paper, var(--color-paper)); border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); margin-bottom: 8px; overflow: hidden; }
     .sf-summary { display: flex; align-items: center; padding: 14px 16px; cursor: pointer; gap: 12px; list-style: none; }
     .sf-summary::-webkit-details-marker { display: none; }
-    .sf-icon { font-size: 22px; color: var(--accent, #1a8754); flex-shrink: 0; }
-    .sf-name { flex: 1; font-weight: 600; font-size: 14.5px; }
-    .sf-chip { font-size: 11px; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent, #1a8754) 14%, transparent); color: var(--accent, #1a8754); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
-    .sf-arrow { font-size: 20px; color: var(--text-muted, #6b7280); transition: transform .2s; }
+    .sf-icon { font-size: var(--type-22); color: var(--accent, var(--color-brand-500)); flex-shrink: 0; }
+    .sf-name { flex: 1; font-weight: 600; font-size: var(--type-14); }
+    .sf-chip { font-size: var(--type-11); padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 14%, transparent); color: var(--accent, var(--color-brand-500)); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+    .sf-arrow { font-size: var(--type-18); color: var(--text-muted, #6b7280); transition: transform .2s; }
     .sf-item[open] .sf-arrow { transform: rotate(180deg); }
     .sf-body { padding: 0 16px 16px; }
     .sf-body .row { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--text-muted, #888) 14%, transparent); }
-    .sf-body .row dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted, #6b7280); align-self: start; padding-top: 2px; }
+    .sf-body .row dt { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted, #6b7280); align-self: start; padding-top: 2px; }
     .sf-body .row.before dt { color: #C5221F; }
-    .sf-body .row.after  dt { color: var(--accent, #1a8754); }
-    .sf-body .row dd { margin: 0; font-size: 14px; line-height: 1.55; }
+    .sf-body .row.after  dt { color: var(--accent, var(--color-brand-500)); }
+    .sf-body .row dd { margin: 0; font-size: var(--type-14); line-height: 1.55; }
   </style>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="operating-model" />
+  <meta name="kye-graph-related" content="operating-model,sectors,buyers" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="who benefits when AI agents come under one open authority and evidence standard, and what does that look like for each role in society?" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Value across people, chain, lifecycle, safety" />
+  <meta name="twitter:description" content="Interactive view: who benefits, where it composes, when it engages, and what it prevents." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
 </head>
-<body>
+<body data-page="value">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="value"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Value &middot; people · value chain · lifecycle · safety</span>
-    <h1 id="hero-title" style="margin-top:18px">What KYE<span class="tm">™</span> <span class="accent">actually adds</span>.</h1>
-    <p class="lede">KYE Protocol<span class="tm">™</span> turns &ldquo;an AI agent acted&rdquo; into a signed, replayable, end-to-end record that <strong>the right people see in time</strong> &mdash; end user before approval, auditor on demand, court when needed &mdash; and that <strong>the wrong actions don&rsquo;t get to take</strong>: scope-out &rarr; deny before bytes move; compromise &rarr; cascade in milliseconds.</p>
+    <h1 id="hero-title" style="margin-top:18px">What KYE Protocol™ <span class="accent">actually adds</span> &mdash; and who benefits in society.</h1>
+    <p class="lede">What you get in 30 days: signed evidence on every call, OSCAL for your auditor, a pilot you can extend or kill.</p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#people"      class="cn-pill"><span class="ms">groups</span> People</a>
       <a href="#value-chain" class="cn-pill"><span class="ms">hub</span> Value chain</a>
@@ -115,14 +129,19 @@
       <a href="#safety"      class="cn-pill"><span class="ms">shield</span> Safety</a>
       <a href="#continuity-discoverability" class="cn-pill"><span class="ms">timeline</span> Continuity + Discoverability</a>
     </div>
+    <div class="hero-cta" style="margin-top:18px">
+        <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+        <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+      </div>
   </div>
-</section>
+    </section>
 
 <!-- ================================ PEOPLE ================================ -->
 <section id="people" class="section" aria-labelledby="h-people">
   <div class="container">
     <span class="eyebrow">1 &middot; To people</span>
-    <h2 id="h-people" class="h-section">Pick who you are. <span class="accent">See what KYE<span class="tm">™</span> delivers.</span></h2>
+    <h2 id="h-people" class="h-section">Pick who you are. <span class="accent">See what KYE™ delivers.</span></h2>
+      <p class="lede">You get a precise, signed answer — every claim below maps to a canonical artefact you can verify against the open contract.</p>
 
     <div class="vl-persona-tabs" role="tablist" aria-label="Persona switcher">
       <button class="vl-persona-tab" role="tab" aria-selected="true"  data-vl-tab="user">End user</button>
@@ -139,24 +158,24 @@
       <div class="vl-grid">
         <div class="vl-card"><h4>You see</h4><p>Every AI agent that acts for you, with the exact scope &mdash; amount caps, merchants, time windows, payment instruments, expiry.</p></div>
         <div class="vl-card"><h4>You control</h4><p>Revoke any agent in milliseconds. Cascade fires: capability disabled, downstream grants invalidated, signal emitted, evidence pack generated.</p></div>
-        <div class="vl-card"><h4>You approve</h4><p>Above-threshold actions hit your phone, not a vendor dashboard. The KYE Authority Wallet<span class="tm">™</span> is the consumer-facing surface.</p></div>
-        <div class="vl-card"><h4>You can prove</h4><p>If a transaction is disputed, the Evidence Pack<span class="tm">™</span> is signed and replayable end-to-end with public keys alone.</p></div>
+        <div class="vl-card"><h4>You approve</h4><p>Above-threshold actions hit your phone, not a vendor dashboard. The KYE Authority Wallet™ is the consumer-facing surface.</p></div>
+        <div class="vl-card"><h4>You can prove</h4><p>If a transaction is disputed, the Evidence Pack™ is signed and replayable end-to-end with public keys alone.</p></div>
       </div>
     </div>
 
     <div class="vl-persona-panel" id="vl-business">
       <div class="vl-grid">
-        <div class="vl-card"><h4>Agentic procurement, scoped</h4><p>Your AI shopping / sourcing agent acts under a signed authority grant: amount cap, merchant allowlist, category blocklist, time window, expiry. Above-threshold purchases require approval; below-threshold actions ship a signed Decision Map<span class="tm">™</span> per transaction.</p></div>
-        <div class="vl-card"><h4>Treasurer / CFO control</h4><p>Treasury authority is delegated, not blanket. Payment-authority chains map cleanly to KYE Treasury Profile<span class="tm">™</span> and KYE Payments Profile<span class="tm">™</span>. Reconciliation has the chain as evidence, not a vendor log dump.</p></div>
-        <div class="vl-card"><h4>Vendor risk &mdash; verifiable</h4><p>Every conformant gateway exports the same Evidence Pack<span class="tm">™</span> format. Run the 41-fixture conformance pack against any vendor stack &mdash; pass / fail in minutes, byte-for-byte the same as the reference Gateway.</p></div>
-        <div class="vl-card"><h4>Dispute at the line item</h4><p>When a counterparty disputes an agent purchase, hand them the Evidence Pack<span class="tm">™</span> for that transaction. Verifiable offline with public keys. SME founders &mdash; not just enterprises &mdash; get this surface.</p></div>
+        <div class="vl-card"><h4>Agentic procurement, scoped</h4><p>Your AI shopping / sourcing agent acts under a signed authority grant: amount cap, merchant allowlist, category blocklist, time window, expiry. Above-threshold purchases require approval; below-threshold actions ship a signed Decision Map™ per transaction.</p></div>
+        <div class="vl-card"><h4>Treasurer / CFO control</h4><p>Treasury authority is delegated, not blanket. Payment-authority chains map cleanly to KYE Treasury Profile™ and KYE Payments Profile™. Reconciliation has the chain as evidence, not a vendor log dump.</p></div>
+        <div class="vl-card"><h4>Vendor risk &mdash; verifiable</h4><p>Every conformant gateway exports the same Evidence Pack™ format. Run the 129-fixture conformance pack against any vendor stack &mdash; pass / fail in minutes, byte-for-byte the same as the reference Gateway.</p></div>
+        <div class="vl-card"><h4>Dispute at the line item</h4><p>When a counterparty disputes an agent purchase, hand them the Evidence Pack™ for that transaction. Verifiable offline with public keys. SME founders &mdash; not just enterprises &mdash; get this surface.</p></div>
       </div>
     </div>
 
     <div class="vl-persona-panel" id="vl-agency">
       <div class="vl-grid">
         <div class="vl-card"><h4>Agency-as-actor, not just regulator</h4><p>A ministry authorises a programme. The programme delegates to caseworkers. Caseworkers delegate to AI assistants. Every step is a signed delegation in the chain &mdash; <em>not</em> a role in an LDAP group.</p></div>
-        <div class="vl-card"><h4>Maps to sovereign profiles</h4><p>KYE Sovereign AI Profile<span class="tm">™</span>, KYE Public Sector Profile<span class="tm">™</span>, KYE Cross-Agency Delegation Profile<span class="tm">™</span>, KYE Government API Authority Profile<span class="tm">™</span> &mdash; the four profiles that turn agency decision flow into replayable evidence.</p></div>
+        <div class="vl-card"><h4>Maps to sovereign profiles</h4><p>KYE Sovereign AI Profile™, KYE Public Sector Profile™, KYE Cross-Agency Delegation Profile™, KYE Government API Authority Profile™ &mdash; the four profiles that turn agency decision flow into replayable evidence.</p></div>
         <div class="vl-card"><h4>Cross-agency without LDAP merging</h4><p>Inter-agency delegations work via the Federation Profile. Trust domains stay sovereign; chains attenuate across them. No central directory required.</p></div>
         <div class="vl-card"><h4>Citizen-impacting decisions, replayable</h4><p>For benefits / housing / healthcare / justice, the decision <em>and</em> the chain that authorised it are signed and replayable end-to-end. Public-sector accountability stops depending on operator cooperation.</p></div>
       </div>
@@ -164,7 +183,7 @@
 
     <div class="vl-persona-panel" id="vl-citizen">
       <div class="vl-grid">
-        <div class="vl-card"><h4>Replayable decision</h4><p>When an AI-assisted public-sector decision affects you &mdash; benefits, housing, healthcare, justice &mdash; you (or your advocate) get a signed Decision Map<span class="tm">™</span> that anyone can replay.</p></div>
+        <div class="vl-card"><h4>Replayable decision</h4><p>When an AI-assisted public-sector decision affects you &mdash; benefits, housing, healthcare, justice &mdash; you (or your advocate) get a signed Decision Map™ that anyone can replay.</p></div>
         <div class="vl-card"><h4>Right to appeal</h4><p>Appeals stop being a paper-chase through Freedom-of-Information requests. The chain itself is the record: actor &middot; principal &middot; capability &middot; authority &middot; scope &middot; state &middot; policy &middot; decision &middot; audit &middot; evidence.</p></div>
         <div class="vl-card"><h4>Provenance of consent</h4><p>The delegation chain back to a named human or business is the basis of the action. No &ldquo;the algorithm decided&rdquo; ambiguity.</p></div>
         <div class="vl-card"><h4>Equal standing</h4><p>Same evidence-pack format whether the system serves a citizen of one country or another. One protocol, every public service.</p></div>
@@ -183,8 +202,8 @@
     <div class="vl-persona-panel" id="vl-agent">
       <div class="vl-grid">
         <div class="vl-card"><h4>A clear surface</h4><p>You know the boundary you act within: capability, scope, state, time. Outside scope = a deny <em>before</em> bytes move.</p></div>
-        <div class="vl-card"><h4>Defence in depth</h4><p>Inside scope, the signed Decision Map<span class="tm">™</span> is your defence: it shows you were authorised when you acted.</p></div>
-        <div class="vl-card"><h4>Composability with MCP / SDKs</h4><p>KYE<span class="tm">™</span> composes with MCP, OpenAI Agents SDK, Vercel AI SDK, LangChain, Pydantic AI &mdash; doesn&rsquo;t replace them.</p></div>
+        <div class="vl-card"><h4>Defence in depth</h4><p>Inside scope, the signed Decision Map™ is your defence: it shows you were authorised when you acted.</p></div>
+        <div class="vl-card"><h4>Composability with MCP / SDKs</h4><p>KYE™ composes with MCP, OpenAI Agents SDK, Vercel AI SDK, LangChain, Pydantic AI &mdash; doesn&rsquo;t replace them.</p></div>
         <div class="vl-card"><h4>Quarantine, not erase</h4><p>If your behaviour is flagged you can be paused (quarantine state) without losing audit history &mdash; investigation possible without prejudice.</p></div>
       </div>
     </div>
@@ -192,9 +211,12 @@
     <div class="vl-persona-panel" id="vl-builder">
       <div class="vl-grid">
         <div class="vl-card"><h4>One contract</h4><p><code>POST /v1/runtime/authorize</code> instead of bespoke gates per vendor. Three SDKs (TypeScript / Python / Go).</p></div>
-        <div class="vl-card"><h4>Schema-first everything</h4><p>119 JSON Schemas, 193 OpenAPI ops, 41 conformance fixtures. Every entity, decision, audit event, evidence pack &mdash; canonical.</p></div>
-        <div class="vl-card"><h4>Policy questions answered</h4><p>You don&rsquo;t need to invent a decision shape, a reason-code dictionary, or an audit format. KYE<span class="tm">™</span> has them.</p></div>
-        <div class="vl-card"><h4>Verifiable with public keys</h4><p>Webhook verifier, evidence-pack viewer, Decision Map<span class="tm">™</span> renderer &mdash; all ship.</p></div>
+        <div class="vl-card"><h4>Schema-first everything</h4><p>338 JSON Schemas, 174 OpenAPI ops, 133 conformance fixtures. Every entity, decision, audit event, evidence pack &mdash; canonical.</p></div>
+        <div class="vl-card"><h4>Policy questions answered</h4><p>You don&rsquo;t need to invent a decision shape, a reason-code dictionary, or an audit format. KYE™ has them.</p></div>
+        <div class="vl-card"><h4>Verifiable with public keys</h4><p>Webhook verifier, evidence-pack viewer, Decision Map™ renderer &mdash; all ship.</p></div>
+        <div class="vl-card"><h4>KYE Native Search Engine&trade;</h4><p>Signed search result envelope, replayable offline from public keys alone. Construction is part of the patent track and is not disclosed in this repository.</p></div>
+        <div class="vl-card"><h4>KYE Memory Engine&trade;</h4><p>Classification-coupled retention; per-record signed receipts; cron sweep enforces retention. Construction is part of the patent track and is not disclosed in this repository.</p></div>
+        <div class="vl-card"><h4>KYE Reporting Engine&trade;</h4><p>Per-framework compliance report synthesis. Signed report envelope, replayable offline. Auto-delivery via <code>reports@kyeprotocol.com</code> on opt-in. Construction is part of the patent track and is not disclosed in this repository.</p></div>
       </div>
     </div>
 
@@ -202,7 +224,7 @@
       <div class="vl-grid">
         <div class="vl-card"><h4>Transparency by construction</h4><p>Public-key-verifiable evidence packs are the record &mdash; not vendor whitepapers. A journalist, NGO, or ombudsman verifies offline; no operator cooperation required.</p></div>
         <div class="vl-card"><h4>Corruption resistance</h4><p>Every authority delegation is signed and time-boxed; revocation cascades. A &ldquo;quiet&rdquo; back-channel grant is detectable on the chain. Break-glass is itself a contract with an expiry.</p></div>
-        <div class="vl-card"><h4>Public-service accountability</h4><p>For citizen-impacting AI decisions (benefits, housing, healthcare, justice), the Evidence Pack<span class="tm">™</span> is the artefact a parliamentary committee or court can replay end-to-end.</p></div>
+        <div class="vl-card"><h4>Public-service accountability</h4><p>For citizen-impacting AI decisions (benefits, housing, healthcare, justice), the Evidence Pack™ is the artefact a parliamentary committee or court can replay end-to-end.</p></div>
         <div class="vl-card"><h4>Equality of access to evidence</h4><p>Same evidence-pack format whether the system serves one country or another. Civil society in lower-resourced jurisdictions gets the same forensic surface as in higher-resourced ones.</p></div>
       </div>
     </div>
@@ -214,10 +236,11 @@
   <div class="container">
     <span class="eyebrow">2 &middot; To the value chain</span>
     <h2 id="h-vc" class="h-section">From <em>N&times;M</em> integrations to <span class="accent">N+M</span>.</h2>
+      <p class="lede">Drop-in connectors. OpenAPI in. Evidence out.</p>
 
     <div class="vc-toggle" role="tablist" aria-label="Toggle before / after">
-      <button class="vc-toggle-btn" role="tab" aria-selected="true"  data-vc-mode="before">Before KYE<span class="tm">™</span></button>
-      <button class="vc-toggle-btn" role="tab" aria-selected="false" data-vc-mode="after">With KYE<span class="tm">™</span></button>
+      <button class="vc-toggle-btn" role="tab" aria-selected="true"  data-vc-mode="before">Before KYE™</button>
+      <button class="vc-toggle-btn" role="tab" aria-selected="false" data-vc-mode="after">With KYE™</button>
     </div>
 
     <div class="vc-stage">
@@ -230,8 +253,8 @@
         <g id="vc-hub" data-mode="before">
           <circle class="vc-hub-pulse"  cx="400" cy="270" r="44"/>
           <circle class="vc-hub-circle" cx="400" cy="270" r="44"/>
-          <text class="vc-hub-label" x="400" y="266" text-anchor="middle">KYE<tspan style="font-size:11px;font-weight:600" dy="-3">™</tspan></text>
-          <text class="vc-hub-label" x="400" y="288" text-anchor="middle" style="font-size:10.5px;font-weight:500;letter-spacing:0.6px">Protocol</text>
+          <text class="vc-hub-label" x="400" y="266" text-anchor="middle">KYE<tspan style="font-size: var(--type-11);font-weight:600" dy="-3">™</tspan></text>
+          <text class="vc-hub-label" x="400" y="288" text-anchor="middle" style="font-size: var(--type-11);font-weight:500;letter-spacing:0.6px">Protocol</text>
         </g>
 
         <!-- 9 roles around the centre at 40° intervals. Coordinates pre-computed so
@@ -278,7 +301,7 @@
 
       <div class="vc-detail" id="vc-detail" aria-live="polite">
         <h4>Click a role for the before / after.</h4>
-        <p style="font-size:13px;color:var(--text-muted,#6b7280);margin-top:6px">Toggle the view above. Tap any role node in the diagram to see what changes.</p>
+        <p style="font-size: var(--type-13); margin-top:6px">Toggle the view above. Tap any role node in the diagram to see what changes.</p>
       </div>
     </div>
   </div>
@@ -289,7 +312,7 @@
   <div class="container">
     <span class="eyebrow">3 &middot; Across the lifecycle</span>
     <h2 id="h-lc" class="h-section">Eight stages. <span class="accent">Same six primitives at every one.</span></h2>
-    <p class="lede">KYE<span class="tm">™</span> attaches at every stage, not just at the gate. Click a stage to see what runs.</p>
+    <p class="lede">KYE™ attaches at every stage, not just at the gate. Click a stage to see what runs.</p>
 
     <div class="lc-steps" role="tablist" aria-label="Lifecycle stages">
       <button class="lc-step" role="tab" aria-selected="true"  data-lc="provision"><span class="lc-step-num">01</span><span class="lc-step-name">Provision</span></button>
@@ -315,6 +338,7 @@
   <div class="container">
     <span class="eyebrow">4 &middot; To safety</span>
     <h2 id="h-sf" class="h-section">Eight properties that move the needle. <span class="accent">Tap to expand.</span></h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
 
     <details class="sf-item" open>
       <summary class="sf-summary">
@@ -325,7 +349,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Token has scope; runtime hopes the token-bearer is who they say. Verification is post-hoc.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Decision is checked against scope <strong>and</strong> state <strong>and</strong> policy <em>before</em> the action. The outcome is signed.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Decision is checked against scope <strong>and</strong> state <strong>and</strong> policy <em>before</em> the action. The outcome is signed.</dd></dl>
       </div>
     </details>
 
@@ -338,7 +362,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Compromise of one credential leaks for hours or days while downstream systems re-fetch tokens or reconverge.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>One signal propagates through the trust graph; downstream grants invalidated before the next call.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>One signal propagates through the trust graph; downstream grants invalidated before the next call.</dd></dl>
       </div>
     </details>
 
@@ -351,7 +375,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Often binary &mdash; revoke means lose history, don&rsquo;t revoke means leave the door open.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Quarantine is a state. The entity is paused for investigation while the audit chain stays intact.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Quarantine is a state. The entity is paused for investigation while the audit chain stays intact.</dd></dl>
       </div>
     </details>
 
@@ -364,7 +388,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Each app reinvents step-up flows; approval requests are app-private state.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>First-class decision codes (<code>require_approval</code>, <code>require_step_up</code>, <code>require_human_review</code>). The approval request itself is a signed object in the chain.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>First-class decision codes (<code>require_approval</code>, <code>require_step_up</code>, <code>require_human_review</code>). The approval request itself is a signed object in the chain.</dd></dl>
       </div>
     </details>
 
@@ -377,7 +401,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Vendor-side log dump; narrative reconstruction; trust the vendor&rsquo;s account of what happened.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Public-key-verifiable replay from the principal down to the action. Audit, Decision Map<span class="tm">™</span>, Evidence Pack<span class="tm">™</span> are all signed.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Public-key-verifiable replay from the principal down to the action. Audit, Decision Map™, Evidence Pack™ are all signed.</dd></dl>
       </div>
     </details>
 
@@ -390,7 +414,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>The disputing party has to extract evidence from the operator. Vendor cooperation determines speed.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Evidence Pack<span class="tm">™</span> is the artefact, in a stable schema, signed. The chain can be verified offline by either side.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Evidence Pack™ is the artefact, in a stable schema, signed. The chain can be verified offline by either side.</dd></dl>
       </div>
     </details>
 
@@ -403,7 +427,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>Black box: an admin clicks a button, you trust the audit log was right.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Recovery is itself a contract: signed request &rarr; signed decision &rarr; signed proof artefact &rarr; time-boxed grant &rarr; expiry signal. Every step is on the chain.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Recovery is itself a contract: signed request &rarr; signed decision &rarr; signed proof artefact &rarr; time-boxed grant &rarr; expiry signal. Every step is on the chain.</dd></dl>
       </div>
     </details>
 
@@ -416,7 +440,7 @@
       </summary>
       <div class="sf-body">
         <dl class="row before"><dt>Without</dt><dd>&ldquo;What does that compromised credential touch?&rdquo; becomes an engineering investigation. Pull DAGs out of vendor docs.</dd></dl>
-        <dl class="row after"><dt>With KYE<span class="tm">™</span></dt><dd>Blast Radius Map<span class="tm">™</span>: graph of every capability, agent, payment, and decision affected &mdash; <em>before</em> you revoke. Pre-emit, helps operators choose the right action.</dd></dl>
+        <dl class="row after"><dt>With KYE™</dt><dd>Blast Radius Map™: graph of every capability, agent, payment, and decision affected &mdash; <em>before</em> you revoke. Pre-emit, helps operators choose the right action.</dd></dl>
       </div>
     </details>
   </div>
@@ -427,43 +451,43 @@
   <div class="container">
     <span class="eyebrow">5 &middot; Beyond record, into alignment + operational</span>
     <h2 id="h-cd" class="h-section">Continuity. <span class="accent">Discoverability.</span></h2>
-    <p class="lede">Identity, authority, scope, state, decision, audit, evidence are what KYE<span class="tm">™</span> <em>records</em>. The two newest profiles add the next layer: did the action <strong>remain aligned</strong> from intent to execution (Continuity), and can authorised teams <strong>find</strong> the chains, decisions, evidence and risk that matter (Discoverability).</p>
+    <p class="lede">Identity, authority, scope, state, decision, audit, evidence are what KYE™ <em>records</em>. The two newest profiles add the next layer: did the action <strong>remain aligned</strong> from intent to execution (Continuity), and can authorised teams <strong>find</strong> the chains, decisions, evidence and risk that matter (Discoverability).</p>
 
     <div class="vl-grid" style="margin-top:18px">
       <div class="vl-card">
-        <h4>KYE Continuity Profile<span class="tm">™</span></h4>
-        <p style="margin-bottom:10px"><em>Authority Continuity<span class="tm">™</span> &mdash; from intent to action, across every dimension.</em></p>
-        <ul class="biz-list" style="margin:0;font-size:14px;line-height:1.6">
+        <h4>KYE Continuity Profile™</h4>
+        <p style="margin-bottom:10px"><em>Authority Continuity™ &mdash; from intent to action, across every dimension.</em></p>
+        <ul class="biz-list" style="margin:0;font-size: var(--type-14);line-height:1.6">
           <li><strong>Intent drift</strong> &mdash; agent reinterpreted the goal materially (subscription when the constraint said no subscription) &rarr; <code>require_human_review</code></li>
           <li><strong>Incentive conflict</strong> &mdash; commercial / affiliate / commission optimisation conflicts with principal interest &rarr; <code>deny</code></li>
           <li><strong>Pressure signal</strong> &mdash; principal under urgency / coercion / social engineering &rarr; <code>require_reconfirmation</code></li>
-          <li><strong>Oversight chain integrity</strong> &mdash; required human-in-the-loop missed &rarr; quarantine + signal on KYE Signal Bus<span class="tm">™</span></li>
-          <li><strong>Replayable proof</strong> &mdash; signed Continuity Evidence Pack<span class="tm">™</span> binds intent + interpretation + authority + state + decision + execution into one bundle</li>
+          <li><strong>Oversight chain integrity</strong> &mdash; required human-in-the-loop missed &rarr; quarantine + signal on KYE Signal Bus™</li>
+          <li><strong>Replayable proof</strong> &mdash; signed Continuity Evidence Pack™ binds intent + interpretation + authority + state + decision + execution into one bundle</li>
         </ul>
-        <p class="vl-want" style="margin-top:10px;font-size:13.5px"><a href="continuity.html" style="color:var(--accent);text-decoration:underline">Continuity Profile<span class="tm">™</span> &rarr;</a></p>
+        <p class="vl-want" style="margin-top:10px;font-size: var(--type-13)"><a href="continuity.html" style="text-decoration:underline">Continuity Profile™ &rarr;</a></p>
       </div>
 
       <div class="vl-card">
-        <h4>KYE Discoverability Profile<span class="tm">™</span></h4>
+        <h4>KYE Discoverability Profile™</h4>
         <p style="margin-bottom:10px"><em>Make delegated agency findable &mdash; without exposing sensitive data.</em></p>
-        <ul class="biz-list" style="margin:0;font-size:14px;line-height:1.6">
+        <ul class="biz-list" style="margin:0;font-size: var(--type-14);line-height:1.6">
           <li><strong>Find every agent that can move money</strong> &mdash; one query, masked + audited, purpose-bound</li>
           <li><strong>Find authority grants expiring this week</strong> &mdash; before they go stale in production</li>
           <li><strong>Find evidence for this disputed transaction</strong> &mdash; auditor / regulator / court reach for the pack directly</li>
           <li><strong>Find blast radius for a compromised credential</strong> &mdash; before you revoke</li>
           <li><strong>Find conformant vendors / connectors / certified implementations</strong> &mdash; procurement queries the public registry</li>
         </ul>
-        <p class="vl-want" style="margin-top:10px;font-size:13.5px"><a href="discoverability.html" style="color:var(--accent);text-decoration:underline">Discoverability Profile<span class="tm">™</span> &rarr;</a></p>
+        <p class="vl-want" style="margin-top:10px;font-size: var(--type-13)"><a href="discoverability.html" style="text-decoration:underline">Discoverability Profile™ &rarr;</a></p>
       </div>
     </div>
 
     <div class="card" style="margin-top:18px">
       <div class="card-tag">Per-persona</div>
-      <p class="card-sub" style="margin-top:8px;font-size:14px;line-height:1.7">
+      <p class="card-sub" style="margin-top:8px;font-size: var(--type-14);line-height:1.7">
         <strong>Risk officer:</strong> find every agent that can move money. Spot incentive drift before it hits production. Replayable continuity proof per decision.<br/>
         <strong>Auditor:</strong> discovery query &rarr; evidence pack offline-verifiable with public keys; every decision carries a continuity status + score.<br/>
         <strong>CISO / security admin:</strong> stale-authority + over-permissioning detection; blast-radius discovery; oversight-chain integrity alerts.<br/>
-        <strong>Procurement:</strong> certification registry + connector hub queries; KYE Conformant<span class="tm">™</span> / KYE Certified<span class="tm">™</span> filters.<br/>
+        <strong>Procurement:</strong> certification registry + connector hub queries; KYE Conformant™ / KYE Certified™ filters.<br/>
         <strong>Builder:</strong> find profiles, connectors, apps, plugins matching your sector. Run continuity-check fixtures locally.
       </p>
     </div>
@@ -474,217 +498,32 @@
 <section class="section" aria-labelledby="h-sum">
   <div class="container">
     <h2 id="h-sum" class="h-section">In one line.</h2>
-    <p class="lede" style="font-size:18px;line-height:1.6"><strong>KYE<span class="tm">™</span> turns &ldquo;an AI agent acted&rdquo; into a signed, replayable, end-to-end record</strong> &mdash; one the right people see in time, and one the wrong actions don&rsquo;t get to take.</p>
+    <p class="lede" style="font-size: var(--type-18);line-height:1.6"><strong>KYE™ turns &ldquo;an AI agent acted&rdquo; into a signed, replayable, end-to-end record</strong> &mdash; one the right people see in time, and one the wrong actions don&rsquo;t get to take.</p>
     <div class="hero-cta" style="margin-top:18px">
-      <a href="buyers.html#audiences" class="btn btn-primary"><span class="ms">groups_2</span> By role &rarr;</a>
+      <a href="buyers.html#audiences" class="btn btn-primary"><span class="ms">groups</span> By role &rarr;</a>
       <a href="sectors.html"           class="btn btn-secondary"><span class="ms">apartment</span> By sector &rarr;</a>
       <a href="sandbox.html"           class="btn btn-ghost"><span class="ms">science</span> Try in your browser &rarr;</a>
     </div>
   </div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
-<script>
-(function () {
-  // ---------- Persona switcher ----------
-  document.querySelectorAll('[data-vl-tab]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.vlTab;
-      document.querySelectorAll('.vl-persona-tab').forEach(t => t.setAttribute('aria-selected', t.dataset.vlTab === id ? 'true' : 'false'));
-      document.querySelectorAll('.vl-persona-panel').forEach(p => {
-        if (p.id === 'vl-' + id) p.setAttribute('data-active', '');
-        else p.removeAttribute('data-active');
-      });
-    });
-  });
-
-  // ---------- Value-chain SVG (radial, animated) ----------
-  // Role-specific copy. BEFORE renders every-pair lattice (the N×M
-  // spaghetti). AFTER renders every node → hub.
-  const CHAIN = {
-    buyer: {
-      title: 'Buyer (bank / health / agency)',
-      before: 'Five identity vendors, three policy engines, fourteen audit logs. AI agents sit outside all of them.',
-      after:  'One open contract that wires the existing stack into a single decision and a single audit chain.',
-    },
-    vendor: {
-      title: 'Vendor (Okta / SPIFFE / OPA / Stripe)',
-      before: 'Re-explains its concept of "authorised" to every integrator. Repeated bespoke work.',
-      after:  'One canonical decision shape. KYE™ composes; doesn’t replace.',
-    },
-    merchant: {
-      title: 'Merchant / counterparty',
-      before: 'Trusts that the agent calling has authority — by inference, never by proof.',
-      after:  'Receives a signed proof that the agent was authorised by the named principal at the moment of payment.',
-    },
-    auditor: {
-      title: 'Auditor / 3PAO',
-      before: 'Per-vendor log archaeology. Three weeks of interviews to prove an action was authorised.',
-      after:  'Same Evidence Pack™ format across vendors. Fetch a URL · verify offline · map to controls · close the cycle in days.',
-    },
-    regulator: {
-      title: 'Regulator / supervisor',
-      before: 'Six vendors, six audit formats, six definitions of "authorised". Reverse-engineer each.',
-      after:  '266 control mappings across 13 frameworks. Same evidence-pack format from any conformant gateway.',
-    },
-    si: {
-      title: 'SI / consultancy',
-      before: 'Custom integration per customer. Skills don’t carry between engagements.',
-      after:  'One conformance pack to learn. Same skills land across every customer.',
-    },
-    court: {
-      title: 'Court / dispute panel',
-      before: 'Guided narrative reconstruction. Admissibility argued via vendor cooperation.',
-      after:  'Public-key-verifiable replay. Admissibility argued on the chain itself.',
-    },
-    society: {
-      title: 'Civil society / press / NGO',
-      before: 'Investigative journalism is a paper-chase through Freedom-of-Information requests; corruption hides in vendor-private logs.',
-      after:  'Evidence Pack™ is the artefact. Verifiable offline by anyone with the published JWKS — operator cooperation not required.',
-    },
-    developer: {
-      title: 'Developer',
-      before: 'Bespoke gates per vendor. Re-invent reason codes, decision shape, audit format per app.',
-      after:  'POST /v1/runtime/authorize. Three SDKs. 69 schemas + 41 conformance fixtures. Policy questions answered.',
-    },
-  };
-  const ROLES = Object.keys(CHAIN);
-
-  function nodeCenter(role) {
-    const r = document.querySelector('[data-vc-role="' + role + '"] rect');
-    if (!r) return null;
-    const x = parseFloat(r.getAttribute('x')) + parseFloat(r.getAttribute('width')) / 2;
-    const y = parseFloat(r.getAttribute('y')) + parseFloat(r.getAttribute('height')) / 2;
-    return { x, y };
-  }
-  function svgNS(name, attrs) {
-    const el = document.createElementNS('http://www.w3.org/2000/svg', name);
-    for (const k in attrs) el.setAttribute(k, attrs[k]);
-    return el;
-  }
-  // Edge endpoint computed at the perimeter of the rect, not its centre,
-  // so lines don't cut through boxes when they exit toward the hub.
-  function edgePoint(role, towardX, towardY) {
-    const r = document.querySelector('[data-vc-role="' + role + '"] rect');
-    if (!r) return null;
-    const x = parseFloat(r.getAttribute('x'));
-    const y = parseFloat(r.getAttribute('y'));
-    const w = parseFloat(r.getAttribute('width'));
-    const h = parseFloat(r.getAttribute('height'));
-    const cx = x + w / 2, cy = y + h / 2;
-    const dx = towardX - cx, dy = towardY - cy;
-    if (dx === 0 && dy === 0) return { x: cx, y: cy };
-    // Slab method: clip the centre→target ray to the rect.
-    const tx = dx === 0 ? Infinity : (w / 2) / Math.abs(dx);
-    const ty = dy === 0 ? Infinity : (h / 2) / Math.abs(dy);
-    const t = Math.min(tx, ty);
-    return { x: cx + dx * t, y: cy + dy * t };
-  }
-
-  function buildEdges() {
-    const before = document.getElementById('vc-edges-before');
-    const after  = document.getElementById('vc-edges-after');
-    if (!before || !after) return;
-    before.innerHTML = ''; after.innerHTML = '';
-    // BEFORE: every pair of nodes (9C2 = 36 edges) — the chaos picture.
-    for (let i = 0; i < ROLES.length; i++) {
-      for (let j = i + 1; j < ROLES.length; j++) {
-        const a = nodeCenter(ROLES[i]), b = nodeCenter(ROLES[j]);
-        if (!a || !b) continue;
-        const ea = edgePoint(ROLES[i], b.x, b.y);
-        const eb = edgePoint(ROLES[j], a.x, a.y);
-        const path = svgNS('path', {
-          class: 'vc-edge', 'data-vc-from': ROLES[i], 'data-vc-to': ROLES[j],
-          d: 'M ' + ea.x + ' ' + ea.y + ' L ' + eb.x + ' ' + eb.y,
-          'stroke-opacity': '0.55',
-        });
-        before.appendChild(path);
-      }
-    }
-    // AFTER: each node → hub at (400, 270). Endpoint exits at rect perimeter.
-    const hub = { x: 400, y: 270 }, hubR = 44;
-    ROLES.forEach(role => {
-      const ep = edgePoint(role, hub.x, hub.y);
-      if (!ep) return;
-      // Stop the edge at the hub circle perimeter, not its centre.
-      const dx = hub.x - ep.x, dy = hub.y - ep.y;
-      const dist = Math.hypot(dx, dy);
-      const hx = hub.x - (dx / dist) * hubR;
-      const hy = hub.y - (dy / dist) * hubR;
-      const path = svgNS('path', {
-        class: 'vc-edge', 'data-vc-from': role, 'data-vc-to': 'hub',
-        d: 'M ' + ep.x + ' ' + ep.y + ' L ' + hx + ' ' + hy,
-      });
-      after.appendChild(path);
-    });
-  }
-  buildEdges();
-
-  let mode = 'before';
-  function setMode(m) {
-    mode = m;
-    document.querySelectorAll('[data-vc-mode]').forEach(b => b.setAttribute('aria-selected', b.dataset.vcMode === m ? 'true' : 'false'));
-    const before = document.getElementById('vc-edges-before');
-    const after  = document.getElementById('vc-edges-after');
-    if (m === 'before') {
-      before.removeAttribute('data-hidden');
-      after.setAttribute('data-hidden', 'true');
-    } else {
-      before.setAttribute('data-hidden', 'true');
-      after.removeAttribute('data-hidden');
-    }
-    document.getElementById('vc-hub').setAttribute('data-mode', m);
-  }
-  document.querySelectorAll('[data-vc-mode]').forEach(b => b.addEventListener('click', () => setMode(b.dataset.vcMode)));
-
-  function showRole(role) {
-    document.querySelectorAll('.vc-node').forEach(n => n.setAttribute('data-active', n.dataset.vcRole === role ? 'true' : 'false'));
-    document.querySelectorAll('.vc-edge').forEach(e => {
-      const active = e.dataset.vcFrom === role || e.dataset.vcTo === role;
-      e.setAttribute('data-active', active ? 'true' : 'false');
-    });
-    const c = CHAIN[role];
-    if (!c) return;
-    const detail = document.getElementById('vc-detail');
-    detail.innerHTML =
-      '<h4>' + c.title + '</h4>' +
-      '<dl>' +
-      '  <dt class="before">Before</dt><dd>' + c.before + '</dd>' +
-      '  <dt class="after">With KYE™</dt><dd>' + c.after + '</dd>' +
-      '</dl>';
-  }
-  document.querySelectorAll('.vc-node').forEach(n => {
-    n.addEventListener('click', () => showRole(n.dataset.vcRole));
-    n.addEventListener('keypress', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showRole(n.dataset.vcRole); } });
-  });
-  showRole('buyer');
-
-  // ---------- Lifecycle stepper ----------
-  const LC = {
-    provision:    { primitive: 'Identity primitive',     title: 'Provision',     copy: 'Every entity (human, business, AI agent, service, model, tool, workflow) gets a stable URN from day 0. Same identity surface across humans and machines.' },
-    register:     { primitive: 'Capability primitive',   title: 'Register',      copy: 'Capabilities, payloads, taxonomies, profiles all register with canonical schemas. The graph knows what exists before delegation can attach to it.' },
-    delegate:     { primitive: 'Authority primitive',    title: 'Delegate',      copy: 'Authority is granted as a signed, attenuable, time-boxed object. Scope only narrows; never broadens. Every grant is on the chain.' },
-    act:          { primitive: 'Decision primitive',     title: 'Act',           copy: 'Every action goes through POST /v1/runtime/authorize. Bound to the delegation chain plus a signed Decision Map™ plus an Evidence Pack™.' },
-    change:       { primitive: 'State primitive',        title: 'Change',        copy: 'Scope changes, key rotations, profile updates flow through the state vector and the audit chain. Every delta is captured before the next decision.' },
-    compromise:   { primitive: 'Cascade primitive',      title: 'Compromise',    copy: 'When a credential is compromised, the cascade signal propagates through the trust graph in milliseconds. Downstream grants invalidate before the next call.' },
-    recover:      { primitive: 'Recovery primitive',     title: 'Recover',       copy: 'Recovery is a contract not a black box. Signed request → signed decision → signed proof artefact → time-boxed break-glass grant → expiry signal.' },
-    decommission: { primitive: 'Lifecycle primitive',    title: 'Decommission',  copy: 'Tombstone state. Downstream grants invalidated. Evidence retained. The graph still answers questions about the entity after it has stopped acting.' },
-  };
-  document.querySelectorAll('[data-lc]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.lc;
-      document.querySelectorAll('.lc-step').forEach(s => s.setAttribute('aria-selected', s.dataset.lc === id ? 'true' : 'false'));
-      const d = LC[id];
-      if (!d) return;
-      document.getElementById('lc-prim').textContent = d.primitive;
-      document.getElementById('lc-h3').textContent   = d.title;
-      document.getElementById('lc-p').textContent    = d.copy;
-    });
-  });
-})();
-</script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" src="assets/value-personas.js?v=1779503354" defer></script>
 </body>
 </html>

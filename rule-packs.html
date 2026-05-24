@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol&trade; &mdash; Rule packs &mdash; behavioural logic</title>
+  <meta name="description" content="Rule packs are bundles of rules — condition + effect + reason code — loaded by the Rules Gateway™ at request time" />
+  <link rel="canonical" href="https://kyeprotocol.com/rule-packs.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Protocol&trade; &mdash; Rule packs &mdash; behavioural logic" />
+  <meta property="og:description" content="Rule packs are bundles of rules — condition + effect + reason code — loaded by the Rules Gateway™ at request time. Sector packs, compliance regimes, edge governance and SKU bundles all live as rule packs. 21 shipped today." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/rule-packs.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%236366F1'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Rule packs","item":"https://kyeprotocol.com/rule-packs.html"}]}</script>
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="rules" />
+  <meta name="kye-graph-related" content="profiles,rule-packs,dictionaries,sectors,manifests,rules-gateway" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye:answers" content="Rule packs are bundles of rules — condition + effect + reason code — loaded by the Rules Gateway™ at request time. Sector packs, compliance regimes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol&trade; &mdash; Rule packs &mdash; behavioural logic" />
+  <meta name="twitter:description" content="Rule packs are bundles of rules — condition + effect + reason code — loaded by the Rules Gateway™ at request time. Sector packs, compliance regimes, edge governance and SKU bundles all live as rule packs. 21 shipped today." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, Rules Gateway™, rule pack" />
+</head>
+<body data-page="rule-packs">
+<header class="top-bar" role="banner" data-kye-header data-active="rule-packs"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<a href="#main" class="skip-link">Skip to main content</a>
+<main id="main" role="main">
+
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Protocol&trade; &middot; §29 architecture</span>
+    <h1 id="hero-title">KYE Protocol&trade; rule packs &mdash; behavioural logic</h1>
+    <p class="lede">Bundles of decision rules. Each rule maps to a control row. Each verdict cites the rule that fired.</p>
+  
+        <div class="hero-cta" style="margin-top:18px">
+          <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+          <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+        </div>
+      </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>23 rule packs (and counting)</h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
+    <p>Each rule pack carries: a manifest (what it applies to + which rules it includes) + N rule files (condition + effect + reason_code + control_refs). Adding a new compliance regime is a JSON PR, not a code change.</p>
+    <h3>Compliance + behaviour</h3>
+    <ul>
+      <li>KYE EU AI Act Rule Pack™ — 3 rules — EU AI Act Art. 6 / 9 / AIA Human Oversight / AIA High-Risk Logging</li>
+      <li>KYE Compliance Evidence Rule Pack™ — evidence emission for actions carrying compliance control_refs</li>
+      <li>KYE Action Admissibility Rules™ — deny on revoked authority / purpose-scope mismatch</li>
+      <li>KYE Continuity Rule Pack™ — revalidate after role change</li>
+      <li>KYE Meaning Continuity Rules™ — warn on deprecated vocabulary</li>
+      <li>KYE Discoverability Rules™ — audit directory lookups to SIEM</li>
+      <li>KYE Recovery Rule Pack™ — human approval after compromise</li>
+      <li>KYE Federation Rule Pack™ — cross-trust-domain attestation</li>
+      <li>KYE Custody Rule Pack™ — evidence on custody changes</li>
+      <li>KYE Operating Model Rule Pack™ — deny without active OM</li>
+      <li>KYE Rate Limit Rule Pack™ — default 60 calls/min/capability/agent</li>
+      <li>KYE Transparency Rule Pack™ — cold-storage routing for high-risk decisions</li>
+      <li>KYE SIEM Routing Rule Pack™ — every deny → SIEM</li>
+    </ul>
+    <h3>Sector + payments</h3>
+    <ul>
+      <li>KYE Financial Services Rule Pack™ — 5 rules (payment threshold / authority gate / evidence / rate limit / credit decision)</li>
+      <li>KYE Payments Rule Pack™ — deny to blocklisted counterparty / evidence on every payment</li>
+      <li>KYE Card Payments Rule Pack™ — PCI DSS evidence for card data</li>
+      <li>KYE EU Payments Rule Pack™ — PSD2 SCA above €30</li>
+      <li>KYE Open Finance Rule Pack™ — TPP consent enforcement</li>
+      <li>KYE Treasury Rule Pack™ — dual control above £100k</li>
+      <li>KYE Pension Rule Pack™ — TPR record-keeping evidence</li>
+    </ul>
+    <p><a href="https://github.com/KYE-Protocol/app/tree/main/rule-packs">Browse rule packs →</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Companion surfaces</h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
+    <p>Inside KYE Protocol&trade; the layers are these: profiles define <em>is</em>; rule packs define <em>does</em>; dictionaries define <em>means</em>; manifests define <em>installable / verifiable / sellable</em>; engines execute; the <a href="rules-gateway.html">Rules Gateway&trade;</a> enforces.</p>
+    <ul>
+      <li><a href="profiles.html">Profiles &mdash; the 10 canonical conformance modes</a></li>
+      <li><a href="rule-packs.html">Rule packs &mdash; behavioural logic</a></li>
+      <li><a href="dictionaries.html">Dictionaries &mdash; canonical vocabulary</a></li>
+      <li><a href="sectors.html">Sector packs &mdash; sector bundles</a></li>
+      <li><a href="manifests.html">Manifests &mdash; installable / verifiable units</a></li>
+      <li><a href="rules-gateway.html">Rules Gateway&trade; &mdash; runtime enforcement</a></li>
+      <li><a href="marketplace/rule-packs.html">Rule Pack Marketplace&trade; &mdash; signed listings + trust score</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<script src="main.js?v=1779503354" type="module" defer></script>
+</body>
+</html>

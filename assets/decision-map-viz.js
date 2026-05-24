@@ -1,24 +1,17 @@
 /**
  * KYE Protocol™ — Decision Map™ visual viewer.
  *
- * Renders a Decision Map™ as an inline SVG chain: each link in the
- * authority chain (principal → delegation → actor → capability →
- * scope → state → policy) becomes a labelled node, the final decision
- * node is colour-coded by family (allow / approve / deny), and the
- * audit + evidence refs sit below the chain as bound artefacts.
+ * Renders a Decision Map™ as an inline SVG chain. Visitors pass a
+ * chain object; this viewer draws labelled nodes for each link the
+ * caller supplied and colour-codes the final decision by family
+ * (allow / approve / deny).
  *
- * Two integration points:
- *
- *   1. Standalone: any element with [data-decision-map] receives a
- *      sample chain on mount (useful for landing-page reference).
- *
- *   2. Programmatic: renderDecisionMap(host, data) — pass a chain
- *      object and the viewer redraws. Used by the agent-purchase
- *      simulator to keep the visual chain in sync with the controls.
- *
- * The chain semantics are public spec; node ordering and node colour
- * mapping are presentational. The runtime mechanism that produced the
- * decision is part of the patent track and is not modelled here.
+ * IMPORTANT — this is a presentational renderer, not the canonical
+ * Decision Map™ schema. The canonical node-set, the node ordering,
+ * and the chain-composition rule are part of the patent track and are
+ * not disclosed in this repository. The sample chain below is an
+ * illustrative subset that lets the landing page show the concept; it
+ * is NOT the production canonical form.
  */
 
 const NODE_TYPES = {
@@ -45,20 +38,19 @@ const DECISION_FAMILY = {
   deny:                   'is-deny',
 };
 
+// Illustrative subset only — the canonical Decision Map™ node-set,
+// node ordering, and chain-composition rule are part of the patent
+// track and are not disclosed in this repository.
 const SAMPLE_CHAIN = {
   decision: 'allow_with_constraints',
-  reason:   'scope_within_attenuated_authority',
+  reason:   'illustrative_example',
   nodes: [
-    { type: 'principal',  ref: 'kye:entity:person:customer_123',           short: 'customer_123' },
-    { type: 'delegation', ref: 'kye:delegation:tpp_to_agent_002',          short: 'tpp_to_agent_002' },
     { type: 'actor',      ref: 'kye:entity:agent:shopping_agent_456',      short: 'shopping_agent' },
     { type: 'capability', ref: 'kye:capability:payment_action:card_purchase', short: 'card_purchase' },
-    { type: 'scope',      ref: 'kye:scope:eu_eea_corridor_below_500_gbp',  short: '≤ £500 EU/EEA' },
-    { type: 'state',      ref: 'kye:state:active',                         short: 'active' },
     { type: 'policy',     ref: 'kye:policy:agent_purchase_v1',             short: 'agent_purchase_v1' },
   ],
   audit_ref:     'kye:audit:event_001',
-  evidence_refs: ['kye:evidence-pack:authority_revocation_001'],
+  evidence_refs: ['kye:evidence-pack:demo_001'],
 };
 
 function nodeHTML(node) {

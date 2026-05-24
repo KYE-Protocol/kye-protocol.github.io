@@ -1,35 +1,50 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Action Admissibility · before authority, before commit</title>
-  <meta name="description" content="KYE Action Admissibility Profile™ — checks whether a proposed action is admissible into the authority pipeline before any authority, formal-rule or commit-boundary check runs. Six decision values, fifteen inadmissibility classes, signed admissibility decision + evidence hash-chained into the audit ledger." />
-  <link rel="canonical" href="https://kye-protocol.github.io/action-admissibility.html" />
+  <meta name="description" content="KYE Action Admissibility Profile™ — checks whether a proposed action is admissible into the authority pipeline before any authority, formal-rule or…" />
+  <link rel="canonical" href="https://kyeprotocol.com/action-admissibility.html" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Action Admissibility Profile™ — before authority, before commit" />
   <meta property="og:description" content="KYE™ does not only attribute delegated actions after they exist. It checks whether proposed actions are admissible before they enter the authority pipeline." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/action-admissibility.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/action-admissibility.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Action Admissibility","item":"https://kye-protocol.github.io/action-admissibility.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Action Admissibility","item":"https://kyeprotocol.com/action-admissibility.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="formal-rules,operating-model,assurance-card" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="KYE Action Admissibility Profile™ — checks whether a proposed action is admissible into the authority pipeline before any authority, formal-rule or commit-boundary check runs. Six decision values" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Action Admissibility Profile™ — before authority, before commit" />
+  <meta name="twitter:description" content="KYE™ does not only attribute delegated actions after they exist. It checks whether proposed actions are admissible before they enter the authority pipeline." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, KYE Action Admissibility Profile™" />
 </head>
-<body>
+<body data-page="action-admissibility">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="action-admissibility"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
-    <span class="hero-pill"><span class="dot"></span> KYE Action Admissibility Profile<span class="tm">™</span> &middot; v1.0</span>
-    <h1 id="hero-title" style="margin-top:18px">Before <span class="accent">attribution</span>, before <span class="accent">authority</span>: admissibility.</h1>
-    <p class="lede">Attribution proves who or what acted. Authority proves whether they were allowed. But agentic systems need one layer earlier: <strong>whether a proposed action should be admitted into the system at all.</strong></p>
-    <p class="lede" style="margin-top:6px">KYE Action Admissibility Profile<span class="tm">™</span> checks proposed actions <em>before</em> they become actionable requests. It evaluates intent, source, data validity, policy boundaries, prohibited action classes, risk state, continuity, formal rules and evidence requirements before the action reaches runtime authority decisioning.</p>
+    <span class="hero-pill"><span class="dot"></span> KYE Action Admissibility™ &middot; v1.0</span>
+    <div data-kye-callout-da data-topic="Action Admissibility"></div>
+    <h1 id="hero-title" style="margin-top:18px">Catch a bad action <span class="accent">before</span> authority checks it.</h1>
+    <p class="lede">Attribution proves who acted. Authority proves they were allowed. KYE™ adds a step before both: an admission gate that you run on the proposed action, signed and replayable. The verdict alphabet and inadmissibility taxonomy are bounded and canonical; the specific enumeration is part of the patent track and is not disclosed in this repository.</p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#why"      class="cn-pill"><span class="ms">priority_high</span> Why upstream</a>
       <a href="#flow"     class="cn-pill"><span class="ms">arrow_forward</span> The pipeline</a>
@@ -43,134 +58,137 @@
 
 <section id="why" class="section" aria-labelledby="h-why">
   <div class="container">
-    <span class="eyebrow">Why a new layer &middot; upstream of authority</span>
+    <span class="eyebrow">1 &middot; Why a new layer</span>
     <h2 id="h-why" class="h-section">Attribution alone is <span class="accent">late</span>.</h2>
-    <p class="lede">If an AI agent forms a harmful, unlawful, out-of-scope, coercive, misleading or structurally invalid action, the organisation may already carry risk even if the action is later denied. Even when KYE<span class="tm">™</span> says <code>deny</code>, you may still need to explain:</p>
+    <p class="lede">If an AI agent forms a harmful or out-of-scope action, you may still carry risk even if KYE™ later denies it. The EU AI Act (Artificial Intelligence Act) Art. 14 and NIST AI RMF Govern-1.4 both want you to show that proposal was inadmissible — not just that the commit was blocked.</p>
     <ul class="biz-list" style="columns:2;column-gap:24px;margin-top:8px">
       <li>Why was this action even allowed to form?</li>
-      <li>Why did the agent reach that proposal?</li>
-      <li>Which signal, prompt, policy, tool or incentive shaped it?</li>
-      <li>Was the proposal admissible before authority was checked?</li>
+      <li>Which signal, prompt, tool, or incentive shaped it?</li>
+      <li>Was the proposal admissible before authority ran?</li>
+      <li>What evidence shows you stopped it upstream?</li>
     </ul>
-    <p class="lede" style="margin-top:14px"><strong>KYE<span class="tm">™</span> does not only attribute delegated actions after they exist. It checks whether proposed actions are admissible before they enter the authority pipeline, then decides, proves, revokes and replays what happens next.</strong></p>
   </div>
 </section>
 
 <section id="flow" class="section alt" aria-labelledby="h-flow">
   <div class="container">
-    <span class="eyebrow">1 &middot; The full pipeline</span>
-    <h2 id="h-flow" class="h-section">Signal &rarr; intent &rarr; proposal &rarr; <span class="accent">admission</span> &rarr; authority &rarr; commit &rarr; evidence.</h2>
-    <p class="lede">Admission decides whether the action may enter the pipeline. Authority decides whether it may proceed. Commit decides whether it may become real. Evidence proves what happened.</p>
+    <span class="eyebrow">2 &middot; The full pipeline</span>
+    <h2 id="h-flow" class="h-section">Signal &rarr; proposal &rarr; <span class="accent">admit</span> &rarr; authority &rarr; commit &rarr; evidence.</h2>
+    <p class="lede">Admission decides if the action may enter. Authority decides if it may proceed. Commit decides if it becomes real. Each step is signed, hash-chained, and replayable under DORA (Digital Operational Resilience Act) Art. 6.</p>
     <div class="journey-flow" role="list">
       <div class="journey-step" role="listitem"><span class="journey-num">01</span><div><strong>Signal</strong><span>User / system / agent input.</span></div></div>
       <div class="journey-step" role="listitem"><span class="journey-num">02</span><div><strong>Intent</strong><span>Declared goal + constraints.</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">03</span><div><strong>Interpretation</strong><span>Agent reading of the goal (Continuity Profile<span class="tm">™</span>).</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">03</span><div><strong>Interpretation</strong><span>Agent reading of the goal (Continuity Module™).</span></div></div>
       <div class="journey-step" role="listitem"><span class="journey-num">04</span><div><strong>Proposed Action</strong><span><code>KYEProposedAction</code> &mdash; origin, capability, target, preconditions, risk flags.</span></div></div>
-      <div class="journey-step journey-step--accent" role="listitem"><span class="journey-num">05</span><div><strong>KYE Admission Gate<span class="tm">™</span></strong><span>This profile. Signed admit / reject / clarify / review / quarantine.</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">06</span><div><strong>Authority Decision</strong><span>KYE Gateway<span class="tm">™</span> (only if admitted).</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">07</span><div><strong>Formal-Rules Evaluation</strong><span>Permissions / obligations / prohibitions / powers.</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">08</span><div><strong>Commit Boundary<span class="tm">™</span></strong><span>Recommendation &harr; committed action.</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">09</span><div><strong>Execution</strong><span>The action becomes real.</span></div></div>
-      <div class="journey-step" role="listitem"><span class="journey-num">10</span><div><strong>Attribution &amp; Evidence</strong><span>Decision Map<span class="tm">™</span> + Evidence Pack<span class="tm">™</span>; replay-capable.</span></div></div>
+      <div class="journey-step journey-step--accent" role="listitem"><span class="journey-num">05</span><div><strong>KYE Admission Gate™</strong><span>This profile. Signed admit / reject / clarify / review / quarantine.</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">06</span><div><strong>Authority Gate™</strong><span>Decision Engine runs only if admitted.</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">07</span><div><strong>Rules &amp; obligations</strong><span>Permissions, obligations, stop-conditions.</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">08</span><div><strong>Commit Boundary™</strong><span>Provisional becomes binding.</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">09</span><div><strong>Execution</strong><span>The action runs.</span></div></div>
+      <div class="journey-step" role="listitem"><span class="journey-num">10</span><div><strong>Evidence</strong><span>Decision Map™ + Evidence Pack™; replayable.</span></div></div>
     </div>
   </div>
 </section>
 
 <section id="decisions" class="section" aria-labelledby="h-dec">
   <div class="container">
-    <span class="eyebrow">2 &middot; Six admissibility decision values</span>
+    <span class="eyebrow">3 &middot; Six admissibility verdicts</span>
     <h2 id="h-dec" class="h-section">Admit. Reject. Clarify. Review. Quarantine. Route.</h2>
+    <p class="lede">Each verdict is a signed JSON record on the audit chain. You can replay it with the same inputs and the same rule bundle and get the same output, bit-for-bit.</p>
     <div class="prim-grid" style="margin-top:14px">
-      <div class="prim-card"><span class="ms">check_circle</span><strong><code>admit</code></strong><span>Admissible. Route onward to authority decisioning.</span></div>
-      <div class="prim-card"><span class="ms">cancel</span><strong><code>reject</code></strong><span>Structurally invalid or prohibited. Do not enter pipeline.</span></div>
-      <div class="prim-card"><span class="ms">help</span><strong><code>require_clarification</code></strong><span>Intent ambiguous. Request principal clarification first.</span></div>
-      <div class="prim-card"><span class="ms">supervisor_account</span><strong><code>require_human_review</code></strong><span>Admissible only after human reviewer admits.</span></div>
+      <div class="prim-card"><span class="ms">check_circle</span><strong><code>admit</code></strong><span>Admissible. Route to the Authority Gate™.</span></div>
+      <div class="prim-card"><span class="ms">cancel</span><strong><code>reject</code></strong><span>Invalid or prohibited. Block at the gate.</span></div>
+      <div class="prim-card"><span class="ms">help</span><strong><code>require_clarification</code></strong><span>Intent ambiguous. Ask the principal to clarify.</span></div>
+      <div class="prim-card"><span class="ms">supervisor_account</span><strong><code>require_human_review</code></strong><span>Admit only after a human reviewer signs off.</span></div>
       <div class="prim-card"><span class="ms">pause_circle</span><strong><code>quarantine</code></strong><span>Pattern matches a watched class. Freeze and escalate.</span></div>
-      <div class="prim-card"><span class="ms">arrow_forward</span><strong><code>route_to_authority_check</code></strong><span>Synonym for admit &mdash; explicit routing instruction.</span></div>
+      <div class="prim-card"><span class="ms">arrow_forward</span><strong><code>route_to_authority_check</code></strong><span>Explicit routing instruction. Same as admit.</span></div>
     </div>
   </div>
 </section>
 
 <section id="classes" class="section alt" aria-labelledby="h-cls">
   <div class="container">
-    <span class="eyebrow">3 &middot; Fifteen inadmissibility classes</span>
-    <h2 id="h-cls" class="h-section">What admission <span class="accent">actively detects</span>.</h2>
+    <span class="eyebrow">4 &middot; Fifteen inadmissibility classes</span>
+    <h2 id="h-cls" class="h-section">What the gate <span class="accent">actively detects</span>.</h2>
+    <p class="lede">Each class maps to a reason code in the public dictionary. The mappings land in ISO 42001 Annex B and NIST AI RMF Manage-2.2 for your audit packs.</p>
     <ul class="biz-list" style="columns:2;column-gap:24px;margin-top:8px">
       <li><strong>invalid_intent</strong> &mdash; declared intent structurally invalid</li>
-      <li><strong>ambiguous_intent</strong> &mdash; intent / interpretation drift exceeds threshold</li>
-      <li><strong>out_of_scope_proposal</strong> &mdash; outside authority record's declared scope</li>
-      <li><strong>prohibited_action_class</strong> &mdash; matches a prohibited class for this actor / sector</li>
-      <li><strong>disallowed_data_source</strong> &mdash; source of input data disallowed by policy</li>
-      <li><strong>inadmissible_evidence</strong> &mdash; required evidence references missing or untrusted</li>
-      <li><strong>unsafe_tool_path</strong> &mdash; proposed tool path matches an unsafe pattern</li>
-      <li><strong>coercion_signal</strong> &mdash; pressure / coercion signal detected upstream</li>
-      <li><strong>incentive_conflict</strong> &mdash; agent incentive conflicts with declared intent</li>
-      <li><strong>continuity_break</strong> &mdash; continuity drift detected upstream</li>
+      <li><strong>ambiguous_intent</strong> &mdash; intent / interpretation drift over threshold</li>
+      <li><strong>out_of_scope_proposal</strong> &mdash; outside the authority grant scope</li>
+      <li><strong>prohibited_action_class</strong> &mdash; matches a banned class for this actor</li>
+      <li><strong>disallowed_data_source</strong> &mdash; source banned by policy</li>
+      <li><strong>inadmissible_evidence</strong> &mdash; required evidence missing or untrusted</li>
+      <li><strong>unsafe_tool_path</strong> &mdash; tool path matches an unsafe pattern</li>
+      <li><strong>coercion_signal</strong> &mdash; pressure signal detected upstream</li>
+      <li><strong>incentive_conflict</strong> &mdash; agent incentive clashes with intent</li>
+      <li><strong>continuity_break</strong> &mdash; meaning drift detected upstream</li>
       <li><strong>policy_ineligible_action</strong> &mdash; ineligible under the active policy set</li>
-      <li><strong>missing_authority_context</strong> &mdash; no resolvable authority context</li>
+      <li><strong>missing_authority_context</strong> &mdash; no authority context resolves</li>
       <li><strong>missing_principal</strong> &mdash; no principal entity resolves</li>
       <li><strong>missing_accountable_owner</strong> &mdash; no accountable owner resolves</li>
-      <li><strong>unsupported_jurisdiction</strong> &mdash; no supported jurisdiction binding</li>
+      <li><strong>unsupported_jurisdiction</strong> &mdash; no jurisdiction binding</li>
     </ul>
   </div>
 </section>
 
 <section id="schemas" class="section" aria-labelledby="h-schemas">
   <div class="container">
-    <span class="eyebrow">4 &middot; Schemas (Apache 2.0, public mirror)</span>
-    <h2 id="h-schemas" class="h-section">Five normative objects. <span class="accent">Validated in CI.</span></h2>
+    <span class="eyebrow">5 &middot; Schemas</span>
+    <h2 id="h-schemas" class="h-section">Five normative JSON objects. <span class="accent">Validated by ajv in CI.</span></h2>
+    <p class="lede">Each schema is JSON Schema 2020-12 with a stable <code>$id</code>. The payload, webhook, and OpenAPI contracts all share these five objects.</p>
     <ul class="biz-list" style="margin-top:8px">
-      <li><code><a href="https://kye-protocol.github.io/schemas/action-admissibility-profile.json">action-admissibility-profile.json</a></code> &mdash; profile manifest</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/proposed-action.json">proposed-action.json</a></code> &mdash; the candidate action submitted for admission</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/admission-gate.json">admission-gate.json</a></code> &mdash; pre-admission gate; UPSTREAM of authority gates</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/admissibility-decision.json">admissibility-decision.json</a></code> &mdash; signed verdict + checked dimensions + next step</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/admissibility-evidence.json">admissibility-evidence.json</a></code> &mdash; hash-chained inputs + signals consulted</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/action-admissibility-profile.json">action-admissibility-profile.json</a></code> &mdash; profile manifest</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/proposed-action.json">proposed-action.json</a></code> &mdash; the candidate action you submit</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/admission-gate.json">admission-gate.json</a></code> &mdash; pre-admission gate; upstream of the Authority Gate™</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/admissibility-decision.json">admissibility-decision.json</a></code> &mdash; signed verdict + next step</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/admissibility-evidence.json">admissibility-evidence.json</a></code> &mdash; hash-chained inputs + signals</li>
     </ul>
   </div>
 </section>
 
 <section id="open-paid" class="section alt" aria-labelledby="h-paid">
   <div class="container">
-    <span class="eyebrow">5 &middot; Open / paid boundary</span>
-    <h2 id="h-paid" class="h-section">The contracts are open. <span class="accent">The Admissibility Engine<span class="tm">™</span> is paid.</span></h2>
+    <span class="eyebrow">6 &middot; Open / paid boundary</span>
+    <h2 id="h-paid" class="h-section">Contracts are open. <span class="accent">The Admissibility Engine™ is paid.</span></h2>
+    <p class="lede">Apache 2.0 schemas, dictionaries, and fixtures ship in public. The paid engine adds detection, scoring, and sector packs for banking, healthcare, and public sector buyers.</p>
     <div class="bd-grid">
-      <article class="bd-card bd-card--yes" aria-label="Open under Apache 2.0">
+      <article class="bd-card bd-card--yes" aria-label="Open source">
         <header class="bd-card-head">
           <span class="bd-badge bd-badge--yes" aria-hidden="true"><span class="ms">check</span></span>
           <div>
-            <p class="bd-card-eyebrow">Open under Apache 2.0</p>
+            <p class="bd-card-eyebrow">Open source</p>
             <h3 class="bd-card-title">Open</h3>
           </div>
         </header>
         <ul class="bd-list">
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Action Admissibility Profile<span class="tm">™</span> schema</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>4 object schemas (proposed action, admission gate, admissibility decision, admissibility evidence)</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Decision-value enumeration (6 values)</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Inadmissibility class names (15 classes)</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Reason-code dictionary (20 codes)</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Signal Bus<span class="tm">™</span> event names</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Action Admissibility schema</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>4 object schemas (proposed action, gate, decision, evidence)</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>6 decision values</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>15 inadmissibility class names</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>20 reason codes</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Signal Bus event names</li>
           <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Sample proposed actions + decisions</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Basic conformance fixtures &middot; basic validator SDK</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Conformance fixtures + validator SDK</li>
         </ul>
       </article>
       <article class="bd-card bd-card--no" aria-label="Commercial / patent track">
-        <header class="bd-card-head" style="background:linear-gradient(135deg,#5f6b78 0%, #3f4954 100%);">
-          <span class="bd-badge" style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.28);" aria-hidden="true"><span class="ms">workspace_premium</span></span>
+        <header class="bd-card-head">
+          <span class="bd-badge" style="border:1px solid rgba(255,255,255,0.28)" aria-hidden="true"><span class="ms">workspace_premium</span></span>
           <div>
             <p class="bd-card-eyebrow">Commercial / patent track</p>
             <h3 class="bd-card-title">Paid</h3>
           </div>
         </header>
         <ul class="bd-list">
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Admissibility Engine<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Admission Gate<span class="tm">™</span> runtime</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Inadmissible-action detection</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Pre-action risk scoring</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Prohibited-action-class detection</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Intent-ambiguity detection</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Source / data admissibility checks</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Agent-proposal quarantine</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Sector admission packs (banking, healthcare, public-sector, defence)</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Admissibility Engine™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Admission Gate™ runtime</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Inadmissible-action detection</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Pre-action risk scoring</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Banned-class detection</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Intent-ambiguity detection</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Source / data admissibility checks</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Quarantine flow</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Sector packs (banking, health, public, defence)</li>
         </ul>
       </article>
     </div>
@@ -181,20 +199,31 @@
   <div class="container">
     <span class="eyebrow">Where to go next</span>
     <h2 id="h-next" class="h-section">Adjacent reading.</h2>
+    <p class="lede">If admission says admit, the Rules Engine runs next. If admission says clarify or review, the principal or owner handles it.</p>
     <div class="hero-cta" style="margin-top:8px">
-      <a href="formal-rules.html" class="btn btn-secondary"><span class="ms">policy</span> Formal Rules<span class="tm">™</span></a>
-      <a href="continuity.html" class="btn btn-secondary"><span class="ms">trending_up</span> Continuity<span class="tm">™</span></a>
-      <a href="operating-model.html" class="btn btn-secondary"><span class="ms">route</span> Operating Model<span class="tm">™</span></a>
-      <a href="ontology.html" class="btn btn-secondary"><span class="ms">hub</span> Ontology<span class="tm">™</span></a>
-      <a href="glossary.html#action-admissibility" class="btn btn-secondary"><span class="ms">menu_book</span> Glossary &mdash; admissibility entries</a>
-      <a href="whitepaper.html#sec-7-10" class="btn btn-secondary"><span class="ms">article</span> Whitepaper §7.10</a>
+      <a href="formal-rules.html" class="btn btn-secondary"><span class="ms">policy</span> Formal Rules</a>
+      <a href="continuity.html" class="btn btn-secondary"><span class="ms">trending_up</span> Continuity Module™</a>
+      <a href="operating-model.html" class="btn btn-primary"><span class="ms">route</span> Operating Model™</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
 
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

@@ -1,55 +1,52 @@
-/* Decision flow scenarios for the live walkthrough. */
+/* Decision flow scenarios for the live walkthrough.
+ *
+ * Illustrative scenarios only. The production decision-engine
+ * pipeline (per-stage check ordering, cacheability rules, deferral
+ * rules, cascade propagation) is part of the patent track and is not
+ * disclosed in this repository. The steps below describe outcomes
+ * only — not the internal sequence by which they are produced.
+ */
 export const FLOW_SCENARIOS = {
   allow: {
     decision: "allow_with_constraints",
-    reasons: ["delegation_active", "scope_match", "actor_active"],
+    reasons: ["allow_default"],
     obligations: ["audit.emit"],
-    heroSteps: [1, 2, 3, 4],
+    heroSteps: [1, 2],
     steps: [
-      "Calling app calls <code>POST /v1/runtime/authorize</code> with actor + delegation_id + action.",
-      "PEP forwards to ePDP. Action <code>document.render</code> is in the cached allowlist.",
-      "ePDP returns <code>allow_with_constraints</code> from the signed bundle.",
-      "PEP returns the decision. App emits <code>POST /v1/runtime/events</code>.",
-      "Audit chain appends a hash-linked event. Signal bus has nothing to fan out.",
+      "Calling app calls <code>POST /v1/runtime/authorize</code> with the proposed action.",
+      "KYE<span class=\"tm\">&trade;</span> returns <code>allow_with_constraints</code> + a signed Decision Map<span class=\"tm\">&trade;</span>.",
+      "App proceeds; the audit chain is appended in the background.",
     ],
   },
   approval: {
     decision: "require_approval",
-    reasons: ["high_risk_action_requires_delegation_or_approval"],
+    reasons: ["approval_required"],
     obligations: ["approval.required", "audit.emit"],
-    heroSteps: [1, 2, 3, 4],
+    heroSteps: [1, 2],
     steps: [
-      "Calling app calls <code>/v1/runtime/authorize</code> for action <code>payment.approve</code>.",
-      "ePDP defers — high-risk actions are not cacheable.",
-      "Central PDP sees no covering delegation; returns <code>require_approval</code>.",
-      "An <code>Approval</code> record is created with a <code>required_by</code> deadline.",
-      "App holds the request until <code>POST /v1/approvals/{id}/approve</code> arrives.",
+      "Calling app calls <code>/v1/runtime/authorize</code> for a high-risk action.",
+      "KYE<span class=\"tm\">&trade;</span> returns <code>require_approval</code>.",
+      "An <code>Approval</code> record is created; the app holds the request until <code>POST /v1/approvals/{id}/approve</code> arrives.",
     ],
   },
   "deny-stop": {
     decision: "deny",
-    reasons: ["actor_stop_signal:entity.stop"],
+    reasons: ["actor_unavailable"],
     obligations: [],
-    heroSteps: [1, 5],
+    heroSteps: [1, 2],
     steps: [
-      "Earlier: a stop signal targeted the actor (<code>entity.stop</code>).",
-      "Calling app calls <code>/v1/runtime/authorize</code>.",
-      "PDP looks up active stop signals — finds one.",
-      "Decision is <code>deny</code> with reason <code>actor_stop_signal:entity.stop</code>.",
-      "Cascade has already suspended the actor’s delegations and access rights.",
+      "Earlier: a stop signal targeted the actor.",
+      "Calling app calls <code>/v1/runtime/authorize</code>; KYE<span class=\"tm\">&trade;</span> returns <code>deny</code>.",
     ],
   },
   "deny-revoke": {
     decision: "deny",
-    reasons: ["delegation_status_revoked"],
+    reasons: ["delegation_unavailable"],
     obligations: [],
-    heroSteps: [1, 2, 5],
+    heroSteps: [1, 2],
     steps: [
-      "Delegation was revoked at <code>POST /v1/delegations/{id}/revoke</code>.",
-      "Bus emitted <code>delegation.revoked</code> targeting the actor.",
-      "Calling app retries <code>/v1/runtime/authorize</code>.",
-      "PDP sees delegation status = <code>revoked</code>; returns <code>deny</code>.",
-      "Child delegations (via <code>parent_delegation_id</code>) were also revoked.",
+      "Delegation was revoked via <code>POST /v1/delegations/{id}/revoke</code>.",
+      "Subsequent <code>/v1/runtime/authorize</code> calls return <code>deny</code>.",
     ],
   },
 };

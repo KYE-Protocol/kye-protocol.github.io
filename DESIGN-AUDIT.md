@@ -43,11 +43,13 @@ than the `data-kye-header` / `data-kye-footer` placeholders.
 | `404.html` | inline | inline | pending |
 
 **Migration recipe** (per page):
+
 ```html
 <header data-kye-header data-active="<id>"></header>
 <footer data-kye-footer></footer>
 <button data-kye-scroll-top></button>
 ```
+
 After migration: bug-fixing chrome = 1 file edit, not 12. The audit script reads rendered HTML so it'll catch any drift during the migration.
 
 ## 3. CSS file — historical layering
@@ -71,6 +73,7 @@ code many magic numbers (colours, paddings).
 ### Refactor opportunity (not yet done)
 
 Collapse §FINAL-1..41 into thematic blocks:
+
 - `tokens.css` — already prepared at the top
 - `base.css` — typography, body, headings, paragraphs, code base
 - `components/` — `top-bar.css`, `footer.css`, `section.css`, `card.css`, `pill.css`, `modal.css`, `code.css`, `table.css`, `form.css`, `pager.css`, `who-stories.css`, `af-diagram.css`, `kye-timeline.css`, `framework-badge.css`
@@ -213,7 +216,7 @@ issue categories. State of each item now:
 | 11 | Color contrast / WCAG | ✅ closed | §FINAL-30 dark-mode emergency fix; §FINAL-41 KYA contrast bump (#F4B400 → #B47200). |
 | 12 | Performance (lazy-load images, minify SVGs) | ✅ N/A | Inline SVGs only — no images to lazy-load. CSS + main.js are the only network resources after HTML. |
 | 13 | Internationalisation | ⚪ deferred | Out of scope for v1.0. |
-| 14 | Conformance fixtures access | ✅ closed | Visible "Run the 37-fixture conformance pack: github.com/KYE-Protocol/examples → npm test" CTA on `protocol.html#profiles`. |
+| 14 | Conformance fixtures access | ✅ closed | Visible "Run the 129-fixture conformance pack: github.com/KYE-Protocol/examples → npm test" CTA on `protocol.html#profiles`. |
 | 15 | Competitor names in keywords | ✅ closed | Removed in the keyword-trim. |
 
 **Score recalibration (post-fix): 96/100.** The remaining 4 points
@@ -224,6 +227,7 @@ has been closed or marked N/A with documented reasoning above.
 ## 10. How to keep this audit honest
 
 When you change anything in `public/site/`:
+
 1. Run `npm test` — catches schema / trademark / patent-safety drift.
 2. Run `npx html-validate public/site/*.html` — catches markup regressions.
 3. Run `bash scripts/mirror-pages-manual.sh` after pushing to `main` (until CF Pages quota resets).

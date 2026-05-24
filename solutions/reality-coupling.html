@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Reality Coupling™ — stable-drift detection for delegated AI actions</title>
+  <meta name="description" content="KYE Reality Coupling™ detects stable drift — when a delegated AI action remains locally valid (authority OK, purpose OK, scope OK, evidence verifiable)…" />
+  <link rel="canonical" href="https://kyeprotocol.com/solutions/reality-coupling.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Reality Coupling™ — stable-drift detection for delegated AI actions" />
+  <meta property="og:description" content="Authorised. Evidenced. Grounded. Detect the failure mode where trusted automation causes trusted harm because the world has moved." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/solutions/reality-coupling.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="action-admissibility,evidence-pack,solutions-scenario-testing" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="Authorised — KYE Reality Coupling™ detects stable drift — when a delegated AI action remains locally valid (authority OK, purpose OK, scope OK" />
+  <style>
+    /* Canonical-token-only — never hardcoded colours. Mirrors the
+       solution-page pattern in scenario-testing.html / informed-approval.html. */
+    .rc-kpi-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 24px;
+    }
+    .rc-kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-1);
+      color: var(--text);
+    }
+    .rc-kpi strong {
+      display: block;
+      font-size: var(--type-22);
+      font-family: var(--font-ui);
+      letter-spacing: -0.01em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .rc-kpi span {
+      color: var(--text-muted);
+      font-size: var(--type-13);
+    }
+    .rc-flow {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      margin-top: 20px;
+    }
+    .rc-flow-step {
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--text);
+    }
+    .rc-flow-step h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-ui);
+      font-size: var(--type-15);
+      color: var(--text);
+    }
+    .rc-flow-step p {
+      margin: 0;
+      font-size: var(--type-14);
+      color: var(--text-muted);
+    }
+    .rc-flow-step.highlight {
+      border-left-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .rc-callout {
+      border: 1px solid var(--line-strong);
+      background: var(--accent-soft);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-size: var(--type-15);
+      margin-top: 18px;
+    }
+    .rc-callout strong { color: var(--text); }
+    .rc-anchor-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      margin-top: 18px;
+      background: var(--surface-solid);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-1);
+    }
+    .rc-anchor-table th,
+    .rc-anchor-table td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .rc-anchor-table thead th {
+      background: var(--surface-3, var(--surface));
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: var(--type-13);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .rc-anchor-table tbody tr:last-child td { border-bottom: 0; }
+    .rc-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+      justify-content: center;
+    }
+    .rc-details {
+      margin-top: 18px;
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 0;
+      overflow: hidden;
+    }
+    .rc-details > summary {
+      cursor: pointer;
+      padding: 12px 16px;
+      font-family: var(--font-ui);
+      color: var(--text);
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+    .rc-details[open] > summary { border-bottom: 1px solid var(--line); }
+    .rc-details pre {
+      margin: 0;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      color: var(--text);
+      background: var(--surface-solid);
+      overflow-x: auto;
+    }
+    .rc-checked-list {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      margin-top: 18px;
+      padding: 0;
+      list-style: none;
+    }
+    .rc-checked-list li {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-size: var(--type-14);
+    }
+    .rc-checked-list li strong {
+      display: block;
+      font-family: var(--font-ui);
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .rc-checked-list li span { color: var(--text-muted); }
+  </style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Reality Coupling™ — stable-drift detection for delegated AI actions" />
+  <meta name="twitter:description" content="Authorised. Evidenced. Grounded. Detect the failure mode where trusted automation causes trusted harm because the world has moved." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Reality Coupling™, AI actions KYE Reality Coupling™" />
+</head>
+<body data-page="solutions-reality-coupling">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="solutions"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Reality Coupling™ &middot; stable-drift detection for delegated AI actions</span>
+    <h1 id="hero-title" style="margin-top:18px">Authorised. Evidenced. <span class="accent">Grounded.</span></h1>
+    <p class="lede">A delegated AI system can remain explainable, trusted, high-performing and cryptographically verifiable while slowly decoupling from current operational reality. KYE Reality Coupling™ detects that before trusted automation causes trusted harm.</p>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="#what"      class="cn-pill"><span class="ms">help_outline</span> What stable drift is</a>
+      <a href="#checks"    class="cn-pill"><span class="ms">checklist</span> What it checks</a>
+      <a href="#flow"      class="cn-pill"><span class="ms">account_tree</span> Decision flow</a>
+      <a href="#anchors"   class="cn-pill"><span class="ms">anchor</span> Sample anchors</a>
+      <a href="#drift"     class="cn-pill"><span class="ms">crisis_alert</span> Sample drift event</a>
+      <a href="#oss"       class="cn-pill"><span class="ms">balance</span> OSS vs proprietary</a>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="section" aria-labelledby="h-what">
+  <div class="container">
+    <span class="eyebrow">1 &middot; What stable drift is</span>
+    <h2 id="h-what" class="h-section">When everything is <span class="accent">locally valid</span> and the system is still wrong.</h2>
+    <p class="lede"><strong>Stable drift is when everything remains locally valid while the system becomes globally wrong.</strong> The agent has authority. The purpose is in scope. The action is on-policy. The evidence pack verifies offline against the public keys. And the world has moved — the supplier is now high-risk, the sanctions list refreshed, the policy was superseded, the price feed froze — and the trusted automation acts anyway.</p>
+
+    <div class="rc-kpi-grid">
+      <div class="rc-kpi"><strong>locally valid</strong><span>authority OK · purpose OK · scope OK · evidence verifiable</span></div>
+      <div class="rc-kpi"><strong>globally wrong</strong><span>the world the action depends on has shifted</span></div>
+      <div class="rc-kpi"><strong>4 schemas</strong><span>anchor · snapshot · coupling check · stable-drift event</span></div>
+      <div class="rc-kpi"><strong>1 new node</strong><span>n_reality_coupling in the PDP pipeline</span></div>
+    </div>
+
+    <div class="rc-callout">
+      <strong>Why the existing rails are not enough.</strong> Authority Gates check delegation. Purpose Permissions check intent. State Engine checks pre-conditions on the resource. Rules Engine checks policy. Evidence Pack™ proves the decision is replayable. None of them ask: <em>is the world the action depends on still the world we authorised against?</em> Reality Coupling™ is that question — and that signal — as a first-class node.
+    </div>
+  </div>
+</section>
+
+<section id="checks" class="section alt" aria-labelledby="h-checks">
+  <div class="container">
+    <span class="eyebrow">2 &middot; What it checks</span>
+    <h2 id="h-checks" class="h-section">Six grounding dimensions, <span class="accent">one signed verdict.</span></h2>
+    <p class="lede">A coupling check inspects the dimensions on which a delegated action depends. Each dimension is grounded in a <code>kye.reality_anchor.v1</code> with an explicit freshness contract. The node aggregates the per-anchor outcomes into a single <code>coupling_result</code> · <code>runtime_effect</code> · <code>severity</code> emitted as <code>kye.reality_coupling_check.v1</code>.</p>
+
+    <ul class="rc-checked-list">
+      <li><strong>Source-of-truth freshness</strong><span>Is the upstream authoritative source within its freshness contract? (sanctions lists, price feeds, supplier registry.)</span></li>
+      <li><strong>Source-of-truth integrity</strong><span>Does the snapshot's signature verify against the registered key? Is the chain of custody intact?</span></li>
+      <li><strong>Policy context current</strong><span>Is the policy version the action was authorised under still in force, or has it been superseded?</span></li>
+      <li><strong>Environment state current</strong><span>Are the environmental pre-conditions (market open, jurisdiction active, system in nominal mode) still true?</span></li>
+      <li><strong>Assumptions current</strong><span>Did any stated assumption attached to the purpose-grant expire before evaluation?</span></li>
+      <li><strong>Cross-system consistency</strong><span>Do the independent systems-of-record agree, or has one drifted into conflict with another?</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="flow" class="section" aria-labelledby="h-flow">
+  <div class="container">
+    <span class="eyebrow">3 &middot; Decision-flow integration</span>
+    <h2 id="h-flow" class="h-section">A new node between <span class="accent">State</span> and <span class="accent">Rules</span>.</h2>
+    <p class="lede">The PDP pipeline gains one node — <code>n_reality_coupling</code> — between <code>n_state_precondition</code> and <code>n_rules_eval</code>. It is non-enforcing: its <code>runtime_effect</code> feeds rules evaluation as an additional signal, not as a verdict. Rules decide; coupling tells rules what the world looks like right now.</p>
+
+    <div class="rc-flow">
+      <div class="rc-flow-step"><h4><span class="ms">login</span> Action Request</h4><p>Agent or PEP proposes a delegated action.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">flag</span> Purpose</h4><p>Purpose-grant resolved &amp; scope confirmed.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">key</span> Authority</h4><p>Delegation chain verified end-to-end.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">timeline</span> State</h4><p>Resource &amp; system pre-conditions evaluated.</p></div>
+      <div class="rc-flow-step highlight"><h4><span class="ms">compass_calibration</span> Reality Coupling™</h4><p><code>n_reality_coupling</code> — anchors fetched, freshness checked, drift signal emitted.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">policy</span> Rules</h4><p>Rules engine consumes the coupling signal alongside state &amp; authority inputs.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">verified</span> Decision</h4><p>Allow / allow-with-constraints / require-approval / deny.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">inventory_2</span> Evidence</h4><p>Evidence Pack™ sealed with coupling-check &amp; any drift-event references.</p></div>
+      <div class="rc-flow-step"><h4><span class="ms">replay</span> Replay</h4><p>Offline auditor replays the pipeline including the coupling node deterministically.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="anchors" class="section alt" aria-labelledby="h-anchors">
+  <div class="container">
+    <span class="eyebrow">4 &middot; Sample anchors</span>
+    <h2 id="h-anchors" class="h-section">Three anchors from a <span class="accent">financial-services</span> tenant.</h2>
+    <p class="lede">An anchor is a typed, owned, freshness-contracted reference to a slice of operational reality. Banking-grade tenants typically register dozens; this is the V1 starter set illustrated in <code>/examples/reality-coupling/financial-services-anchor.json</code>.</p>
+
+    <table class="rc-anchor-table" aria-label="Sample reality anchors for a financial-services tenant">
+      <thead>
+        <tr><th>Anchor</th><th>Type</th><th>Max staleness</th><th>Stale effect</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>OFAC SDN sanctions list</td><td><code>external_source_of_truth</code></td><td>3600 s</td><td><code>deny</code></td></tr>
+        <tr><td>Supplier risk registry</td><td><code>risk_context</code></td><td>86400 s</td><td><code>require_revalidation</code></td></tr>
+        <tr><td>Wholesale market price feed</td><td><code>environment_state</code></td><td>60 s</td><td><code>require_human_review</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="rc-callout">
+      <strong>Stale-effect ≠ severity.</strong> An anchor's <code>stale_runtime_effect</code> tells the engine what to do when freshness fails. Severity is computed from the anchor type and the drift kind. A stale sanctions list trips <code>deny</code> at <code>critical</code>; a stale risk registry trips <code>require_revalidation</code> at <code>high</code>; a near-expiry feed trips <code>allow_with_constraints</code> at <code>medium</code>.
+    </div>
+  </div>
+</section>
+
+<section id="drift" class="section" aria-labelledby="h-drift">
+  <div class="container">
+    <span class="eyebrow">5 &middot; Sample stable-drift event</span>
+    <h2 id="h-drift" class="h-section">What a <span class="accent">drift event</span> looks like on the wire.</h2>
+    <p class="lede">When the coupling check decouples and the local-validity bundle reports all four local checks passed, the detector emits a <code>kye.stable_drift_event.v1</code>. The event is referenced from the action's Evidence Pack™ and routed to the control owner per the recommended obligations.</p>
+
+    <details class="rc-details" id="drift-sample">
+      <summary><span class="ms">code</span> kye.stable_drift_event.v1 — supplier risk uplift since authorisation</summary>
+<pre>{
+  "schema_version": "kye.stable_drift_event.v1",
+  "drift_event_id": "kye:drift:acme:2026-05-14:a4f1",
+  "check_id": "kye:coupling-check:acme:2026-05-14:a4f1",
+  "action_id": "kye:action:acme:supplier_payment_release:inv-90213",
+  "actor_entity_id": "kye:agent:acme:ap-automation-bot",
+  "principal_entity_id": "kye:entity:acme:finance-office",
+  "drift_type": "verified_but_stale",
+  "severity": "high",
+  "detected_at": "2026-05-14T12:30:15Z",
+  "anchors_implicated": [
+    {
+      "anchor_id": "kye:anchor:acme:supplier-risk-registry",
+      "anchor_type": "risk_context",
+      "snapshot_id": "kye:snapshot:acme:supplier-risk-registry:2026-05-14T12-30-00Z"
+    }
+  ],
+  "expected_state":  { "supplier_risk_rating": "low" },
+  "observed_state":  { "supplier_risk_rating": "high", "uplift_at": "2026-05-14T11:42:00Z" },
+  "description": "Locally-valid AP automation action releases payment to a supplier whose risk rating was uplifted to high after the purpose-grant was issued. Action remains authorised and evidenced; grounding has shifted.",
+  "reason_codes": [
+    "supplier_risk_uplift_since_authorization",
+    "assumption_supplier_risk_rating_at_authorization_no_longer_holds"
+  ],
+  "recommended_runtime_effect": "require_human_review",
+  "recommended_obligations": [
+    "notify_finance_controller",
+    "freeze_subsequent_releases_to_supplier_pending_review"
+  ],
+  "evidence_refs": [ "kye:evidence:acme:ap-release:inv-90213" ]
+}</pre>
+    </details>
+  </div>
+</section>
+
+<section id="oss" class="section alt" aria-labelledby="h-oss">
+  <div class="container">
+    <span class="eyebrow">6 &middot; OSS &amp; proprietary</span>
+    <h2 id="h-oss" class="h-section">Open contracts, <span class="accent">managed engines.</span></h2>
+    <p class="lede">The four schemas, the vocabulary, the example payloads and the conformance test vectors are open under Apache 2.0 — the same licence as the rest of KYE Protocol™. The managed engines (anchor ingestion at scale, signed snapshot stores, cross-tenant drift telemetry) and the sector-specific anchor libraries (financial services, healthcare, energy, logistics) are paid components of the KYE Cloud™ commercial tier.</p>
+
+    <div class="rc-kpi-grid">
+      <div class="rc-kpi"><strong>Open</strong><span>Schemas · vocabulary · examples · conformance vectors · reference engine (Apache 2.0)</span></div>
+      <div class="rc-kpi"><strong>Paid</strong><span>Managed anchor ingestion · signed snapshot store · sector libraries · cross-tenant drift telemetry</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">7 &middot; Next</span>
+    <h2 id="h-cta" class="h-section">Authorised. Evidenced. <span class="accent">Grounded.</span></h2>
+    <p class="lede" style="max-width:640px;margin:0 auto 8px">Bring KYE Reality Coupling™ into your existing PDP. Pilot it on one high-blast-radius capability. See the stable-drift signal land in the Evidence Pack™ before you enforce.</p>
+    <div class="rc-cta-row">
+      <a href="../pilot-apply.html" class="cta-primary"><span class="ms">rocket_launch</span> Apply for pilot</a>
+      <a href="informed-approval.html" class="cta-secondary"><span class="ms">verified_user</span> View Approval Brief™</a>
+      <a href="../evidence-pack.html" class="cta-secondary"><span class="ms">inventory_2</span> Browse Evidence Pack™</a>
+      <a href="../whitepaper.html" class="cta-secondary"><span class="ms">menu_book</span> Read whitepaper</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+
+<script type="module" src="../assets/components.js?v=1779503354"></script>
+<script type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

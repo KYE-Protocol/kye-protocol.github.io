@@ -1,0 +1,47 @@
+{
+  "schema": "kye.compliance.attestation_index.v1",
+  "generated_at": "2026-05-24T13:26:17.129Z",
+  "total": 4,
+  "attestations": [
+    {
+      "framework_ref": "haarf",
+      "framework_version": "1.0",
+      "attestation_id": "kye:compliance:attestation:haarf:2026-05-24T13-26-17-129Z",
+      "issued_at": "2026-05-24T13:26:17.129Z",
+      "expires_at": "2026-08-22T13:26:17.129Z",
+      "evidence_hash": "2ed9c2c6a10097b174f3e6a1a54f8ecafdb491283e3626d75c577bb4aaee4230",
+      "signed": false,
+      "path": "attestations/haarf.attestation.json"
+    },
+    {
+      "framework_ref": "mhra-mdr-2002",
+      "framework_version": "2002-as-amended-2024",
+      "attestation_id": "kye:compliance:attestation:mhra-mdr-2002:2026-05-24T13-26-17-129Z",
+      "issued_at": "2026-05-24T13:26:17.129Z",
+      "expires_at": "2026-08-22T13:26:17.129Z",
+      "evidence_hash": "32b6f129f9af0e9ddff13204ea95814d7ae8d95b4f2ce1915257565806c591f7",
+      "signed": false,
+      "path": "attestations/mhra-mdr-2002.attestation.json"
+    },
+    {
+      "framework_ref": "mhra-pms-2025",
+      "framework_version": "2025-06",
+      "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-05-24T13-26-17-129Z",
+      "issued_at": "2026-05-24T13:26:17.129Z",
+      "expires_at": "2026-08-22T13:26:17.129Z",
+      "evidence_hash": "5c120c074e181341021a105f4979db88975cdfacecf991faa73808b6ae2dffda",
+      "signed": false,
+      "path": "attestations/mhra-pms-2025.attestation.json"
+    },
+    {
+      "framework_ref": "mhra-samd-change-programme",
+      "framework_version": "2023",
+      "attestation_id": "kye:compliance:attestation:mhra-samd-change-programme:2026-05-24T13-26-17-129Z",
+      "issued_at": "2026-05-24T13:26:17.129Z",
+      "expires_at": "2026-08-22T13:26:17.129Z",
+      "evidence_hash": "81c9b53ba5187cd8412dfba23d9937738794f54c0a78c4112549222e2877eda7",
+      "signed": false,
+      "path": "attestations/mhra-samd-change-programme.attestation.json"
+    }
+  ]
+}

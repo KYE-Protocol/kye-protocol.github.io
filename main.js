@@ -1,82 +1,115 @@
 /* KYE Protocol™ landing — orchestrator. */
-import { initHeroStats }    from "./assets/hero-stats.js?v=1778880000";
-import { mountKyeComponents } from "./assets/components.js?v=1779220000";
-import { initBeforeAfter }  from "./assets/before-after.js?v=1778880000";
-import { initTrustGraph }   from "./assets/trust-graph.js?v=1778880000";
-import { initDecisionFlow } from "./assets/decision-flow.js?v=1778880000";
-import { initCascadeViz }   from "./assets/cascade-viz.js?v=1778880000";
-import { initDashboard }    from "./assets/dashboard.js?v=1778880000";
-import { initComparison }   from "./assets/comparison.js?v=1778880000";
-import { initUrnParser }    from "./assets/urn-parser.js?v=1778880000";
-import { initProfiles }     from "./assets/profiles.js?v=1778880000";
-import { initLifecycleSim } from "./assets/lifecycle-sim.js?v=1778880000";
-import { initVocabBrowser } from "./assets/vocab-browser.js?v=1778880000";
-import { initScrollTop }    from "./assets/scroll-top.js?v=1778880000";
-import { initQuickstart, initStarCta } from "./assets/quickstart.js?v=1778880000";
-import { initFlowViz }    from "./assets/flow-viz.js?v=1778910000";
-import { initAgentPurchaseSim } from "./assets/agent-purchase-sim.js?v=1778940000";
-import { initRoleRouter } from "./assets/role-router.js?v=1778950000";
-import { initDecisionMap } from "./assets/decision-map-viz.js?v=1778960000";
-import { initConnectorExplorer } from "./assets/connector-explorer.js?v=1778970000";
-import { initBlastRadius } from "./assets/blast-radius-viz.js?v=1778980000";
-import { initEvidencePackPreview } from "./assets/evidence-pack-preview.js?v=1778980000";
-import { initClipboard } from "./assets/clipboard.js?v=1779040000";
+import { initHeroStats }    from "./assets/hero-stats.js?v=1779503354";
+import { mountKyeComponents } from "./assets/components.js?v=1779503354";
+import { initBeforeAfter }  from "./assets/before-after.js?v=1779503354";
+import { initTrustGraph }   from "./assets/trust-graph.js?v=1779503354";
+import { initDecisionFlow } from "./assets/decision-flow.js?v=1779503354";
+import { initCascadeViz }   from "./assets/cascade-viz.js?v=1779503354";
+import { initDashboard }    from "./assets/dashboard.js?v=1779503354";
+import { initComparison }   from "./assets/comparison.js?v=1779503354";
+import { initUrnParser }    from "./assets/urn-parser.js?v=1779503354";
+import { initProfiles }     from "./assets/profiles.js?v=1779503354";
+import { initLifecycleSim } from "./assets/lifecycle-sim.js?v=1779503354";
+import { initVocabBrowser } from "./assets/vocab-browser.js?v=1779503354";
+import { initScrollTop }    from "./assets/scroll-top.js?v=1779503354";
+import { initQuickstart, initStarCta } from "./assets/quickstart.js?v=1779503354";
+import { initFlowViz }    from "./assets/flow-viz.js?v=1779503354";
+import { initAgentPurchaseSim } from "./assets/agent-purchase-sim.js?v=1779503354";
+import { initRoleRouter } from "./assets/role-router.js?v=1779503354";
+import { initDecisionMap } from "./assets/decision-map-viz.js?v=1779503354";
+import { initConnectorExplorer } from "./assets/connector-explorer.js?v=1779503354";
+import { initBlastRadius } from "./assets/blast-radius-viz.js?v=1779503354";
+import { initEvidencePackPreview } from "./assets/evidence-pack-preview.js?v=1779503354";
+import { initClipboard } from "./assets/clipboard.js?v=1779503354";
 
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+// Each initializer is isolated. The list runs top-to-bottom; before
+// this guard, a throw in ONE widget aborted the module and left every
+// widget below it unmounted (blank/empty boxes). safe() contains the
+// failure and logs it so a single broken widget can't blank the page.
+function safe(label, fn) {
+  try {
+    fn();
+  } catch (err) {
+    console.warn(`[kye] init failed: ${label}`, err);
+  }
+}
+
 // Mount shared chrome (header, footer, scroll-top, year-stamp) BEFORE
 // any other init so subsequent components find canonical markup.
-mountKyeComponents();
+safe("mountKyeComponents", mountKyeComponents);
 
-initHeroStats();
-initBeforeAfter();
-initTrustGraph();
-initDecisionFlow();
-initCascadeViz();
-initDashboard();
-initComparison();
-initUrnParser();
-initProfiles();
-initLifecycleSim();
-initVocabBrowser();
-initScrollTop();
-initQuickstart();
-initStarCta();
-initFlowViz();
-initAgentPurchaseSim();
-initRoleRouter();
-initDecisionMap();
-initConnectorExplorer();
-initBlastRadius();
-initEvidencePackPreview();
-initClipboard();
+safe("initHeroStats", initHeroStats);
+safe("initBeforeAfter", initBeforeAfter);
+safe("initTrustGraph", initTrustGraph);
+safe("initDecisionFlow", initDecisionFlow);
+safe("initCascadeViz", initCascadeViz);
+safe("initDashboard", initDashboard);
+safe("initComparison", initComparison);
+safe("initUrnParser", initUrnParser);
+safe("initProfiles", initProfiles);
+safe("initLifecycleSim", initLifecycleSim);
+safe("initVocabBrowser", initVocabBrowser);
+safe("initScrollTop", initScrollTop);
+safe("initQuickstart", initQuickstart);
+safe("initStarCta", initStarCta);
+safe("initFlowViz", initFlowViz);
+safe("initAgentPurchaseSim", initAgentPurchaseSim);
+safe("initRoleRouter", initRoleRouter);
+safe("initDecisionMap", initDecisionMap);
+safe("initConnectorExplorer", initConnectorExplorer);
+safe("initBlastRadius", initBlastRadius);
+safe("initEvidencePackPreview", initEvidencePackPreview);
+safe("initClipboard", initClipboard);
 
 /* WebMCP: expose KYE Protocol™ tools to AI agents via the browser. */
-import { initWebMcp } from "./assets/webmcp.js?v=1778880000";
-initWebMcp();
+import { initWebMcp } from "./assets/webmcp.js?v=1779503354";
+safe("initWebMcp", initWebMcp);
 
-/* Theme toggle — persists to localStorage; works alongside @media
-   prefers-color-scheme (the toggle, when set, always wins). */
+// Re-scan for sandbox links once every other initializer has finished
+/* Theme toggle — persists to localStorage ONLY when the user explicitly
+   toggles. The OS preference is honoured for the initial render but is
+   NEVER written to localStorage on its own — otherwise a single page
+   view would lock every subsequent page to OS-default-dark even when
+   the user never clicked anything. */
 (function initThemeToggle() {
   const STORE_KEY = "kye-theme";
   const root = document.documentElement;
   const btn = document.querySelector("[data-theme-toggle]");
   if (!btn) return;
-  function current() {
+  function osPrefersDark() {
+    return typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function currentTheme() {
     const explicit = root.getAttribute("data-theme");
     if (explicit === "dark" || explicit === "light") return explicit;
-    return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    return osPrefersDark() ? "dark" : "light";
   }
-  function apply(t) {
-    root.setAttribute("data-theme", t);
+  function updateButtonLabel(t) {
     btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
     btn.title = t === "dark" ? "Light mode" : "Dark mode";
-    try { localStorage.setItem(STORE_KEY, t); } catch (_) { /* ignore */ }
   }
-  // Initial label/title
-  apply(current());
-  btn.addEventListener("click", () => apply(current() === "dark" ? "light" : "dark"));
+  function applyAndPersist(t) {
+    root.setAttribute("data-theme", t);
+    updateButtonLabel(t);
+    try {
+      localStorage.setItem(STORE_KEY, t);
+      // Mark this as a user-driven choice so the inline <head> bootstrap
+      // will honour it on next load. Without this flag, the bootstrap
+      // forces "light" regardless of any kye-theme value present (fixes
+      // sticky-dark for users whose localStorage was poisoned by older
+      // versions that wrote "dark" on first paint).
+      localStorage.setItem("kye-theme-user-chose", "true");
+    } catch (_) { /* ignore */ }
+  }
+  // Initial render: label only. NEVER touch localStorage here — the
+  // inline bootstrap script in <head> has already applied the persisted
+  // value (if any). If localStorage was empty, leave it empty so the
+  // OS preference can change later without being baked in.
+  updateButtonLabel(currentTheme());
+  btn.addEventListener("click", () => applyAndPersist(currentTheme() === "dark" ? "light" : "dark"));
 })();
 
 /* Audience toggle — All / Business / Technical. Persists to localStorage. */
@@ -95,6 +128,43 @@ initWebMcp();
   if (!["all", "business", "technical"].includes(saved)) saved = "all";
   apply(saved);
   buttons.forEach((b) => b.addEventListener("click", () => apply(b.dataset.audience)));
+})();
+
+/* Footer disclosure default — components.js emits every <details
+   class="footer-col"> with `open`. On mobile we collapse groups 2-7
+   on initial load so the footer doesn't read as 5+ screens of scroll.
+   On resize (e.g. orientation change), we re-evaluate. The groups
+   stay individually collapsible at any breakpoint for a11y. */
+(function initFooterCols() {
+  const MOBILE_MAX = 760;
+  function apply() {
+    const isMobile = typeof matchMedia !== 'undefined' && matchMedia(`(max-width: ${MOBILE_MAX}px)`).matches;
+    document.querySelectorAll('.footer-col').forEach((d, i) => {
+      if (d.dataset.userToggled === 'true') return; // respect explicit clicks
+      if (isMobile) {
+        if (i === 0) d.setAttribute('open', '');
+        else d.removeAttribute('open');
+      } else {
+        d.setAttribute('open', '');
+      }
+    });
+  }
+  function wire() {
+    document.querySelectorAll('.footer-col').forEach((d) => {
+      const summary = d.querySelector(':scope > summary');
+      if (summary) summary.addEventListener('click', () => { d.dataset.userToggled = 'true'; });
+    });
+  }
+  function run() { apply(); wire(); }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else {
+    run();
+  }
+  // Re-evaluate on viewport size class changes only (not on every resize tick).
+  if (typeof matchMedia !== 'undefined') {
+    matchMedia(`(max-width: ${MOBILE_MAX}px)`).addEventListener('change', apply);
+  }
 })();
 
 /* Mega-nav dropdowns — close on outside click, escape, and on selecting a link.
@@ -181,105 +251,63 @@ initWebMcp();
   tabs.forEach(t => t.addEventListener('click', () => apply(t.dataset.faqFilter)));
 })();
 
-/* Mobile drawer toggle (Material top app bar). */
-(function initDrawer() {
-  const btn = document.querySelector('[data-drawer-toggle]');
-  const topbar = document.querySelector('.top-bar');
-  if (!btn || !topbar) return;
-
-  // Build / reuse drawer + backdrop FIRST so close() can reference both.
-  let drawer = document.querySelector('.top-bar-drawer');
-  let backdrop = document.querySelector('.top-bar-drawer-backdrop');
-  if (!drawer) {
-    drawer = document.createElement('aside');
-    drawer.className = 'top-bar-drawer';
-    drawer.setAttribute('aria-label', 'Mobile navigation');
-    document.body.appendChild(drawer);
-  }
-  if (!backdrop) {
-    backdrop = document.createElement('div');
-    backdrop.className = 'top-bar-drawer-backdrop';
-    backdrop.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(backdrop);
-  }
-
-  function close() {
-    drawer.classList.remove('is-open');
-    topbar.classList.remove('drawer-open');
-    backdrop.classList.remove('is-open');
-    btn.setAttribute('aria-expanded', 'false');
-  }
-  function open() {
-    drawer.classList.add('is-open');
-    topbar.classList.add('drawer-open');
-    backdrop.classList.add('is-open');
-    btn.setAttribute('aria-expanded', 'true');
-  }
-
-  // Populate drawer contents now that close() exists. Clone every
-  // navigation node from the source nav — links AND group labels AND
-  // dividers — in document order so the drawer mirrors the desktop's
-  // grouped structure (Protocol / Build / Compliance / By role / By
-  // sector / Programme / Resources).
-  if (!drawer.firstChild) {
-    const sourceNodes = document.querySelectorAll(
-      '.top-bar-nav .tb-link, .top-bar-nav .tb-group-label, .top-bar-nav .tb-divider'
-    );
-    sourceNodes.forEach(n => {
-      const clone = n.cloneNode(true);
-      if (clone.classList.contains('tb-link')) clone.addEventListener('click', close);
-      drawer.appendChild(clone);
-    });
-    const ghLink = document.createElement('a');
-    ghLink.href = 'https://github.com/KYE-Protocol';
-    ghLink.target = '_blank';
-    ghLink.rel = 'noopener';
-    ghLink.className = 'tb-link tb-cta-mobile';
-    ghLink.innerHTML = '<span class="ms">open_in_new</span><span class="lbl">GitHub</span>';
-    ghLink.addEventListener('click', close);
-    drawer.appendChild(ghLink);
-  }
-
-  btn.setAttribute('aria-expanded', 'false');
-  btn.addEventListener('click', e => {
-    e.stopPropagation();
-    if (drawer.classList.contains('is-open')) close(); else open();
-  });
-  // Click anywhere outside the drawer (or on the backdrop) closes it.
-  document.addEventListener('click', e => {
-    if (!drawer.classList.contains('is-open')) return;
-    if (drawer.contains(e.target) || btn.contains(e.target)) return;
-    close();
-  });
-  backdrop.addEventListener('click', close);
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') close();
-  });
-
-  // Defensive: ensure drawer + backdrop are closed on initial load AND
-  // on bfcache restore (browser back/forward). Without the pageshow
-  // hook, the previous page comes back with whatever class state it
-  // left with — so a stale .is-open backdrop would be visible until
-  // the user tapped to dismiss. The persisted flag is true only for
-  // bfcache restores; on regular loads it's a harmless no-op.
-  close();
-  window.addEventListener('pageshow', e => { if (e.persisted) close(); });
-})();
+/* Drawer wiring lives in assets/components.js wireDrawer(). */
 
 /* Material Symbols font-load gate — set html.ms-loaded once the icon
    font is actually delivered. Until then, .ms spans stay invisible
-   so the literal ligature text ('play_circle' etc) never flashes. */
+   so the literal ligature text ('play_circle' etc) never flashes.
+
+   Hardened (2026-05-12): the prior fallback unconditionally added
+   ms-loaded after 800ms even when the network blocked Google Fonts.
+   Now we only add ms-loaded once document.fonts.check() returns true
+   for the actual font — meaning the glyphs are really rendering.
+   If the check is still false after 5s, give up and leave .ms hidden;
+   the labels remain readable. */
 (function gateMaterialSymbols() {
+  const FAMILY = '"Material Symbols Outlined"';
+  const TEST = `24px ${FAMILY}`;
+  const ICON = 'home';
+  const markLoaded = () => document.documentElement.classList.add('ms-loaded');
+
   if (!document.fonts || !document.fonts.load) {
-    // Fallback: just show after a delay so the page works without the API
-    setTimeout(() => document.documentElement.classList.add('ms-loaded'), 800);
+    // Browser without Font Loading API. Probe by measuring the literal
+    // ligature width against a known fallback width; if it differs, the
+    // font has substituted.
+    setTimeout(() => {
+      const probe = document.createElement('span');
+      probe.textContent = ICON;
+      probe.style.cssText = `position:absolute;left:-9999px;font:${TEST};white-space:nowrap`;
+      document.body.appendChild(probe);
+      const widthWithMs = probe.offsetWidth;
+      probe.style.fontFamily = 'serif';
+      const widthFallback = probe.offsetWidth;
+      document.body.removeChild(probe);
+      if (widthWithMs > 0 && Math.abs(widthWithMs - widthFallback) > 4) markLoaded();
+    }, 600);
     return;
   }
-  document.fonts.load('24px "Material Symbols Outlined"', 'home').then(() => {
-    document.documentElement.classList.add('ms-loaded');
+
+  let attempts = 0;
+  const tick = () => {
+    attempts++;
+    if (document.fonts.check(TEST, ICON)) {
+      markLoaded();
+      return;
+    }
+    if (attempts < 10) setTimeout(tick, 400);
+    /* else: give up; .ms stays hidden, labels remain readable */
+  };
+
+  document.fonts.load(TEST, ICON).then(() => {
+    // Verify the load actually delivered the font (not a transient
+    // promise-resolve in headless / blocked environments).
+    if (document.fonts.check(TEST, ICON)) markLoaded();
+    else tick();
   }).catch(() => {
-    /* font failed to load — keep .ms hidden, labels remain readable */
+    /* swallow */
   });
+  // Also poll in case the load() never resolves.
+  setTimeout(tick, 400);
 })();
 
 /* Compliance-framework badges inside sector cards.
@@ -288,7 +316,7 @@ initWebMcp();
    coloured badges so the eye can scan frameworks at a glance. */
 (function initFrameworkBadges() {
   const FW = {
-    'SOC 2':         { slug: 'soc2',     hue: '#1A73E8' },
+    'SOC 2':         { slug: 'soc2',     hue: '#6366f1' },
     'ISO 27001':     { slug: 'iso27001', hue: '#34A853' },
     'ISO 27001:2022':{ slug: 'iso27001', hue: '#34A853' },
     'ISO 42001':     { slug: 'iso42001', hue: '#0F9D58' },
@@ -306,7 +334,7 @@ initWebMcp();
     'NIST 800-207':  { slug: 'nist800',  hue: '#5F6368' },
     'NIST AI RMF':   { slug: 'nistairmf', hue: '#455A64' },
     'NIST CSF':      { slug: 'nistcsf',  hue: '#37474F' },
-    'FedRAMP':       { slug: 'fedramp',  hue: '#1A8754' },
+    'FedRAMP':       { slug: 'fedramp',  hue: 'var(--color-brand-500)' },
     'MiCA':          { slug: 'mica',     hue: '#C2185B' },
     'FFIEC':         { slug: 'ffiec',    hue: '#0277BD' },
     'RBI':           { slug: 'rbi',      hue: '#009688' },
@@ -315,7 +343,7 @@ initWebMcp();
     'IEC 62443':     { slug: 'iec62443', hue: '#6D4C41' },
     'FAA':           { slug: 'faa',      hue: '#1565C0' },
     'EASA':          { slug: 'easa',     hue: '#3949AB' },
-    'ICAO':          { slug: 'icao',     hue: '#1976D2' },
+    'ICAO':          { slug: 'icao',     hue: 'var(--color-info-500)' },
     'IATA':          { slug: 'iata',     hue: '#0288D1' },
     'IMO':           { slug: 'imo',      hue: '#00838F' },
     'IFRS':          { slug: 'ifrs',     hue: '#5D4037' },
@@ -408,18 +436,18 @@ initWebMcp();
   const article = document.querySelector('.wp-article');
   if (!article) return;
   const ICON_FOR = {
-    abstract:     ['description',         '#1A8754'],
+    abstract:     ['description',         'var(--color-brand-500)'],
     problem:      ['report_problem',      '#EA4335'],
     prior:        ['compare_arrows',      '#5F6368'],
-    design:       ['architecture',        '#1A73E8'],
+    design:       ['architecture',        '#6366f1'],
     model:        ['hub',                 '#8E24AA'],
     architecture: ['account_tree',        '#00838F'],
     contract:     ['handshake',           '#3F51B5'],
     runtime:      ['settings_input_component', '#009688'],
     profiles:     ['stacked_bar_chart',   '#F57C00'],
     sectors:      ['domain',              '#5F6368'],
-    compliance:   ['rule',                '#1A73E8'],
-    conformance:  ['fact_check',          '#1A8754'],
+    compliance:   ['rule',                '#6366f1'],
+    conformance:  ['fact_check',          'var(--color-brand-500)'],
     addenda:      ['playlist_add_check',  '#8E24AA'],
     security:     ['lock',                '#EA4335'],
     governance:   ['gavel',               '#3F51B5'],
@@ -514,10 +542,10 @@ initWebMcp();
   const dims = {
     identity:   { label: 'Identity',   profile: 'kye-entity-1.0',     advice: 'Issue a single durable URN per agent and bind every identifier to a public key. The KYE™ entity registry is the source of truth.' },
     delegation: { label: 'Delegation', profile: 'kye-delegation-1.0', advice: 'Build a signed delegation chain from each agent up to a human or business; enforce attenuation so children cannot exceed parents.' },
-    capability: { label: 'Capability', profile: 'kye-capability-1.0', advice: 'Make every tool / MCP / function a first-class capability with parameter-level scope. No implicit "the API key works" authority.' },
+    capability: { label: 'Capability', profile: 'pep', advice: 'Make every tool / MCP / function a first-class capability with parameter-level scope. No implicit "the API key works" authority.' },
     decision:   { label: 'Decision',   profile: 'kye-runtime-1.0',    advice: 'Every authorize call returns an explainable, signed decision (Decision Map™) replayable from public keys alone.' },
     audit:      { label: 'Audit',      profile: 'kye-audit-1.0',      advice: 'Append-only, hash-linked audit chain; ship evidence packs in OSCAL or KYE™ structured form so auditors can map directly to framework controls.' },
-    recovery:   { label: 'Recovery',   profile: 'kye-recovery-1.0',   advice: 'Quarantine + cascade revoke in <1s; break-glass as a signed contract (request → decision → proof), not an admin button.' },
+    recovery:   { label: 'Recovery',   profile: 'evidence-replay',   advice: 'Quarantine + cascade revoke in <1s; break-glass as a signed contract (request → decision → proof), not an admin button.' },
   };
 
   function band(score) {
@@ -839,7 +867,13 @@ initWebMcp();
         <button type="button" class="kye-modal-close" aria-label="Close" data-modal-close>&times;</button>
         <h3 id="kye-contact-title">Talk to us</h3>
         <p class="kye-modal-sub">Send a note straight to the maintainers. Submitting opens your mail client &mdash; nothing leaves your machine until you press <em>send</em>.</p>
-        <form data-contact-form>
+        <form data-contact-form novalidate>
+          <!-- Honeypot field — hidden from real users via CSS .kye-hp,
+               but visible to bots which fill it. Server drops any
+               submission where this is non-empty. -->
+          <div class="kye-hp" aria-hidden="true">
+            <label>Leave this empty: <input type="text" name="website" autocomplete="off" tabindex="-1" /></label>
+          </div>
           <div class="kye-modal-grid">
             <div>
               <label for="kye-contact-name">Name <span class="kye-req" aria-label="required">*</span></label>
@@ -920,8 +954,33 @@ initWebMcp();
     backdrop.classList.remove('is-open');
   }
 
+  // Track SKU-tier context — set when an SKU CTA opens the modal; cleared on submit.
+  // When set, the modal submits to /api/engage-access (SKU pipeline)
+  // instead of /api/contact (general enquiry). Universal pattern §27 §4.
+  let accessTier = null;
+
   triggers.forEach(t => t.addEventListener('click', e => {
     e.preventDefault();
+    // Honour data-prefill-* attributes on the trigger so per-page CTAs
+    // (e.g. SKU "Request access" buttons on governed-ui/pricing) can
+    // pre-set the topic + a tier marker in the message body. Constitution
+    // §0 — one modal, parameterised, no parallel forms.
+    const topic = t.getAttribute('data-prefill-topic');
+    const tier  = t.getAttribute('data-prefill-tier');
+    accessTier = tier || null;
+    if (topic) {
+      const topicSel = backdrop.querySelector('select[name="topic"]');
+      if (topicSel && [...topicSel.options].some(o => o.value === topic)) {
+        topicSel.value = topic;
+      }
+    }
+    if (tier) {
+      const msg = backdrop.querySelector('textarea[name="message"]');
+      if (msg && !msg.value.includes('Tier:')) {
+        const prefix = `Tier: ${tier.toUpperCase()}\nSKU: KYE-GUI-${tier.toUpperCase()}-001\n\nScope (please describe):\n  • Agent classes:\n  • Protected systems:\n  • Business units:\n  • Regulatory exposure:\n  • Deployment topology:\n\n`;
+        msg.value = prefix + (msg.value || '');
+      }
+    }
     open();
   }));
 
@@ -941,35 +1000,150 @@ initWebMcp();
     submitBtn.disabled = !acceptBox.checked;
   });
 
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    if (!acceptBox.checked) return;
-    const fd = new FormData(form);
-    const name = (fd.get('name') || '').toString().trim();
-    const email = (fd.get('email') || '').toString().trim();
-    const org = (fd.get('organisation') || '').toString().trim();
-    const phone = (fd.get('phone') || '').toString().trim();
-    const position = (fd.get('position') || '').toString().trim();
-    const topic = (fd.get('topic') || 'general').toString();
-    const message = (fd.get('message') || '').toString().trim();
-    const subject = `[KYE Protocol] ${topic} — ${name || 'enquiry'}`;
-    const acceptedAt = new Date().toISOString();
+  // Submit: POST to /api/contact (Cloudflare Pages Function → configured
+  // mail provider → info@kyeprotocol.com). On success show inline thank-you. On failure
+  // (no API key configured / server 5xx / network), fall back to
+  // mailto: so submissions are never silently dropped.
+  // Parse the SKU "Scope (please describe):" checklist out of the
+  // message textarea. The prefill template adds `  • Agent classes: …`
+  // bullet rows; the user fills in the value after the colon. Returns
+  // an object with one key per scope dimension.
+  function parseScopeFromMessage(message) {
+    const out = {};
+    const keys = {
+      'agent classes': 'agent_classes',
+      'protected systems': 'protected_systems',
+      'business units': 'business_units',
+      'regulatory exposure': 'regulatory_exposure',
+      'deployment topology': 'deployment_topology',
+    };
+    for (const line of String(message || '').split('\n')) {
+      const m = /^\s*[•\-*]\s*([^:]+):\s*(.*)$/.exec(line);
+      if (!m) continue;
+      const k = m[1].trim().toLowerCase();
+      if (keys[k]) out[keys[k]] = m[2].trim();
+    }
+    return out;
+  }
+
+  function buildMailto(payload, acceptedAt) {
+    const subject = `[KYE Protocol] ${payload.topic} — ${payload.name || 'enquiry'}`;
     const body = [
-      `From: ${name} <${email}>`,
-      org      ? `Company: ${org}`         : null,
-      phone    ? `Phone:   ${phone}`       : null,
-      position ? `Role:    ${position}`    : null,
-      `Topic:   ${topic}`,
+      `From: ${payload.name} <${payload.email}>`,
+      `Company: ${payload.organisation}`,
+      `Phone:   ${payload.phone}`,
+      `Role:    ${payload.position}`,
+      `Topic:   ${payload.topic}`,
       '',
-      message,
+      payload.message,
       '',
       '---',
       `Accepted: terms & conditions + privacy policy at ${acceptedAt}`,
-      '— Sent via the KYE Protocol™ contact form (kye-protocol.github.io)'
-    ].filter(Boolean).join('\n');
-    const href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.location.href = href;
-    setTimeout(close, 200);
+      '— Sent via the KYE Protocol™ contact form'
+    ].join('\n');
+    return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  }
+
+  function showInlineStatus(message, level) {
+    let s = form.querySelector('[data-contact-status]');
+    if (!s) {
+      s = document.createElement('p');
+      s.setAttribute('data-contact-status', '');
+      s.className = 'kye-modal-status';
+      form.querySelector('.kye-modal-actions').after(s);
+    }
+    s.dataset.level = level;
+    s.textContent = message;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!acceptBox.checked) return;
+    const fd = new FormData(form);
+    const payload = {
+      name: (fd.get('name') || '').toString().trim(),
+      email: (fd.get('email') || '').toString().trim(),
+      organisation: (fd.get('organisation') || '').toString().trim(),
+      phone: (fd.get('phone') || '').toString().trim(),
+      position: (fd.get('position') || '').toString().trim(),
+      topic: (fd.get('topic') || 'general').toString(),
+      message: (fd.get('message') || '').toString().trim(),
+      website: (fd.get('website') || '').toString(), // honeypot
+      accept: acceptBox.checked,
+    };
+    const acceptedAt = new Date().toISOString();
+
+    submitBtn.disabled = true;
+    showInlineStatus('Sending…', 'pending');
+
+    try {
+      // Universal endpoint routing — SKU access requests go to
+      // /api/engage-access (full pipeline: D1 + audit emit + admin email
+      // with embedded action buttons + auto-reply). Everything else
+      // goes to /api/contact. Switched by the accessTier flag set when
+      // an SKU CTA opened the modal.
+      const endpoint = accessTier ? '/api/engage-access' : '/api/contact';
+      // Parse the SKU scope-prefix back into structured fields so the
+      // engagement API can persist them on dedicated columns.
+      const scope = accessTier ? parseScopeFromMessage(payload.message) : {};
+      const apiPayload = accessTier
+        ? {
+            tier: accessTier,
+            name: payload.name,
+            email: payload.email,
+            organisation: payload.organisation,
+            phone: payload.phone,
+            role: payload.position,
+            message: payload.message,
+            agent_classes: scope.agent_classes,
+            protected_systems: scope.protected_systems,
+            business_units: scope.business_units,
+            regulatory_exposure: scope.regulatory_exposure,
+            deployment_topology: scope.deployment_topology,
+            website: payload.website,
+            consent_accepted: !!acceptBox.checked,
+            accepted_at: acceptedAt,
+          }
+        : { ...payload, accepted_at: acceptedAt };
+      const r = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(apiPayload),
+      });
+      const data = await r.json().catch(() => ({}));
+
+      if (r.ok && data.ok) {
+        showInlineStatus('Thanks — your message has reached the maintainers. We reply within two business days.', 'success');
+        form.reset();
+        submitBtn.disabled = true;
+        setTimeout(close, 2500);
+        return;
+      }
+
+      // Server signalled fallback (no API key configured / send failure).
+      if (data.fallback === 'mailto') {
+        showInlineStatus('Opening your email client as a fallback…', 'fallback');
+        window.location.href = buildMailto(payload, acceptedAt);
+        setTimeout(close, 600);
+        return;
+      }
+
+      // Generic server error
+      if (data.error === 'rate_limited') {
+        showInlineStatus(`Too many submissions. Try again in ${data.retry_after_seconds || 60}s.`, 'error');
+      } else {
+        showInlineStatus(`Could not send (${data.error || r.status}). Opening your email client as a fallback…`, 'error');
+        window.location.href = buildMailto(payload, acceptedAt);
+        setTimeout(close, 800);
+      }
+      submitBtn.disabled = false;
+    } catch (err) {
+      // Network failure — fall back to mailto so nothing is dropped.
+      showInlineStatus('Network error. Opening your email client as a fallback…', 'fallback');
+      window.location.href = buildMailto(payload, acceptedAt);
+      setTimeout(close, 800);
+      submitBtn.disabled = false;
+    }
   });
 })();
 
@@ -1002,4 +1176,118 @@ initWebMcp();
   tabs.forEach(t => t.addEventListener('click', () => activate(t.dataset.personaTab)));
   const hash = (location.hash || '').replace(/^#persona-/, '');
   if (hash && document.getElementById('persona-' + hash)) activate(hash, { scrollSection: true });
+})();
+
+
+// Homepage "home-fold" disclosure — auto-open if an anchor inside it
+// is targeted (so `#why-kye` deep links still work after the section
+// landed inside a collapsed <details>). Re-checks on hashchange so
+// in-page anchor links also expand the fold.
+(function() {
+  function openFoldsContainingHash() {
+    const h = (location.hash || "").replace(/^#/, "");
+    if (!h) return;
+    const target = document.getElementById(h);
+    if (!target) return;
+    let el = target.parentElement;
+    while (el) {
+      if (el.tagName === "DETAILS" && el.classList.contains("home-fold") && !el.open) {
+        el.open = true;
+      }
+      el = el.parentElement;
+    }
+    // After expansion, scroll to the target so the user sees it.
+    requestAnimationFrame(() => {
+      target.scrollIntoView({ behavior: "auto", block: "start" });
+    });
+  }
+  openFoldsContainingHash();
+  window.addEventListener("hashchange", openFoldsContainingHash);
+})();
+
+
+// With/without toggle — `data-kye-wow` (DESIGN-SYSTEM.md §13.2).
+// Replaces the retired data-kye-ba slider (16:7 aspect-ratio that
+// wasted ~400px of vertical for one comparator + had pointerevent
+// edge cases on touch + selection-text interference).
+//
+// Structure: a tablist of buttons each with [data-target=<name>],
+// and panels with [data-panel=<name>]. Click flips aria-pressed +
+// data-active. Keyboard ←/→ rotates focus + selection (WCAG 1.4.3 +
+// ARIA Authoring Practices "tablist").
+(function() {
+  const all = document.querySelectorAll('[data-kye-wow]');
+  if (!all.length) return;
+  all.forEach(root => {
+    const tabs = Array.from(root.querySelectorAll('.kye-wow-tab'));
+    const panels = Array.from(root.querySelectorAll('.kye-wow-panel'));
+    if (tabs.length < 2 || panels.length < 2) return;
+
+    function activate(name) {
+      tabs.forEach(t => t.setAttribute('aria-pressed', String(t.dataset.target === name)));
+      panels.forEach(p => {
+        if (p.dataset.panel === name) p.setAttribute('data-active', '');
+        else p.removeAttribute('data-active');
+      });
+    }
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => activate(t.dataset.target));
+      t.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          const dir = e.key === 'ArrowRight' ? 1 : -1;
+          const next = (i + dir + tabs.length) % tabs.length;
+          tabs[next].focus();
+          activate(tabs[next].dataset.target);
+        }
+      });
+    });
+  });
+})();
+
+/* Nielsen heuristic #1 — Visibility of System Status (2026-05-19).
+ *
+ * Auto-applies `.is-loading` (spinner) + then `.is-success` / `.is-error`
+ * (visual feedback) to any form's primary submit button when the form
+ * is submitted. Pages that already handle their own loading state
+ * (e.g. the contact modal which manages submitBtn.disabled directly)
+ * remain authoritative — this handler honours the existing
+ * `data-loading-managed` opt-out attribute.
+ *
+ * Adds focus-visible polyfill behaviour: any non-form button that's
+ * marked data-async will show a brief is-loading after click. */
+(function initCtaVisibilityFeedback() {
+  document.addEventListener('submit', (e) => {
+    const form = e.target;
+    if (!form || form.tagName !== 'FORM') return;
+    if (form.hasAttribute('data-loading-managed')) return;
+    const btn = form.querySelector('button[type="submit"], input[type="submit"], [data-submit]');
+    if (!btn) return;
+    // Skip if already managing loading state
+    if (btn.classList.contains('is-loading')) return;
+    btn.classList.add('is-loading');
+    btn.setAttribute('aria-busy', 'true');
+    // Auto-clear after a safe timeout in case the network never
+    // resolves — keeps the user from staring at a spinner forever.
+    setTimeout(() => {
+      if (btn.classList.contains('is-loading')) {
+        btn.classList.remove('is-loading');
+        btn.removeAttribute('aria-busy');
+      }
+    }, 12000);
+  }, true);
+
+  // Async buttons that don't live in a form (e.g. "Try in browser"
+  // launches) — opt in via data-async-feedback.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-async-feedback]');
+    if (!btn) return;
+    if (btn.classList.contains('is-loading')) return;
+    btn.classList.add('is-loading');
+    btn.setAttribute('aria-busy', 'true');
+    setTimeout(() => {
+      btn.classList.remove('is-loading');
+      btn.removeAttribute('aria-busy');
+    }, 1500);
+  });
 })();

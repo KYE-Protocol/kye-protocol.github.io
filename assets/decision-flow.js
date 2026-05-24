@@ -29,10 +29,12 @@ export function initDecisionFlow() {
   if (!stepsEl) return;
 
   let timer = null;
+  const PLACEHOLDER_HTML = 'Tap <em>Play decision &rarr;</em> to run the scenario.';
   function reset() {
     clearTimeout(timer);
-    decEl.textContent = "—";
+    decEl.innerHTML = PLACEHOLDER_HTML;
     decEl.className = "v";
+    decEl.setAttribute('data-placeholder', 'true');
     if (card) card.className = "flow-decision";
     reasonsEl.textContent = "";
     obsEl.textContent = "";
@@ -59,6 +61,7 @@ export function initDecisionFlow() {
       if (i >= items.length) {
         decEl.innerHTML = (ICON[cls] || "") + s.decision;
         decEl.className = "v " + cls;
+        decEl.removeAttribute('data-placeholder');
         if (card) card.className = "flow-decision is-" + cls;
         reasonsEl.innerHTML = "<b>reasons:</b> " + s.reasons.map((r) => `<code>${r}</code>`).join(" ");
         obsEl.innerHTML = s.obligations.length

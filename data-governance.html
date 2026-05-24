@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Data Governance Pack&trade; &mdash; runtime data governance for delegated AI actions</title>
+  <meta name="description" content="KYE Data Governance Pack&trade; (§31) — runtime data governance for delegated AI-agent actions" />
+  <link rel="canonical" href="https://kyeprotocol.com/data-governance.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Data Governance Pack&trade;" />
+  <meta property="og:description" content="Runtime data governance for delegated AI actions. data_use PDP stage. Default-deny on purpose / action / residency / retention / classification." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/data-governance.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE&trade;%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Data governance","item":"https://kyeprotocol.com/data-governance.html"}]}</script>
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="data-governance" />
+  <meta name="kye-graph-related" content="dsar,rule-packs,buyers,regulators" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye:answers" content="KYE Data Governance Pack&trade; (§31) — runtime data governance for delegated AI-agent actions. data_use PDP stage + 7 default-deny rules + 27 dictionaries + signed evidence per access" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Data Governance Pack&trade;" />
+  <meta name="twitter:description" content="Runtime data governance for delegated AI actions. data_use PDP stage. Default-deny on purpose / action / residency / retention / classification." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance" />
+</head>
+<body data-page="data-governance">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="data-governance"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Data Governance Pack&trade; &middot; constitution &sect;31 &middot; SKU <code>KYE-DGP-001</code></span>
+    <h1 id="hero-title" style="margin-top:18px">Runtime data governance for <span class="accent">delegated AI actions</span>.</h1>
+    <p class="lede">Every time an AI agent reads, summarises, exports, trains on, shares, or discloses a row of your data, the KYE Data Governance Pack&trade; checks: is there an active manifest, does the purpose match, is the action permitted, is the classification supportable, is the residency allowed, is the retention window still open? Default-deny on every axis. One signed evidence row per access. Offline-verifiable.</p>
+  
+        <div class="hero-cta" style="margin-top:18px">
+          <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+          <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+        </div>
+      </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>The problem in one sentence</h2>
+    <p class="lede">AI agents are now making thousands of per-day data-access decisions on behalf of your organisation. None of them carry the per-row, per-purpose, per-jurisdiction governance that your DLP, IAM, or warehouse access controls were designed to enforce when humans were the actors.</p>
+    <p class="lede" style="margin-top:14px">The KYE Data Governance Pack&trade; inserts a single <strong><code>data_use</code> PDP stage</strong> between your existing state check and your existing rules evaluation. That stage loads the active data_use_manifest at decision-time and binds the requested action against it. If anything is missing, mismatched, expired, revoked, residency-violating, retention-exceeded, or classification-disallowed, the action is denied and the denial reason is recorded against a canonical reason-code dictionary.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>The new PDP pipeline order</h2>
+    <pre style="overflow-x:auto;padding:18px;background:var(--paper-2);border-radius:10px;font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace;font-size:13px;line-height:1.55">entity &rarr; authority &rarr; purpose &rarr; scope &rarr; state &rarr; <strong>data_use</strong> &rarr; rules &rarr; decision &rarr; evidence</pre>
+    <p class="lede">Only one position changes: <code>data_use</code> is inserted between <code>state</code> and <code>rules</code>. The existing <code>rules</code> stage continues to evaluate the loaded rule packs unchanged; the new stage runs the data-governance-base + dsar-handling rule packs first so that downstream rule packs see the already-filtered set of admissible actions.</p>
+    <p class="lede" style="margin-top:14px"><strong>Backwards-compatibility:</strong> tenants without a data_use_manifest see the new stage as a no-op (the stage emits a single advisory <code>manifest_missing</code> obligation and falls through). The default-deny posture activates the first time a tenant publishes a manifest covering an asset.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>What ships in V1</h2>
+    <p class="lede">18 artefacts, fully canonical, decision-locked in <code>constitution/31-DATA-GOVERNANCE-PACK.md</code>.</p>
+
+    <h3 style="margin-top:22px">4 schemas</h3>
+    <ul class="biz-list">
+      <li><code data-code="schema">kye.data_use_manifest.v1</code> &mdash; what data may an actor touch, for what purpose, under what restrictions, for how long. Signed Ed25519. Carries GDPR Art. 6 + Art. 9 lawful_basis, residency allow-list, transfer safeguards, retention policy.</li>
+      <li><code data-code="schema">kye.data_asset.v1</code> &mdash; declarative asset record for db_table / object_store / api / ckan / topic / vector_collection / file. Carries per-field PII inventory with redaction strategies + data_subject_ref_field for DSAR matching + lineage_parents for snapshot reconstruction.</li>
+      <li><code data-code="schema">kye.data_access_evidence_event.v1</code> &mdash; per-decision evidence row recorded by the data_use stage. Carries data_subject_ref (SHA-256 hashed; raw value never in chain) for DSAR matching without full audit-chain scan.</li>
+      <li><code data-code="schema">kye.dsar_evidence_pack.v1</code> &mdash; signed DSAR output bundle (GDPR Art. 15). Deterministic evidence_rows ordering &rarr; byte-stable content_hash.</li>
+    </ul>
+
+    <h3 style="margin-top:22px">27 dictionaries</h3>
+    <ul class="biz-list">
+      <li><code>data-classification</code> &mdash; 6 terms (public / internal / confidential / personal_data / special_category_data / financial_data) with control_refs to GDPR / PCI DSS / HIPAA / PSD3 / DORA + default_retention_days defaults.</li>
+      <li><code>data-purpose</code> &mdash; 12 canonical purposes with lawful_basis alignment to GDPR Art. 5(1)(b) + OECD purpose-specification principle.</li>
+      <li><code>data-action</code> &mdash; 10 action verbs (read / summarise / export / train_model / share / transform / disclose / delete / anonymise / redact) with severity tiering.</li>
+      <li><code>pii</code> &mdash; 23 PII types across 4 categories (identifier, regulated_identifier, financial_identifier, special_category, behavioural) with GDPR Art. 9 / HIPAA / PCI cross-walks.</li>
+      <li><code>privacy-reason-codes</code> &mdash; 16 denial codes used by data-governance-base + dsar-handling.</li>
+    </ul>
+
+    <h3 style="margin-top:22px">23 rule packs (12 rules total)</h3>
+    <ul class="biz-list">
+      <li><code>data-governance-base</code> &mdash; 7 rules: manifest-missing-or-expired, purpose-not-authorised, action-not-authorised, training-without-explicit-purpose, classification-mismatch, residency-violation, retention-exceeded. Default-deny on each axis.</li>
+      <li><code>dsar-handling</code> &mdash; 5 rules: subject-ref-matches (include candidate), below-inclusion-confidence (exclude), classification-excluded (exclude), redact-third-party-fields, require-signed-pack (assembly-completion gate).</li>
+    </ul>
+
+    <h3 style="margin-top:22px">1 PDP stage extension</h3>
+    <ul class="biz-list">
+      <li><code>data_use</code> &mdash; inserted in the canonical PDP pipeline between <code>state</code> and <code>rules</code>. Resolves the active manifest at decision-time, binds the action, emits one kye.data_access_evidence_event.v1 row per access.</li>
+    </ul>
+
+    <h3 style="margin-top:22px">1 bounded agent</h3>
+    <ul class="biz-list">
+      <li><code>kye-dsar-evidence-agent</code> &mdash; storage-agnostic library + Worker shell that assembles DSAR Evidence Pack&trade;s from per-tenant audit-chain entries. Same canonical agent pattern as kye-ops-agent and kye-training-agent.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>Cross-walked to the frameworks you already report against</h2>
+      <p class="lede">You get a canonical, signed projection of Cross-walked to the frameworks you already report against — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+    <table class="cmp-table" style="margin-top:14px">
+      <thead><tr><th>Framework</th><th>Control row</th><th>Coverage</th></tr></thead>
+      <tbody>
+        <tr><td>GDPR</td><td>Art. 5(1)(a) lawfulness</td><td>partial &mdash; via action_not_authorised</td></tr>
+        <tr><td>GDPR</td><td>Art. 5(1)(b) purpose limitation</td><td><strong>full</strong> &mdash; purpose_not_authorised</td></tr>
+        <tr><td>GDPR</td><td>Art. 5(1)(e) storage limitation</td><td><strong>full</strong> &mdash; retention_exceeded</td></tr>
+        <tr><td>GDPR</td><td>Art. 5(2) accountability</td><td>partial &mdash; manifest_missing + signed evidence</td></tr>
+        <tr><td>GDPR</td><td>Art. 9 special-category lawful basis</td><td>partial &mdash; classification_mismatch when basis absent</td></tr>
+        <tr><td>GDPR</td><td>Art. 15 right of access (DSAR)</td><td><strong>full</strong> &mdash; dsar_evidence_pack.v1</td></tr>
+        <tr><td>GDPR</td><td>Art. 15(4) third-party rights</td><td><strong>full</strong> &mdash; dsar_redact_third_party_fields</td></tr>
+        <tr><td>GDPR</td><td>Art. 22 automated decision-making</td><td>partial &mdash; training_not_authorised</td></tr>
+        <tr><td>GDPR</td><td>Chapter V cross-border transfers</td><td>partial &mdash; residency_violation</td></tr>
+        <tr><td>UK GDPR</td><td>IDTA cross-border</td><td>partial &mdash; residency_violation</td></tr>
+        <tr><td>UK DPA 2018</td><td>Pt 3 Ch 3 subject access</td><td><strong>full</strong> &mdash; dsar_evidence_pack.v1</td></tr>
+        <tr><td>EU AI Act</td><td>Art. 10 data governance</td><td>partial &mdash; training_not_authorised</td></tr>
+        <tr><td>EU AI Act</td><td>Art. 12 automatic logging</td><td>partial &mdash; signed evidence row per access</td></tr>
+        <tr><td>DORA</td><td>Art. 6 ICT risk</td><td>partial &mdash; manifest_missing audit chain</td></tr>
+        <tr><td>HIPAA</td><td>164.514 de-identification</td><td>partial &mdash; pii dictionary + special_category_data</td></tr>
+        <tr><td>PCI DSS</td><td>3.2.1 / 3.4.1 cardholder data</td><td>partial &mdash; financial_identifier handling</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>What this pack is not</h2>
+      <p class="lede">You get a precise, signed answer — every claim below maps to a canonical artefact you can verify against the open contract.</p>
+    <ul class="biz-list">
+      <li><strong>Not a discovery scanner.</strong> V1 ships the dictionary; the PII scanner is V1.5, gated on first paying customer pull. Inventory your assets manually (or via your existing tooling) into kye.data_asset.v1 records; KYE&trade; governs them at decision-time.</li>
+      <li><strong>Not a Purview / Collibra / Alation replacement.</strong> Those are data-catalogue + lineage + stewardship systems for human-led data analysis. KYE&trade; governs <em>delegated agent</em> data actions at runtime. They sit side-by-side; KYE&trade; can read asset metadata from your catalogue (V1.5 connector hooks).</li>
+      <li><strong>Not a DLP appliance.</strong> KYE&trade; governs at the action API; DLP governs at the network egress. Different cuts of the same problem; complementary, not competing.</li>
+      <li><strong>Not sector-specific.</strong> V1 ships <code>data-governance-base</code>. Sector rule packs (GDPR-EU, Healthcare, Financial-services, Public-sector, AI-training, Cross-border) are V1.5, each gated on the first paying customer in that sector.</li>
+      <li><strong>Not multi-tier in V1.</strong> One SKU at &pound;150k/year. V2 may introduce a regulated-data variant only on &ge;3 enterprise asks.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>Get started</h2>
+      <p class="lede">You get a canonical, signed projection of Get started — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+    <ul class="biz-list">
+      <li><a href="dsar.html">Read the DSAR capability page &rarr;</a></li>
+      <li><a href="pilot-apply.html?sku=KYE-DGP-001">Apply for a Data Governance Pack engagement &rarr;</a> &mdash; <code>KYE-DGP-001</code> at &pound;150k annual, includes scoping + first manifest + first DSAR rehearsal.</li>
+      <li><a href="rule-packs.html">Browse all 23 rule packs &rarr;</a></li>
+      <li><a href="playbooks/regulator-probe.html">Regulator probe playbook &rarr;</a> &mdash; how the same offline-verification posture extends to DSAR Evidence Pack&trade;s.</li>
+      <li><a href="https://github.com/KYE-Protocol/examples/blob/main/data-use-manifest.json" rel="noopener" target="_blank">Browse the reference manifest example on GitHub &nearr;</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+</body>
+</html>

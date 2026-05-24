@@ -1,0 +1,1896 @@
+{
+  "sectors": {
+    "ai_governance": {
+      "label": "AI Governance",
+      "tagline": "AI inference runs, high-risk systems, evals, prompt-injection incidents — EU AI Act, NIST AI RMF, ISO/IEC 42001.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:ai_governance.ai_inference_run.v1",
+          "title": "AI Inference Run Lifecycle",
+          "summary": "Lifecycle of a single (or batched) AI inference run with drift + safety controls. Aligned with NIST AI RMF MEASURE function and EU AI Act Art 14 (human oversight).",
+          "states": [
+            {
+              "name": "queued",
+              "kind": "initial"
+            },
+            {
+              "name": "executing",
+              "kind": "transient"
+            },
+            {
+              "name": "completed",
+              "kind": "stable"
+            },
+            {
+              "name": "drift_flagged",
+              "kind": "transient"
+            },
+            {
+              "name": "quarantined",
+              "kind": "terminal"
+            },
+            {
+              "name": "replayed",
+              "kind": "stable"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "queued",
+              "to": "executing"
+            },
+            {
+              "from": "queued",
+              "to": "quarantined"
+            },
+            {
+              "from": "executing",
+              "to": "completed"
+            },
+            {
+              "from": "executing",
+              "to": "drift_flagged"
+            },
+            {
+              "from": "executing",
+              "to": "quarantined"
+            },
+            {
+              "from": "drift_flagged",
+              "to": "completed"
+            },
+            {
+              "from": "drift_flagged",
+              "to": "quarantined"
+            },
+            {
+              "from": "quarantined",
+              "to": "replayed"
+            },
+            {
+              "from": "completed",
+              "to": "replayed"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:ai_governance.eu_ai_act_high_risk_system.v1",
+          "title": "EU AI Act High-Risk System Lifecycle",
+          "summary": "Lifecycle of a High-Risk AI System under the EU AI Act. Covers design, conformity assessment, CE marking, market surveillance, recall and withdrawal. Aligned with Articles 16-29.",
+          "states": [
+            {
+              "name": "design",
+              "kind": "initial"
+            },
+            {
+              "name": "conformity_assessment",
+              "kind": "transient"
+            },
+            {
+              "name": "ce_marked",
+              "kind": "stable"
+            },
+            {
+              "name": "in_market",
+              "kind": "stable"
+            },
+            {
+              "name": "recall",
+              "kind": "transient"
+            },
+            {
+              "name": "withdrawn",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "design",
+              "to": "conformity_assessment"
+            },
+            {
+              "from": "conformity_assessment",
+              "to": "ce_marked"
+            },
+            {
+              "from": "conformity_assessment",
+              "to": "design"
+            },
+            {
+              "from": "ce_marked",
+              "to": "in_market"
+            },
+            {
+              "from": "in_market",
+              "to": "recall"
+            },
+            {
+              "from": "recall",
+              "to": "in_market"
+            },
+            {
+              "from": "recall",
+              "to": "withdrawn"
+            },
+            {
+              "from": "in_market",
+              "to": "withdrawn"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:ai_governance.model_evaluation.v1",
+          "title": "AI Model Evaluation Lifecycle",
+          "summary": "Lifecycle of an AI model evaluation against safety + capability benchmarks. Aligned with NIST AI RMF 1.0, ISO/IEC 42001, and emerging UK AISI / US AISI evaluation practice.",
+          "states": [
+            {
+              "name": "proposed",
+              "kind": "initial"
+            },
+            {
+              "name": "evaluating",
+              "kind": "transient"
+            },
+            {
+              "name": "passed",
+              "kind": "stable"
+            },
+            {
+              "name": "approved_for_use",
+              "kind": "terminal"
+            },
+            {
+              "name": "rejected",
+              "kind": "terminal"
+            },
+            {
+              "name": "restricted",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "proposed",
+              "to": "evaluating"
+            },
+            {
+              "from": "evaluating",
+              "to": "passed"
+            },
+            {
+              "from": "evaluating",
+              "to": "rejected"
+            },
+            {
+              "from": "evaluating",
+              "to": "restricted"
+            },
+            {
+              "from": "passed",
+              "to": "approved_for_use"
+            },
+            {
+              "from": "passed",
+              "to": "restricted"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:ai_governance.prompt_injection_incident.v1",
+          "title": "Prompt Injection Incident Lifecycle",
+          "summary": "Lifecycle of a confirmed prompt-injection / model-manipulation incident. Aligned with OWASP LLM Top-10 (LLM01), MITRE ATLAS, and EU AI Act Art 15 (cybersecurity).",
+          "states": [
+            {
+              "name": "detected",
+              "kind": "initial"
+            },
+            {
+              "name": "analysed",
+              "kind": "transient"
+            },
+            {
+              "name": "remediated",
+              "kind": "terminal"
+            },
+            {
+              "name": "accepted_risk",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "detected",
+              "to": "analysed"
+            },
+            {
+              "from": "analysed",
+              "to": "remediated"
+            },
+            {
+              "from": "analysed",
+              "to": "accepted_risk"
+            }
+          ]
+        }
+      ]
+    },
+    "banking": {
+      "label": "Banking",
+      "tagline": "Loans, KYC, payment intents, merchant onboarding — BSA, PSD2, AML, Basel.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:banking.credit_facility.v1",
+          "title": "Corporate Credit Facility Lifecycle",
+          "summary": "Lifecycle for a corporate revolving / term credit facility. Covers proposal, underwriting, activation, drawdown, repayment, and exit paths including default and renegotiation. References Basel III credit risk + EBA LOM guidance.",
+          "states": [
+            {
+              "name": "proposed",
+              "kind": "initial"
+            },
+            {
+              "name": "underwriting",
+              "kind": "transient"
+            },
+            {
+              "name": "active",
+              "kind": "stable"
+            },
+            {
+              "name": "drawn",
+              "kind": "stable"
+            },
+            {
+              "name": "repaid",
+              "kind": "terminal"
+            },
+            {
+              "name": "defaulted",
+              "kind": "terminal"
+            },
+            {
+              "name": "renegotiated",
+              "kind": "stable"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "proposed",
+              "to": "underwriting"
+            },
+            {
+              "from": "underwriting",
+              "to": "active"
+            },
+            {
+              "from": "underwriting",
+              "to": "proposed"
+            },
+            {
+              "from": "active",
+              "to": "drawn"
+            },
+            {
+              "from": "drawn",
+              "to": "active"
+            },
+            {
+              "from": "drawn",
+              "to": "repaid"
+            },
+            {
+              "from": "active",
+              "to": "repaid"
+            },
+            {
+              "from": "drawn",
+              "to": "defaulted"
+            },
+            {
+              "from": "active",
+              "to": "renegotiated"
+            },
+            {
+              "from": "drawn",
+              "to": "renegotiated"
+            },
+            {
+              "from": "renegotiated",
+              "to": "drawn"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:banking.kyc_check.v1",
+          "title": "Customer KYC Check Lifecycle (BSA / 5AMLD)",
+          "summary": "Lifecycle of a per-customer KYC check across CDD and EDD pathways. Aligned with US BSA, EU 5AMLD, and JMLSG guidance. Covers periodic refresh and triggered re-screen.",
+          "states": [
+            {
+              "name": "pending",
+              "kind": "initial"
+            },
+            {
+              "name": "in_progress",
+              "kind": "transient"
+            },
+            {
+              "name": "passed",
+              "kind": "stable"
+            },
+            {
+              "name": "enhanced_due_diligence",
+              "kind": "transient"
+            },
+            {
+              "name": "rejected",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "pending",
+              "to": "in_progress"
+            },
+            {
+              "from": "in_progress",
+              "to": "passed"
+            },
+            {
+              "from": "in_progress",
+              "to": "enhanced_due_diligence"
+            },
+            {
+              "from": "in_progress",
+              "to": "rejected"
+            },
+            {
+              "from": "enhanced_due_diligence",
+              "to": "passed"
+            },
+            {
+              "from": "enhanced_due_diligence",
+              "to": "rejected"
+            },
+            {
+              "from": "passed",
+              "to": "in_progress"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:banking.loan_application.v1",
+          "title": "Consumer Loan Application Lifecycle",
+          "summary": "Reference state machine for FCA-regulated consumer loan applications. Covers submission, affordability + creditworthiness assessment, decision, disbursement, and exit conditions including default and restructure. Aligned with CONC 5 (Responsible Lending) and the EU Mortgage Credit Directive where applicable to secured lending.",
+          "states": [
+            {
+              "name": "submitted",
+              "kind": "initial"
+            },
+            {
+              "name": "underwriting",
+              "kind": "transient"
+            },
+            {
+              "name": "approved",
+              "kind": "stable"
+            },
+            {
+              "name": "disbursed",
+              "kind": "stable"
+            },
+            {
+              "name": "repaid",
+              "kind": "terminal"
+            },
+            {
+              "name": "defaulted",
+              "kind": "terminal"
+            },
+            {
+              "name": "restructured",
+              "kind": "stable"
+            },
+            {
+              "name": "rejected",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "submitted",
+              "to": "underwriting"
+            },
+            {
+              "from": "submitted",
+              "to": "rejected"
+            },
+            {
+              "from": "underwriting",
+              "to": "approved"
+            },
+            {
+              "from": "underwriting",
+              "to": "rejected"
+            },
+            {
+              "from": "approved",
+              "to": "disbursed"
+            },
+            {
+              "from": "approved",
+              "to": "rejected"
+            },
+            {
+              "from": "disbursed",
+              "to": "repaid"
+            },
+            {
+              "from": "disbursed",
+              "to": "defaulted"
+            },
+            {
+              "from": "disbursed",
+              "to": "restructured"
+            },
+            {
+              "from": "restructured",
+              "to": "repaid"
+            },
+            {
+              "from": "restructured",
+              "to": "defaulted"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:banking.merchant_onboarding.v1",
+          "title": "Merchant / Acquirer Onboarding Lifecycle",
+          "summary": "Lifecycle for onboarding a merchant onto an acquirer / payment processor. Covers KYB, MCC classification, underwriting, activation, and offboarding. Aligned with PSD2, scheme rules (Visa/Mastercard), and 5AMLD KYB requirements.",
+          "states": [
+            {
+              "name": "applied",
+              "kind": "initial"
+            },
+            {
+              "name": "kyb_in_progress",
+              "kind": "transient"
+            },
+            {
+              "name": "approved",
+              "kind": "stable"
+            },
+            {
+              "name": "activated",
+              "kind": "stable"
+            },
+            {
+              "name": "rejected",
+              "kind": "terminal"
+            },
+            {
+              "name": "offboarded",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "applied",
+              "to": "kyb_in_progress"
+            },
+            {
+              "from": "kyb_in_progress",
+              "to": "approved"
+            },
+            {
+              "from": "kyb_in_progress",
+              "to": "rejected"
+            },
+            {
+              "from": "approved",
+              "to": "activated"
+            },
+            {
+              "from": "approved",
+              "to": "rejected"
+            },
+            {
+              "from": "activated",
+              "to": "offboarded"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:banking.payment_intent.v1",
+          "title": "Card Payment Intent Lifecycle (PSD2-SCA)",
+          "summary": "Lifecycle for a card / account payment intent under PSD2 Strong Customer Authentication. Covers initiation, SCA challenge, authorisation, settlement, and dispute / chargeback exit paths. PCI-DSS 4.0 evidence classes are referenced where cardholder data is touched.",
+          "states": [
+            {
+              "name": "initiated",
+              "kind": "initial"
+            },
+            {
+              "name": "authorising",
+              "kind": "transient"
+            },
+            {
+              "name": "authorised",
+              "kind": "stable"
+            },
+            {
+              "name": "settled",
+              "kind": "terminal"
+            },
+            {
+              "name": "failed",
+              "kind": "terminal"
+            },
+            {
+              "name": "disputed",
+              "kind": "transient"
+            },
+            {
+              "name": "chargebacked",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "initiated",
+              "to": "authorising"
+            },
+            {
+              "from": "initiated",
+              "to": "authorised"
+            },
+            {
+              "from": "authorising",
+              "to": "authorised"
+            },
+            {
+              "from": "authorising",
+              "to": "failed"
+            },
+            {
+              "from": "authorised",
+              "to": "settled"
+            },
+            {
+              "from": "authorised",
+              "to": "failed"
+            },
+            {
+              "from": "settled",
+              "to": "disputed"
+            },
+            {
+              "from": "disputed",
+              "to": "chargebacked"
+            },
+            {
+              "from": "disputed",
+              "to": "settled"
+            }
+          ]
+        }
+      ]
+    },
+    "energy": {
+      "label": "Energy",
+      "tagline": "Meter readings, PPA settlements — Elexon BSC, EU REMIT, SMETS2.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:energy.meter_reading.v1",
+          "title": "Smart Meter Reading Lifecycle",
+          "summary": "Lifecycle of a smart meter reading from acquisition through billing settlement. Aligned with UK SMETS2, EU Clean Energy Package, and Elexon BSC.",
+          "states": [
+            {
+              "name": "pending",
+              "kind": "initial"
+            },
+            {
+              "name": "validated",
+              "kind": "stable"
+            },
+            {
+              "name": "billed",
+              "kind": "stable"
+            },
+            {
+              "name": "disputed",
+              "kind": "transient"
+            },
+            {
+              "name": "settled",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "pending",
+              "to": "validated"
+            },
+            {
+              "from": "pending",
+              "to": "disputed"
+            },
+            {
+              "from": "validated",
+              "to": "billed"
+            },
+            {
+              "from": "validated",
+              "to": "disputed"
+            },
+            {
+              "from": "billed",
+              "to": "disputed"
+            },
+            {
+              "from": "billed",
+              "to": "settled"
+            },
+            {
+              "from": "disputed",
+              "to": "settled"
+            },
+            {
+              "from": "disputed",
+              "to": "validated"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:energy.ppa_settlement.v1",
+          "title": "PPA Settlement Lifecycle",
+          "summary": "Lifecycle of a Power Purchase Agreement settlement period. Aligned with EU REMIT, Elexon BSC, and EFET standard terms.",
+          "states": [
+            {
+              "name": "generated",
+              "kind": "initial"
+            },
+            {
+              "name": "reconciled",
+              "kind": "stable"
+            },
+            {
+              "name": "invoiced",
+              "kind": "transient"
+            },
+            {
+              "name": "paid",
+              "kind": "terminal"
+            },
+            {
+              "name": "disputed",
+              "kind": "transient"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "generated",
+              "to": "reconciled"
+            },
+            {
+              "from": "reconciled",
+              "to": "invoiced"
+            },
+            {
+              "from": "invoiced",
+              "to": "paid"
+            },
+            {
+              "from": "invoiced",
+              "to": "disputed"
+            },
+            {
+              "from": "disputed",
+              "to": "paid"
+            },
+            {
+              "from": "disputed",
+              "to": "invoiced"
+            }
+          ]
+        }
+      ]
+    },
+    "healthcare": {
+      "label": "Healthcare",
+      "tagline": "Prescriptions, consent, prior auth — HIPAA, CMS-0057-F, GDPR Art 9.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:healthcare.patient_consent.v1",
+          "title": "Patient Consent Lifecycle (HIPAA / GDPR Art 9)",
+          "summary": "Lifecycle of a patient consent record for processing of special-category health data. Aligned with HIPAA authorisation requirements and GDPR Art 9(2)(a) explicit consent.",
+          "states": [
+            {
+              "name": "requested",
+              "kind": "initial"
+            },
+            {
+              "name": "granted",
+              "kind": "stable"
+            },
+            {
+              "name": "withdrawn",
+              "kind": "terminal"
+            },
+            {
+              "name": "expired",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "requested",
+              "to": "granted"
+            },
+            {
+              "from": "requested",
+              "to": "expired"
+            },
+            {
+              "from": "granted",
+              "to": "withdrawn"
+            },
+            {
+              "from": "granted",
+              "to": "expired"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:healthcare.prescription.v1",
+          "title": "Prescription Lifecycle",
+          "summary": "Lifecycle of an electronic prescription from clinician order through administration. Aligned with HIPAA, GDPR Art 9 (special category data), and NHS Digital DCB0129/0160 clinical safety standards.",
+          "states": [
+            {
+              "name": "ordered",
+              "kind": "initial"
+            },
+            {
+              "name": "verified_by_pharmacist",
+              "kind": "transient"
+            },
+            {
+              "name": "dispensed",
+              "kind": "stable"
+            },
+            {
+              "name": "administered",
+              "kind": "terminal"
+            },
+            {
+              "name": "cancelled",
+              "kind": "terminal"
+            },
+            {
+              "name": "returned",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "ordered",
+              "to": "verified_by_pharmacist"
+            },
+            {
+              "from": "ordered",
+              "to": "cancelled"
+            },
+            {
+              "from": "verified_by_pharmacist",
+              "to": "dispensed"
+            },
+            {
+              "from": "verified_by_pharmacist",
+              "to": "cancelled"
+            },
+            {
+              "from": "dispensed",
+              "to": "administered"
+            },
+            {
+              "from": "dispensed",
+              "to": "returned"
+            },
+            {
+              "from": "dispensed",
+              "to": "cancelled"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:healthcare.prior_authorisation.v1",
+          "title": "Prior Authorisation Lifecycle",
+          "summary": "Lifecycle of a payer prior-authorisation request for a treatment / device. Aligned with CMS Interoperability and Prior Authorization rule (CMS-0057-F) and HIPAA X12 278.",
+          "states": [
+            {
+              "name": "requested",
+              "kind": "initial"
+            },
+            {
+              "name": "reviewing",
+              "kind": "transient"
+            },
+            {
+              "name": "approved",
+              "kind": "stable"
+            },
+            {
+              "name": "denied",
+              "kind": "terminal"
+            },
+            {
+              "name": "expired",
+              "kind": "terminal"
+            },
+            {
+              "name": "appealed",
+              "kind": "transient"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "requested",
+              "to": "reviewing"
+            },
+            {
+              "from": "requested",
+              "to": "denied"
+            },
+            {
+              "from": "reviewing",
+              "to": "approved"
+            },
+            {
+              "from": "reviewing",
+              "to": "denied"
+            },
+            {
+              "from": "approved",
+              "to": "expired"
+            },
+            {
+              "from": "denied",
+              "to": "appealed"
+            },
+            {
+              "from": "appealed",
+              "to": "approved"
+            },
+            {
+              "from": "appealed",
+              "to": "denied"
+            }
+          ]
+        }
+      ]
+    },
+    "insurance": {
+      "label": "Insurance",
+      "tagline": "Policies, claims, underwriting — IDD, ICOBS, Solvency II.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:insurance.claim.v1",
+          "title": "Insurance Claim Lifecycle",
+          "summary": "End-to-end insurance claim from FNOL through adjudication and payout. Covers triage, investigation, fraud detection, payment, and litigation pathways. Aligned with FCA ICOBS and EIOPA conduct guidance.",
+          "states": [
+            {
+              "name": "reported",
+              "kind": "initial"
+            },
+            {
+              "name": "triage",
+              "kind": "transient"
+            },
+            {
+              "name": "investigation",
+              "kind": "transient"
+            },
+            {
+              "name": "adjudicated",
+              "kind": "transient"
+            },
+            {
+              "name": "paid",
+              "kind": "terminal"
+            },
+            {
+              "name": "denied",
+              "kind": "terminal"
+            },
+            {
+              "name": "fraud_flagged",
+              "kind": "terminal"
+            },
+            {
+              "name": "litigation",
+              "kind": "stable"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "reported",
+              "to": "triage"
+            },
+            {
+              "from": "triage",
+              "to": "investigation"
+            },
+            {
+              "from": "triage",
+              "to": "denied"
+            },
+            {
+              "from": "triage",
+              "to": "fraud_flagged"
+            },
+            {
+              "from": "investigation",
+              "to": "adjudicated"
+            },
+            {
+              "from": "investigation",
+              "to": "fraud_flagged"
+            },
+            {
+              "from": "adjudicated",
+              "to": "paid"
+            },
+            {
+              "from": "adjudicated",
+              "to": "denied"
+            },
+            {
+              "from": "denied",
+              "to": "litigation"
+            },
+            {
+              "from": "paid",
+              "to": "litigation"
+            },
+            {
+              "from": "litigation",
+              "to": "paid"
+            },
+            {
+              "from": "litigation",
+              "to": "denied"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:insurance.policy.v1",
+          "title": "Insurance Policy Lifecycle",
+          "summary": "Lifecycle of an insurance policy from quote through termination. Covers binding, in-force monitoring, claims, renewal, lapse and cancellation.",
+          "states": [
+            {
+              "name": "quoted",
+              "kind": "initial"
+            },
+            {
+              "name": "bound",
+              "kind": "transient"
+            },
+            {
+              "name": "active",
+              "kind": "stable"
+            },
+            {
+              "name": "claim_in_progress",
+              "kind": "stable"
+            },
+            {
+              "name": "lapsed",
+              "kind": "terminal"
+            },
+            {
+              "name": "cancelled",
+              "kind": "terminal"
+            },
+            {
+              "name": "expired",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "quoted",
+              "to": "bound"
+            },
+            {
+              "from": "quoted",
+              "to": "cancelled"
+            },
+            {
+              "from": "bound",
+              "to": "active"
+            },
+            {
+              "from": "bound",
+              "to": "cancelled"
+            },
+            {
+              "from": "bound",
+              "to": "lapsed"
+            },
+            {
+              "from": "active",
+              "to": "claim_in_progress"
+            },
+            {
+              "from": "claim_in_progress",
+              "to": "active"
+            },
+            {
+              "from": "active",
+              "to": "expired"
+            },
+            {
+              "from": "active",
+              "to": "lapsed"
+            },
+            {
+              "from": "active",
+              "to": "cancelled"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:insurance.underwriting_case.v1",
+          "title": "Underwriting Case Lifecycle",
+          "summary": "Lifecycle of an insurance underwriting case from submission through decision. Aligned with EIOPA POG (Product Oversight Governance) and Solvency II risk classification.",
+          "states": [
+            {
+              "name": "submitted",
+              "kind": "initial"
+            },
+            {
+              "name": "reviewing",
+              "kind": "transient"
+            },
+            {
+              "name": "approved",
+              "kind": "terminal"
+            },
+            {
+              "name": "declined",
+              "kind": "terminal"
+            },
+            {
+              "name": "referred",
+              "kind": "transient"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "submitted",
+              "to": "reviewing"
+            },
+            {
+              "from": "reviewing",
+              "to": "approved"
+            },
+            {
+              "from": "reviewing",
+              "to": "declined"
+            },
+            {
+              "from": "reviewing",
+              "to": "referred"
+            },
+            {
+              "from": "referred",
+              "to": "approved"
+            },
+            {
+              "from": "referred",
+              "to": "declined"
+            }
+          ]
+        }
+      ]
+    },
+    "logistics": {
+      "label": "Maritime / Logistics",
+      "tagline": "Cargo, bills of lading, customs — IMO SOLAS, UCP 600, MLETR, EU UCC.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:logistics.bill_of_lading.v1",
+          "title": "Bill of Lading Lifecycle (UCP 600)",
+          "summary": "Lifecycle of a (potentially electronic) bill of lading from issuance through endorsement and consumption under letters of credit. Aligned with UCP 600, eUCP, and MLETR.",
+          "states": [
+            {
+              "name": "issued",
+              "kind": "initial"
+            },
+            {
+              "name": "presented",
+              "kind": "transient"
+            },
+            {
+              "name": "endorsed",
+              "kind": "stable"
+            },
+            {
+              "name": "consumed",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "issued",
+              "to": "presented"
+            },
+            {
+              "from": "issued",
+              "to": "endorsed"
+            },
+            {
+              "from": "presented",
+              "to": "endorsed"
+            },
+            {
+              "from": "presented",
+              "to": "issued"
+            },
+            {
+              "from": "endorsed",
+              "to": "consumed"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:logistics.cargo.v1",
+          "title": "Cargo Shipment Lifecycle (IMO / IATA)",
+          "summary": "Lifecycle of a cargo shipment across sea / air. Aligned with IMO SOLAS VGM, IATA DGR, WCO SAFE Framework, and EU UCC.",
+          "states": [
+            {
+              "name": "manifested",
+              "kind": "initial"
+            },
+            {
+              "name": "loaded",
+              "kind": "transient"
+            },
+            {
+              "name": "at_sea",
+              "kind": "stable"
+            },
+            {
+              "name": "customs_held",
+              "kind": "transient"
+            },
+            {
+              "name": "customs_cleared",
+              "kind": "stable"
+            },
+            {
+              "name": "delivered",
+              "kind": "terminal"
+            },
+            {
+              "name": "damaged",
+              "kind": "terminal"
+            },
+            {
+              "name": "lost",
+              "kind": "terminal"
+            },
+            {
+              "name": "quarantined",
+              "kind": "transient"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "manifested",
+              "to": "loaded"
+            },
+            {
+              "from": "loaded",
+              "to": "at_sea"
+            },
+            {
+              "from": "at_sea",
+              "to": "customs_held"
+            },
+            {
+              "from": "at_sea",
+              "to": "customs_cleared"
+            },
+            {
+              "from": "customs_held",
+              "to": "customs_cleared"
+            },
+            {
+              "from": "customs_held",
+              "to": "quarantined"
+            },
+            {
+              "from": "customs_cleared",
+              "to": "delivered"
+            },
+            {
+              "from": "customs_cleared",
+              "to": "damaged"
+            },
+            {
+              "from": "at_sea",
+              "to": "lost"
+            },
+            {
+              "from": "quarantined",
+              "to": "customs_cleared"
+            },
+            {
+              "from": "quarantined",
+              "to": "lost"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:logistics.customs_declaration.v1",
+          "title": "Customs Declaration Lifecycle (EU UCC)",
+          "summary": "Lifecycle of an import / export customs declaration. Aligned with EU UCC, AES/ICS2 messaging, and WCO Data Model.",
+          "states": [
+            {
+              "name": "filed",
+              "kind": "initial"
+            },
+            {
+              "name": "under_review",
+              "kind": "transient"
+            },
+            {
+              "name": "cleared",
+              "kind": "terminal"
+            },
+            {
+              "name": "seized",
+              "kind": "terminal"
+            },
+            {
+              "name": "amended",
+              "kind": "transient"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "filed",
+              "to": "under_review"
+            },
+            {
+              "from": "under_review",
+              "to": "cleared"
+            },
+            {
+              "from": "under_review",
+              "to": "seized"
+            },
+            {
+              "from": "under_review",
+              "to": "amended"
+            },
+            {
+              "from": "amended",
+              "to": "under_review"
+            },
+            {
+              "from": "cleared",
+              "to": "amended"
+            }
+          ]
+        }
+      ]
+    },
+    "payments": {
+      "label": "Payments",
+      "tagline": "Payouts, refunds, chargebacks — PCI-DSS, PSD2 SCA, scheme rules.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:payments.chargeback.v1",
+          "title": "Chargeback Lifecycle",
+          "summary": "Lifecycle of a card-scheme chargeback case. Covers issuer notification, evidence collection, representment, and final adjudication.",
+          "states": [
+            {
+              "name": "opened",
+              "kind": "initial"
+            },
+            {
+              "name": "evidence_required",
+              "kind": "transient"
+            },
+            {
+              "name": "defended",
+              "kind": "transient"
+            },
+            {
+              "name": "won",
+              "kind": "terminal"
+            },
+            {
+              "name": "lost",
+              "kind": "terminal"
+            },
+            {
+              "name": "accepted",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "opened",
+              "to": "evidence_required"
+            },
+            {
+              "from": "opened",
+              "to": "accepted"
+            },
+            {
+              "from": "evidence_required",
+              "to": "defended"
+            },
+            {
+              "from": "evidence_required",
+              "to": "lost"
+            },
+            {
+              "from": "defended",
+              "to": "won"
+            },
+            {
+              "from": "defended",
+              "to": "lost"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:payments.payout.v1",
+          "title": "Payout / Disbursement Lifecycle",
+          "summary": "Lifecycle for an outbound payout to a beneficiary bank account. Covers queueing, execution against rail (SEPA / FPS / ACH / SWIFT), settlement, and return paths.",
+          "states": [
+            {
+              "name": "queued",
+              "kind": "initial"
+            },
+            {
+              "name": "executing",
+              "kind": "transient"
+            },
+            {
+              "name": "succeeded",
+              "kind": "terminal"
+            },
+            {
+              "name": "failed",
+              "kind": "terminal"
+            },
+            {
+              "name": "returned",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "queued",
+              "to": "executing"
+            },
+            {
+              "from": "queued",
+              "to": "failed"
+            },
+            {
+              "from": "executing",
+              "to": "succeeded"
+            },
+            {
+              "from": "executing",
+              "to": "failed"
+            },
+            {
+              "from": "succeeded",
+              "to": "returned"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:payments.refund.v1",
+          "title": "Refund Lifecycle",
+          "summary": "Lifecycle of a refund issued against a settled payment. Covers approval, execution, dispute escalation.",
+          "states": [
+            {
+              "name": "requested",
+              "kind": "initial"
+            },
+            {
+              "name": "approved",
+              "kind": "transient"
+            },
+            {
+              "name": "executing",
+              "kind": "transient"
+            },
+            {
+              "name": "refunded",
+              "kind": "terminal"
+            },
+            {
+              "name": "failed",
+              "kind": "terminal"
+            },
+            {
+              "name": "dispute_opened",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "requested",
+              "to": "approved"
+            },
+            {
+              "from": "requested",
+              "to": "failed"
+            },
+            {
+              "from": "approved",
+              "to": "executing"
+            },
+            {
+              "from": "executing",
+              "to": "refunded"
+            },
+            {
+              "from": "executing",
+              "to": "failed"
+            },
+            {
+              "from": "failed",
+              "to": "dispute_opened"
+            }
+          ]
+        }
+      ]
+    },
+    "pharma": {
+      "label": "Pharma",
+      "tagline": "Drug batches, adverse events, clinical trials — DSCSA, ICH-E2B, EU GMP, FDA 21 CFR.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:pharma.adverse_event_report.v1",
+          "title": "Adverse Event Report Lifecycle (ICH E2B)",
+          "summary": "Lifecycle of an Individual Case Safety Report (ICSR) from intake through regulator submission. Aligned with ICH E2B(R3), EMA EudraVigilance, and FDA FAERS.",
+          "states": [
+            {
+              "name": "reported",
+              "kind": "initial"
+            },
+            {
+              "name": "triage",
+              "kind": "transient"
+            },
+            {
+              "name": "assessed",
+              "kind": "transient"
+            },
+            {
+              "name": "submitted_to_regulator",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "reported",
+              "to": "triage"
+            },
+            {
+              "from": "triage",
+              "to": "assessed"
+            },
+            {
+              "from": "assessed",
+              "to": "submitted_to_regulator"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:pharma.clinical_trial_subject.v1",
+          "title": "Clinical Trial Subject Lifecycle",
+          "summary": "Lifecycle of a subject enrolled in a clinical trial. Aligned with ICH-GCP E6(R3), EU CTR 536/2014, and 21 CFR 312.",
+          "states": [
+            {
+              "name": "screened",
+              "kind": "initial"
+            },
+            {
+              "name": "enrolled",
+              "kind": "transient"
+            },
+            {
+              "name": "randomised",
+              "kind": "stable"
+            },
+            {
+              "name": "on_treatment",
+              "kind": "stable"
+            },
+            {
+              "name": "completed",
+              "kind": "terminal"
+            },
+            {
+              "name": "withdrawn",
+              "kind": "terminal"
+            },
+            {
+              "name": "ae_reported",
+              "kind": "stable"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "screened",
+              "to": "enrolled"
+            },
+            {
+              "from": "screened",
+              "to": "withdrawn"
+            },
+            {
+              "from": "enrolled",
+              "to": "randomised"
+            },
+            {
+              "from": "randomised",
+              "to": "on_treatment"
+            },
+            {
+              "from": "on_treatment",
+              "to": "ae_reported"
+            },
+            {
+              "from": "ae_reported",
+              "to": "on_treatment"
+            },
+            {
+              "from": "ae_reported",
+              "to": "withdrawn"
+            },
+            {
+              "from": "on_treatment",
+              "to": "completed"
+            },
+            {
+              "from": "on_treatment",
+              "to": "withdrawn"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:pharma.drug_batch.v1",
+          "title": "Drug Manufacturing Batch Lifecycle (GMP)",
+          "summary": "Lifecycle of a manufactured pharmaceutical batch from production through dispense / recall. Aligned with EU/US GMP, FDA 21 CFR Part 11 electronic records, FMD serialisation.",
+          "states": [
+            {
+              "name": "manufactured",
+              "kind": "initial"
+            },
+            {
+              "name": "qc_passed",
+              "kind": "stable"
+            },
+            {
+              "name": "shipped",
+              "kind": "transient"
+            },
+            {
+              "name": "received",
+              "kind": "stable"
+            },
+            {
+              "name": "dispensed",
+              "kind": "terminal"
+            },
+            {
+              "name": "recalled",
+              "kind": "terminal"
+            },
+            {
+              "name": "quarantined",
+              "kind": "transient"
+            },
+            {
+              "name": "disposed",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "manufactured",
+              "to": "qc_passed"
+            },
+            {
+              "from": "manufactured",
+              "to": "quarantined"
+            },
+            {
+              "from": "qc_passed",
+              "to": "shipped"
+            },
+            {
+              "from": "shipped",
+              "to": "received"
+            },
+            {
+              "from": "shipped",
+              "to": "quarantined"
+            },
+            {
+              "from": "received",
+              "to": "dispensed"
+            },
+            {
+              "from": "received",
+              "to": "recalled"
+            },
+            {
+              "from": "qc_passed",
+              "to": "recalled"
+            },
+            {
+              "from": "shipped",
+              "to": "recalled"
+            },
+            {
+              "from": "quarantined",
+              "to": "qc_passed"
+            },
+            {
+              "from": "quarantined",
+              "to": "disposed"
+            },
+            {
+              "from": "recalled",
+              "to": "disposed"
+            }
+          ]
+        }
+      ]
+    },
+    "regtech": {
+      "label": "RegTech",
+      "tagline": "AML STRs, DSARs, DORA third-party, NIS2 incidents — FATF, GDPR, DORA, NIS2.",
+      "entries": [
+        {
+          "library_id": "kye:state-library:regtech.aml_str.v1",
+          "title": "AML Suspicious Transaction Report Lifecycle",
+          "summary": "Lifecycle of a Suspicious Transaction / Activity Report from internal alert through FIU submission. Aligned with EU 5AMLD/6AMLD and FATF Recommendation 20.",
+          "states": [
+            {
+              "name": "flagged",
+              "kind": "initial"
+            },
+            {
+              "name": "reviewing",
+              "kind": "transient"
+            },
+            {
+              "name": "reported_to_fiu",
+              "kind": "terminal"
+            },
+            {
+              "name": "dismissed",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "flagged",
+              "to": "reviewing"
+            },
+            {
+              "from": "reviewing",
+              "to": "reported_to_fiu"
+            },
+            {
+              "from": "reviewing",
+              "to": "dismissed"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:regtech.dora_third_party.v1",
+          "title": "DORA Third-Party ICT Provider Lifecycle",
+          "summary": "Lifecycle of an ICT third-party provider under EU DORA. Covers onboarding, criticality assessment, ongoing monitoring, and exit. Aligned with DORA Art 28-30 and the RTS on register of information.",
+          "states": [
+            {
+              "name": "onboarded",
+              "kind": "initial"
+            },
+            {
+              "name": "assessed",
+              "kind": "transient"
+            },
+            {
+              "name": "tier_classified",
+              "kind": "stable"
+            },
+            {
+              "name": "monitored",
+              "kind": "stable"
+            },
+            {
+              "name": "exited",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "onboarded",
+              "to": "assessed"
+            },
+            {
+              "from": "assessed",
+              "to": "tier_classified"
+            },
+            {
+              "from": "tier_classified",
+              "to": "monitored"
+            },
+            {
+              "from": "monitored",
+              "to": "tier_classified"
+            },
+            {
+              "from": "monitored",
+              "to": "exited"
+            },
+            {
+              "from": "tier_classified",
+              "to": "exited"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:regtech.gdpr_dsr.v1",
+          "title": "GDPR Data Subject Request Lifecycle",
+          "summary": "Lifecycle of a Data Subject Request (access / erasure / rectification / portability / objection) under GDPR Articles 12-22.",
+          "states": [
+            {
+              "name": "received",
+              "kind": "initial"
+            },
+            {
+              "name": "identity_verified",
+              "kind": "transient"
+            },
+            {
+              "name": "in_progress",
+              "kind": "transient"
+            },
+            {
+              "name": "completed",
+              "kind": "terminal"
+            },
+            {
+              "name": "extended",
+              "kind": "transient"
+            },
+            {
+              "name": "refused",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "received",
+              "to": "identity_verified"
+            },
+            {
+              "from": "received",
+              "to": "refused"
+            },
+            {
+              "from": "identity_verified",
+              "to": "in_progress"
+            },
+            {
+              "from": "in_progress",
+              "to": "completed"
+            },
+            {
+              "from": "in_progress",
+              "to": "extended"
+            },
+            {
+              "from": "extended",
+              "to": "completed"
+            },
+            {
+              "from": "in_progress",
+              "to": "refused"
+            }
+          ]
+        },
+        {
+          "library_id": "kye:state-library:regtech.nis2_incident.v1",
+          "title": "NIS2 Significant Incident Lifecycle",
+          "summary": "Lifecycle of a significant cyber incident under EU NIS2. Covers detection, early warning, intermediate + final report to CSIRT/CA, containment, and post-mortem.",
+          "states": [
+            {
+              "name": "detected",
+              "kind": "initial"
+            },
+            {
+              "name": "triaged",
+              "kind": "transient"
+            },
+            {
+              "name": "reported_to_csirt",
+              "kind": "transient"
+            },
+            {
+              "name": "contained",
+              "kind": "stable"
+            },
+            {
+              "name": "resolved",
+              "kind": "stable"
+            },
+            {
+              "name": "post_mortem",
+              "kind": "terminal"
+            }
+          ],
+          "transitions": [
+            {
+              "from": "detected",
+              "to": "triaged"
+            },
+            {
+              "from": "triaged",
+              "to": "reported_to_csirt"
+            },
+            {
+              "from": "triaged",
+              "to": "post_mortem"
+            },
+            {
+              "from": "reported_to_csirt",
+              "to": "contained"
+            },
+            {
+              "from": "contained",
+              "to": "resolved"
+            },
+            {
+              "from": "resolved",
+              "to": "post_mortem"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

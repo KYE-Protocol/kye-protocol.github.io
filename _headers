@@ -1,8 +1,24 @@
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+  # Cache contract:
+  #  - HTML always revalidates on the wire — no stale UI after a deploy.
+  #  - JS/CSS/img/fonts are versioned via `?v=<hash>` so they're safe
+  #    to long-cache; per-extension rules below pin that.
+  Cache-Control: public, max-age=0, must-revalidate
+  # Marketing site CSP. style-src 'unsafe-inline' is a deliberate, time-boxed
+  # deviation for landing-page hero animations and the whitepaper.html inline
+  # KaTeX styles (tracked in private/roadmap/IMPLEMENTATION-PLAN.md →
+  # "Site style-attribute purge"). connect-src is relaxed to allow the
+  # documentation viewer to fetch JSON schemas from the schemas subdomain.
+  # font/style-src for fonts.googleapis.com + fonts.gstatic.com is required
+  # because index.html loads Material Symbols Outlined from Google Fonts CDN.
+  # TODO: self-host the Material Symbols woff2 (matches existing Inter +
+  # JetBrains Mono pattern in assets/css/fonts.css) and revoke this entry.
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.kyeprotocol.com https://schemas.kyeprotocol.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
   Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </whitepaper.html>; rel="service-doc"; type="text/html", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json", </.well-known/oauth-authorization-server>; rel="oauth-authorization-server"; type="application/json", </.well-known/oauth-protected-resource>; rel="oauth-protected-resource"; type="application/json", </.well-known/openid-configuration>; rel="openid-configuration"; type="application/json", </sitemap.xml>; rel="sitemap"; type="application/xml", </llms.txt>; rel="llms-txt"; type="text/plain"
 
 /
@@ -12,6 +28,19 @@
 /index.html
   Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </whitepaper.html>; rel="service-doc"; type="text/html", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json", </index.md>; rel="alternate"; type="text/markdown"
   Vary: Accept
+
+# Visitors who reach /reset get Clear-Site-Data — the browser drops
+# every cookie, cache entry, storage entry and registered service
+# worker for this origin in one shot. Used as the recovery URL when
+# the pre-2026-05 landing's service worker is keeping a user pinned
+# to stale HTML out of Cache Storage.
+/reset
+  Clear-Site-Data: "cache", "storage", "executionContexts"
+  Cache-Control: no-store
+
+/reset.html
+  Clear-Site-Data: "cache", "storage", "executionContexts"
+  Cache-Control: no-store
 
 /whitepaper.html
   Link: </whitepaper.md>; rel="alternate"; type="text/markdown", </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
@@ -62,3 +91,59 @@
 
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
+
+# --- Cache rules for assets ---
+# Lesson from 2026-05-14: the previous `max-age=31536000, immutable` on
+# JS/CSS combined with non-uniform `?v=<hash>` query strings across pages
+# produced a year-stale-cache trap. Browsers and CF edge nodes never
+# refetched components.js/styles.css when the v= didn't bump on every
+# page, so the new nav entries were "deployed but invisible".
+#
+# Cap JS/CSS at 5 minutes + must-revalidate. The `?v=` query string is
+# still bumped on every deploy as belt-and-braces, but a missed bump
+# now self-heals within 5 minutes instead of 365 days.
+#
+# Genuinely-immutable assets (fonts, image, fonts) stay at 1 year —
+# their content is hashed by name (logo-kye-color@2x.png) or never
+# changes (woff2 fonts).
+
+/*.js
+  Cache-Control: public, max-age=300, must-revalidate
+
+/*.css
+  Cache-Control: public, max-age=300, must-revalidate
+
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+# --- Force revalidate on all .html (override default) ---
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# --- Transparency log static mirror — short cache so new runs surface fast ---
+/self-audit-runs/*
+  Cache-Control: public, max-age=60, must-revalidate
+
+# --- Embeddable widgets: allow iframe from any origin ---
+# The Expert Review embed widget is meant to be pasted on partner blogs,
+# LinkedIn articles, university pages, etc. Override the site-wide
+# X-Frame-Options DENY + frame-ancestors 'none' for this specific path.
+# The widget's own CSP (set inline via <meta>) still restricts what it
+# can connect to (only kyeprotocol.com API), so this widening of the
+# frame policy is safe.
+/widgets/expert-review/*
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://kyeprotocol.com https://api.kyeprotocol.com; img-src 'self' data:; frame-ancestors *
+  Cache-Control: public, max-age=300, must-revalidate

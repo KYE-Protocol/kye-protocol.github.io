@@ -62,7 +62,7 @@ const CONNECTORS = [
   { name: 'Merchant risk',         type: 'merchant_risk',            cat: 'payments',      status: 'submitted', side: 'decision_only',     tier: 'partner',   desc: 'Per-merchant risk-score binding feeds the policy engine.' },
   { name: 'Chargeback',            type: 'chargeback',               cat: 'payments',      status: 'active',  side: 'audit_only',          tier: 'reference', desc: 'Dispute / chargeback connector — bind dispute to evidence pack.' },
   // AI & agent runtime
-  { name: 'KYE MCP Server™',       type: 'mcp_server',               cat: 'agent_runtime', status: 'active',  side: 'decision_only',       tier: 'flagship',  desc: 'Read-only / decision / gated-admin tools + URI resources + prompts.' },
+  { name: 'KYE™ MCP Server',       type: 'mcp_server',               cat: 'agent_runtime', status: 'active',  side: 'decision_only',       tier: 'flagship',  desc: 'Read-only / decision / gated-admin tools + URI resources + prompts.' },
   { name: 'Agent runtime',         type: 'agent_runtime',            cat: 'agent_runtime', status: 'active',  side: 'modify_authority',    tier: 'reference', desc: 'Generic agent-runtime connector — capability binding + state.' },
   { name: 'Tool gateway',          type: 'tool_gateway',             cat: 'agent_runtime', status: 'active',  side: 'decision_only',       tier: 'reference', desc: 'Tool-invocation gateway — pre-invocation authority check.' },
   { name: 'Capability registry',   type: 'capability_registry',      cat: 'agent_runtime', status: 'active',  side: 'write_internal',      tier: 'reference', desc: 'Capability-manifest registry sync.' },

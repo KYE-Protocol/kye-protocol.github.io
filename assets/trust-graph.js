@@ -1,6 +1,59 @@
 /* Trust graph — D3 force-directed visualization of entities, delegations,
  * scopes and access rights. Uses the global d3 loaded from CDN.
+ * If d3 fails to load (CDN blocked, slow mobile), renderStaticFallback()
+ * paints a non-interactive SVG so the section never shows as a black void.
  */
+
+function renderStaticFallback(stage) {
+  if (!stage || stage.dataset.kyeTgInit === "1") return;
+  stage.dataset.kyeTgInit = "1";
+  // 7-node static authority graph. Positions hand-tuned to read on 320px+.
+  const pts = [
+    { x: 60,  y: 220, fill: "#22d3ee", label: "Acme Ltd",      kind: "business"   },
+    { x: 200, y: 80,  fill: "#22d3ee", label: "CFO",           kind: "person"     },
+    { x: 200, y: 220, fill: "#6366f1", label: "agent.proc",    kind: "agent"      },
+    { x: 200, y: 360, fill: "#6366f1", label: "agent.invoice", kind: "agent"      },
+    { x: 360, y: 140, fill: "#10b981", label: "scp:fin:prod",  kind: "scope"      },
+    { x: 360, y: 300, fill: "#10b981", label: "scp:fin:read",  kind: "scope"      },
+    { x: 510, y: 220, fill: "#f59e0b", label: "wallet.gbp",    kind: "resource"   },
+  ];
+  const edges = [
+    [0, 1], [1, 2], [1, 3], [2, 4], [3, 5], [4, 6], [5, 6],
+  ];
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 580 440");
+  svg.setAttribute("width", "100%");
+  svg.setAttribute("height", "100%");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "Authority graph — static fallback (interactive version requires D3.js)");
+  for (const [a, b] of edges) {
+    const ln = document.createElementNS(ns, "line");
+    ln.setAttribute("x1", pts[a].x); ln.setAttribute("y1", pts[a].y);
+    ln.setAttribute("x2", pts[b].x); ln.setAttribute("y2", pts[b].y);
+    ln.setAttribute("stroke", "rgba(255,255,255,0.18)");
+    ln.setAttribute("stroke-width", "1.4");
+    ln.setAttribute("stroke-linecap", "round");
+    svg.appendChild(ln);
+  }
+  for (const p of pts) {
+    const c = document.createElementNS(ns, "circle");
+    c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", 10);
+    c.setAttribute("fill", p.fill);
+    svg.appendChild(c);
+    const t = document.createElementNS(ns, "text");
+    t.setAttribute("x", p.x); t.setAttribute("y", p.y - 14);
+    t.setAttribute("text-anchor", "middle");
+    t.setAttribute("font-size", "11");
+    t.setAttribute("font-family", "system-ui, sans-serif");
+    t.setAttribute("fill", "rgba(229,231,235,0.9)");
+    t.textContent = p.label;
+    svg.appendChild(t);
+  }
+  stage.appendChild(svg);
+  const info = document.getElementById("tg-info-title");
+  if (info) info.textContent = "static preview — interactive on desktop";
+}
 
 const NODES = [
   { id: "ag1",  type: "ai_agent",   label: "agent.proc",    color: "#6366f1" },
@@ -49,6 +102,7 @@ const NODE_META = {
 export function initTrustGraph() {
   const stage = document.getElementById("tg-stage");
   if (!stage) return;
+  if (stage.dataset.kyeTgInit === "1") return;
   // Wait up to ~3s for d3 to load (deferred CDN script). On a cold mobile
   // load main.js can run a tick before the d3 <script defer> finishes,
   // and silently bailing here meant the trust graph rendered no nodes.
@@ -57,10 +111,51 @@ export function initTrustGraph() {
     const id = setInterval(() => {
       tries += 1;
       if (typeof d3 !== "undefined") { clearInterval(id); initTrustGraph(); }
-      else if (tries > 30) { clearInterval(id); /* give up silently */ }
+      else if (tries > 30) {
+        // d3 CDN blocked / slow mobile / offline — render a static SVG so the
+        // section never shows as a black void. User report 2026-05-19.
+        clearInterval(id);
+        renderStaticFallback(stage);
+      }
     }, 100);
     return;
   }
+  // On a cold mobile load the stage element can have clientWidth=0
+  // because the parent grid hasn't laid out yet. ResizeObserver
+  // re-fires init when the layout settles; a 1.2s hard fallback
+  // FORCE-initialises with the 720×480 default so the graph never
+  // renders blank on a slow mobile layout.
+  if (stage.clientWidth === 0) {
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(() => {
+        if (stage.clientWidth > 0 && stage.dataset.kyeTgInit !== "1") {
+          ro.disconnect();
+          initTrustGraph();
+        }
+      });
+      ro.observe(stage);
+      // Hard fallback — force init even if width is still 0, using
+      // the default 720 dimension. SVG viewBox + width:100% scales
+      // into the real container as soon as it gets one. If d3 has
+      // somehow vanished between init() and now, paint the static
+      // fallback so the section never blanks.
+      setTimeout(() => {
+        if (stage.dataset.kyeTgInit === "1") return;
+        try { ro.disconnect(); } catch (_) {}
+        if (typeof d3 === "undefined") { renderStaticFallback(stage); return; }
+        renderTrustGraph(stage);
+      }, 1200);
+    } else {
+      setTimeout(() => renderTrustGraph(stage), 250);
+    }
+    return;
+  }
+  renderTrustGraph(stage);
+}
+
+function renderTrustGraph(stage) {
+  if (stage.dataset.kyeTgInit === "1") return;
+  stage.dataset.kyeTgInit = "1";
   // Use the live stage dimensions; if they're 0 (e.g. layout not settled
   // on first paint), pick a reasonable default that the SVG viewBox will
   // scale into the real container size on resize.

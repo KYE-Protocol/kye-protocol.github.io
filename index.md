@@ -12,8 +12,8 @@
 > Apache License 2.0.
 
 For the canonical machine-discovery list see
-[`/llms.txt`](https://kye-protocol.github.io/llms.txt) and
-[`/.well-known/api-catalog`](https://kye-protocol.github.io/.well-known/api-catalog).
+[`/llms.txt`](https://kyeprotocol.com/llms.txt) and
+[`/.well-known/api-catalog`](https://kyeprotocol.com/.well-known/api-catalog).
 
 ## From access control to Authority Finality™
 
@@ -65,9 +65,9 @@ chain, one decision vocabulary, one cascade, one append-only audit chain.
 - 3 payment overlays: EU (PSD2/3), Card (PCI DSS 4.0), High-Assurance
   (ISO 20022)
 - 112 OpenAPI operations across 87+ runtime endpoints
-- 46 JSON Schemas (JSON Schema 2020-12) with 39 validated examples
+- 272 JSON Schemas (JSON Schema 2020-12) with 282 validated examples
 - 37 black-box conformance fixtures (37/37 pass)
-- 173 control mappings: SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3,
+- 289 control mappings: SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3,
   DORA, NIS2, EU AI Act, NIST 800-207, HIPAA
 - Reference Gateway (Node.js, no Express, zero runtime deps), 67/67 tests
 - TypeScript, Python, Go SDKs
@@ -136,15 +136,15 @@ of the patent track and is not published in this repository.
 
 ## Discovery
 
-- Whitepaper: <https://kye-protocol.github.io/whitepaper.html>
-- Legal & trademark: <https://kye-protocol.github.io/legal.html>
-- API catalog: <https://kye-protocol.github.io/.well-known/api-catalog>
-- MCP server card: <https://kye-protocol.github.io/.well-known/mcp/server-card.json>
-- Agent skills: <https://kye-protocol.github.io/.well-known/agent-skills/index.json>
-- OAuth authorisation server: <https://kye-protocol.github.io/.well-known/oauth-authorization-server>
-- OAuth protected resource: <https://kye-protocol.github.io/.well-known/oauth-protected-resource>
-- OpenID configuration: <https://kye-protocol.github.io/.well-known/openid-configuration>
-- Sitemap: <https://kye-protocol.github.io/sitemap.xml>
+- Whitepaper: <https://kyeprotocol.com/whitepaper.html>
+- Legal & trademark: <https://kyeprotocol.com/legal.html>
+- API catalog: <https://kyeprotocol.com/.well-known/api-catalog>
+- MCP server card: <https://kyeprotocol.com/.well-known/mcp/server-card.json>
+- Agent skills: <https://kyeprotocol.com/.well-known/agent-skills/index.json>
+- OAuth authorisation server: <https://kyeprotocol.com/.well-known/oauth-authorization-server>
+- OAuth protected resource: <https://kyeprotocol.com/.well-known/oauth-protected-resource>
+- OpenID configuration: <https://kyeprotocol.com/.well-known/openid-configuration>
+- Sitemap: <https://kyeprotocol.com/sitemap.xml>
 - Source: <https://github.com/KYE-Protocol>
 
 ## License

@@ -19,9 +19,9 @@
  */
 
 const ACTOR_DEFAULTS = {
-  customer:     { label: "Customer",       color: "#1A8754", icon: "person" },
-  holder:       { label: "Account holder", color: "#1A8754", icon: "person" },
-  tpp:          { label: "TPP",            color: "#1A73E8", icon: "business" },
+  customer:     { label: "Customer",       color: "var(--color-brand-500)", icon: "person" },
+  holder:       { label: "Account holder", color: "var(--color-brand-500)", icon: "person" },
+  tpp:          { label: "TPP",            color: "#6366f1", icon: "business" },
   agent:        { label: "AI agent",       color: "#8E24AA", icon: "smart_toy" },
   kye:          { label: "KYE™",           color: "#00ACC1", icon: "verified" },
   bank:         { label: "Bank",           color: "#B47200", icon: "account_balance" },
@@ -35,7 +35,7 @@ const FLOWS = {
     actors: ["holder", "tpp", "agent", "aspsp"],
     steps: [
       { from: "holder", to: "tpp",   label: "delegation",         detail: "≤ €1,000 single / ≤ €10,000 monthly · EUR + SEPA only · SCA at the human edge",                       branch: "ok",       payload: "consent" },
-      { from: "tpp",    to: "agent", label: "sub-delegation",     detail: "attenuated: EUR only · EU corridors · prepare-and-stage · approval > €500",                          branch: "ok",       payload: "scope" },
+      { from: "tpp",    to: "agent", label: "sub-delegation",     detail: "attenuated: narrower than the parent grant (specific attenuation values + bands are part of the patent track)",                          branch: "ok",       payload: "scope" },
       { from: "agent",  to: "aspsp", label: "€420 payment intent",detail: "agent → TPP → holder chain attached; every link signed; ePDP walks the chain at the bank edge",        branch: "ok",       payload: "€420" },
       { from: "aspsp",  to: "agent", label: "allow_with_constraints", detail: "ASPSP verifies the chain offline using public keys; constraint: emit SCA proof + audit-chain entry", branch: "allow",    payload: "✓" },
       { from: "holder", to: "tpp",   label: "revoke at T+30 days", detail: "cascade kills every authority + every downstream agent grant in <1s; next agent call → deny",         branch: "revoke",   payload: "✗" },
@@ -49,7 +49,7 @@ const FLOWS = {
       { from: "agent",    to: "agent",    label: "1. prepare purchase", detail: "merchant + basket + amount + currency + delivery + tokenised card",       branch: "ok",       payload: "£99.99" },
       { from: "agent",    to: "kye",      label: "2. authorize",        detail: "POST /v1/runtime/authorize · signed purchase request · payload hash",      branch: "ok",       payload: "request" },
       { from: "kye",      to: "kye",      label: "3. resolve entities", detail: "customer + agent + card token + capability + scope all looked up",         branch: "ok",       payload: "URN×5" },
-      { from: "kye",      to: "kye",      label: "4. evaluate policy",  detail: "state · delegation · authority · risk · merchant allowlist · amount cap",  branch: "ok",       payload: "policy" },
+      { from: "kye",      to: "kye",      label: "4. evaluate policy",  detail: "policy evaluation against the bound authority + state + risk context (the specific check ordering and factor set are part of the patent track)",  branch: "ok",       payload: "policy" },
       { from: "kye",      to: "agent",    label: "5. decision",         detail: "allow_with_constraints / require_approval / deny + reason code",          branch: "allow",    payload: "✓" },
       { from: "agent",    to: "bank",     label: "6. issuer auth",      detail: "bank's normal card-issuer authorisation pipeline runs (independent of KYE™)", branch: "ok",       payload: "auth" },
       { from: "kye",      to: "merchant", label: "7. evidence pack",    detail: "Decision Map™ + signed Evidence Pack emitted to the audit chain",          branch: "evidence", payload: "📜" },
@@ -58,8 +58,8 @@ const FLOWS = {
 };
 
 const BRANCH_COLOR = {
-  ok:       "#1A8754",
-  allow:    "#1A8754",
+  ok:       "var(--color-brand-500)",
+  allow:    "var(--color-brand-500)",
   approve:  "#B47200",
   deny:     "#C5221F",
   revoke:   "#C5221F",
@@ -100,7 +100,7 @@ function renderFlow(host, flow) {
     const x1 = lanes[fromIdx].x;
     const x2 = lanes[toIdx].x;
     const sameLane = fromIdx === toIdx;
-    const branchColour = BRANCH_COLOR[s.branch] || "#1A8754";
+    const branchColour = BRANCH_COLOR[s.branch] || "var(--color-brand-500)";
     const dx = sameLane ? 30 : 0;
     const path = sameLane
       ? `M ${x1} ${y} q ${dx} 0 ${dx} 12 q 0 12 -${dx} 12`

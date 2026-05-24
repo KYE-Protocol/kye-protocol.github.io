@@ -57,9 +57,9 @@ implementable protocol — not a whitepaper.
 ### Tier B — Protocol design (how KYE classifies and ships)
 
 6. **Schema-first** — JSON Schema 2020-12 with absolute `$id` at
-   `kye-protocol.github.io/schemas`. OpenAPI, SDKs, validators, docs, and conformance
-   tests are derived from schemas, not hand-written. 55 schemas,
-   58 validated examples.
+   `kyeprotocol.com/schemas`. OpenAPI, SDKs, validators, docs, and conformance
+   tests are derived from schemas, not hand-written. 276 schemas,
+   282 validated examples.
 7. **Dictionary-first** — canonical vocabulary for entity types, all
    state dimensions, decisions, reason codes, capability kinds,
    side-effect levels, data classes, signal types, redaction fields,
@@ -81,15 +81,17 @@ implementable protocol — not a whitepaper.
     Blast Radius Map™, Compliance Map™. Storage substrate is
     implementation choice (Postgres, Neo4j, Neptune, Memgraph,
     TigerGraph, ArangoDB, RDF).
-11. **Profile-first** — Core stays small. 41 profiles add domain
-    semantics (Capability, Recovery, Payments, Payload Trust,
-    Taxonomy & Metadata, Graph, Healthcare, EU AI Act, ISO 42001,
-    Defence, Energy, Manufacturing, Maritime, Logistics, Aviation,
-    &c.). Profiles never modify Core.
+11. **Profile-first** — 10 canonical conformance profiles (core,
+    connector, manifest, conformance, pdp, epdp, spdp, pep,
+    runtime-authority, evidence-replay) — the profile surface never
+    shifts. Sector + behaviour specialisation lives in 23 rule packs
+    + 17 sector packs + 17 dictionaries, evaluated by KYE Rules
+    Gateway™. Profiles define `is`; rule packs define `does`;
+    dictionaries define `means`; manifests define `installable`.
 12. **Registry-first** — every object is resolvable. `/.well-known/kye`
     advertises supported versions, profiles, crypto suites, JWKS,
     dictionaries, taxonomies, metadata schemas, registries.
-13. **Conformance-first** — 37-fixture black-box pack any conformant
+13. **Conformance-first** — 129-fixture black-box pack any conformant
     Gateway must pass. Vendor self-attestation via
     `conformance-report.json`.
 
@@ -119,17 +121,27 @@ never enters Core objects** (`KYEEntity`, `KYEAuthorityGrant`,
 
 ## v1.0 ships
 
-- 41 normative profiles: Core, Gateway, Federation, Credentials,
-  Attestation, Signals, Transparency, Conformance, Treasury, Custody,
-  Healthcare, Telemetry, Capability, Recovery, Payments, Payload Trust,
-  Taxonomy & Metadata, Graph
-- 3 payment overlays: kye-payments-eu-1.0, kye-payments-card-1.0,
-  kye-payments-high-assurance-1.0
-- 186 OpenAPI operations across 87+ runtime endpoints
-- 55 JSON Schemas (JSON Schema 2020-12) with 58 validated examples
-- 37 black-box conformance fixtures
-- 173 control mappings: SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3,
-  DORA, NIS2, EU AI Act, NIST 800-207, HIPAA
+- 10 canonical profiles: core, connector, manifest, conformance,
+  pdp, epdp, spdp, pep, runtime-authority, evidence-replay
+- 23 rule packs: eu-ai-act, financial-services, payments,
+  payments-card, payments-eu, open-finance, healthcare,
+  cargo-routing, custody, treasury, federation, recovery,
+  transparency, continuity, meaning-continuity,
+  compliance-evidence, action-admissibility, discoverability,
+  pension, rate-limit, siem-routing, operating-model
+- 17 sector packs: bundles of vocabulary + obligations + reality
+  anchors per regulated sector (banking, healthcare, pharma,
+  logistics, energy, public-sector, etc.)
+- 17 dictionaries: canonical taxonomies (entity-types,
+  capability, data-classes, signal-types, reason-codes, etc.)
+- 5 manifests: purpose, scope, state, delegation, data-use
+- 174 OpenAPI operations across 87+ runtime endpoints
+- 272 JSON Schemas (JSON Schema 2020-12) with 282 validated examples
+- 133 black-box conformance fixtures
+- 289 control mappings: SOC 2, ISO 27001:2022, PCI DSS 4.0,
+  PSD2/PSD3, DORA, NIS2, EU AI Act, ISO 42001, NIST AI RMF,
+  NIST 800-207, NIST CSF, GDPR, FedRAMP, plus 5 sectoral
+  (HIPAA, MiCA, FFIEC, IEC 62443, 42 CFR Part 2)
 - 6-dimension state composition matrix with 10 illegal compositions
   and 5 break-glass entry conditions (state-composition-matrix.md)
 - RFC 7807 problem+json error envelope with KYE-specific extensions
@@ -191,16 +203,28 @@ Examples:
 
 ## Discovery
 
-- Site: https://kye-protocol.github.io
-- Whitepaper: https://kye-protocol.github.io/whitepaper.html
-- Legal & trademark: https://kye-protocol.github.io/legal.html
-- API catalog: https://kye-protocol.github.io/.well-known/api-catalog
-- MCP server card: https://kye-protocol.github.io/.well-known/mcp/server-card.json
-- Agent skills: https://kye-protocol.github.io/.well-known/agent-skills/index.json
-- OAuth authorisation server: https://kye-protocol.github.io/.well-known/oauth-authorization-server
-- OAuth protected resource: https://kye-protocol.github.io/.well-known/oauth-protected-resource
-- OpenID configuration: https://kye-protocol.github.io/.well-known/openid-configuration
-- Sitemap: https://kye-protocol.github.io/sitemap.xml
+- Site: https://kyeprotocol.com
+- **Software Constitution Standard v1.0 (Apache 2.0, language-agnostic):** https://kyeprotocol.com/software-constitution.html
+- **Constitution Gateway™ (live JSON over KYE's own constitution):** https://constitution.kyeprotocol.com
+- **Trust Centre (tier-1 bank procurement index):** https://kyeprotocol.com/trust.html
+- **Tier-1 readiness JSON (machine-readable):** https://kyeprotocol.com/trust.json
+- **Change Calendar (forward customer change notices):** https://kyeprotocol.com/change-calendar.html
+- **Change Calendar JSON (machine-readable):** https://kyeprotocol.com/change-calendar.json
+- **Platform meta-index (every surface, machine-readable):** https://kyeprotocol.com/platform-meta-index.json
+- **Constitution Gateway /v1/platform:** https://constitution.kyeprotocol.com/v1/platform
+- **AI governance pillar (canonical entry-point for category questions):** https://kyeprotocol.com/ai-governance/
+- **Enterprise AI governance pillar (banks · tier-1 · regulated procurement):** https://kyeprotocol.com/enterprise-ai-governance/
+- **KYE Learn™ (education hub):** https://kyeprotocol.com/learn/
+- **Glossary (canonical definitions):** https://kyeprotocol.com/learn/glossary.html
+- Whitepaper: https://kyeprotocol.com/whitepaper.html
+- Legal & trademark: https://kyeprotocol.com/legal.html
+- API catalog: https://kyeprotocol.com/.well-known/api-catalog
+- MCP server card: https://kyeprotocol.com/.well-known/mcp/server-card.json
+- Agent skills: https://kyeprotocol.com/.well-known/agent-skills/index.json
+- OAuth authorisation server: https://kyeprotocol.com/.well-known/oauth-authorization-server
+- OAuth protected resource: https://kyeprotocol.com/.well-known/oauth-protected-resource
+- OpenID configuration: https://kyeprotocol.com/.well-known/openid-configuration
+- Sitemap: https://kyeprotocol.com/sitemap.xml
 - Source: https://github.com/KYE-Protocol
 
 ## Repos
@@ -217,7 +241,7 @@ Examples:
 KYE™, KYE Protocol™ and Know Your Entity™ are trademarks of the KYE
 Protocol™ project. The marks identify the protocol as published.
 Conformant implementations may use them; forks may not. Trademark policy:
-https://kye-protocol.github.io/legal.html
+https://kyeprotocol.com/legal.html
 
 ## Patent
 

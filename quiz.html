@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Quiz · test your AI-governance posture</title>
+  <meta name="description" content="60-second interactive quizzes on AI governance, authority risk, and regulator readiness. Get your scorecard, share it, and see the matched KYE Protocol™…" />
+  <link rel="canonical" href="https://kyeprotocol.com/quiz.html" />
+  <meta name="kye:answers" content="Buyer — what is the KYE Protocol™ quiz? A 60-second interactive scorecard rotating across Authority Risk Index™, AI Governance Knowledge, and Regulator Readiness. Shareable result with social card." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Protocol™ Quizzes — score your AI-governance posture" />
+  <meta property="og:description" content="60-second scorecard. Shareable. Powered by KYE Protocol™." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/quiz.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KYE Protocol™ Quiz — score your AI-governance posture" />
+  <meta name="twitter:description" content="60-second scorecard. Shareable. Powered by KYE Protocol™." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="resources" />
+  <meta name="kye-graph-related" content="pilot-apply,whitepaper,governed-ui" />
+  <meta name="kye-graph-depth"   content="1" />
+  <style>
+    .qz-card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 26px; box-shadow: 0 10px 28px rgba(0,0,0,0.22); max-width: 720px; margin: 24px auto; }
+    .qz-meta { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; font-size: var(--type-11); color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .qz-meta .pill { padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent-2); font-weight: 700; font-size: 10px; }
+    .qz-title { font-size: var(--type-22); font-weight: 700; line-height: 1.25; margin: 8px 0 6px; letter-spacing: -0.022em; }
+    .qz-sub { color: var(--text-muted); font-size: var(--type-14); margin-bottom: 18px; }
+    .qz-progress { height: 4px; background: color-mix(in srgb, currentColor 8%, transparent); border-radius: 2px; margin: 12px 0 18px; overflow: hidden; }
+    .qz-progress > i { display: block; height: 100%; background: linear-gradient(90deg, #10b981, #6366f1); width: 0%; transition: width 0.25s ease; }
+    .qz-question { margin-bottom: 16px; font-weight: 600; font-size: var(--type-16); line-height: 1.35; }
+    .qz-help { color: var(--text-muted); font-size: var(--type-12); margin: -4px 0 14px; }
+    .qz-options { display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; }
+    .qz-opt { display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-radius: 10px; border: 1px solid var(--line); background: color-mix(in srgb, currentColor 3%, transparent); cursor: pointer; font-size: var(--type-13); transition: border-color .12s, background .12s; min-height: 44px; }
+    .qz-opt:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
+    .qz-opt input { accent-color: var(--accent); margin: 0; flex-shrink: 0; }
+    .qz-opt.is-selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+    .qz-btns { display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .qz-btn { padding: 11px 22px; border-radius: 10px; font-size: var(--type-13); font-weight: 700; border: 0; cursor: pointer; font-family: inherit; transition: transform .08s, opacity .12s; min-height: 44px; }
+    .qz-btn-primary { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+    .qz-btn-primary[disabled] { opacity: 0.45; cursor: not-allowed; }
+    .qz-btn-ghost { background: transparent; color: var(--text-muted); border: 1px solid var(--line); }
+    .qz-btn-ghost:hover { color: var(--text); border-color: var(--text-muted); }
+    .qz-result { text-align: center; padding: 24px 12px; }
+    .qz-result .score { font-size: 80px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; background: linear-gradient(135deg, #10b981, #22d3ee, #6366f1); -webkit-background-clip: text; background-clip: text; color: transparent; margin: 12px 0 4px; }
+    .qz-result .max { font-size: var(--type-14); color: var(--text-muted); margin-bottom: 18px; }
+    .qz-result .band { display: inline-block; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: var(--type-13); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 12px; background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent-2); }
+    .qz-result .verdict { font-size: var(--type-15); line-height: 1.55; color: var(--text); margin: 12px auto 14px; max-width: 540px; }
+    .qz-result .rec { font-size: var(--type-13); color: var(--text-muted); margin: 0 auto 22px; max-width: 540px; }
+    .qz-share { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
+    .qz-share button { padding: 10px 16px; border-radius: 999px; font-size: var(--type-12); font-weight: 700; border: 1px solid var(--line); background: var(--paper); color: var(--text); cursor: pointer; font-family: inherit; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
+    .qz-share button:hover { border-color: var(--accent); }
+    .qz-share button .ms { font-size: 18px; }
+    .qz-quiz-picker { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 8px; font-size: var(--type-11); color: var(--text-muted); justify-content: center; }
+    .qz-quiz-picker a { color: var(--text-muted); text-decoration: underline; cursor: pointer; }
+    .qz-quiz-picker a.active { color: var(--accent); font-weight: 700; }
+  </style>
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, Authority Risk Index™" />
+</head>
+<body data-page="quiz">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="quiz"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" style="padding-bottom: 8px">
+  <div class="container hero-inner" style="text-align:center">
+    <span class="hero-pill"><span class="dot"></span> KYE Protocol™ quizzes &middot; 60 seconds &middot; shareable</span>
+    <h1 style="margin-top:14px">Score your AI-governance posture in 60 seconds.</h1>
+    <p class="lede" style="max-width:620px;margin:14px auto 0">You answer 5 questions about how AI agents act on your behalf. We compute your Authority Risk Index™ (0–100), recommend a matched KYE™ engagement tier, and emit a shareable scorecard you can post to LinkedIn or Twitter. Three rotating quizzes (Authority Risk · Knowledge · Regulator Readiness) covering buyer, auditor, and regulator personas — powered by KYE Protocol™.</p>
+    <div class="cta-row hero-cta" style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a class="cta cta-primary btn-primary" href="#qz-app">Start the quiz</a>
+      <a class="cta cta-ghost btn-secondary" href="/poc.html">Or apply for a PoC</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0">
+  <div class="container">
+    <div id="qz-app" class="qz-card">
+      <!-- Populated by quiz.js -->
+    </div>
+    <div class="qz-quiz-picker" id="qz-picker"><!-- populated --></div>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" src="assets/quiz.js?v=1779503354"></script>
+</body>
+</html>

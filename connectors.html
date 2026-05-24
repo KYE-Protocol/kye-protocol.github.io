@@ -1,52 +1,67 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Connector Hub™ | IPG · MPG · Checkout · MCP · IAM · SIEM · GRC · KYC/KYB/KYA</title>
-  <meta name="description" content="The KYE Connector Hub™. Plug KYE Protocol™ into payment gateways, internet/mobile payment gateways, checkout, shopping carts, wallets, MCP servers, agent runtimes, IAM, policy engines, SIEM, SOAR, GRC, and KYC/KYB/KYA providers. One canonical connector manifest schema; six families; Apache 2.0." />
+  <meta name="description" content="The KYE Connector Hub™. Plug KYE Protocol™ into payment gateways, internet/mobile payment gateways, checkout, shopping carts, wallets, MCP servers, agent…" />
   <meta name="keywords" content="KYE connectors, IPG connector, MPG connector, checkout connector, MCP connector, IAM connector, SIEM connector, GRC connector, KYC KYB KYA connector, connector manifest, connector hub, OPA connector, Cerbos connector, AWS Cedar connector" />
-  <link rel="canonical" href="https://kye-protocol.github.io/connectors.html" />
+  <link rel="canonical" href="https://kyeprotocol.com/connectors.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Protocol™ — Connector Hub™" />
   <meta property="og:description" content="Plug KYE into payment gateways, checkouts, wallets, IAM, policy engines, SIEM, GRC, agent runtimes, KYC/KYB/KYA providers." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/connectors.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/connectors.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Connector Hub™","item":"https://kye-protocol.github.io/connectors.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Connector Hub™","item":"https://kyeprotocol.com/connectors.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="partner-rail" />
+  <meta name="kye-graph-surface" content="partner-rail" />
+  <meta name="kye-graph-rail"    content="ecosystem" />
+  <meta name="kye-graph-related" content="connector-profiles,apps,mcp" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="Plug KYE™ into the systems you already run — The KYE Connector Hub™. Plug KYE Protocol™ into payment gateways, internet/mobile payment gateways, checkout, shopping carts, wallets, MCP servers, agent r" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Connector Hub™" />
+  <meta name="twitter:description" content="Plug KYE into payment gateways, checkouts, wallets, IAM, policy engines, SIEM, GRC, agent runtimes, KYC/KYB/KYA providers." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
 </head>
-<body>
+<body data-page="connectors">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="connectors"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero">
   <div class="container hero-inner">
-    <span class="hero-pill"><span class="dot"></span> KYE Connector Hub<span class="tm">™</span> &middot; one manifest, six families</span>
-    <h1 id="hero-title" style="margin-top:18px">Connect KYE<span class="tm">™</span> to <span class="accent">the systems that already run your business</span>.</h1>
-    <p class="lede">Payment gateways, checkouts, wallets, MCP servers, agent runtimes, IAM, policy engines, SIEM, GRC, KYC/KYB/KYA providers, cloud event buses. The KYE Connector Hub<span class="tm">™</span> is one canonical manifest schema, six connector families, and a public registry. Apache 2.0.</p>
+    <span class="hero-pill"><span class="dot"></span> KYE Connector Hub™ &middot; one manifest, six families</span>
+    <h1 id="hero-title" style="margin-top:18px">Plug KYE™ into the <span class="accent">systems you already run</span>.</h1>
+    <p class="lede">One canonical manifest schema. Six families. A public registry. Apache 2.0. You ship a signed connector and your buyers wire it in.</p>
     <div class="cn-quick" style="margin-top:18px">
-      <a href="#categories" class="cn-pill"><span class="ms">category</span> six families</a>
-      <a href="#flagship"   class="cn-pill"><span class="ms">star</span> Flagship connectors</a>
-      <a href="#manifest"   class="cn-pill"><span class="ms">data_object</span> Manifest schema</a>
+      <a href="#categories" class="cn-pill"><span class="ms">category</span> Six families</a>
+      <a href="#flagship"   class="cn-pill"><span class="ms">star</span> Flagship</a>
+      <a href="#manifest"   class="cn-pill"><span class="ms">data_object</span> Manifest</a>
       <a href="#dictionaries" class="cn-pill"><span class="ms">menu_book</span> Dictionaries</a>
       <a href="#endpoints"  class="cn-pill"><span class="ms">api</span> Endpoints</a>
       <a href="#events"     class="cn-pill"><span class="ms">send</span> Events</a>
-      <a href="#ships-today" class="cn-pill"><span class="ms">check_circle</span> What ships today</a>
-      <a href="#publish"    class="cn-pill"><span class="ms">publish</span> Publish a connector</a>
+      <a href="#ships-today" class="cn-pill"><span class="ms">check_circle</span> What ships</a>
+      <a href="#publish"    class="cn-pill"><span class="ms">publish</span> Publish</a>
     </div>
   </div>
 </section>
 
 <section id="categories" class="section" aria-labelledby="h-cat">
-        <span class="eyebrow">six families</span>
+        <span class="eyebrow">Six families</span>
     <h2 id="h-cat" class="h-section">Six connector families.</h2>
   <div class="section-body"><div class="container">
+    <p class="lede">Six families cover the gateways, runtimes, identity stacks, policy engines, security pipes, and verification vendors you already deploy. Pick a family. Ship a manifest. Bind to KYE™.</p>
     <div class="prim-grid" style="margin-top:14px">
       <div class="prim-card" data-layer="connector"><span class="ms">payments</span><strong>Payments &amp; commerce</strong><span><code data-code="field">internet_payment_gateway</code> &middot; <code data-code="field">mobile_payment_gateway</code> &middot; <code data-code="field">payment_gateway</code> &middot; <code data-code="field">checkout</code> &middot; <code data-code="field">shopping_cart</code> &middot; <code data-code="field">card_token</code> &middot; <code data-code="field">wallet</code> &middot; <code data-code="field">open_banking</code> &middot; <code data-code="field">merchant_risk</code> &middot; <code data-code="field">chargeback</code></span></div>
       <div class="prim-card" data-layer="connector"><span class="ms">smart_toy</span><strong>AI &amp; agent runtime</strong><span><code data-code="field">mcp_server</code> &middot; <code data-code="field">agent_runtime</code> &middot; <code data-code="field">tool_gateway</code> &middot; <code data-code="field">capability_registry</code> &middot; <code data-code="field">model_registry</code> &middot; <code data-code="field">prompt_registry</code> &middot; <code data-code="field">workflow</code></span></div>
@@ -60,30 +75,31 @@
 
 <section id="explorer" class="section alt" aria-labelledby="h-exp">
         <span class="eyebrow">Connector explorer</span>
-    <h2 id="h-exp" class="h-section">Search the <span class="accent">Connector Hub<span class="tm">™</span></span> reference set.</h2>
+    <h2 id="h-exp" class="h-section">Search the <span class="accent">Connector Hub™</span> reference set.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Search by name, type, or description. Filter by category. Each row shows the <code data-code="field">connector_type</code>, current <code data-code="field">status</code>, and <code data-code="field">side_effect_level</code> from the canonical manifest dictionary &mdash; so you can pick the right connector for the right risk envelope before you install.</p>
+    <p class="lede">Search by name, type, or description. Filter by family. Each row shows the type, the current status, and the side-effect level — so you pick the right connector for the right risk envelope.</p>
     <div data-connector-explorer style="margin-top:18px"></div>
   </div></div>
 </section>
 
 <section id="flagship" class="section" aria-labelledby="h-fl">
         <span class="eyebrow">Flagship connectors</span>
-    <h2 id="h-fl" class="h-section">Three connectors that solve the most common pain points: payments, checkout, and agent development.</h2>
+    <h2 id="h-fl" class="h-section">Three flagships. <span class="accent">Three top pain points.</span></h2>
   <div class="section-body"><div class="container">
+    <p class="lede">Payments, checkout, and agent tooling are where buyers feel the gap first. These three connectors solve the most common KYE™ wiring jobs and ship as Apache 2.0 reference builds.</p>
     <div class="prim-grid" style="margin-top:14px">
-      <a href="agent-purchasing.html" class="prim-card" data-layer="connector"><span class="ms">credit_card</span><strong>IPG / MPG Connector</strong><span>Add KYE<span class="tm">™</span> authority checks to internet and mobile payment gateways. Verify delegated agent authority, customer scope, payment-instrument state, merchant category, approval thresholds, and risk state before the gateway processes the payment. <em>KYE<span class="tm">™</span> authorises the agent before the gateway processes the payment.</em></span><em>view payment connector &rarr;</em></a>
-      <a href="open-banking.html" class="prim-card" data-layer="connector"><span class="ms">shopping_cart</span><strong>Checkout Guard<span class="tm">™</span></strong><span>Detect agent-backed checkout flows and verify whether the agent is allowed to buy this basket, from this merchant, using this payment instrument, under this customer's limits. Per-checkout signed Decision Map<span class="tm">™</span> + evidence-pack delta.</span><em>explore checkout integration &rarr;</em></a>
-      <a href="mcp.html" class="prim-card" data-layer="connector"><span class="ms">smart_toy</span><strong>MCP Server &amp; Connector</strong><span>Expose KYE<span class="tm">™</span> authority checks, schemas, dictionaries, Decision Maps<span class="tm">™</span>, and evidence packs to MCP-compatible agents, IDEs, and developer tools &mdash; while production enforcement stays inside the KYE Runtime Gateway<span class="tm">™</span>.</span><em>explore MCP integration &rarr;</em></a>
+      <a href="agent-purchasing.html" class="prim-card" data-layer="connector"><span class="ms">credit_card</span><strong>IPG / MPG connector</strong><span>Add KYE™ authority checks to internet and mobile payment gateways. KYE™ authorises the agent before the gateway charges the card.</span><em>view payment connector &rarr;</em></a>
+      <a href="open-banking.html" class="prim-card" data-layer="connector"><span class="ms">shopping_cart</span><strong>Checkout Guard™</strong><span>Detect agent-backed checkouts. Verify the agent is allowed to buy this basket, from this merchant, for this customer. Signed Decision Map™ per checkout.</span><em>explore checkout &rarr;</em></a>
+      <a href="mcp.html" class="prim-card" data-layer="connector"><span class="ms">smart_toy</span><strong>MCP server &amp; connector</strong><span>Expose KYE™ authority checks, schemas, and Evidence Packs™ to MCP-compatible agents and IDEs. Enforcement stays inside the KYE Gateway™.</span><em>explore MCP &rarr;</em></a>
     </div>
   </div></div>
 </section>
 
 <section id="manifest" class="section" aria-labelledby="h-man">
         <span class="eyebrow">Connector manifest</span>
-    <h2 id="h-man" class="h-section">One canonical schema for every connector.</h2>
+    <h2 id="h-man" class="h-section">One canonical schema. <span class="accent">Every connector.</span></h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Every connector ships a <code data-code="field">kye.connector_manifest.v1</code> document. The manifest declares what the connector does, which profiles it supports, which integration points it exposes, what it subscribes to, what it publishes, what side effects it can produce, and how it authenticates. Schema: <code data-code="path">https://kye-protocol.github.io/schemas/connector-manifest.json</code>.</p>
+    <p class="lede">Every connector ships a <code>kye.connector_manifest.v1</code> document. The manifest declares what it does, which profiles it supports, what it subscribes to, what it publishes, and how it authenticates.</p>
 <div class="code-snippet"><pre id="snippet-connector-manifest" class="codeblock" style="margin-top:14px"><code>{
   "schema_version": "kye.connector_manifest.v1",
   "connector_id":   "kye:connector:ipg:example_gateway",
@@ -153,15 +169,15 @@
 
 <section id="dictionaries" class="section alt" aria-labelledby="h-dict">
         <span class="eyebrow">Dictionaries</span>
-    <h2 id="h-dict" class="h-section">Stable enums, governed openly.</h2>
+    <h2 id="h-dict" class="h-section">Stable enums. <span class="accent">Governed openly.</span></h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Five dictionaries underpin the manifest. Additions land via the <a href="working-groups.html#rfc">RFC process</a>; existing values never change semantics.</p>
+    <p class="lede">Five dictionaries underpin the manifest. New values land via the public RFC process. Existing values never change meaning, so your audit trail stays valid under DORA Art. 6.</p>
     <ul class="eg-pilot-deliv" style="margin-top:14px">
-      <li><strong><code data-code="field">connector_type</code></strong> &mdash; the 30+ types listed in the categories grid above (internet_payment_gateway, mcp_server, iam, opa, siem, kyc_provider, etc.).</li>
-      <li><strong><code data-code="field">connector_category</code></strong> &mdash; payments &middot; commerce &middot; agent_runtime &middot; identity &middot; policy &middot; security &middot; observability &middot; governance &middot; verification &middot; audit &middot; compliance &middot; developer_tools.</li>
-      <li><strong><code data-code="field">connector_status</code></strong> &mdash; draft &middot; submitted &middot; validating &middot; active &middot; deprecated &middot; quarantined &middot; revoked &middot; archived.</li>
-      <li><strong><code data-code="field">integration_point_type</code></strong> &mdash; pre_authorisation_check &middot; post_authorisation_event &middot; decision_request &middot; event_subscription &middot; webhook_receiver &middot; webhook_sender &middot; evidence_export &middot; audit_import &middot; policy_sync &middot; identity_sync &middot; capability_sync &middot; credential_binding &middot; approval_callback.</li>
-      <li><strong><code data-code="field">side_effect_level</code></strong> &mdash; read_only &middot; audit_only &middot; decision_only &middot; write_internal &middot; send_external_message &middot; execute_transaction &middot; move_money &middot; modify_authority &middot; admin_action &middot; destructive. Higher levels require stricter auth, idempotency, and audit guarantees.</li>
+      <li><strong><code>connector_type</code></strong> &mdash; the 30+ types listed in the family cards above.</li>
+      <li><strong><code>connector_category</code></strong> &mdash; payments &middot; commerce &middot; agent_runtime &middot; identity &middot; policy &middot; security &middot; observability &middot; governance &middot; verification &middot; audit &middot; compliance &middot; developer_tools.</li>
+      <li><strong><code>connector_status</code></strong> &mdash; draft &middot; submitted &middot; validating &middot; active &middot; deprecated &middot; quarantined &middot; revoked &middot; archived.</li>
+      <li><strong><code>integration_point_type</code></strong> &mdash; pre_authorisation_check &middot; decision_request &middot; event_subscription &middot; webhook_receiver &middot; webhook_sender &middot; evidence_export &middot; audit_import &middot; policy_sync &middot; identity_sync &middot; approval_callback.</li>
+      <li><strong><code>side_effect_level</code></strong> &mdash; read_only &middot; audit_only &middot; decision_only &middot; write_internal &middot; send_external_message &middot; execute_transaction &middot; move_money &middot; modify_authority &middot; admin_action &middot; destructive.</li>
     </ul>
   </div></div>
 </section>
@@ -170,49 +186,50 @@
         <span class="eyebrow">Endpoints</span>
     <h2 id="h-ep" class="h-section">Register, install, monitor, replay.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede"><strong>Connector registry endpoints</strong> (publishers):</p>
+    <p class="lede">Three endpoint families cover the lifecycle. Publishers register and version connectors. Operators install and rotate credentials. Subscribers replay events when an audit firm asks.</p>
+    <p><strong>Publisher endpoints:</strong></p>
     <ul class="eg-pilot-deliv" style="margin-top:8px">
-      <li><code data-code="endpoint">POST   /v1/connectors</code> &middot; <code data-code="endpoint">GET /v1/connectors</code> &middot; <code data-code="endpoint">GET /v1/connectors/{id}</code> &middot; <code data-code="endpoint">PATCH</code></li>
-      <li><code data-code="endpoint">POST   /v1/connectors/{id}:validate</code> &middot; <code data-code="endpoint">:publish</code> &middot; <code data-code="endpoint">:deprecate</code> &middot; <code data-code="endpoint">:quarantine</code> &middot; <code data-code="endpoint">:revoke</code></li>
+      <li><code>POST   /v1/connectors</code> &middot; <code>GET /v1/connectors</code> &middot; <code>GET /v1/connectors/{id}</code> &middot; <code>PATCH</code></li>
+      <li><code>POST   /v1/connectors/{id}:validate</code> &middot; <code>:publish</code> &middot; <code>:deprecate</code> &middot; <code>:quarantine</code> &middot; <code>:revoke</code></li>
     </ul>
-    <p class="lede" style="margin-top:14px"><strong>Connector installation endpoints</strong> (operators):</p>
+    <p style="margin-top:14px"><strong>Operator endpoints:</strong></p>
     <ul class="eg-pilot-deliv" style="margin-top:8px">
-      <li><code data-code="endpoint">POST   /v1/connector-installations</code> &middot; <code data-code="endpoint">GET</code> &middot; <code data-code="endpoint">GET .../{id}</code> &middot; <code data-code="endpoint">PATCH</code> &middot; <code data-code="endpoint">DELETE</code></li>
-      <li><code data-code="endpoint">POST   /v1/connector-installations/{id}:test</code> &middot; <code data-code="endpoint">:rotate-credentials</code></li>
+      <li><code>POST   /v1/connector-installations</code> &middot; <code>GET</code> &middot; <code>GET .../{id}</code> &middot; <code>PATCH</code> &middot; <code>DELETE</code></li>
+      <li><code>POST   /v1/connector-installations/{id}:test</code> &middot; <code>:rotate-credentials</code></li>
     </ul>
-    <p class="lede" style="margin-top:14px"><strong>Connector event endpoints</strong>:</p>
+    <p style="margin-top:14px"><strong>Event endpoints:</strong></p>
     <ul class="eg-pilot-deliv" style="margin-top:8px">
-      <li><code data-code="endpoint">POST /v1/connectors/{id}/events</code> &middot; <code data-code="endpoint">GET /v1/connectors/{id}/events</code> &middot; <code data-code="endpoint">POST /v1/connectors/{id}:replay-events</code></li>
+      <li><code>POST /v1/connectors/{id}/events</code> &middot; <code>GET /v1/connectors/{id}/events</code> &middot; <code>POST /v1/connectors/{id}:replay-events</code></li>
     </ul>
   </div></div>
 </section>
 
 <section id="events" class="section alt" aria-labelledby="h-ev">
         <span class="eyebrow">Connector events</span>
-    <h2 id="h-ev" class="h-section">12 connector-lifecycle events.</h2>
+    <h2 id="h-ev" class="h-section">Twelve lifecycle events.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Connector lifecycle events fan out via the <a href="protocol.html#signals">KYE Signal Bus<span class="tm">™</span></a>. Subscribers monitor connector health, gate installations behind validation, and receive credential-rotation prompts before signatures expire.</p>
+    <p class="lede">Lifecycle events fan out on the KYE Signal Bus™ over signed webhooks. You monitor health, gate installs behind validation, and rotate keys before signatures expire. (The signature suite is part of the patent track and not disclosed here; SDK helpers ship the verification path.)</p>
     <ul class="eg-pilot-deliv" style="margin-top:14px">
-      <li><code data-code="field">kye.connector.registered</code> &middot; <code data-code="field">validated</code> &middot; <code data-code="field">validation_failed</code> &middot; <code data-code="field">published</code></li>
-      <li><code data-code="field">kye.connector.deprecated</code> &middot; <code data-code="field">quarantined</code> &middot; <code data-code="field">revoked</code></li>
-      <li><code data-code="field">kye.connector.installed</code> &middot; <code data-code="field">installation_failed</code> &middot; <code data-code="field">health_degraded</code></li>
-      <li><code data-code="field">kye.connector.credential_rotation_required</code> &middot; <code data-code="field">event_replay_requested</code></li>
+      <li><code>kye.connector.registered</code> &middot; <code>validated</code> &middot; <code>validation_failed</code> &middot; <code>published</code></li>
+      <li><code>kye.connector.deprecated</code> &middot; <code>quarantined</code> &middot; <code>revoked</code></li>
+      <li><code>kye.connector.installed</code> &middot; <code>installation_failed</code> &middot; <code>health_degraded</code></li>
+      <li><code>kye.connector.credential_rotation_required</code> &middot; <code>event_replay_requested</code></li>
     </ul>
   </div></div>
 </section>
 
 <section id="ships-today" class="section" aria-labelledby="h-oss">
         <span class="eyebrow">What ships today</span>
-    <h2 id="h-oss" class="h-section">Open connector contracts. <span class="accent">Apache 2.0.</span></h2>
+    <h2 id="h-oss" class="h-section">Open contracts. <span class="accent">Apache 2.0.</span></h2>
   <div class="section-body"><div class="container">
-    <p class="lede">The schema must be open or the ecosystem doesn't grow. Anyone can author, test, and publish a connector against the manifest without depending on a hosted service.</p>
+    <p class="lede">The schema must be open or the ecosystem will not grow. You can author, test, and publish a connector against the manifest without paying for a hosted service.</p>
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Surface</th><th>What you get</th></tr></thead>
       <tbody>
-        <tr><th>Schemas</th><td>Connector manifest schema, dictionaries (type / category / status / integration-point / side-effect), event schemas</td></tr>
+        <tr><th>Schemas</th><td>Connector manifest schema, five dictionaries, event schemas</td></tr>
         <tr><th>Reference connectors</th><td>Sample IPG, sample checkout, sample MCP, sample SIEM &mdash; full source, Apache 2.0</td></tr>
         <tr><th>Test harness</th><td>Local connector test harness, conformance fixtures, signature verifier</td></tr>
-        <tr><th>Self-hosted runtime</th><td>KYE Reference Gateway<span class="tm">™</span>: PEP middleware, embedded ePDP, conformance runner</td></tr>
+        <tr><th>Self-hosted runtime</th><td>KYE Reference Gateway™: PEP middleware, embedded ePDP, conformance runner</td></tr>
       </tbody>
     </table>
   </div></div>
@@ -220,14 +237,15 @@
 
 <section id="publish" class="section alt" aria-labelledby="h-pub">
         <span class="eyebrow">Publish a connector</span>
-    <h2 id="h-pub" class="h-section">Five steps from idea to public registry.</h2>
+    <h2 id="h-pub" class="h-section">Five steps. <span class="accent">Idea to registry.</span></h2>
   <div class="section-body"><div class="container">
+    <p class="lede">From draft to public registry in roughly five working days. Each step is signed and audited under ISO 42001 plus the KYE Conformance Pack™.</p>
     <ol class="rd-status">
-      <li class="rd-row rd-row-shipped"><span class="rd-tag">P1</span><strong>Author the manifest.</strong> Fill in <code data-code="field">connector_type</code>, supported profiles, integration points, capabilities, side-effect level, auth modes.</li>
-      <li class="rd-row rd-row-shipped"><span class="rd-tag">P2</span><strong>Run conformance.</strong> Local test harness validates the manifest, the integration points, and the event signatures.</li>
-      <li class="rd-row rd-row-shipped"><span class="rd-tag">P3</span><strong>Sign &amp; submit.</strong> <code data-code="endpoint">POST /v1/connectors</code> with the signed manifest. Programme runs <code data-code="endpoint">:validate</code>.</li>
-      <li class="rd-row rd-row-shipped"><span class="rd-tag">P4</span><strong>Programme review.</strong> Schema, behaviour, side-effect classification, auth, audit emission. ~5 working days.</li>
-      <li class="rd-row rd-row-shipped"><span class="rd-tag">P5</span><strong>Publish.</strong> <code data-code="endpoint">:publish</code> &mdash; connector lands in the public registry and the Connector Hub<span class="tm">™</span>.</li>
+      <li class="rd-row rd-row-shipped"><span class="rd-tag">P1</span><strong>Author the manifest.</strong> Fill in type, supported profiles, integration points, capabilities, side-effect level, and auth modes.</li>
+      <li class="rd-row rd-row-shipped"><span class="rd-tag">P2</span><strong>Run conformance.</strong> The local test harness validates the manifest, the integration points, and the event signatures.</li>
+      <li class="rd-row rd-row-shipped"><span class="rd-tag">P3</span><strong>Sign &amp; submit.</strong> <code>POST /v1/connectors</code> with the signed manifest. The programme runs <code>:validate</code>.</li>
+      <li class="rd-row rd-row-shipped"><span class="rd-tag">P4</span><strong>Programme review.</strong> Schema, behaviour, side-effect class, auth, and audit emission. About five working days.</li>
+      <li class="rd-row rd-row-shipped"><span class="rd-tag">P5</span><strong>Publish.</strong> <code>:publish</code> &mdash; your connector lands in the public registry and the Connector Hub™.</li>
     </ol>
     <div class="hero-cta" style="margin-top:14px">
       <a href="partners.html" class="btn btn-primary"><span class="ms">handshake</span> Partner programme &rarr;</a>
@@ -242,19 +260,31 @@
         <span class="eyebrow">Adjacent reading</span>
     <h2 id="h-next" class="h-section">Where to go next.</h2>
   <div class="section-body"><div class="container">
+    <p class="lede">If you want to build first, head to Build. If you want to integrate with adjacent standards, head to Integrations. If you want to partner, head to Partners.</p>
     <div class="hero-cta" style="margin-top:8px">
       <a href="build.html" class="btn btn-primary"><span class="ms">construction</span> Build &rarr;</a>
       <a href="mcp.html" class="btn btn-secondary"><span class="ms">smart_toy</span> MCP server</a>
-      <a href="protocol.html#signals" class="btn btn-secondary"><span class="ms">send</span> Signal Bus</a>
-      <a href="integrations.html" class="btn btn-secondary"><span class="ms">extension</span> Composition with adjacent standards</a>
-      <a href="partners.html" class="btn btn-secondary"><span class="ms">handshake</span> Partner programme</a>
+      <a href="integrations.html" class="btn btn-secondary"><span class="ms">extension</span> Adjacent standards</a>
     </div>
   </div></div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

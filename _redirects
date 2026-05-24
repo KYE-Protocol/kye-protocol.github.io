@@ -1,0 +1,43 @@
+# Cloudflare Pages _redirects — kyeprotocol.com apex.
+#
+# Constitution §0 — one canonical surface per concern. The widgets and
+# edge-governance pages used to live on the apex as marketing mirrors;
+# they're now served from their dedicated subdomains and the apex
+# redirects to them.
+
+# §0 deduplication: widget catalogue + edge runtime + open source live on
+# dedicated subdomains. The apex pages were marketing mirrors which violated
+# §0 (one canonical surface per concept). All paths now route to the
+# subdomain that owns the concept.
+
+/widgets.html          https://widgets.kyeprotocol.com/        301
+/widgets               https://widgets.kyeprotocol.com/        301
+/widgets/*             https://widgets.kyeprotocol.com/:splat  301
+
+/edge-governance.html  https://edge.kyeprotocol.com/           301
+/edge-governance       https://edge.kyeprotocol.com/           301
+/edge                  https://edge.kyeprotocol.com/           301
+/edge/*                https://edge.kyeprotocol.com/:splat     301
+/edge-arbiter          https://edge.kyeprotocol.com/           301
+/edge-arbiter.html     https://edge.kyeprotocol.com/           301
+
+# Open source catalogue is on a dedicated subdomain too.
+/oss                   https://oss.kyeprotocol.com/            301
+/oss.html              https://oss.kyeprotocol.com/            301
+/oss/*                 https://oss.kyeprotocol.com/:splat      301
+
+# Externally-cited URLs sometimes use a /solutions/connectors/ prefix
+# that was never part of the canonical IA. Canonical is /connectors/*.
+/solutions/connectors/        /connectors/         301
+/solutions/connectors/*       /connectors/:splat   301
+
+# Recovery URL — visitors stuck on a stale "pink" landing (because the
+# pre-2026-05 site registered a service worker that still serves
+# cached HTML out of Cache Storage) can navigate to /reset, which
+# returns Clear-Site-Data and runs the unregister-everything script.
+/reset    /reset.html    200
+
+# Decision Engine — page renamed from policy-engine to decision-engine
+# 2026-05-19 to match canonical naming (constitution + whitepaper §6).
+/policy-engine.html    /decision-engine.html                    301
+/policy-engine         /decision-engine.html                    301

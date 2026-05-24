@@ -1,52 +1,85 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Assurance Card Profile · system cards become executable</title>
-  <meta name="description" content="KYE Assurance Card Profile™ — turn KYE™ runtime evidence into a living lifecycle assurance record per delegated entity. Owner, intended use, authority model, human involvement, provenance, performance, evidence, review cycle, decommissioning. KYE makes assurance executable." />
-  <link rel="canonical" href="https://kye-protocol.github.io/assurance-card.html" />
+  <meta name="description" content="KYE Assurance Card Profile™ — turn KYE™ runtime evidence into a living lifecycle assurance record per delegated entity" />
+  <link rel="canonical" href="https://kyeprotocol.com/assurance-card.html" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Assurance Card Profile™ — system cards become executable" />
   <meta property="og:description" content="System cards say what should be assured. KYE™ proves what happened. KYE makes assurance executable." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/assurance-card.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/assurance-card.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Assurance Card Profile","item":"https://kye-protocol.github.io/assurance-card.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Assurance Card Profile","item":"https://kyeprotocol.com/assurance-card.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="evidence-replay" />
+  <meta name="kye-graph-related" content="operating-model,trust,compliance-card" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="KYE Assurance Card Profile™ — turn KYE™ runtime evidence into a living lifecycle assurance record per delegated entity. Owner, intended use, authority model, human involvement, provenance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Assurance Card Profile™ — system cards become executable" />
+  <meta name="twitter:description" content="System cards say what should be assured. KYE™ proves what happened. KYE makes assurance executable." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, KYE Assurance Card Profile™, KYE™" />
 </head>
-<body>
+<body data-page="assurance-card">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="assurance-card"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
-    <span class="hero-pill"><span class="dot"></span> KYE Assurance Card Profile<span class="tm">™</span> &middot; v1.0</span>
+    <span class="hero-pill"><span class="dot"></span> KYE Assurance Card Profile™ &middot; v1.0</span>
     <h1 id="hero-title" style="margin-top:18px">From <span class="accent">system cards</span> to <span class="accent">runtime assurance</span>.</h1>
-    <p class="lede">System cards help organisations document AI risks, responsibilities, provenance, performance, security, limitations and review obligations. KYE<span class="tm">™</span> goes one layer deeper: it generates the runtime authority decisions, state checks, signed Signal Bus<span class="tm">™</span> events, Decision Maps<span class="tm">™</span> and Evidence Packs<span class="tm">™</span> that make assurance cards <strong>verifiable</strong>.</p>
-    <p class="lede" style="margin-top:6px"><strong>KYE Assurance Card Profile<span class="tm">™</span></strong> turns KYE<span class="tm">™</span> runtime evidence into a living assurance record for AI agents, models, tools, workflows, connectors and delegated systems. <strong>KYE<span class="tm">™</span> makes assurance executable.</strong></p>
+    <p class="lede">From system card to runtime assurance. Signed evidence. Scoped to your tenant. Replayable in 60 seconds.</p>
+    <p class="lede" style="margin-top:6px"><strong>KYE Assurance Card Profile™</strong> turns KYE™ runtime evidence into a living assurance record for AI agents, models, tools, workflows, connectors and delegated systems. <strong>KYE™ makes assurance executable.</strong></p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#lifecycle" class="cn-pill"><span class="ms">timeline</span> 8-stage lifecycle</a>
       <a href="#card"      class="cn-pill"><span class="ms">badge</span> Live card preview</a>
-      <a href="#human"     class="cn-pill"><span class="ms">supervisor_account</span> Human Involvement Plan<span class="tm">™</span></a>
+      <a href="#human"     class="cn-pill"><span class="ms">supervisor_account</span> Human Involvement Plan™</a>
       <a href="#provenance" class="cn-pill"><span class="ms">device_hub</span> Provenance &amp; supply chain</a>
       <a href="#review"    class="cn-pill"><span class="ms">event_repeat</span> Review cycle</a>
       <a href="#open-paid" class="cn-pill"><span class="ms">balance</span> Open / paid</a>
     </div>
+    <div class="hero-cta" style="margin-top:18px">
+        <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+        <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+      </div>
   </div>
+    </section>
+  <section class="section" id="plain-take" aria-labelledby="pt-title">
+  <div class="container">
+    <span class="eyebrow">Plain take</span>
+    <h2 id="pt-title">Plain take</h2>
+    <p class="lede">From card to proof. Signed. Scoped. Replayable.</p>
+    <ul class="kt-list">
+      <li>One card per system. One pack per call.</li>
+      <li>Auditors get OSCAL. Same data. Half the time.</li>
+      <li>Regulators get scoped evidence. No raw data.</li>
+      <li>You keep your keys. Always.</li>
+    </ul>
+    </div>
 </section>
+
 
 <section id="why" class="section" aria-labelledby="h-why">
   <div class="container">
     <span class="eyebrow">Why a new layer</span>
     <h2 id="h-why" class="h-section">Model cards are <span class="accent">not enough</span>.</h2>
     <p class="lede">Defence-grade AI assurance work (Alan Turing Institute / Accenture / UK MoD) makes the case directly: model cards are insufficient where models are integrated with platforms, where assumptions change and where multiple models interact. <strong>Agentic systems need more than model cards. They need authority cards, runtime decisions and evidence trails.</strong></p>
-    <p class="lede" style="margin-top:6px">KYE Assurance Card Profile<span class="tm">™</span> sits above the runtime KYE<span class="tm">™</span> stack. It turns the operating-model journey into a living lifecycle record, automates review-cycle triggering against the authority graph, and enforces the human-involvement plan as a runtime policy gate &mdash; not a documentation requirement.</p>
+    <p class="lede" style="margin-top:6px">KYE Assurance Card Profile™ sits above the runtime KYE™ stack. It turns the operating-model journey into a living lifecycle record, automates review-cycle triggering against the authority graph, and enforces the human-involvement plan as a runtime policy gate &mdash; not a documentation requirement.</p>
   </div>
 </section>
 
@@ -54,7 +87,7 @@
   <div class="container">
     <span class="eyebrow">1 &middot; 8-stage lifecycle</span>
     <h2 id="h-lc" class="h-section">Design &rarr; pilot &rarr; deploy &rarr; <span class="accent">monitor &rarr; review &rarr; decommission</span>.</h2>
-    <p class="lede">Each stage emits a signed event onto KYE Signal Bus<span class="tm">™</span> and is recoverable from the audit ledger.</p>
+    <p class="lede">Each stage emits a signed event onto KYE Signal Bus™ and is recoverable from the audit ledger.</p>
     <div class="journey-flow" role="list">
       <div class="journey-step" role="listitem"><span class="journey-num">01</span><div><strong>Design</strong><span><code>KYEAssuranceCard</code> drafted; intended use, prohibited uses, owner, accountable entity declared.</span></div></div>
       <div class="journey-step" role="listitem"><span class="journey-num">02</span><div><strong>Pilot</strong><span>Card moves to <code>pilot</code>. Operating-model adoption pack bound; runtime evidence begins flowing.</span></div></div>
@@ -72,12 +105,12 @@
   <div class="container">
     <span class="eyebrow">2 &middot; Live assurance-card preview</span>
     <h2 id="h-card" class="h-section">Owner. Authority. Human involvement. Provenance. <span class="accent">Evidence.</span></h2>
-    <p class="lede">Every claim on a KYE Assurance Card<span class="tm">™</span> resolves to a runtime artefact a third party can replay offline against a published JWKS.</p>
+    <p class="lede">Every claim on a KYE Assurance Card™ resolves to a runtime artefact a third party can replay offline against a published JWKS.</p>
     <div class="ear-card">
       <div class="ear-head">
         <span class="ms ear-icon">badge</span>
         <div>
-          <p class="ear-eyebrow">KYE Assurance Card<span class="tm">™</span> &middot; preview</p>
+          <p class="ear-eyebrow">KYE Assurance Card™ &middot; preview</p>
           <h3 class="ear-title">Finance Payment Preparation Agent</h3>
         </div>
         <span class="ear-pill ear-pill--pilot">pilot</span>
@@ -104,7 +137,7 @@
 
 <section id="human" class="section alt" aria-labelledby="h-human">
   <div class="container">
-    <span class="eyebrow">3 &middot; KYE Human Involvement Plan<span class="tm">™</span></span>
+    <span class="eyebrow">3 &middot; KYE Human Involvement Plan™</span>
     <h2 id="h-human" class="h-section">Where authorised humans <span class="accent">must</span> review, approve, limit or override.</h2>
     <p class="lede">Six involvement types &middot; nine lifecycle stages. Bypass attempts are denied at runtime and emit a signed <code>kye.human_involvement.bypass_denied</code> event.</p>
     <div class="prim-grid" style="margin-top:14px">
@@ -122,7 +155,7 @@
   <div class="container">
     <span class="eyebrow">4 &middot; Provenance &amp; supply chain</span>
     <h2 id="h-prov" class="h-section">Models. Datasets. Tools. Suppliers. Licences. <span class="accent">Verified.</span></h2>
-    <p class="lede">Every dataset, model, tool, supplier, licence and hardware lineage referenced by an assurance card is bound as <code>KYEProvenanceEvidence</code>. Verification status: <code>verified</code> / <code>partially_verified</code> / <code>unverified</code> / <code>failed</code>. Verification failure emits a signed <code>kye.provenance.verification_failed</code> event onto Signal Bus<span class="tm">™</span>.</p>
+    <p class="lede">Every dataset, model, tool, supplier, licence and hardware lineage referenced by an assurance card is bound as <code>KYEProvenanceEvidence</code>. Verification status: <code>verified</code> / <code>partially_verified</code> / <code>unverified</code> / <code>failed</code>. Verification failure emits a signed <code>kye.provenance.verification_failed</code> event onto Signal Bus™.</p>
     <table class="cmp-table">
       <thead><tr><th>Element</th><th>What is recorded</th><th>Verification methods</th></tr></thead>
       <tbody>
@@ -199,13 +232,14 @@
   <div class="container">
     <span class="eyebrow">6 &middot; Schemas (Apache 2.0, public mirror)</span>
     <h2 id="h-schemas" class="h-section">Six normative objects. <span class="accent">Validated in CI.</span></h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
     <ul class="biz-list" style="margin-top:8px">
-      <li><code><a href="https://kye-protocol.github.io/schemas/assurance-card-profile.json">assurance-card-profile.json</a></code> &mdash; profile manifest</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/assurance-card.json">assurance-card.json</a></code> &mdash; living lifecycle assurance record</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/human-involvement-plan.json">human-involvement-plan.json</a></code> &mdash; KYE Human Involvement Plan<span class="tm">™</span></li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/provenance-evidence.json">provenance-evidence.json</a></code> &mdash; supply-chain + model / dataset / tool lineage</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/assurance-review-cycle.json">assurance-review-cycle.json</a></code> &mdash; scheduled + event-triggered reviews</li>
-      <li><code><a href="https://kye-protocol.github.io/schemas/decommissioning-plan.json">decommissioning-plan.json</a></code> &mdash; retention + off-boarding + cascade revocation</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/assurance-card-profile.json">assurance-card-profile.json</a></code> &mdash; profile manifest</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/assurance-card.json">assurance-card.json</a></code> &mdash; living lifecycle assurance record</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/human-involvement-plan.json">human-involvement-plan.json</a></code> &mdash; KYE Human Involvement Plan™</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/provenance-evidence.json">provenance-evidence.json</a></code> &mdash; supply-chain + model / dataset / tool lineage</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/assurance-review-cycle.json">assurance-review-cycle.json</a></code> &mdash; scheduled + event-triggered reviews</li>
+      <li><code><a href="https://kyeprotocol.com/schemas/decommissioning-plan.json">decommissioning-plan.json</a></code> &mdash; retention + off-boarding + cascade revocation</li>
     </ul>
   </div>
 </section>
@@ -214,44 +248,45 @@
   <div class="container">
     <span class="eyebrow">7 &middot; Open / paid boundary</span>
     <h2 id="h-paid" class="h-section">The contracts are open. <span class="accent">The runtime assurance engine is paid.</span></h2>
+      <p class="lede">One sentence: a signed, replayable proof of decision.</p>
     <div class="bd-grid">
-      <article class="bd-card bd-card--yes" aria-label="Open under Apache 2.0">
+      <article class="bd-card bd-card--yes" aria-label="Open source">
         <header class="bd-card-head">
           <span class="bd-badge bd-badge--yes" aria-hidden="true"><span class="ms">check</span></span>
           <div>
-            <p class="bd-card-eyebrow">Open under Apache 2.0</p>
+            <p class="bd-card-eyebrow">Open source</p>
             <h3 class="bd-card-title">Open</h3>
           </div>
         </header>
         <ul class="bd-list">
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Assurance Card Profile<span class="tm">™</span> schema</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>KYE Assurance Card<span class="tm">™</span> schema</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>KYE Human Involvement Plan<span class="tm">™</span> schema</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Assurance Card Profile™ schema</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>KYE Assurance Card™ schema</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>KYE Human Involvement Plan™ schema</li>
           <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Provenance Evidence schema</li>
           <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Assurance Review Cycle schema</li>
           <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Decommissioning Plan schema</li>
-          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Reason-code dictionary &middot; Signal Bus<span class="tm">™</span> event names</li>
+          <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Reason-code dictionary &middot; Signal Bus™ event names</li>
           <li><span class="ms bd-tick" aria-hidden="true">check_circle</span>Sample assurance cards &middot; basic conformance fixtures</li>
         </ul>
       </article>
       <article class="bd-card bd-card--no" aria-label="Commercial / patent track">
-        <header class="bd-card-head" style="background:linear-gradient(135deg,#5f6b78 0%, #3f4954 100%);">
-          <span class="bd-badge" style="background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.28);" aria-hidden="true"><span class="ms">workspace_premium</span></span>
+        <header class="bd-card-head">
+          <span class="bd-badge" style="border:1px solid rgba(255,255,255,0.28)" aria-hidden="true"><span class="ms">workspace_premium</span></span>
           <div>
             <p class="bd-card-eyebrow">Commercial / patent track</p>
             <h3 class="bd-card-title">Paid</h3>
           </div>
         </header>
         <ul class="bd-list">
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Assurance Card Builder<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Assurance Card Library<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Human Involvement Planner<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Provenance &amp; Supply Chain Evidence App<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Assurance Review Scheduler<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>KYE Governed Use Case Library<span class="tm">™</span></li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Sector packs (defence, public-sector, payments, health)</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>Runtime-evidence binding + review-automation engines</li>
-          <li><span class="ms bd-tick" style="color:#5f6b78" aria-hidden="true">workspace_premium</span>BYOC / on-prem assurance deployment</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Assurance Card Builder™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Assurance Card Library™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Human Involvement Planner™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Provenance &amp; Supply Chain Evidence App™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Assurance Review Scheduler™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>KYE Governed Use Case Library™</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Sector packs (defence, public-sector, payments, health)</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>Runtime-evidence binding + review-automation engines</li>
+          <li><span class="ms bd-tick" aria-hidden="true">workspace_premium</span>BYOC / on-prem assurance deployment</li>
         </ul>
       </article>
     </div>
@@ -262,34 +297,35 @@
   <div class="container">
     <span class="eyebrow">Where to go next</span>
     <h2 id="h-next" class="h-section">Adjacent reading.</h2>
+      <p class="lede">What it is. Why it matters. What to do next.</p>
     <div class="hero-cta" style="margin-top:8px">
-      <a href="operating-model.html" class="btn btn-secondary"><span class="ms">route</span> Operating Model<span class="tm">™</span> &rarr;</a>
-      <a href="continuity.html" class="btn btn-secondary"><span class="ms">trending_up</span> Continuity<span class="tm">™</span> &rarr;</a>
-      <a href="discoverability.html" class="btn btn-secondary"><span class="ms">explore</span> Discoverability<span class="tm">™</span> &rarr;</a>
-      <a href="ontology.html" class="btn btn-secondary"><span class="ms">hub</span> Ontology<span class="tm">™</span> &rarr;</a>
+      <a href="operating-model.html" class="btn btn-secondary"><span class="ms">route</span> Operating Model™ &rarr;</a>
+      <a href="continuity.html" class="btn btn-secondary"><span class="ms">trending_up</span> Continuity™ &rarr;</a>
+      <a href="discoverability.html" class="btn btn-secondary"><span class="ms">explore</span> Discoverability™ &rarr;</a>
+      <a href="ontology.html" class="btn btn-secondary"><span class="ms">hub</span> Ontology™ &rarr;</a>
       <a href="glossary.html#assurance-card" class="btn btn-secondary"><span class="ms">menu_book</span> Glossary &mdash; assurance entries</a>
       <a href="whitepaper.html#sec-7-8" class="btn btn-secondary"><span class="ms">article</span> Whitepaper §7.8</a>
     </div>
   </div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
-<script>
-  (function(){
-    var tabs = document.querySelectorAll('.rc-tab[data-rc]');
-    if (!tabs.length) return;
-    function activate(key){
-      tabs.forEach(function(t){ t.setAttribute('aria-selected', t.getAttribute('data-rc') === key ? 'true' : 'false'); });
-      document.querySelectorAll('[id^="rc-panel-"]').forEach(function(p){
-        if (p.id === 'rc-panel-' + key) p.setAttribute('data-active', '');
-        else p.removeAttribute('data-active');
-      });
-    }
-    tabs.forEach(function(t){ t.addEventListener('click', function(){ activate(t.getAttribute('data-rc')); }); });
-  })();
-</script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" src="assets/assurance-card-tabs.js?v=1779503354" defer></script>
 </body>
 </html>

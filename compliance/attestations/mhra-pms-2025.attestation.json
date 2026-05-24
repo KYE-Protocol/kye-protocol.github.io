@@ -1,0 +1,50 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-05-24T13-26-17-129Z",
+  "framework_ref": "mhra-pms-2025",
+  "framework_display_name": "MHRA Post-Market Surveillance Regulations 2025",
+  "framework_version": "2025-06",
+  "issued_at": "2026-05-24T13:26:17.129Z",
+  "expires_at": "2026-08-22T13:26:17.129Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "mhra-pms-2025",
+    "framework_version": "2025-06",
+    "source": "MHRA Post-Market Surveillance Regulations 2025 (effective June 2025) — UK Statutory Instrument amending MDR 2002 with explicit PMS obligations",
+    "license": null,
+    "total_requirements": 9,
+    "coverage_pct_weighted": 83,
+    "status_counts": {
+      "enforced": 6,
+      "designed": 3,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Post-Market Surveillance": {
+        "total": 9,
+        "enforced": 6,
+        "designed": 3,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 83
+      }
+    }
+  },
+  "evidence_hash": "5c120c074e181341021a105f4979db88975cdfacecf991faa73808b6ae2dffda",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

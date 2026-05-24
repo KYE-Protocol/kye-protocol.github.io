@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI governance — 12 do's and don'ts before procurement signs &middot; KYE Learn&trade;</title>
+  <meta name="description" content="A pre-deployment checklist for procurement, risk, and engineering. What to verify before agents touch a regulated workflow. Twelve items, each with the failure mode." />
+  <link rel="canonical" href="https://kyeprotocol.com/learn/articles/ai-governance-dos-and-donts.html" />
+  <link rel="stylesheet" href="../../styles.css?v=1779503354" />
+  <meta name="kye-graph-parent"  content="learn" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="learn" />
+  <meta name="kye-graph-related" content="ai-governance,frameworks" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="Twelve do's and don'ts for AI governance before procurement signs — each item with the failure mode you'd be approving if you skipped it." />
+  <meta name="keywords" content="AI governance checklist, AI procurement, AI vendor risk, AI agent governance, pre-deployment checklist" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AI governance — 12 do's and don'ts before procurement signs" />
+  <meta property="og:description" content="Pre-deployment checklist with failure modes." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/learn/articles/ai-governance-dos-and-donts.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI governance — 12 do's and don'ts" />
+  <meta name="twitter:description" content="Pre-procurement checklist for AI agents." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI governance — 12 do's and don'ts before procurement signs",
+    "description": "Pre-deployment checklist for AI agents.",
+    "author": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com" },
+    "publisher": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com", "logo": { "@type": "ImageObject", "url": "https://kyeprotocol.com/og.png" } },
+    "datePublished": "2026-05-19",
+    "dateModified": "2026-05-19",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://kyeprotocol.com/learn/articles/ai-governance-dos-and-donts.html" },
+    "image": "https://kyeprotocol.com/og.png"
+  }
+  </script>
+</head>
+<body data-page="learn-dos-and-donts">
+<header class="top-bar" role="banner" data-kye-header data-active="learn"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Learn&trade; &middot; Playbook</span>
+    <h1 style="margin-top:18px">12 do's and don'ts before procurement signs<span class="accent">.</span></h1>
+    <p class="lede">Twelve items every procurement-side reviewer should verify before approving an AI-agent deployment in a regulated workflow. Each item has the failure mode you'd be approving if you skip it.</p>
+    <p class="lede" style="margin-top:12px;color:#94a3b8">Published 2026-05-19 &middot; reviewed 2026-05-19 &middot; ~7-min read</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Do</h2>
+    <ol style="line-height:1.75">
+      <li><strong>Do declare authority before the agent runs.</strong> Each agent has a named, scoped permission to act, granted by a named human principal, with a recorded purpose and an expiry. <em>Failure mode if skipped:</em> the agent acts on ambient permissions you can't audit.</li>
+      <li><strong>Do emit evidence at decision-time.</strong> Purpose, admissibility decision, actor, scope, action, outcome — signed and hash-linked. <em>Failure mode:</em> evidence is reconstructed from logs after the fact and won't survive regulator cross-examination.</li>
+      <li><strong>Do require dual-channel sign-off on irreversibles.</strong> Payments released, schemas migrated, secrets rotated, customer-facing notices sent. Two independent humans through two independent channels. <em>Failure mode:</em> a single phishing compromise becomes a six-figure incident.</li>
+      <li><strong>Do run in shadow mode against a known-good baseline first.</strong> Measure agent quality before enforcement. <em>Failure mode:</em> agent quality discovered in production with customer impact attached.</li>
+      <li><strong>Do attest controls every ≤90 days.</strong> Each control has a named owner, a freshness window, a signed attestation. <em>Failure mode:</em> the SOC 2 lookback finds 8-month gaps in your evidence.</li>
+      <li><strong>Do keep the authority lattice version-controlled.</strong> Every change to who-may-do-what is reviewed + diff'd + reviewed. <em>Failure mode:</em> authority creep, where the lattice silently expands without anyone noticing.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>Don't</h2>
+    <ol start="7" style="line-height:1.75">
+      <li><strong>Don't trust "we have a policy" — ask to see the runtime enforcement.</strong> Policies that aren't enforced are theatre. <em>Failure mode:</em> the policy says one thing, the agents do another, the regulator finds out.</li>
+      <li><strong>Don't conflate model evaluation with action evaluation.</strong> Model quality doesn't tell you whether the agent had the right to act. They are different problems. <em>Failure mode:</em> excellent model, illegal action, fine.</li>
+      <li><strong>Don't let your AI vendor define "AI governance" for you.</strong> The category is regulator-defined now (EU AI Act, ISO 42001, SR 11-7, DORA). Vendor-defined governance is a sales surface. <em>Failure mode:</em> you bought a dashboard, not a control.</li>
+      <li><strong>Don't auto-approve "low-risk" payments or notices.</strong> The "low" in low-risk is the vendor's threshold, not yours. <em>Failure mode:</em> the vendor's threshold turns out to be wrong for your tenant + you can't unwind.</li>
+      <li><strong>Don't accept evidence that's only readable by the vendor.</strong> Replay-Proof™ evidence is verifiable by a third party using only public signatures + the public spec. If you can't verify it yourself, regulators can't either. <em>Failure mode:</em> the vendor goes dark and your audit-trail goes with them.</li>
+      <li><strong>Don't skip the off-ramp.</strong> An AI-governance vendor must publish how to export everything (manifests, dictionaries, evidence packs, attestations) in open formats. <em>Failure mode:</em> vendor lock-in becomes audit lock-in.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>How KYE Protocol&trade; satisfies the checklist</h2>
+    <p>Every item maps to a built-in KYE Protocol™ engine or surface — that's the design. Apply for an <a href="/pilot-apply.html">Audit Pilot™</a> and we run this checklist against your workflow, line by line, on a single scoped pipeline. Output: a written report on which items are covered, which need work, and the staged plan to close the gaps.</p>
+    <p><strong>Next:</strong> <a href="/ai-governance/">back to the AI governance pillar</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer" role="contentinfo" data-kye-footer></footer>
+<script defer src="../../assets/components.js?v=1779503354"></script>
+</body>
+</html>

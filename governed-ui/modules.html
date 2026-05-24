@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE GovernedUI&trade; &mdash; Seven governance modules</title>
+  <meta name="description" content="The seven OPS-suite modules of KYE GovernedUI&trade;: Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval…" />
+  <link rel="canonical" href="https://kyeprotocol.com/governed-ui/modules.html" />
+  <meta name="kye:answers" content="Buyers — what are the seven KYE GovernedUI™ modules? Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval Queue, Authority Drift." />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <meta name="kye-graph-parent"  content="governed-ui" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="governed-ui" />
+  <meta name="kye-graph-related" content="governed-ui,pricing,whitepaper" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE GovernedUI™, GovernedUI" />
+</head>
+<body data-page="governed-ui-modules">
+<header class="top-bar" role="banner" data-kye-header data-active="governed-ui"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Seven OPS modules &middot; Four GTM surfaces</span>
+    <h1 style="margin-top:18px">Every consequential AI-agent action passes through one of these.</h1>
+    <p class="lede">All eleven KYE GovernedUI&trade; modules are declared canonically in <code>private/specs/governedui/manifest.json</code> and verified by the <code>governedui-manifest-alive</code> blocking reconciler. Constitution §36 locks the contract every module MUST satisfy.</p>
+  </div>
+</section>
+
+<style>
+  /* Per-module visual chips: each module card gets a tiny stylised
+     preview so the catalogue reads visually, not as a wall of prose.
+     Pure CSS — no images, no iframes. */
+  .mod-card { display: grid; grid-template-columns: 1fr 260px; gap: 24px; align-items: start; margin: 18px 0; padding: 20px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
+  @media (max-width: 880px) { .mod-card { grid-template-columns: 1fr; } .mod-vis { order: -1; } }
+  .mod-card strong { font-size: var(--type-16); display: block; margin-bottom: 8px; }
+  .mod-card p { margin: 6px 0; line-height: 1.5; font-size: var(--type-13); }
+  .mod-vis { background: color-mix(in srgb, currentColor 4%, transparent); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-height: 140px; display: flex; flex-direction: column; gap: 6px; font-size: var(--type-11); font-family: var(--font-mono); }
+  .mod-vis .head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 6px; border-bottom: 1px solid var(--line); color: var(--text-muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .mod-vis .row { display: flex; justify-content: space-between; padding: 3px 0; color: var(--text); }
+  .mod-vis .row .l { color: var(--text-muted); }
+  .mod-vis .pill { display: inline-block; padding: 1px 6px; border-radius: 999px; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+  .mod-vis .pill.ok { background: color-mix(in srgb, #10b981 18%, transparent); color: #34d399; }
+  .mod-vis .pill.warn { background: color-mix(in srgb, #f59e0b 18%, transparent); color: #fbbf24; }
+  .mod-vis .pill.bad { background: color-mix(in srgb, #ef4444 18%, transparent); color: #fca5a5; }
+  .mod-vis .btns { display:flex; gap: 4px; margin-top: auto; padding-top: 6px; }
+  .mod-vis .btns span { flex:1; text-align:center; padding: 4px 6px; border-radius: 6px; font-size: 10px; font-weight: 700; }
+  .mod-vis .btns .approve { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+  .mod-vis .btns .reject { background: color-mix(in srgb, #ef4444 18%, transparent); color: #fca5a5; border: 1px solid color-mix(in srgb, #ef4444 35%, transparent); }
+  .mod-vis .step { display: flex; align-items: center; gap: 6px; }
+  .mod-vis .step .dot { width: 10px; height: 10px; border-radius: 50%; background: color-mix(in srgb, currentColor 18%, transparent); flex-shrink: 0; }
+  .mod-vis .step.done .dot { background: linear-gradient(135deg, #10b981, #059669); }
+  .mod-vis .step.pending { color: var(--text-muted); }
+  .mod-vis .bar { height: 6px; border-radius: 3px; background: color-mix(in srgb, currentColor 12%, transparent); overflow: hidden; }
+  .mod-vis .bar > i { display: block; height: 100%; background: linear-gradient(90deg, #6366f1, #10b981); }
+  .mod-vis .chip-can { background: color-mix(in srgb, #10b981 14%, transparent); color: #34d399; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+  .mod-vis .chip-need { background: color-mix(in srgb, #f59e0b 14%, transparent); color: #fbbf24; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+  .mod-vis .chip-no { background: color-mix(in srgb, #ef4444 14%, transparent); color: #fca5a5; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+</style>
+
+<section class="section">
+  <div class="container">
+    <h2>OPS suite &mdash; operator-facing governance</h2>
+
+    <article class="mod-card" id="action-approval">
+      <div>
+        <strong>1. Action Approval</strong> &mdash; <em>the killer wedge</em>
+        <p>Pre-action human review of an AI agent's proposed action before it commits. Shows the actor, action class, target system, payload summary, risk level, policy decision, evidence to be retained, and the approval mode. Approve / reject / edit / escalate. Every decision lands in the WORM audit chain.</p>
+        <p><strong>Envelopes:</strong> <code>kye.governedui.action_proposal.v1</code> &middot; <code>kye.governedui.approval.v1</code></p>
+        <p><strong>API:</strong> <code>POST /v1/actions/propose</code> &middot; <code>POST /v1/actions/{id}/{approve,reject,edit,escalate}</code></p>
+      </div>
+      <div class="mod-vis" aria-hidden="true">
+        <div class="head"><span>action_proposal</span><span class="pill warn">high risk</span></div>
+        <div class="row"><span class="l">action</span><span>issue_refund</span></div>
+        <div class="row"><span class="l">amount</span><span>£420.00</span></div>
+        <div class="row"><span class="l">mode</span><span>two_person</span></div>
+        <div class="btns"><span class="approve">Approve</span><span class="reject">Reject</span></div>
+      </div>
+    </article>
+
+    <article class="prim-card" id="entity-passport" style="margin:18px 0">
+      <strong>2. Entity Passport</strong>
+      <p>What an entity is + what it's allowed to do: verification status, authority profile, allowed capabilities, restricted actions, approval-required actions, connected systems, recent activity, trust posture. Visible at-a-glance identity for any agent / human / system / external app.</p>
+      <p><strong>Envelope:</strong> <code>kye.governedui.entity_passport.v1</code></p>
+      <p><strong>API:</strong> <code>GET /v1/entities/{id}/passport</code></p>
+    </article>
+
+    <article class="prim-card" id="authority-scope" style="margin:18px 0">
+      <strong>3. Authority Scope</strong>
+      <p>Three-way <em>can / cannot / needs-approval</em> breakdown for any entity. Computed from the entity's authority profile + active delegations + applicable policies. Visualises cross-agent handoffs (Agent A delegated to Agent B) with the full <code>kye.delegation_chain.v1</code> hop list — scope can never widen at a hop.</p>
+      <p><strong>Envelope:</strong> <code>kye.governedui.authority_scope.v1</code></p>
+      <p><strong>API:</strong> <code>GET /v1/entities/{id}/authority-scope</code></p>
+    </article>
+
+    <article class="prim-card" id="critical-point-review" style="margin:18px 0">
+      <strong>4. Critical Point Review</strong>
+      <p>Heavy-weight review for irreversible / regulated actions. Two-person or two-person-with-legal approval modes; captures alternative paths the agent considered, policy rationale, dual-control approvers, evidence references. The required surface for SR 11-7 four-eyes compliance and EU AI Act Article 14 human oversight.</p>
+      <p><strong>Envelope:</strong> <code>kye.governedui.critical_point_review.v1</code></p>
+      <p><strong>API:</strong> <code>POST /v1/critical-reviews</code> &middot; <code>POST /v1/critical-reviews/{id}/{approve,reject}</code></p>
+    </article>
+
+    <article class="prim-card" id="evidence-timeline" style="margin:18px 0">
+      <strong>5. Evidence Timeline</strong>
+      <p>Replay-proof chain of events from proposal to execute-or-block. Every step (proposed → authority-checked → policy-evaluated → approval-requested → human-decided → executed-or-blocked → audit-sealed) carries a signed envelope hash. A regulator with the timeline + the public verification key can re-derive every verdict offline.</p>
+      <p><strong>Envelope:</strong> <code>kye.governedui.evidence_timeline.v1</code></p>
+      <p><strong>API:</strong> <code>GET /v1/actions/{id}/timeline</code></p>
+    </article>
+
+    <article class="prim-card" id="approval-queue" style="margin:18px 0">
+      <strong>6. Approval Queue</strong>
+      <p>Multi-reviewer queue with pending / high-risk / escalations / second-approval-pending / SLA-breached / evidence-gap views. Routes to managers, compliance, risk, legal, security, or operations based on the action's risk level + the approval mode.</p>
+      <p><strong>API:</strong> <code>GET /v1/approvals/{pending,escalated,sla-breached}</code></p>
+    </article>
+
+    <article class="prim-card" id="authority-drift" style="margin:18px 0">
+      <strong>7. Authority Drift Detector</strong>
+      <p>Surfaces live drift events from the <code>kye-drift-detector</code> Worker — when an agent's behaviour subtly diverges from its declared authority profile (scope creep across small approvals, frequency drift, target drift, semantic drift, etc.). Ten drift dimensions tracked. Critical drift recommends revocation; lesser drifts recommend approval-gating going forward.</p>
+      <p><strong>Envelope:</strong> <code>kye.agency_drift.event.v1</code></p>
+      <p><strong>API:</strong> <code>GET /v1/drift/events</code></p>
+    </article>
+
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>GTM suite &mdash; ecosystem-side discovery</h2>
+    <p>Four surfaces for partner / consultant / trainer / auditor discovery + onboarding. Distinct from the OPS suite (those are the sellable critical-action gates) — these are the network effects.</p>
+
+    <ul class="biz-list">
+      <li><strong>Consultants Surface</strong> &mdash; discovery, onboarding, certification, attribution. <code>kye-consultant-agent</code> backed.</li>
+      <li><strong>Trainers Surface</strong> &mdash; cohort management + completion attestation. <code>kye-trainer-agent</code> backed.</li>
+      <li><strong>Auditors Surface</strong> &mdash; Replay-Proof verification console for external auditors / regulators.</li>
+      <li><strong>Partners Surface</strong> &mdash; partner registry, deal registration, attribution windows.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Approval modes (LOCKED, constitution §36 §6)</h2>
+    <table class="kye-table" style="width:100%">
+      <thead><tr><th>Mode</th><th>When</th><th>Constitution</th></tr></thead>
+      <tbody>
+        <tr><td><code>none</code></td><td>Policy auto-allowed, no human gate</td><td>§12 PDP admission</td></tr>
+        <tr><td><code>single_approver</code></td><td>Default for <code>risk_level: medium</code></td><td>§27 §4</td></tr>
+        <tr><td><code>two_person</code></td><td><code>risk_level: high</code> (SR 11-7 four-eyes)</td><td>§0.4 banking-grade</td></tr>
+        <tr><td><code>two_person_with_legal</code></td><td><code>risk_level: critical</code> + regulated data</td><td>§0.4 + §31 Data Governance</td></tr>
+        <tr><td><code>delegated</code></td><td>Approval delegated to a downstream role</td><td>§14 delegations</td></tr>
+        <tr><td><code>auto</code></td><td>Reserved; forbidden at <code>risk_level: high</code>+</td><td>§12</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2>Meta-governance gate (§36 §9, LOCKED)</h2>
+    <p>Any <code>action_proposal</code> with <code>action_type</code> in <code>{delegate_authority, modify_own_authority}</code> where <code>actor_id == grantee_id</code> (or the target authority profile is the actor's own) is rejected at the PDP gate with <code>reason_code: meta_governance_violation</code>. No human approval can override this; the operator must invoke the explicit break-glass flow which is itself audited separately.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>How to engage</h2>
+    <ul class="biz-list">
+      <li><a href="../pilot-apply.html">Apply for a paid pilot &rarr;</a></li>
+      <li><a href="pricing.html">See the five-tier pricing ladder &rarr;</a></li>
+      <li><a href="../governed-ui.html">Back to KYE GovernedUI&trade; overview &rarr;</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

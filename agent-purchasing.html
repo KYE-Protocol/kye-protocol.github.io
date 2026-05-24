@@ -1,40 +1,54 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce</title>
-  <meta name="description" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer around the agent action — complementary to payment rails, not a replacement." />
+  <meta name="description" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer…" />
   <meta name="keywords" content="agent purchasing, agentic commerce, AI agent payments, delegated payment authority, virtual card token, tokenised card, agent purchasing, KYE Protocol, Authority Finality, payment authority" />
-  <link rel="canonical" href="https://kye-protocol.github.io/agent-purchasing.html" />
+  <link rel="canonical" href="https://kyeprotocol.com/agent-purchasing.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Protocol™ — Agent Purchasing reference architecture" />
   <meta property="og:description" content="Before the payment is authorised, prove the agent was authorised. Independent reference architecture for AI-agent purchasing on tokenised payment instruments." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/agent-purchasing.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/agent-purchasing.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Agent Purchasing","item":"https://kye-protocol.github.io/agent-purchasing.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Agent Purchasing","item":"https://kyeprotocol.com/agent-purchasing.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="sectors" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="purpose-scope" />
+  <meta name="kye-graph-related" content="open-banking,usecases,wallet" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer around the agent action — complementary to pay" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Agent Purchasing reference architecture" />
+  <meta name="twitter:description" content="Before the payment is authorised, prove the agent was authorised. Independent reference architecture for AI-agent purchasing on tokenised payment instruments." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
 </head>
-<body>
+<body data-page="agent-purchasing">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="agent-purchasing"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Reference architecture &middot; agent purchasing</span>
     <h1 id="hero-title" style="margin-top:18px">Before the payment is authorised, <span class="accent">prove the agent was authorised</span>.</h1>
-    <p class="lede">Independent reference architecture for an AI agent purchasing on behalf of a customer or business using a tokenised payment instrument. KYE Protocol<span class="tm">™</span> provides the authority &middot; state &middot; decision &middot; evidence layer around the agent action &mdash; complementary to payment rails and verifiable-intent layers, never a replacement.</p>
-    <p class="lede" style="margin-top:8px;font-style:italic;color:var(--accent);font-weight:600">Payment rails move money. Verifiable intent proves customer intent. KYE<span class="tm">™</span> proves delegated authority.</p>
+    <p class="lede">Independent reference architecture for an AI agent purchasing on behalf of a customer or business using a tokenised payment instrument. KYE Protocol™ provides the authority &middot; state &middot; decision &middot; evidence layer around the agent action &mdash; complementary to payment rails and verifiable-intent layers, never a replacement.</p>
+    <p class="lede" style="margin-top:8px; font-style:italic; font-weight:600">Payment rails move money. Verifiable intent proves customer intent. KYE™ proves delegated authority.</p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#context"   class="cn-pill"><span class="ms">public</span> Public market context</a>
       <a href="#question"  class="cn-pill"><span class="ms">help</span> Authority question</a>
-      <a href="#fit"       class="cn-pill"><span class="ms">filter_center_focus</span> Where KYE<span class="tm">™</span> fits</a>
+      <a href="#fit"       class="cn-pill"><span class="ms">filter_center_focus</span> Where KYE™ fits</a>
       <a href="#model"     class="cn-pill"><span class="ms">data_object</span> Object model</a>
       <a href="#flow"      class="cn-pill"><span class="ms">timeline</span> Decision flow</a>
       <a href="#simulator" class="cn-pill"><span class="ms">science</span> Try the simulator</a>
@@ -51,19 +65,19 @@
     <p class="lede">Public agentic-commerce announcements demonstrate that AI agents are entering real payment flows on infrastructure designed for trusted, scoped agent actions. Each item below quotes the issuing organisation&rsquo;s own press release; we link the primary source so you can verify every claim:</p>
     <ul class="who-bullets">
       <li>
-        <strong>Mastercard Agent Pay</strong> &mdash; announced <strong>29 April 2025</strong> as Mastercard&rsquo;s &ldquo;Agentic Payments Program&rdquo;. Mastercard describes the program as &ldquo;groundbreaking&hellip; integrates with agentic AI to revolutionize commerce&rdquo; and introduces <em>Mastercard Agentic Tokens</em> built on existing tokenization that powers mobile contactless and Mastercard Payment Passkeys. Initial partners named in the press release: <strong>Microsoft, Stripe, Google, Ant International&rsquo;s Antom, Braintree, IBM, OnePay</strong>. <a href="https://www.mastercard.com/global/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Mastercard press release &rarr;</a>
+        <strong>Mastercard Agent Pay</strong> &mdash; announced <strong>29 April 2025</strong> as Mastercard&rsquo;s &ldquo;Agentic Payments Program&rdquo;. Mastercard describes the program as &ldquo;groundbreaking&hellip; integrates with agentic AI to revolutionize commerce&rdquo; and introduces <em>Mastercard Agentic Tokens</em> built on existing tokenization that powers mobile contactless and Mastercard Payment Passkeys. Initial partners named in the press release: <strong>Microsoft, Stripe, Google, Ant International&rsquo;s Antom, Braintree, IBM, OnePay</strong>. <a href="https://www.mastercard.com/global/en/news-and-trends/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai.html" target="_blank" rel="noopener" style="text-decoration:underline">Mastercard press release &rarr;</a>
       </li>
       <li>
-        <strong>Mastercard Verifiable Intent</strong> &mdash; announced <strong>5 March 2026</strong>, <strong>co-developed with Google</strong>; Mastercard describes it as &ldquo;a new open, standards-based trust layer for agentic commerce&rdquo; that &ldquo;links identity, intent, and action into a single, privacy-preserving record&rdquo; using a Selective Disclosure privacy mechanism. Aligned with Google&rsquo;s Agent Payments Protocol (AP2) and Universal Commerce Protocol (UCP); described as protocol-agnostic. Public industry support cited in the announcement: <strong>Adyen, Fiserv, Worldpay</strong>. The framework is open-sourced at <a href="https://verifiableintent.dev/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">verifiableintent.dev</a>. <a href="https://www.mastercard.com/global/en/news-and-trends/stories/2026/verifiable-intent.html" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Mastercard story &rarr;</a>
+        <strong>Mastercard Verifiable Intent</strong> &mdash; announced <strong>5 March 2026</strong>, <strong>co-developed with Google</strong>; Mastercard describes it as &ldquo;a new open, standards-based trust layer for agentic commerce&rdquo; that &ldquo;links identity, intent, and action into a single, privacy-preserving record&rdquo; using a Selective Disclosure privacy mechanism. Aligned with Google&rsquo;s Agent Payments Protocol (AP2) and Universal Commerce Protocol (UCP); described as protocol-agnostic. Public industry support cited in the announcement: <strong>Adyen, Fiserv, Worldpay</strong>. The framework is open-sourced at <a href="https://verifiableintent.dev/" target="_blank" rel="noopener" style="text-decoration:underline">verifiableintent.dev</a>. <a href="https://www.mastercard.com/global/en/news-and-trends/stories/2026/verifiable-intent.html" target="_blank" rel="noopener" style="text-decoration:underline">Mastercard story &rarr;</a>
       </li>
       <li>
-        <strong>Banco Santander &times; Mastercard live AI-agent payment</strong> &mdash; announced <strong>2 March 2026</strong>. Santander and Mastercard describe the transaction as &ldquo;Europe&rsquo;s first live end-to-end payment executed by an AI agent&rdquo; and &ldquo;the first agentic payment carried out within a regulated banking framework&rdquo;. The pilot uses Mastercard Agent Pay; integrates Microsoft Azure OpenAI Service and Microsoft Copilot Studio; ran through Santander&rsquo;s live payments infrastructure. Both organisations explicitly note it is a pilot, not a commercial rollout. <a href="https://www.mastercard.com/news/europe/en/newsroom/press-releases/en/2026/santander-and-mastercard-complete-europe-s-first-live-end-to-end-payment-executed-by-an-ai-agent/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Mastercard press release &rarr;</a> &middot; <a href="https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Santander press release &rarr;</a>
+        <strong>Banco Santander &times; Mastercard live AI-agent payment</strong> &mdash; announced <strong>2 March 2026</strong>. Santander and Mastercard describe the transaction as &ldquo;Europe&rsquo;s first live end-to-end payment executed by an AI agent&rdquo; and &ldquo;the first agentic payment carried out within a regulated banking framework&rdquo;. The pilot uses Mastercard Agent Pay; integrates Microsoft Azure OpenAI Service and Microsoft Copilot Studio; ran through Santander&rsquo;s live payments infrastructure. Both organisations explicitly note it is a pilot, not a commercial rollout. <a href="https://www.mastercard.com/news/europe/en/newsroom/press-releases/en/2026/santander-and-mastercard-complete-europe-s-first-live-end-to-end-payment-executed-by-an-ai-agent/" target="_blank" rel="noopener" style="text-decoration:underline">Mastercard press release &rarr;</a> &middot; <a href="https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent" target="_blank" rel="noopener" style="text-decoration:underline">Santander press release &rarr;</a>
       </li>
       <li>
-        <strong>Visa Trusted Agent Protocol (TAP)</strong> &mdash; announced <strong>14 October 2025</strong> by Visa with 10+ partners; Visa describes it as &ldquo;a foundational framework for agentic commerce that enables secure communication between AI agents and merchants during every step of a transaction&rdquo;. Built on the HTTP Message Signature standard; aligned with the Web Bot Auth proposal; co-developed with <strong>Cloudflare</strong>. Reference implementation open-source on GitHub. <a href="https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Visa investor announcement &rarr;</a> &middot; <a href="https://github.com/visa/trusted-agent-protocol" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">visa/trusted-agent-protocol &rarr;</a>
+        <strong>Visa Trusted Agent Protocol (TAP)</strong> &mdash; announced <strong>14 October 2025</strong> by Visa with 10+ partners; Visa describes it as &ldquo;a foundational framework for agentic commerce that enables secure communication between AI agents and merchants during every step of a transaction&rdquo;. Built on the HTTP Message Signature standard; aligned with the Web Bot Auth proposal; co-developed with <strong>Cloudflare</strong>. Reference implementation open-source on GitHub. <a href="https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx" target="_blank" rel="noopener" style="text-decoration:underline">Visa investor announcement &rarr;</a> &middot; <a href="https://github.com/visa/trusted-agent-protocol" target="_blank" rel="noopener" style="text-decoration:underline">visa/trusted-agent-protocol &rarr;</a>
       </li>
     </ul>
-    <p class="lede" style="margin-top:14px">These independent initiatives validate one shared thesis: <em>if agents can buy on behalf of people or businesses, the ecosystem needs a standard way to prove delegated authority, scope, state, decisioning, and evidence</em> &mdash; <em>before</em> the payment-network rules execute. KYE Protocol<span class="tm">™</span> sits at exactly that layer; it composes with each of the initiatives above without claiming any of them as a partner or endorser. See the disclaimer in &sect;8.</p>
+    <p class="lede" style="margin-top:14px">These independent initiatives validate one shared thesis: <em>if agents can buy on behalf of people or businesses, the ecosystem needs a standard way to prove delegated authority, scope, state, decisioning, and evidence</em> &mdash; <em>before</em> the payment-network rules execute. KYE Protocol™ sits at exactly that layer; it composes with each of the initiatives above without claiming any of them as a partner or endorser. See the disclaimer in &sect;8.</p>
   </div></div>
 </section>
 
@@ -82,15 +96,15 @@
       <li>What was the agent&rsquo;s state at the time of action?</li>
       <li>What signed evidence proves the decision?</li>
     </ul>
-    <p class="lede" style="margin-top:14px">A bank, issuer, merchant, network, auditor, court, or regulator who later wants to replay any one purchase needs all eight answers in a single replayable artefact. That is the gap KYE Protocol<span class="tm">™</span> closes.</p>
+    <p class="lede" style="margin-top:14px">A bank, issuer, merchant, network, auditor, court, or regulator who later wants to replay any one purchase needs all eight answers in a single replayable artefact. That is the gap KYE Protocol™ closes.</p>
   </div></div>
 </section>
 
 <section id="fit" class="section" aria-labelledby="h-fit">
-        <span class="eyebrow">Section 3 &middot; where KYE<span class="tm">™</span> fits</span>
-    <h2 id="h-fit" class="h-section">Authority Finality<span class="tm">™</span>, before payment finality.</h2>
+        <span class="eyebrow">Section 3 &middot; where KYE™ fits</span>
+    <h2 id="h-fit" class="h-section">Authority Finality™, before payment finality.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">KYE Protocol<span class="tm">™</span> does <strong>not</strong> process the card payment, issue the card, replace tokenisation, run fraud scoring, replace SCA, or replace issuer authorisation. It is the <strong>authority + state + decision + evidence layer</strong> around the agent action.</p>
+    <p class="lede">KYE Protocol™ does <strong>not</strong> process the card payment, issue the card, replace tokenisation, run fraud scoring, replace SCA, or replace issuer authorisation. It is the <strong>authority + state + decision + evidence layer</strong> around the agent action.</p>
     <pre class="ob-stack">  Customer / Cardholder
         &darr; <em>delegates limited authority</em>
   AI Purchasing Agent
@@ -99,19 +113,20 @@
         &darr; <em>against</em>
   Card Token + Merchant + Basket
         &darr; <em>checked by</em>
-  KYE<span class="tm">™</span> Authority Decision
+  KYE™ Authority Decision
         &darr; <em>returns</em>
   allow / deny / require_approval
         &darr; <em>then</em>
   Bank / Issuer / Card processor authorises payment
         &darr; <em>and emits</em>
-  Decision Map<span class="tm">™</span> + Evidence Pack</pre>
+  Decision Map™ + Evidence Pack</pre>
   </div></div>
 </section>
 
 <section id="model" class="section alt" aria-labelledby="h-model">
-        <span class="eyebrow">Section 4 &middot; KYE<span class="tm">™</span> object model</span>
+        <span class="eyebrow">Section 4 &middot; KYE™ object model</span>
     <h2 id="h-model" class="h-section">Every purchase resolves into eight objects.</h2>
+      <p class="lede">You get a canonical, signed projection of Every purchase resolves into eight objects — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
   <div class="section-body"><div class="container">
     <ul class="who-bullets">
       <li><strong>Principal entity</strong> &mdash; cardholder or business (<code data-code="urn">kye:human:bank-z.eu:psu:alice-meier</code> / <code data-code="urn">kye:business:bank-z.eu:corp:acme-treasury-gmbh</code>).</li>
@@ -121,7 +136,7 @@
       <li><strong>Scope</strong> &mdash; amount cap, merchant allowlist, MCC allowlist + blocklist, jurisdiction, time window, approval threshold.</li>
       <li><strong>State</strong> &mdash; six dimensions: agent lifecycle, credential, authority, delegation, recovery, risk.</li>
       <li><strong>Decision</strong> &mdash; one of <code data-code="allow">allow_with_constraints</code>, <code data-code="approve">require_approval</code>, <code data-code="deny">deny</code>, with reason code.</li>
-      <li><strong>Evidence</strong> &mdash; signed audit event, payload hash, receipt reference, Decision Map<span class="tm">™</span>, Evidence Pack<span class="tm">™</span>.</li>
+      <li><strong>Evidence</strong> &mdash; signed audit event, payload hash, receipt reference, Decision Map™, Evidence Pack™.</li>
     </ul>
   </div></div>
 </section>
@@ -129,17 +144,18 @@
 <section id="flow" class="section" aria-labelledby="h-flow">
         <span class="eyebrow">Section 5 &middot; runtime decision flow</span>
     <h2 id="h-flow" class="h-section">Seven steps from purchase intent to signed proof.</h2>
+      <p class="lede">You get a canonical, signed projection of Seven steps from purchase intent to signed proof — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
   <div class="section-body"><div class="container">
     <div class="fv" data-flow-viz="agent-purchasing" aria-label="Animated agent-backed card-purchasing flow"></div>
     <details class="fv-details" style="margin-top:14px"><summary>Step-by-step text version</summary>
     <ol class="ob-flow" style="margin-top:14px">
       <li><span class="ob-step">1.</span> Agent prepares the purchase: merchant, basket, amount, currency, delivery address, payment instrument.</li>
       <li><span class="ob-step">2.</span> Agent submits a signed purchase request &mdash; <code data-code="endpoint">POST /v1/runtime/authorize</code>.</li>
-      <li><span class="ob-step">3.</span> KYE<span class="tm">™</span> resolves customer + agent + card token + capability + scope.</li>
-      <li><span class="ob-step">4.</span> KYE<span class="tm">™</span> evaluates state, delegation, authority, and policy.</li>
-      <li><span class="ob-step">5.</span> KYE<span class="tm">™</span> returns <code data-code="allow">allow_with_constraints</code> &middot; <code data-code="approve">require_approval</code> &middot; <code data-code="deny">deny</code> with reason (e.g. <code data-code="field">merchant_category_blocked</code>, <code data-code="field">amount_above_agent_threshold</code>).</li>
+      <li><span class="ob-step">3.</span> KYE™ resolves customer + agent + card token + capability + scope.</li>
+      <li><span class="ob-step">4.</span> KYE™ evaluates state, delegation, authority, and policy.</li>
+      <li><span class="ob-step">5.</span> KYE™ returns <code data-code="allow">allow_with_constraints</code> &middot; <code data-code="approve">require_approval</code> &middot; <code data-code="deny">deny</code> with reason (e.g. <code data-code="field">merchant_category_blocked</code>, <code data-code="field">amount_above_agent_threshold</code>).</li>
       <li><span class="ob-step">6.</span> Bank / payment stack continues with normal card-issuer authorisation.</li>
-      <li><span class="ob-step">7.</span> KYE<span class="tm">™</span> emits the audit event + Decision Map<span class="tm">™</span> + Evidence Pack<span class="tm">™</span> to the audit chain.</li>
+      <li><span class="ob-step">7.</span> KYE™ emits the audit event + Decision Map™ + Evidence Pack™ to the audit chain.</li>
     </ol>
     </details>
   </div></div>
@@ -147,9 +163,9 @@
 
 <section id="simulator" class="section alt" aria-labelledby="h-sim">
         <span class="eyebrow">Section 5b &middot; try it yourself</span>
-    <h2 id="h-sim" class="h-section">Change the inputs. <span class="accent">Watch KYE<span class="tm">™</span> decide.</span></h2>
+    <h2 id="h-sim" class="h-section">Change the inputs. <span class="accent">Watch KYE™ decide.</span></h2>
   <div class="section-body"><div class="container">
-    <p class="lede">Adjust the agent state, customer authority, merchant, basket amount, customer-set approval threshold, card / token state, or risk state. The runtime decision, the first signed webhook KYE<span class="tm">™</span> would emit, and an evidence-pack preview update live. Decision logic is intentionally simplified for clarity &mdash; production runtime semantics live in the gateway, never on a marketing page.</p>
+    <p class="lede">Adjust the agent state, customer authority, merchant, basket amount, customer-set approval threshold, card / token state, or risk state. The runtime decision, the first signed webhook KYE™ would emit, and an evidence-pack preview update live. Decision logic is intentionally simplified for clarity &mdash; production runtime semantics live in the gateway, never on a marketing page.</p>
     <div data-agent-sim style="margin-top:18px"></div>
   </div></div>
 </section>
@@ -173,19 +189,20 @@
       <li>payload hash + signature</li>
       <li>audit-chain entry pointer</li>
       <li>receipt reference (if execute completed)</li>
-      <li>full Decision Map<span class="tm">™</span></li>
+      <li>full Decision Map™</li>
     </ul>
-    <p class="lede" style="margin-top:14px">The Evidence Pack<span class="tm">™</span> lets the bank later prove either: <em>&ldquo;the agent was allowed to do this specific purchase at this specific time under this specific authority&rdquo;</em> &mdash; or, equally importantly, <em>&ldquo;the agent was not allowed; the transaction should have been blocked or escalated.&rdquo;</em></p>
+    <p class="lede" style="margin-top:14px">The Evidence Pack™ lets the bank later prove either: <em>&ldquo;the agent was allowed to do this specific purchase at this specific time under this specific authority&rdquo;</em> &mdash; or, equally importantly, <em>&ldquo;the agent was not allowed; the transaction should have been blocked or escalated.&rdquo;</em></p>
   </div></div>
 </section>
 
 <section id="why-banks" class="section" aria-labelledby="h-wb">
         <span class="eyebrow">Section 7 &middot; why banks care</span>
     <h2 id="h-wb" class="h-section">Eight teams that read this artefact.</h2>
+      <p class="lede">You get a canonical, signed projection of Eight teams that read this artefact — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
   <div class="section-body"><div class="container">
     <ul class="who-bullets">
-      <li><strong>Agent-purchase disputes</strong> &mdash; complainant says the agent overstepped. Pull the Evidence Pack<span class="tm">™</span>; replay offline.</li>
-      <li><strong>Chargebacks</strong> &mdash; merchant challenges a refund. The Decision Map<span class="tm">™</span> shows why the purchase was authorised in the first place.</li>
+      <li><strong>Agent-purchase disputes</strong> &mdash; complainant says the agent overstepped. Pull the Evidence Pack™; replay offline.</li>
+      <li><strong>Chargebacks</strong> &mdash; merchant challenges a refund. The Decision Map™ shows why the purchase was authorised in the first place.</li>
       <li><strong>Fraud investigation</strong> &mdash; SIU walks the chain agent &rarr; agent state &rarr; delegation &rarr; principal in seconds.</li>
       <li><strong>Consumer protection</strong> &mdash; regulator audits the merchant-allowlist + amount-cap behaviour against the holder&rsquo;s consent.</li>
       <li><strong>Merchant assurance</strong> &mdash; merchant proves the AI agent that hit their checkout was a real delegated agent of a real cardholder.</li>
@@ -198,25 +215,26 @@
 
 <section id="not" class="section alt" aria-labelledby="h-not">
         <span class="eyebrow">Honest non-goals</span>
-    <h2 id="h-not" class="h-section">What KYE<span class="tm">™</span> does <em>not</em> do.</h2>
+    <h2 id="h-not" class="h-section">What KYE™ does <em>not</em> do.</h2>
   <div class="section-body"><div class="container">
     <ul class="who-bullets">
-      <li>KYE<span class="tm">™</span> does not store raw card numbers (PANs).</li>
-      <li>KYE<span class="tm">™</span> does not process the payment.</li>
-      <li>KYE<span class="tm">™</span> is not the issuer processor, the wallet custodian, the SCA flow, or the fraud engine.</li>
-      <li>KYE<span class="tm">™</span> does not replace card-network rules.</li>
-      <li>KYE<span class="tm">™</span> does not replace customer consent UX.</li>
+      <li>KYE™ does not store raw card numbers (PANs).</li>
+      <li>KYE™ does not process the payment.</li>
+      <li>KYE™ is not the issuer processor, the wallet custodian, the SCA flow, or the fraud engine.</li>
+      <li>KYE™ does not replace card-network rules.</li>
+      <li>KYE™ does not replace customer consent UX.</li>
     </ul>
-    <p class="lede" style="margin-top:14px"><strong>KYE<span class="tm">™</span> governs:</strong> agent authority &middot; card-token authority &middot; purchase capability &middot; scope limits &middot; state &middot; decision &middot; audit &middot; evidence &middot; revocation. That keeps the protocol correctly scoped.</p>
+    <p class="lede" style="margin-top:14px"><strong>KYE™ governs:</strong> agent authority &middot; card-token authority &middot; purchase capability &middot; scope limits &middot; state &middot; decision &middot; audit &middot; evidence &middot; revocation. That keeps the protocol correctly scoped.</p>
   </div></div>
 </section>
 
 <section id="disclaimer" class="section" aria-labelledby="h-dis">
         <span class="eyebrow">Section 8 &middot; disclaimer</span>
     <h2 id="h-dis" class="h-section">Independent reference architecture, not endorsement.</h2>
+      <p class="lede">You get a canonical, signed projection of Independent reference architecture, not endorsement — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
   <div class="section-body"><div class="container">
     <div class="cn-card cn-card-featured">
-      <p class="cn-def" style="font-size:13px;line-height:1.6"><strong>Disclaimer.</strong> This page is an <em>independent illustrative analysis</em> of public agentic-commerce announcements, with every primary claim cited to its issuing organisation&rsquo;s own press release in &sect;1. KYE Protocol<span class="tm">™</span> is <strong>not affiliated with, sponsored by, endorsed by, or approved by</strong> Mastercard, Visa, Banco Santander, Microsoft, Google, Stripe, Ant International / Antom, Braintree, IBM, OnePay, Adyen, Fiserv, Worldpay, Cloudflare, the FIDO Alliance, EMVCo, or any payment network, issuer, acquirer, merchant, processor, or standards body referenced on this page. Mastercard Agent Pay<span class="tm">™</span>, Mastercard Verifiable Intent<span class="tm">™</span>, Mastercard Agentic Tokens<span class="tm">™</span>, Visa Trusted Agent Protocol<span class="tm">™</span>, Google Agent Payments Protocol (AP2)<span class="tm">™</span>, Universal Commerce Protocol (UCP)<span class="tm">™</span>, Microsoft Azure OpenAI Service<span class="tm">™</span>, Microsoft Copilot Studio<span class="tm">™</span>, and all other third-party names and trademarks belong to their respective owners. The references on this page are <em>public market context only</em> &mdash; not a statement of partnership, integration, technical compatibility, or product approval. Readers should rely on the cited primary sources for canonical product behaviour. KYE Protocol<span class="tm">™</span> is independently developed and published Apache 2.0.</p>
+      <p class="cn-def" style="font-size: var(--type-13);line-height:1.6"><strong>Disclaimer.</strong> This page is an <em>independent illustrative analysis</em> of public agentic-commerce announcements, with every primary claim cited to its issuing organisation&rsquo;s own press release in &sect;1. KYE Protocol™ is <strong>not affiliated with, sponsored by, endorsed by, or approved by</strong> Mastercard, Visa, Banco Santander, Microsoft, Google, Stripe, Ant International / Antom, Braintree, IBM, OnePay, Adyen, Fiserv, Worldpay, Cloudflare, the FIDO Alliance, EMVCo, or any payment network, issuer, acquirer, merchant, processor, or standards body referenced on this page. Mastercard Agent Pay™, Mastercard Verifiable Intent™, Mastercard Agentic Tokens™, Visa Trusted Agent Protocol™, Google Agent Payments Protocol (AP2)™, Universal Commerce Protocol (UCP)™, Microsoft Azure OpenAI Service™, Microsoft Copilot Studio™, and all other third-party names and trademarks belong to their respective owners. The references on this page are <em>public market context only</em> &mdash; not a statement of partnership, integration, technical compatibility, or product approval. Readers should rely on the cited primary sources for canonical product behaviour. KYE Protocol™ is independently developed and published Apache 2.0.</p>
     </div>
   </div></div>
 </section>
@@ -224,6 +242,7 @@
 <section id="next" class="section alt" aria-labelledby="h-next">
         <span class="eyebrow">Where to go next</span>
     <h2 id="h-next" class="h-section">Adjacent reading.</h2>
+      <p class="lede">You get a canonical, signed projection of Adjacent reading — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
   <div class="section-body"><div class="container">
     <div class="hero-cta" style="margin-top:8px">
       <a href="open-banking.html"          class="btn btn-primary"><span class="ms">payments</span> Open-banking flow &rarr;</a>
@@ -236,9 +255,22 @@
   </div></div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

@@ -1,43 +1,68 @@
 {
   "linkset": [
     {
-      "anchor": "https://kye-protocol.github.io/",
+      "anchor": "https://kyeprotocol.com/",
       "service-desc": [
         {
-          "href": "https://github.com/KYE-Protocol/app/raw/main/private/specs/openapi/kye-core-v1.yaml",
+          "href": "https://kyeprotocol.com/openapi/core.openapi.yaml",
           "type": "application/yaml",
           "title": "KYE Protocol Core OpenAPI v1.0"
         },
         {
-          "href": "https://github.com/KYE-Protocol/app/raw/main/private/specs/payments/openapi/kye-payments-v1.yaml",
+          "href": "https://kyeprotocol.com/openapi/state.openapi.yaml",
           "type": "application/yaml",
-          "title": "KYE Protocol Payments OpenAPI v1.0"
+          "title": "KYE Protocol State OpenAPI v1.0"
+        },
+        {
+          "href": "https://kyeprotocol.com/openapi/state-library.openapi.yaml",
+          "type": "application/yaml",
+          "title": "KYE Protocol State Library OpenAPI v1.0"
+        },
+        {
+          "href": "https://kyeprotocol.com/openapi/consultant-programme.openapi.yaml",
+          "type": "application/yaml",
+          "title": "KYE Protocol Consultant Programme OpenAPI v1.0"
+        },
+        {
+          "href": "https://kyeprotocol.com/openapi/scenario-testing.openapi.yaml",
+          "type": "application/yaml",
+          "title": "KYE Protocol Scenario Testing OpenAPI v1.0"
+        },
+        {
+          "href": "https://kyeprotocol.com/openapi/reality-coupling.openapi.yaml",
+          "type": "application/yaml",
+          "title": "KYE Protocol Reality Coupling OpenAPI v1.0"
+        },
+        {
+          "href": "https://kyeprotocol.com/openapi/native-engines.openapi.yaml",
+          "type": "application/yaml",
+          "title": "KYE Protocol Native Engines OpenAPI v1.0"
         }
       ],
       "service-doc": [
         {
-          "href": "https://kye-protocol.github.io/whitepaper.html",
+          "href": "https://kyeprotocol.com/whitepaper.html",
           "type": "text/html",
           "title": "KYE Protocol Whitepaper v1.0"
         },
         {
-          "href": "https://github.com/KYE-Protocol/.github/blob/main/CONTRIBUTING.md",
-          "type": "text/markdown",
-          "title": "Contributing guide"
+          "href": "https://kyeprotocol.com/docs.html",
+          "type": "text/html",
+          "title": "KYE Developer Documentation"
         }
       ],
       "service-meta": [
         {
-          "href": "https://kye-protocol.github.io/.well-known/kye",
+          "href": "https://kyeprotocol.com/.well-known/kye",
           "type": "application/json",
           "title": "KYE Protocol discovery document (JWKS, profile list, conformance version)"
         }
       ],
       "status": [
         {
-          "href": "https://kye-protocol.github.io/.well-known/health",
-          "type": "application/json",
-          "title": "Reference Gateway health"
+          "href": "https://kyeprotocol.com/status.html",
+          "type": "text/html",
+          "title": "KYE Protocol live status + run history"
         }
       ]
     }

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Shadow Mode™ — Observe AI-agent actions, suppress side effects</title>
+  <meta name="description" content="KYE Shadow Mode™ — the runtime flag that suppresses side effects at the Commit Boundary while still running every Authority, Purpose and Decision Engine…" />
+  <meta name="keywords" content="KYE Shadow Mode, shadow mode AI, suppress side effects, observe AI agent, AI agent dry run, runtime audit AI agent" />
+  <link rel="canonical" href="https://kyeprotocol.com/shadow-mode.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Shadow Mode™" />
+  <meta property="og:description" content="Run every Authority, Purpose and Decision Engine check. Suppress the side effect. Promote to enforce only on opt-in." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/shadow-mode.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Audit Pilot","item":"https://kyeprotocol.com/ai-agent-auditability.html"},{"@type":"ListItem","position":3,"name":"Shadow Mode","item":"https://kyeprotocol.com/shadow-mode.html"}]}</script>
+  <meta name="kye-graph-parent"  content="ai-agent-auditability" />
+  <meta name="kye-graph-surface" content="audit-pilot" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="ai-agent-auditability,financial-services,evidence-pack-demo" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="A flag, not new code — KYE Shadow Mode™ — the runtime flag that suppresses side effects at the Commit Boundary while still running every Authority, Purpose and Decision Engine check" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Shadow Mode™" />
+  <meta name="twitter:description" content="Run every Authority, Purpose and Decision Engine check. Suppress the side effect. Promote to enforce only on opt-in." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+</head>
+<body data-page="shadow-mode">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="audit-pilot"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Shadow Mode™</span>
+    <h1 id="hero-title" style="margin-top:18px"><span class="accent">Shadow Mode</span> &mdash; a flag, not new runtime code.</h1>
+    <p class="lede">Every KYE™ Engine &mdash; Authority, Purpose, Decision &mdash; supports a <code>mode</code> parameter. Under <code>mode: shadow</code>, every check still runs. Every Decision Map™ is still sealed. Every Evidence Pack™ is still signed. The Commit Boundary™ suppresses every side effect. <code>production_action_blocked</code> is invariantly <code>false</code>.</p>
+  
+        <div class="hero-cta" style="margin-top:18px">
+          <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+          <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+        </div>
+      </div>
+</section>
+
+<section id="does" class="section" aria-labelledby="h-does">
+  <div class="container">
+    <span class="eyebrow">What shadow mode does</span>
+    <h2 id="h-does" class="h-section">Every engine runs. Every Decision Map™ is sealed.</h2>
+      <p class="lede">You get a canonical, signed projection of Every engine runs. Every Decision Map™ is sealed — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+    <ul class="biz-list" style="margin-top:12px">
+      <li>The Entity Engine resolves the actor's KYEID and attestation chain.</li>
+      <li>The Authority Engine checks the actor's claimed authority against the live Authority Graph™.</li>
+      <li>The Purpose &amp; Scope Engine checks Admissibility against any matching Purpose Permission™.</li>
+      <li>The State Engine reads the six-dimension state vector (entity, authority, delegation, credential, risk, recovery).</li>
+      <li>The Rules Engine evaluates rights, obligations and stop conditions.</li>
+      <li>The Decision Engine emits a simulated decision <code>simulated_allow</code> &middot; <code>simulated_allow_with_constraints</code> &middot; <code>simulated_requires_approval</code> &middot; <code>simulated_deny</code>.</li>
+      <li>The Evidence Engine signs the Decision Map™ and seals an Evidence Pack™.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="does-not" class="section alt" aria-labelledby="h-does-not">
+  <div class="container">
+    <span class="eyebrow">What it does NOT do</span>
+    <h2 id="h-does-not" class="h-section">Shadow mode never blocks production.</h2>
+    <ul class="biz-list" style="margin-top:12px">
+      <li>It does not return a deny to your API gateway.</li>
+      <li>It does not cancel a workflow step.</li>
+      <li>It does not revoke an OAuth token.</li>
+      <li>It does not quarantine a model output.</li>
+      <li>It does not mutate any IAM/SSO state.</li>
+    </ul>
+    <p class="lede" style="margin-top:12px"><code>production_action_blocked</code> is locked to <code>false</code> at three layers: the type system (the schema constrains it to a const), the engine code (the Commit Boundary skips side effects when <code>mode = shadow</code>), and a CI gate (<code>shadow-mode-non-blocking</code>) that fails any build whose examples violate the invariant.</p>
+  </div>
+</section>
+
+<section id="captured" class="section" aria-labelledby="h-captured">
+  <div class="container">
+    <span class="eyebrow">Data captured per action</span>
+    <h2 id="h-captured" class="h-section">One signed <code>kye.evidence.observed_action.v1</code> per request.</h2>
+    <p class="lede">Each Observed Action carries: actor, on-behalf-of, action verb, target type and reference, claimed authority source and reference, claimed purpose, observation timestamp, stack binding id, request fingerprint, and an Ed25519 signature from the customer's binding key. <a href="https://kyeprotocol.com/schemas/kye.evidence.observed_action.v1.json" class="cn-pill"><span class="ms">schema</span> Read the schema</a></p>
+  </div>
+</section>
+
+<section id="evidence" class="section alt" aria-labelledby="h-evidence">
+  <div class="container">
+    <span class="eyebrow">Evidence generated</span>
+    <h2 id="h-evidence" class="h-section">A Shadow Evaluation per action; an Authority Gap per class.</h2>
+    <p class="lede">For each Observed Action, the Decision Engine returns a Shadow Evaluation (<code>kye.decision.shadow_evaluation.v1</code>). When the Shadow Evaluation would have denied or required approval, the Authority Gap classifier groups the failure into one of nine locked classes, each of which maps to a Guard Recommendation type.</p>
+  </div>
+</section>
+
+<section id="gaps" class="section" aria-labelledby="h-gaps">
+  <div class="container">
+    <span class="eyebrow">Authority Gaps detected</span>
+    <h2 id="h-gaps" class="h-section">Bounded, canonical, signed.</h2>
+      <p class="lede">You get a canonical, signed projection of the Authority Gap taxonomy &mdash; verifiable end-to-end against the open KYE Protocol<span class="tm">™</span> contracts using only the publisher's JWKS. The taxonomy covers classes like missing authority grants, out-of-scope actions, unbound purposes, stale delegations, and rate-cap exceeded scenarios.</p>
+    <p>The specific gap-class enumeration, the per-class detection rule, and the severity-routing contract are part of the patent track and are not disclosed in this repository. Conformant runtimes consume the canonical taxonomy via the private Authority Gap Detector binding.</p>
+  </div>
+</section>
+
+<section id="promote" class="section alt" aria-labelledby="h-promote">
+  <div class="container">
+    <span class="eyebrow">When to move to enforcement</span>
+    <h2 id="h-promote" class="h-section">Promote one Guard at a time.</h2>
+    <p class="lede">Stage 4 (Guard) installs the smallest possible KYE<span class="tm">™</span> control. The Guard runs in shadow first; promotion to enforce is governed by a signed Adoption Stage transition with a pre-agreed observation window and per-customer promotion criteria. The specific promotion contract (window length, false-positive threshold, rollback rules, dual-channel approval) is part of the patent track and is not disclosed in this repository.</p>
+  </div>
+</section>
+
+<section id="security" class="section" aria-labelledby="h-security">
+  <div class="container">
+    <span class="eyebrow">Security and privacy controls</span>
+    <h2 id="h-security" class="h-section">Read-only by default. Customer KMS for credentials.</h2>
+      <p class="lede">You get a canonical, signed projection of Read-only by default. Customer KMS for credentials — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+    <ul class="biz-list" style="margin-top:12px">
+      <li>Stack Bindings default to <code>read_only</code>. <code>read_write_shadow</code> and <code>read_write_enforce</code> require a signed Guard Recommendation.</li>
+      <li>Credential material lives in the customer's KMS. KYE™ stores only opaque <code>credential_kid</code> pointers.</li>
+      <li>Personal data in Observed Actions is minimised: targets carry references, not payloads. Data classes are tags, not data.</li>
+      <li>All Stack Binding events are signed and append-only to the AI Call Ledger™.</li>
+      <li>Threat model + Data Processing Agreement: <a href="legal/dpa.html">/legal/dpa</a> &middot; <a href="legal/privacy.html">/legal/privacy</a>.</li>
+    </ul>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="pilot-apply.html" class="btn btn-primary"><span class="ms">rocket_launch</span> Apply for pilot</a>
+      <a href="ai-agent-auditability.html" class="btn btn-secondary"><span class="ms">arrow_back</span> Back to Audit Pilot</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+</body>
+</html>

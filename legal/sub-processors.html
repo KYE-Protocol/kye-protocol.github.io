@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false">(function(){try{var c=localStorage.getItem("kye-theme-user-chose")==="true";var s=localStorage.getItem("kye-theme");var t=c&&(s==="dark"||s==="light")?s:"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Sub-processor list (v1.0)</title>
+  <meta name="description" content="KYE Protocol™ sub-processor list. Cloudflare for hosting, Pages Functions, D1, R2, KV, Workers AI, AI Gateway and Email Routing." />
+  <link rel="canonical" href="https://kyeprotocol.com/legal/sub-processors.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Protocol™ — Sub-processors" />
+  <meta property="og:description" content="The list of third-party processors KYE Protocol Ltd uses to deliver the Services." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/legal/sub-processors.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="directory-assurance" />
+  <meta name="kye-graph-related" content="legal-tos,legal-privacy,legal-dpa" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye:answers" content="Sub-processors — KYE Protocol™ sub-processor list. Cloudflare for hosting, Pages Functions, D1, R2, KV, Workers AI, AI Gateway and Email Routing." />
+  <meta name="kye-policy-version" content="kye-sub-processors-v1.0-2026-05-12" />
+  <meta name="kye-policy-version-hash" content="7d22cb04ad119f30" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Sub-processors" />
+  <meta name="twitter:description" content="The list of third-party processors KYE Protocol Ltd uses to deliver the Services." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™" />
+</head>
+<body data-page="legal-sub-processors">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active=""></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Legal &middot; Sub-processor list v1.0</span>
+    <h1 id="hero-title" style="margin-top:18px">Sub-processors.</h1>
+    <p class="lede" style="font-size: var(--type-14)">Last updated: 12 May 2026 &middot; Policy version: <code>kye-sub-processors-v1.0-2026-05-12</code> &middot; Version hash: <code>7d22cb04ad119f30</code></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width: 860px">
+    <p>The following sub-processors are engaged by KYE Protocol&trade; Ltd to deliver the Services. Each is bound by contractual obligations no less protective than the <a href="/legal/dpa.html">DPA</a>.</p>
+
+    <table class="heat" style="margin-top:16px;width:100%">
+      <thead>
+        <tr><th>Sub-processor</th><th>Purpose</th><th>Data category</th><th>Region</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="https://www.cloudflare.com" target="_blank" rel="noopener">Cloudflare, Inc.</a></td><td>Edge hosting (Pages), Pages Functions runtime, D1 (SQLite) tenant storage, R2 (object) storage, KV (key-value) cache, Workers AI, AI Gateway, Logpush, Email Routing</td><td>Marketing data, pilot applications, consent records, hashed IP/UA, Customer Data in scope of Stack Bindings, audit logs</td><td>Global, with EU + UK region pinning available on request</td></tr>
+        <tr><td><a href="https://clerk.com" target="_blank" rel="noopener">Clerk Inc.</a></td><td>Hosted authentication for admin.kyeprotocol.com (owners-only) and app.kyeprotocol.com (customer dashboard) &mdash; JWT issuance, session management, multi-factor.</td><td>Customer Data &mdash; PII (email, name, org), employee data</td><td>EU + US (region-pinned)</td></tr>
+        <tr><td><a href="https://stripe.com" target="_blank" rel="noopener">Stripe Payments Europe Ltd</a></td><td>Stripe Billing for subscription invoicing, Stripe Tax for automated VAT / sales-tax computation on the commercial lifecycle SKUs.</td><td>Billing records, billing-contact PII</td><td>EU + global (PCI-DSS scope at Stripe; KYE&trade; never sees raw card data)</td></tr>
+        <tr><td><a href="https://clickhouse.com/cloud" target="_blank" rel="noopener">ClickHouse, Inc.</a></td><td>ClickHouse Cloud analytics warehouse &mdash; compliance-export aggregations (DORA Art. 28), decision-volume rollups. Read-only audit-log replication.</td><td>Audit logs (immutable), operational telemetry</td><td>EU (data stays in region)</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="margin-top:28px">Dev-time infrastructure (not sub-processors)</h2>
+    <p>The following tools are used by KYE Protocol&trade; Ltd <em>internally</em> to build, test, and operate the Protocol. No Customer Data flows through them in the course of delivering the Services, and they are therefore <strong>not sub-processors</strong> under GDPR Art. 28. Listed here for transparency only.</p>
+    <ul>
+      <li><strong>GitHub, Inc. (Microsoft)</strong> &mdash; source-code hosting, issue tracker, and CI/CD runners. Only KYE&trade;-internal code and operational telemetry.</li>
+      <li><strong>Hugging Face, Inc.</strong> &mdash; mirroring of public, Apache&nbsp;2.0 KYE Protocol&trade; artefacts. Public material only.</li>
+      <li><strong>Anthropic, PBC (Claude API)</strong> &mdash; KYE&trade;-internal dev-time tooling. Used to <em>build</em> KYE&trade;, not to operate the Services for customers; no Customer Data is sent.</li>
+    </ul>
+
+    <h2 style="margin-top:32px">Notices</h2>
+    <p>Material changes to this list (new sub-processor, change of region, change of category) are announced at least 30 days before the change takes effect. Customers may subscribe to updates by emailing <a href="mailto:info@kyeprotocol.com">info@kyeprotocol.com</a> with subject &ldquo;sub-processor watch&rdquo;.</p>
+
+    <h2>Customer-side sub-processors</h2>
+    <p>For the Audit Pilot programme, KYE&trade; typically binds read-only to Customer-operated stacks (IAM/SSO, OAuth/OIDC, API gateway, MCP server, AI-agent framework, workflow engine, SIEM, GRC, policy engine, audit log, data store). Those Customer-operated stacks remain under Customer's control and are not KYE&trade; sub-processors.</p>
+
+  </div>
+</section>
+
+</main>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

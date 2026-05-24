@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Rule Pack Marketplace&trade; &mdash; signed rule packs for AI governance</title>
+  <meta name="description" content="Browse the KYE Rule Pack Marketplace™. Signed, conformance-verified rule packs across compliance, sector, and behaviour categories" />
+  <link rel="canonical" href="https://kyeprotocol.com/marketplace/rule-packs.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Rule Pack Marketplace&trade;" />
+  <meta property="og:description" content="Signed, conformance-verified rule packs. Trust score is deterministic and explainable." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/marketplace/rule-packs.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- KYE Content Graph Contract -->
+  <meta name="kye-graph-parent"  content="ecosystem" />
+  <meta name="kye-graph-surface" content="ecosystem" />
+  <meta name="kye-graph-rail"    content="ecosystem" />
+  <meta name="kye-graph-related" content="rule-packs,marketplace,marketplace-consultants" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="Browse the KYE Rule Pack Marketplace™. Signed, conformance-verified rule packs across compliance, sector, and behaviour categories. Deterministic trust score; pay-to-rank forbidden." />
+  <style>
+    .rp-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      margin-top: 24px;
+    }
+    .rp-card {
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-1);
+      display: grid;
+      gap: 12px;
+      align-content: start;
+    }
+    .rp-card h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--type-19);
+    }
+    .rp-tagline {
+      font-family: var(--font-ui);
+      font-size: var(--type-14);
+      color: var(--text-muted);
+      margin: 0;
+    }
+    .rp-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .rp-chip {
+      font-family: var(--font-ui);
+      font-size: var(--type-12);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .rp-chip.rp-tier-1 { background: var(--accent-soft); border-color: var(--accent); }
+    .rp-chip.rp-tier-2 { background: var(--surface-solid); border-color: var(--line-strong); }
+    .rp-chip.rp-free   { background: rgba(34, 211, 238, .12); border-color: rgba(34, 211, 238, .35); }
+    .rp-chip.rp-paid   { background: rgba(99, 102, 241, .12); border-color: rgba(99, 102, 241, .35); }
+    .rp-trust-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+    .rp-trust-label {
+      font-family: var(--font-ui);
+      font-size: var(--type-13);
+      color: var(--text-muted);
+    }
+    .rp-trust-score {
+      font-family: var(--font-display);
+      font-size: var(--type-24);
+      font-weight: 700;
+    }
+    .rp-fixtures {
+      font-family: var(--font-ui);
+      font-size: var(--type-13);
+      color: var(--text-muted);
+    }
+    .rp-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+      font-family: var(--font-ui);
+      font-size: var(--type-14);
+    }
+    .rp-table th, .rp-table td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .rp-table th { color: var(--text-muted); font-weight: 600; }
+  </style>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Rule Pack Marketplace&trade;" />
+  <meta name="twitter:description" content="Signed, conformance-verified rule packs. Trust score is deterministic and explainable." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, Browse the KYE Rule Pack Marketplace™, rule pack" />
+</head>
+<body data-page="marketplace/rule-packs">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="marketplace"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+
+<main id="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <span class="hero-pill"><span class="dot"></span> KYE Rule Pack Marketplace&trade; &middot; 6 listings live</span>
+    <h1 id="hero-title" style="margin-top:18px">Signed rule packs &mdash; <span class="accent">trust score is explainable.</span></h1>
+    <p class="lede">Every listing carries a <code data-code="schema">kye.rule_pack_listing.v1</code> manifest, a fixture pass rate, and an Ed25519 signature from the publisher. The trust score is a deterministic 0&ndash;100 function of five components &mdash; publisher tier, conformance pass rate, verified-publisher status, review maturity, and install volume. Pay-to-rank is constitutionally forbidden.</p>
+  </div>
+</section>
+
+<section id="browse" class="section" aria-labelledby="h-browse">
+  <div class="container">
+    <span class="eyebrow">Live listings</span>
+    <h2 id="h-browse" class="h-section">Six packs published, more in review.</h2>
+
+    <div class="rp-grid">
+
+      <article class="rp-card" data-listing="kye:listing:financial-services.eu">
+        <h3>Financial Services &mdash; EU</h3>
+        <p class="rp-tagline">Bank-grade rule pack covering payments, agentic trading, and AML for EU + UK financial entities.</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">Sector: financial-services</span>
+          <span class="rp-chip">DORA</span>
+          <span class="rp-chip">EU AI Act</span>
+          <span class="rp-chip">FCA SYSC</span>
+          <span class="rp-chip rp-paid">$49,000 / yr</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">94.0</span>
+        </div>
+        <p class="rp-fixtures">42 / 42 fixtures pass &middot; 17 installs &middot; 4.6 &#9733; (8 reviews)</p>
+      </article>
+
+      <article class="rp-card" data-listing="kye:listing:cargo-routing.global">
+        <h3>Cargo Routing &mdash; Sanctions + Hazmat</h3>
+        <p class="rp-tagline">Same evaluator as financial-services. Different rule pack. Different sector. The portability moat made real.</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">Sector: logistics &middot; maritime</span>
+          <span class="rp-chip">OFAC</span>
+          <span class="rp-chip">UN Sanctions</span>
+          <span class="rp-chip rp-paid">$24,000 / yr</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">81.5</span>
+        </div>
+        <p class="rp-fixtures">6 / 6 fixtures pass &middot; 4 installs &middot; 4.7 &#9733; (3 reviews)</p>
+      </article>
+
+      <article class="rp-card" data-listing="kye:listing:eu-ai-act.foundational">
+        <h3>EU AI Act &mdash; Foundational</h3>
+        <p class="rp-tagline">High-risk AI system controls: Art 9 risk management, Art 12 record-keeping, Art 14 human oversight. Free.</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">EU AI Act</span>
+          <span class="rp-chip rp-free">Free</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">96.3</span>
+        </div>
+        <p class="rp-fixtures">24 / 24 fixtures pass &middot; 132 installs &middot; 4.8 &#9733; (21 reviews)</p>
+      </article>
+
+      <article class="rp-card" data-listing="kye:listing:payments.eu.psd2">
+        <h3>Payments &mdash; EU PSD2 + SCA</h3>
+        <p class="rp-tagline">Strong Customer Authentication, dynamic linking, transaction risk analysis &mdash; drop into any PIS flow.</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">PSD2</span>
+          <span class="rp-chip">Sector: payments</span>
+          <span class="rp-chip rp-paid">&euro;35,000 / yr</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">90.7</span>
+        </div>
+        <p class="rp-fixtures">18 / 18 fixtures pass &middot; 11 installs &middot; 4.8 &#9733; (5 reviews)</p>
+      </article>
+
+      <article class="rp-card" data-listing="kye:listing:transparency.foundational">
+        <h3>Transparency Statements &mdash; Foundational</h3>
+        <p class="rp-tagline">Disclose AI use to data subjects at the moment of decision. Maps to GDPR Art 13/14, EU AI Act Art 52.</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">GDPR</span>
+          <span class="rp-chip">CCPA</span>
+          <span class="rp-chip rp-free">Free</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">94.5</span>
+        </div>
+        <p class="rp-fixtures">12 / 12 fixtures pass &middot; 84 installs &middot; 4.7 &#9733; (14 reviews)</p>
+      </article>
+
+      <article class="rp-card" data-listing="kye:listing:pension.uk.tpr">
+        <h3>UK Pension Trustees &mdash; TPR General Code</h3>
+        <p class="rp-tagline">Cyber resilience, scheme cyber security, ICT governance under the TPR General Code (formerly CoP 12).</p>
+        <div class="rp-meta">
+          <span class="rp-chip rp-tier-1">First-party KYE&trade;</span>
+          <span class="rp-chip">TPR</span>
+          <span class="rp-chip">Sector: pension</span>
+          <span class="rp-chip rp-paid">&pound;18,000 / yr</span>
+        </div>
+        <div class="rp-trust-row">
+          <span class="rp-trust-label">Trust score</span>
+          <span class="rp-trust-score">81.3</span>
+        </div>
+        <p class="rp-fixtures">11 / 11 fixtures pass &middot; 3 installs &middot; 4.5 &#9733; (2 reviews)</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="trust" class="section alt" aria-labelledby="h-trust">
+  <div class="container">
+    <span class="eyebrow">How ranking works</span>
+    <h2 id="h-trust" class="h-section">Trust score is deterministic and explainable.</h2>
+    <p class="lede">No upvote brigades. No paid placement. The score for any listing is a stable function of five public components &mdash; the marketplace registry library computes the same number, byte-for-byte, every time.</p>
+    <table class="rp-table" role="table" aria-label="Trust score components">
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Range</th>
+          <th>Formula</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Publisher tier</strong></td>
+          <td>0&ndash;40</td>
+          <td>first-party-kye=40 &middot; regulator=35 &middot; vetted-consultant=25 &middot; community=10 &middot; preview=5</td>
+        </tr>
+        <tr>
+          <td><strong>Conformance pass rate</strong></td>
+          <td>0&ndash;25</td>
+          <td>(fixtures_passed / fixtures_total) &times; 25</td>
+        </tr>
+        <tr>
+          <td><strong>Verified publisher</strong></td>
+          <td>0 or 10</td>
+          <td>10 if publisher.verified, else 0</td>
+        </tr>
+        <tr>
+          <td><strong>Review weight</strong></td>
+          <td>0&ndash;15</td>
+          <td>(avg_rating - 1) &times; maturity &times; 3.75 &mdash; maturity = min(reviews/5, 1)</td>
+        </tr>
+        <tr>
+          <td><strong>Install weight</strong></td>
+          <td>0&ndash;10</td>
+          <td>min(log&#8321;&#8320;(installs + 1) &times; 2.5, 10)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="publish" class="section" aria-labelledby="h-publish">
+  <div class="container">
+    <span class="eyebrow">Publishing</span>
+    <h2 id="h-publish" class="h-section">Publishing is closed-registration today.</h2>
+    <p class="lede">First-party packs ship with KYE&trade; releases. Vetted-consultant + regulator listings are admitted by referral while the consultant programme onboards its first cohort. Community listings open in Phase 9 Sprint 4 with a signed-fixture submission flow.</p>
+  </div>
+</section>
+
+</main>
+<footer data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+
+<script type="module" src="../assets/components.js?v=1779503354"></script>
+<script type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

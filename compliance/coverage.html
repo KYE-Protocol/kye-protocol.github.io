@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- Generator: scripts/build-coverage-dashboard.mjs · do not edit by hand.
+     Source: private/specs/compliance/<framework>/*.json (validated against
+     kye.framework.requirement.v1). Inverse map: framework_coverage[] on
+     each §40 implementation registry concept. -->
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Framework Coverage (machine-readable)</title>
+  <meta name="description" content="Live machine-readable coverage of every regulatory framework KYE Protocol™ maps to: HAARF, MHRA, FDA TPLC, EU AI Act, NHS DSPT, NIST AI RMF, ISO/IEC 42001 + more. Every requirement bijection-checked against the KYE artefact that enforces it." />
+  <link rel="canonical" href="https://kyeprotocol.com/compliance/coverage.html" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <meta name="kye-graph-parent"  content="compliance" />
+  <meta name="kye-graph-surface" content="compliance" />
+  <meta name="kye-graph-rail"    content="evidence" />
+  <meta name="kye-graph-related" content="compliance,trust,self-governance" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="Live machine-readable coverage of every regulatory framework KYE Protocol maps to. Every requirement bijection-checked against the KYE artefact that enforces it." />
+</head>
+<body data-page="coverage">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="compliance"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Live · machine-readable · bijection-checked</span>
+    <h1 id="hero-title" style="margin-top:18px">Framework Coverage — <span class="accent">every requirement, every artefact.</span></h1>
+    <p class="lede">For each regulatory framework KYE Protocol<span class="tm">™</span> maps to, this page lists every substantive requirement and the exact KYE<span class="tm">™</span> artefact (schema, engine, agent, worker, PDP, evidence pack, audit event, …) that enforces it. Generated from <code>private/specs/compliance/&lt;framework&gt;/*.json</code> on every build. The bijection-coverage gate verifies every citation resolves; <code>npm run test:framework-coverage-bijection</code> fails the merge if anything drifts.</p>
+    <p class="lede" style="margin-top:8px">Schema: <code>kye.framework_coverage_report.v1</code>. JSON: <a href="coverage-report.generated.json"><code>/compliance/coverage-report.generated.json</code></a>.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-summary">
+  <div class="container">
+    <h2 id="h-summary" class="h-section">Summary &mdash; <span class="accent">4 frameworks, 326 requirements, 88% weighted coverage</span></h2>
+    <p class="lede">Overall coverage is weighted: <code>enforced</code> = 1.0, <code>designed</code> = 0.5, <code>advisory</code> = 0.25, <code>deferred</code>/<code>out-of-scope</code> = 0.</p>
+    <p>Artefacts tagged with <code>framework_coverage[]</code>: <strong>0</strong> &middot; generated <code>2026-05-24T13:26:17.129Z</code>.</p>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="h-per-framework">
+  <div class="container">
+    <h2 id="h-per-framework" class="h-section">Per-framework coverage</h2>
+    <table class="cmp-table" style="margin-top:14px">
+      <thead><tr><th>Framework</th><th>Version</th><th>Reqs</th><th>Enforced</th><th>Designed</th><th>Advisory</th><th>Deferred</th><th>Coverage</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a href="haarf.html">HAARF — Healthcare AI Agents Regulatory Framework</a></td>
+          <td><code>1.0</code></td>
+          <td>279</td>
+          <td>213</td>
+          <td>64</td>
+          <td>0</td>
+          <td>2</td>
+          <td><strong>88%</strong></td>
+        </tr>
+
+        <tr>
+          <td><a href="mhra-mdr-2002.html">MHRA Medical Devices Regulations 2002</a></td>
+          <td><code>2002-as-amended-2024</code></td>
+          <td>23</td>
+          <td>19</td>
+          <td>4</td>
+          <td>0</td>
+          <td>0</td>
+          <td><strong>91%</strong></td>
+        </tr>
+
+        <tr>
+          <td><a href="mhra-pms-2025.html">MHRA Post-Market Surveillance Regulations 2025</a></td>
+          <td><code>2025-06</code></td>
+          <td>9</td>
+          <td>6</td>
+          <td>3</td>
+          <td>0</td>
+          <td>0</td>
+          <td><strong>83%</strong></td>
+        </tr>
+
+        <tr>
+          <td><a href="mhra-samd-change-programme.html">MHRA SaMD &amp; AI Change Programme</a></td>
+          <td><code>2023</code></td>
+          <td>15</td>
+          <td>13</td>
+          <td>2</td>
+          <td>0</td>
+          <td>0</td>
+          <td><strong>93%</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px;font-size:var(--type-13)">Click a framework to see the per-requirement deep-link to the KYE<span class="tm">™</span> artefact(s) enforcing it.</p>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Agent Library™ · signed reference agents for every regulated industry</title>
+  <meta name="description" content="KYE Agent Library™ — 23 versioned, signed reference agents for 12 categories spanning banking, payments, insurance, healthcare, pharma, logistics, energy…" />
+  <link rel="canonical" href="https://kyeprotocol.com/agent-library.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Agent Library™ — signed reference agents for every regulated industry" />
+  <meta property="og:description" content="23 platform and sector agents, integrity-locked with signed derivation under a Policy Decision Point. Adopt for your tenant, derive tightened variants." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/agent-library.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Agent Library","item":"https://kyeprotocol.com/agent-library.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="state-library,decision-engine,evidence-pack" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="KYE Agent Library™ — 23 versioned, signed reference agents for 12 categories spanning banking, payments, insurance, healthcare, pharma, logistics, energy, regtech, AI governance" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Agent Library™ — signed reference agents for every regulated industry" />
+  <meta name="twitter:description" content="23 platform and sector agents, integrity-locked with signed derivation under a Policy Decision Point. Adopt for your tenant, derive tightened variants." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, Agent Library™, KYE Agent Library™" />
+</head>
+<body data-page="agent-library">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="agent-library"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Agent Library™ &middot; v1</span>
+    <h1 id="hero-title" style="margin-top:18px">Signed, adoptable agents for every <span class="accent">regulated</span> workflow.</h1>
+    <p class="lede">Every regulated operation — monitoring for BSA/AML, enforcing SCA on payments, tracing DSCSA drug lots, filing DORA incident reports — is a well-specified agentic workflow. The KYE Agent Library™ publishes those workflows as signed, versioned, adoptable agents. Adopt one as a platform-managed subscription, or derive a tenant-tightened variant. The Agent Library™ is a companion primitive to the KYE State Library™.</p>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="#what"       class="cn-pill"><span class="ms">smart_toy</span> What it is</a>
+      <a href="#categories" class="cn-pill"><span class="ms">grid_view</span> 12 categories</a>
+      <a href="#how"        class="cn-pill"><span class="ms">share</span> Adopt + derive</a>
+      <a href="#oss"        class="cn-pill"><span class="ms">code</span> Open source</a>
+      <a href="#pilot"      class="cn-pill"><span class="ms">rocket_launch</span> Apply for pilot</a>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="section" aria-labelledby="h-what">
+  <div class="container">
+    <span class="eyebrow">1 &middot; What it is</span>
+    <h2 id="h-what" class="h-section">23 starter agents. <span class="accent">12 categories.</span></h2>
+    <p class="lede">Each entry is a JSON document conforming to <code>kye.agent.library_entry.v1</code> — triggers (cron, queue, HTTP, signal), typed inputs and outputs, required Cloudflare bindings, declared capabilities, constitutional obligations, <code>platform_locked_capabilities</code> that tenants cannot remove, a <code>machine_seal</code> sha256 over canonical content, and a detached Ed25519 signature. Tenants adopt by reference and may add triggers, add inputs, add outputs, add obligations, or tighten capabilities. They cannot remove anything present in the base entry, and locked capabilities cannot be denied.</p>
+    <ul class="biz-list" style="margin-top:8px">
+      <li><strong>Integrity-locked.</strong> machine_seal is sha256 of canonical sorted JSON; seal is recomputed and verified at adoption time.</li>
+      <li><strong>Derivation-safe.</strong> The schema has no <code>removed_*</code> keys. Deriving agents can only add or tighten — never weaken.</li>
+      <li><strong>Regulation-cited.</strong> Each sector agent cites the specific regulation clause it enforces — 31 C.F.R. § 1020.320 (SAR), PSD2 Art 97 RTS (SCA), 45 C.F.R. § 164.528 (HIPAA), DORA Art 19(4)(a), EU AI Act Art 73, and more.</li>
+      <li><strong>Companion to the State Library.</strong> Sector agents reference the compatible State Library entries they consume, creating a coherent lifecycle + agent graph for each regulated entity class.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="categories" class="section alt" aria-labelledby="h-cat">
+  <div class="container">
+    <span class="eyebrow">2 &middot; The catalog</span>
+    <h2 id="h-cat" class="h-section">Pick the category that matches your <span class="accent">regulator</span>.</h2>
+
+    <div class="biz-list" style="margin-top:14px;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))">
+
+      <div>
+        <h3>Platform · State <span class="muted">· 7 agents</span></h3>
+        <p>Core state-machine infrastructure: state transition validator enforcing guard predicates and actor-role requirements; derivation conformance checker auditing every derivation against platform_locked_obligations; relationship orphan sweeper; signal replayer for incident reconstruction; ClickHouse backfiller; Meilisearch reindexer; cross-region state-event replicator.</p>
+      </div>
+
+      <div>
+        <h3>Platform · Library <span class="muted">· 3 agents</span></h3>
+        <p>Library lifecycle management: library curator validating and publishing new Agent Library entries from CI; library signer computing canonical machine_seal and attaching Ed25519 signatures; tenant archiver producing signed NDJSON cold-storage bundles per data-retention schedules.</p>
+      </div>
+
+      <div>
+        <h3>Platform · Safety <span class="muted">· 4 agents</span></h3>
+        <p>Platform-wide security: policy compiler producing deterministic sealed bundles (rules / purpose / gates / evidence-trigger / webhook); policy binding evaluator refusing to evaluate any bundle whose seal does not resolve to a deployed Operating Model; grant cascade auditor tracing revocation propagation within 15 minutes; cron watchdog detecting missed scheduled runs within one 5-minute cycle.</p>
+      </div>
+
+      <div>
+        <h3>Banking <span class="muted">· 1 agent</span></h3>
+        <p>Banking BSA/AML Monitor enforces Bank Secrecy Act obligations under 31 U.S.C. § 5318(g) and 31 C.F.R. § 1020.320. Monitors entity state transitions and transaction events for suspicious-activity patterns, generates SAR candidates with a 30-day filing deadline, and raises CTR obligations for cash transactions ≥ $10,000 per 31 C.F.R. § 1010.311. Compatible with the banking.kyc_check, loan_application, and credit_facility State Library entries.</p>
+      </div>
+
+      <div>
+        <h3>Payments <span class="muted">· 1 agent</span></h3>
+        <p>Payments SCA Enforcer evaluates transaction risk and applies Strong Customer Authentication under PSD2 Art 97, Commission Delegated Regulation 2018/389 (RTS on SCA), and UK PSRs. Manages TRA, low-value, and recurring exemptions per EBA fraud-rate thresholds. All SCA decisions are signed and retained for 5 years per PSD2 Art 248. Compatible with the payments.payment_intent and banking.merchant_onboarding State Library entries.</p>
+      </div>
+
+      <div>
+        <h3>Insurance <span class="muted">· 1 agent</span></h3>
+        <p>Insurance Claim Orchestrator manages FNOL-to-settlement lifecycle, enforcing 24-hour acknowledgement under FCA ICOBS 8.1, best-estimate reserving per Solvency II Art 77, and mandatory fraud-indicator checks before settlement authority under the Insurance Act 2015. Emits signed reserve-calculation records and claim-action audit logs throughout the claim lifecycle.</p>
+      </div>
+
+      <div>
+        <h3>Healthcare <span class="muted">· 1 agent</span></h3>
+        <p>Healthcare HIPAA Guard enforces minimum-necessary access under 45 C.F.R. § 164.502(b), maintains 6-year disclosure accounting records per 45 C.F.R. § 164.528, and emits breach-candidate signals triggering the 60-day HHS notification window per 45 C.F.R. § 164.412. Every PHI access is evaluated in real time against healthcare entity authority grants.</p>
+      </div>
+
+      <div>
+        <h3>Pharma <span class="muted">· 1 agent</span></h3>
+        <p>Pharma DSCSA Tracer enforces Drug Supply Chain Security Act obligations under 21 U.S.C. § 360eee-1: verifying Transaction Information and Transaction Statements at each change of ownership, detecting suspect and illegitimate product within 24 hours, and retaining all transaction records for 6 years. Integrates with EPCIS serialisation data and the authorised trading-partner registry.</p>
+      </div>
+
+      <div>
+        <h3>Logistics <span class="muted">· 1 agent</span></h3>
+        <p>Logistics Customs Bridge files Automated Export System (AES) declarations per 15 C.F.R. § 30.4 before export, and bridges shipment state-machine events with customs authority gateways (AES/ACI/CHIEF). Notifies shipment owners within 2 hours of a customs hold per WCO SAFE Framework Standard 1 and EU Union Customs Code Art 55.</p>
+      </div>
+
+      <div>
+        <h3>Energy <span class="muted">· 1 agent</span></h3>
+        <p>Energy REMIT Reporter monitors wholesale market transactions and inside information under EU REMIT Regulation 1227/2011 and REMIT II (Regulation 2024/1106). Generates ACER-format transaction reports within T+1 per REMIT Art 8 and enforces immediate public disclosure of inside information per REMIT Art 4 through the registered reporting mechanism API.</p>
+      </div>
+
+      <div>
+        <h3>RegTech <span class="muted">· 1 agent</span></h3>
+        <p>RegTech DORA Incident Manager classifies ICT-related incidents per EU DORA Regulation 2022/2554 RTS thresholds and manages the full reporting timeline: initial notification within 4 hours (Art 19(4)(a)), intermediate report within 72 hours (Art 19(4)(b)), and final report within 1 month of resolution (Art 19(4)(c)). Maintains the DORA incident register and submits reports to competent authorities via the regulator gateway.</p>
+      </div>
+
+      <div>
+        <h3>AI Governance <span class="muted">· 1 agent</span></h3>
+        <p>AI Act Conformance Agent classifies AI system entities by risk tier, verifies conformity assessment completeness per EU AI Act Regulation 2024/1689 Art 43, monitors high-risk system obligations (automatic logging Art 12, human oversight Art 14), and triggers serious incident reports to the market surveillance authority within 15 days per Art 73. Compatible with the ai_governance.ai_inference_run State Library entry.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="h-how">
+  <div class="container">
+    <span class="eyebrow">3 &middot; Adopt + derive</span>
+    <h2 id="h-how" class="h-section">Two adoption modes. <span class="accent">One integrity model.</span></h2>
+    <p class="lede">The KYE Agent Library™ adoption flow has two modes, both enforced by the platform through the same seal-verification step.</p>
+    <ol class="biz-list" style="margin-top:12px">
+      <li>
+        <strong>Subscription.</strong> The tenant adopts the platform-managed agent instance as-is. The platform runs the agent; the tenant configures bindings. Zero derivation overhead. Seal verified at adoption time and re-verified at each scheduled execution.
+      </li>
+      <li>
+        <strong>Derivation.</strong> The tenant records a <code>kye.agent.derivation.v1</code> document listing additions only: extra triggers, extra inputs, extra outputs, extra obligations, tightened capabilities. The platform merges the derivation on top of the base entry at runtime. The base-entry seal is always re-verified first. Forbidden derivation keys (<code>removed_triggers</code>, <code>removed_inputs</code>, <code>removed_outputs</code>, <code>removed_obligations</code>, <code>removed_capabilities</code>) are rejected at write time by the adoption API — the schema does not define them.
+      </li>
+    </ol>
+    <p style="margin-top:12px">In both modes, <code>platform_locked_capabilities</code> cannot be removed or denied. The Policy Decision Point verifies this at every evaluation cycle.</p>
+  </div>
+</section>
+
+<section id="oss" class="section alt" aria-labelledby="h-oss">
+  <div class="container">
+    <span class="eyebrow">4 &middot; Open source</span>
+    <h2 id="h-oss" class="h-section">The catalog is <span class="accent">open</span>.</h2>
+    <p class="lede">The 23 starter Agent Library entries are published under Apache-2.0 in the <a href="https://github.com/KYE-Protocol" rel="noopener noreferrer" target="_blank">KYE Protocol™</a> GitHub organisation. The schemas (<code>kye.agent.library_entry.v1</code>, <code>kye.agent.derivation.v1</code>) are published under MIT. The adoption API, seal-verification logic, and Policy Decision Point integration are part of the KYE Protocol™ platform.</p>
+    <a href="https://github.com/KYE-Protocol" class="cta-secondary" rel="noopener noreferrer" target="_blank"><span class="ms">code</span> View on GitHub</a>
+  </div>
+</section>
+
+<section id="pilot" class="section" aria-labelledby="h-pilot">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">5 &middot; Get started</span>
+    <h2 id="h-pilot" class="h-section">Join the KYE Protocol™ pilot.</h2>
+    <p class="lede" style="max-width:600px;margin:0 auto 24px">Early access to the KYE Agent Library™, KYE State Library™, and the full KYE Protocol™ platform is available to regulated financial institutions, healthcare providers, logistics operators, and energy market participants under the pilot programme.</p>
+    <a href="pilot-apply.html" class="cta-primary"><span class="ms">rocket_launch</span> Apply for pilot access</a>
+  </div>
+</section>
+
+</main>
+<footer data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+
+<script type="module" src="assets/components.js?v=1779503354"></script>
+<script type="module" src="main.js?v=1779503354" data-cfasync="false"></script>
+</body>
+</html>

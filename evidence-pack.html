@@ -1,33 +1,49 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <script>(function(){try{var s=localStorage.getItem("kye-theme");if(s==="dark"||s==="light"){document.documentElement.setAttribute("data-theme",s);}}catch(e){}})();</script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Evidence Pack™ · step 8 of the KYE™ stack</title>
-  <meta name="description" content="KYE Evidence Pack™ — the signed, replayable bundle of audit-chain entries, Decision Maps™, signatures and public-key set that a regulator or auditor verifies offline. Step 8 of the canonical 8-step KYE™ stack. The artefact." />
-  <link rel="canonical" href="https://kye-protocol.github.io/evidence-pack.html" />
+  <meta name="description" content="KYE Evidence Pack™ — the signed, replayable bundle of audit-chain entries, Decision Maps™, signatures and public-key set that a regulator or auditor…" />
+  <link rel="canonical" href="https://kyeprotocol.com/evidence-pack.html" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="KYE Evidence Pack™ — step 8 of the KYE™ stack" />
   <meta property="og:description" content="Signed semantic artefact a regulator can replay offline." />
-  <meta property="og:image" content="https://kye-protocol.github.io/og.svg" />
-  <meta property="og:url" content="https://kye-protocol.github.io/evidence-pack.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a8754'/%3E%3Cpath d='M14 14 L14 50 M14 32 L34 14 M14 32 L34 50 M40 14 L52 50 M52 14 L40 50' stroke='white' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779290000" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/evidence-pack.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Evidence Pack","item":"https://kye-protocol.github.io/evidence-pack.html"}]}</script>
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Evidence Pack","item":"https://kyeprotocol.com/evidence-pack.html"}]}</script>
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="evidence-replay" />
+  <meta name="kye-graph-related" content="assurance-card,compliance-card,trust" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="KYE Evidence Pack™ — the signed, replayable bundle of audit-chain entries, Decision Maps™, signatures and public-key set that a regulator or auditor verifies offline" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Evidence Pack™ — step 8 of the KYE™ stack" />
+  <meta name="twitter:description" content="Signed semantic artefact a regulator can replay offline." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, Evidence Pack™, KYE™ stack KYE Evidence Pack™, evidence pack" />
 </head>
-<body>
+<body data-page="evidence-pack">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="evidence-pack"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <div class="container"><div data-kye-stepper="8"></div></div>
 <main id="main" role="main">
 
 <section id="top" class="hero" aria-labelledby="hero-title">
   <div class="container hero-inner">
-    <span class="hero-pill"><span class="dot"></span> Step 8 &middot; Evidence Pack<span class="tm">™</span></span>
+    <span class="hero-pill"><span class="dot"></span> Step 8 &middot; Evidence Pack™</span>
+    <div data-kye-callout-da data-topic="the Evidence Pack&trade; format"></div>
     <h1 id="hero-title" style="margin-top:18px">Signed semantic artefact a regulator can <span class="accent">replay offline</span>.</h1>
     <p class="lede">Steps 1–7 produce names, hierarchy, meaning, contracts, state, decisions and enforcement. Step 8 is the artefact: a signed bundle that ties everything that happened to one decision into a single replayable record any third party can verify against the published JWKS without contacting the issuing system.</p>
   </div>
@@ -36,14 +52,14 @@
 <section id="what" class="section" aria-labelledby="h-what">
   <div class="container">
     <span class="eyebrow">1 &middot; What's inside</span>
-    <h2 id="h-what" class="h-section">Audit chain. Decision Maps<span class="tm">™</span>. Signatures. <span class="accent">JWKS.</span></h2>
+    <h2 id="h-what" class="h-section">Audit chain. Decision Maps™. Signatures. <span class="accent">JWKS.</span></h2>
     <ul class="biz-list" style="margin-top:8px">
       <li><strong>Audit-chain segment</strong> &mdash; the append-only hash-linked sequence covering the decision and its predecessors.</li>
-      <li><strong>Decision Map<span class="tm">™</span></strong> &mdash; signed inputs &rarr; rules &rarr; outcome record for the decision.</li>
-      <li><strong>Continuity inclusion-set</strong> (when the Continuity Profile<span class="tm">™</span> is in play) &mdash; intent + interpretation + 6-dim state + pressure + incentive + decision + execution + drift events under deterministic canonical encoding.</li>
-      <li><strong>Semantic Assertion</strong> (when the Ontology Profile<span class="tm">™</span> is in play) &mdash; every term, mapping and predicate consulted at decision time.</li>
-      <li><strong>Adoption Evidence Pack<span class="tm">™</span></strong> reference (when the Operating Model Profile<span class="tm">™</span> is in play) &mdash; intake + readiness + authority record + gates + commit boundaries + review paths + training.</li>
-      <li><strong>Provenance evidence</strong> reference (when the Assurance Card Profile<span class="tm">™</span> is in play) &mdash; model / dataset / tool / supplier / licence lineage.</li>
+      <li><strong>Decision Map™</strong> &mdash; signed inputs &rarr; rules &rarr; outcome record for the decision.</li>
+      <li><strong>Continuity inclusion-set</strong> (when the Continuity Profile<span class="tm">™</span> is in play) &mdash; the canonical set of intent, state, oversight and drift artefacts bound at decision time. The specific component enumeration and the canonical-encoding rule are part of the patent track and are not disclosed in this repository.</li>
+      <li><strong>Semantic Assertion</strong> (when the Ontology Profile™ is in play) &mdash; every term, mapping and predicate consulted at decision time.</li>
+      <li><strong>Adoption Evidence Pack™</strong> reference (when the Operating Model Profile™ is in play) &mdash; intake + readiness + authority record + gates + commit boundaries + review paths + training.</li>
+      <li><strong>Provenance evidence</strong> reference (when the Assurance Card Profile™ is in play) &mdash; model / dataset / tool / supplier / licence lineage.</li>
       <li><strong>Signature</strong> &mdash; Ed25519 over the canonical-JSON serialisation; key id resolves against the published JWKS.</li>
       <li><strong>Public-key set reference</strong> &mdash; the JWKS URL the verifier must trust to replay.</li>
     </ul>
@@ -54,7 +70,7 @@
   <div class="container">
     <span class="eyebrow">2 &middot; Why one bundle, not seven</span>
     <h2 id="h-why" class="h-section">A regulator should not need <span class="accent">seven systems</span>.</h2>
-    <p class="lede">The Evidence Pack<span class="tm">™</span> exists so an auditor, regulator, court, dispute reviewer or downstream tenant can <em>replay</em> a decision end-to-end with one bundle and one JWKS &mdash; not a seven-system tour. The same bundle is what an incident-response team replays for forensic reconstruction; what a compliance-mapping rail projects into framework-specific views (SOC&nbsp;2, ISO 27001, NIST AI RMF, EU AI Act, DORA, &hellip;); and what KYE Cloud Gateway<span class="tm">™</span> archives under retention.</p>
+    <p class="lede">The Evidence Pack™ exists so an auditor, regulator, court, dispute reviewer or downstream tenant can <em>replay</em> a decision end-to-end with one bundle and one JWKS &mdash; not a seven-system tour. The same bundle is what an incident-response team replays for forensic reconstruction; what a compliance-mapping rail projects into framework-specific views (SOC&nbsp;2, ISO 27001, NIST AI RMF, EU AI Act, DORA, &hellip;); and what KYE Cloud Gateway™ archives under retention.</p>
   </div>
 </section>
 
@@ -70,9 +86,22 @@
   </div>
 </section>
 
+
+<section class="cta-block" aria-label="Pilot call to action">
+  <div class="container">
+    <h2>Ready to see your AI agents flagged?</h2>
+    <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
 </main>
+<aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script type="module" src="main.js?v=1779220000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
 </body>
 </html>

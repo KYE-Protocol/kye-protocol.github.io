@@ -22,7 +22,7 @@
  * and is not modelled here.
  */
 
-import { renderDecisionMap } from './decision-map-viz.js?v=1778960000';
+import { renderDecisionMap } from './decision-map-viz.js?v=1779503354';
 
 const MERCHANT_RISK = {
   groceries:        { label: 'Groceries / supermarket',  risk: 'low'  },
@@ -227,11 +227,11 @@ function shellHTML() {
           </div>
         </div>
         <details class="aps-output-block" open>
-          <summary><span class="ms">account_tree</span> Decision Map<span class="tm">&trade;</span> &mdash; the chain that produced this decision</summary>
+          <summary><span class="ms">account_tree</span> Decision Map™ &mdash; the chain that produced this decision</summary>
           <div class="aps-output-body" data-aps-decision-map></div>
         </details>
         <details class="aps-output-block">
-          <summary><span class="ms">send</span> Webhook event KYE<span class="tm">&trade;</span> would emit</summary>
+          <summary><span class="ms">send</span> Webhook event KYE™ would emit</summary>
           <pre class="codeblock"><code data-aps-event></code></pre>
         </details>
         <details class="aps-output-block">

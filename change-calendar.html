@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Change Calendar · forward-looking customer change notices</title>
+  <meta name="description" content="KYE Protocol™ forward-looking change calendar — planned breaking changes, scheduled maintenance, sub-processor change notices, policy revisions. Minimum-notice policy locked." />
+  <meta name="keywords" content="KYE change calendar, customer change notice, breaking change notice, sub-processor change, maintenance window, GDPR Art 28 sub-processor notice, change management" />
+  <link rel="canonical" href="https://kyeprotocol.com/change-calendar.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Change Calendar" />
+  <meta property="og:description" content="Forward-looking customer change calendar: breaking changes (90d notice), sub-processor changes (30d), maintenance windows (7d). Machine-readable JSON." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:url" content="https://kyeprotocol.com/change-calendar.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Trust Centre","item":"https://kyeprotocol.com/trust.html"},{"@type":"ListItem","position":3,"name":"Change Calendar","item":"https://kyeprotocol.com/change-calendar.html"}]}</script>
+  <style>
+    .cc-policy { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0; }
+    @media (max-width: 760px) { .cc-policy { grid-template-columns: 1fr; } }
+    .cc-policy > div { background: var(--paper, var(--color-paper)); border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); border-radius: 10px; padding: 16px; }
+    .cc-policy strong { display: block; font-size: var(--type-28); color: var(--accent, var(--color-brand-500)); line-height: 1; }
+    .cc-policy span { display: block; font-size: var(--type-12); color: var(--text-muted, #6b7280); margin-top: 8px; }
+    .cc-entry { border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); border-radius: 10px; padding: 16px; margin-bottom: 14px; background: var(--paper, var(--color-paper)); }
+    .cc-entry header { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; }
+    .cc-entry h3 { margin: 0; font-size: var(--type-16); }
+    .cc-pill { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: var(--type-11); font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+    .cc-pill.kind-breaking-change      { background: color-mix(in srgb, #C5221F 14%, transparent); color: #C5221F; }
+    .cc-pill.kind-maintenance          { background: color-mix(in srgb, #B47200 14%, transparent); color: #B47200; }
+    .cc-pill.kind-sub-processor-change { background: color-mix(in srgb, #7C3AED 14%, transparent); color: #7C3AED; }
+    .cc-pill.kind-policy-revision      { background: color-mix(in srgb, #1A73E8 14%, transparent); color: #1A73E8; }
+    .cc-pill.kind-deprecation          { background: color-mix(in srgb, #B47200 14%, transparent); color: #B47200; }
+    .cc-pill.kind-feature-launch       { background: color-mix(in srgb, var(--color-brand-500) 14%, transparent); color: var(--color-brand-500); }
+    .cc-pill.status-scheduled          { background: color-mix(in srgb, #1A73E8 12%, transparent); color: #1A73E8; }
+    .cc-pill.status-in-progress        { background: color-mix(in srgb, #B47200 14%, transparent); color: #B47200; }
+    .cc-pill.status-completed          { background: color-mix(in srgb, var(--color-brand-500) 14%, transparent); color: var(--color-brand-500); }
+    .cc-pill.status-cancelled          { background: color-mix(in srgb, #6b7280 14%, transparent); color: #6b7280; }
+    .cc-meta { font-size: var(--type-12); color: var(--text-muted, #6b7280); }
+    .cc-meta strong { color: inherit; }
+  </style>
+  <meta name="kye-graph-parent"  content="trust" />
+  <meta name="kye-graph-surface" content="trust" />
+  <meta name="kye-graph-rail"    content="operating-model" />
+  <meta name="kye-graph-related" content="trust,changelog,legal" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="Procurement: when planned KYE changes take effect — 90-day breaking-change notice, 30-day sub-processor notice, 7-day maintenance notice. Machine-readable at /change-calendar.json." />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body data-page="change-calendar">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="trust"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Change Calendar · forward-looking</span>
+    <h1 id="hero-title" style="margin-top:18px">Every planned change — <span class="accent">announced before it lands</span>.</h1>
+    <p class="lede">Tier-1 procurement teams need to plan their own change-management cycles. We publish ours: every breaking change, sub-processor addition, maintenance window, and policy revision — with the announce-date and effective-date, before they take effect. The minimum-notice policy is locked.</p>
+    <div class="cc-policy">
+      <div><strong>90&nbsp;days</strong><span>minimum notice for breaking changes to APIs, schemas, or wire formats</span></div>
+      <div><strong>30&nbsp;days</strong><span>minimum notice before any new sub-processor begins processing customer data (GDPR Art. 28(2))</span></div>
+      <div><strong>7&nbsp;days</strong><span>minimum notice for planned maintenance touching customer-visible surfaces</span></div>
+    </div>
+    <div class="hero-cta" style="margin-top:14px">
+      <a class="btn btn-primary" href="/change-calendar.json"><span class="ms">data_object</span> Machine-readable JSON &rarr;</a>
+      <a class="btn btn-secondary" href="/trust.html"><span class="ms">shield</span> Trust Centre</a>
+      <a class="btn btn-ghost" href="/changelog.html"><span class="ms">history</span> Historical changelog</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-scheduled">
+  <div class="container">
+    <span class="eyebrow">1 · Upcoming scheduled changes</span>
+    <h2 id="h-scheduled" class="h-section">Every entry has an <span class="accent">announce-date</span> and an <span class="accent">effective-date</span>.</h2>
+    <p class="lede" style="font-size: var(--type-13)">Procurement scripts: <code>curl -s https://kyeprotocol.com/change-calendar.json | jq '.entries[] | select(.status == "scheduled")'</code>. Schema: <code>kye.change_calendar.v1</code>.</p>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-feature-launch">feature launch</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>Pilot 1 onboarding window opens (tier-1 banks)</h3>
+      </header>
+      <p>Audit Pilot™ engagements open for tier-1 global bank pilots. Pilot scope is shadow-mode AI-agent governance against a published baseline; outputs are 30-day evidence packs.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-06-15 · <strong>Scope</strong> tier-1 pilots · <strong>Customer action</strong> not required · <a href="/pilot-apply.html">Apply for pilot</a></p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-feature-launch">feature launch</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>EU data-residency router — operational verification (per-tenant)</h3>
+      </header>
+      <p>Gateway data-residency middleware ships — operational per-tenant verification rolls out to EU tenants. Default-deny if region tag missing.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-07-01 · <strong>Scope</strong> EU tenants · <strong>Customer action</strong> not required · <a href="/frameworks/eu-ai-act.html">EU AI Act mapping</a></p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-feature-launch">feature launch</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>Production HSM provisioning for BYOK signing keys</h3>
+      </header>
+      <p>Production HSM-backed signing keys (@kye/byok) provisioned by operator. Replay-Proof™ envelopes verifiable from operator-rooted public keys alone.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-09-30 · <strong>Scope</strong> all tenants · <strong>Customer action</strong> not required</p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-policy-revision">policy revision</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>SOC 2 Type II auditor engagement (SSAE 18)</h3>
+      </header>
+      <p>SSAE 18 auditor engagement begins for SOC 2 Type II attestation. Control mapping is already shipped. Expected report delivery 3-6 months from engagement start.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-11-30 · <strong>Scope</strong> all tenants · <strong>Customer action</strong> not required · <a href="/trust.html">Trust Centre</a></p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-policy-revision">policy revision</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>ISO/IEC 27001 external audit engagement</h3>
+      </header>
+      <p>External audit engagement for ISO/IEC 27001 certification. SoA (Statement of Applicability) shipped. Expected certification 2-4 months from engagement start.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-09-30 · <strong>Scope</strong> all tenants · <strong>Customer action</strong> not required · <a href="/trust.html">Trust Centre</a></p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-policy-revision">policy revision</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>External penetration test (Q2/Q3 2026)</h3>
+      </header>
+      <p>Threat-led penetration test engagement, ~2-4 weeks. Report becomes available to tier-1 pilot customers under NDA + published Trust Centre status update.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-08-15 · <strong>Scope</strong> all tenants · <strong>Customer action</strong> not required</p>
+    </article>
+
+    <article class="cc-entry">
+      <header>
+        <span class="cc-pill kind-feature-launch">feature launch</span>
+        <span class="cc-pill status-scheduled">scheduled</span>
+        <h3>v1.1 profile preview (additive only — no breaking changes to v1.0)</h3>
+      </header>
+      <p>v1.1 introduces additional rule-pack + sector-pack additions on top of the 10 canonical profiles locked in v1.0. v1.133 conformance fixtures remain bit-for-bit stable.</p>
+      <p class="cc-meta"><strong>Announced</strong> 2026-05-20 · <strong>Effective</strong> 2026-09-15 · <strong>Scope</strong> all tenants · <strong>Customer action</strong> not required · <a href="/changelog.html">Historical changelog</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="h-policy">
+  <div class="container">
+    <span class="eyebrow">2 · Notice policy</span>
+    <h2 id="h-policy" class="h-section">The policy is locked. Notice windows are <span class="accent">minimum-floors</span>, not targets.</h2>
+    <ul style="line-height:1.7">
+      <li><strong>Breaking changes</strong> to published APIs, JSON Schemas, OpenAPI surfaces, wire formats, or signed-envelope shapes carry <strong>≥&nbsp;90 days</strong> notice from the announcement to the effective date. Customer-side opt-out window is included.</li>
+      <li><strong>Sub-processor additions</strong> (new third-parties touching customer data) carry <strong>≥&nbsp;30 days</strong> notice (GDPR Art. 28(2) + customer DPA §7). Customers can object to a specific sub-processor; if KYE<span class="tm">™</span> cannot accommodate the objection, the customer's right to terminate is preserved.</li>
+      <li><strong>Maintenance windows</strong> on customer-visible surfaces carry <strong>≥&nbsp;7 days</strong> notice. Emergency maintenance for security incidents is announced immediately via the status page and customer security contact.</li>
+      <li>Every entry on this page is also represented in the machine-readable JSON at <a href="/change-calendar.json"><code>/change-calendar.json</code></a>, schema <code>kye.change_calendar.v1</code>. Procurement scripts can ingest it directly.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-related">
+  <div class="container">
+    <span class="eyebrow">3 · Related</span>
+    <h2 id="h-related" class="h-section">Where this fits in the procurement bundle.</h2>
+    <div class="grid-3" style="margin-top:18px">
+      <article class="card"><h3 style="margin-top:0"><a href="/trust.html">Trust Centre</a></h3><p style="color:#94a3b8">Current attestation state, machine-readable at <code>/trust.json</code>.</p></article>
+      <article class="card"><h3 style="margin-top:0"><a href="/legal/sub-processors.html">Sub-processor list</a></h3><p style="color:#94a3b8">Canonical list of sub-processors, with DORA risk classification.</p></article>
+      <article class="card"><h3 style="margin-top:0"><a href="/changelog.html">Historical changelog</a></h3><p style="color:#94a3b8">Dated release notes — what already shipped.</p></article>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+</body>
+</html>
