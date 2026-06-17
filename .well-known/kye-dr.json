@@ -32,7 +32,7 @@
     {
       "purpose": "verifier_lambda",
       "rationale": "Self-contained AWS Lambda verifier bundle — any auditor can verify a signed kye.*.v1 envelope from outside the Cloudflare substrate using nothing more than the published per-tenant pubkey. Builds the multi-cloud verifier path (runbook S1-#1).",
-      "url": "https://github.com/KYE-Protocol/app/tree/main/private/runtime/verifier",
+      "url": "https://github.com/KYE-Protocol/app/tree/main/internal",
       "status": "published",
       "language": "typescript",
       "entry": "lambda-handler.mjs"
@@ -76,7 +76,7 @@
   "constitution_refs": [
     "constitution/00-INDEX.md §0.4 — banking-grade",
     "constitution/30-AUDIT-WORM-RETENTION.md",
-    "private/runbooks/spof-and-stakeholder-audit-2026-05-17.md"
+    "internal"
   ],
   "last_reviewed": "2026-05-17",
   "next_review_due": "2026-08-17"

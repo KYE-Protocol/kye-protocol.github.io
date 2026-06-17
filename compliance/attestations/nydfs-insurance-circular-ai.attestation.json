@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:nydfs-insurance-circular-ai:2026-06-11T01-07-26-181Z",
+  "framework_ref": "nydfs-insurance-circular-ai",
+  "framework_display_name": "NYDFS Insurance Circular Letter on AI",
+  "framework_version": "NYDFS Insurance Circular Letter No. 7 (2024) — Use of AI Systems and External Consumer Data in Underwriting and Pricing",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "nydfs-insurance-circular-ai",
+    "framework_version": "NYDFS Insurance Circular Letter No. 7 (2024) — Use of AI Systems and External Consumer Data in Underwriting and Pricing",
+    "source": "The New York State Department of Financial Services Insurance Circular Letter No. 7 (2024) sets expectations for insurers using AI systems and external consumer data and information sources (ECDIS) in underwriting and pricing, including governance with senior-management accountability, testing for unfair or unlawful discrimination, transparency and disclosure to consumers, and documentation. KYE Protocol™ governs whether an AI-assisted underwriting or claims decision in scope may PROCEED to a consequential adverse action — under a named accountable authority, with a recorded adverse-action reason-code, with proxy-discrimination / fairness-evidence captured, with a signed Evidence Pack, and a consumer appeal / contestability record. KYE does not price risk, select the ECDIS, or design the discrimination-testing methodology.",
+    "license": "NYDFS circular letters are public regulatory guidance; KYE registry paraphrases each requirement's intent and cites the circular for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Senior-management accountability for the AI decision": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Unfair-discrimination testing evidence": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Consumer transparency & appeal record": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "ECDIS selection, pricing & methodology design on the merits": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "ae2207dcda8f98cabc7a1023a0e3051b3a9e6b93da1b84ad15f2b903b5477e5b",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

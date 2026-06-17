@@ -1,0 +1,86 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:fed-sr-11-7:2026-06-11T01-07-26-181Z",
+  "framework_ref": "fed-sr-11-7",
+  "framework_display_name": "Fed SR 11-7 — Supervisory Guidance on Model Risk Management",
+  "framework_version": "SR 11-7 / OCC 2011-12 (Supervisory Guidance on Model Risk Management, April 2011)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "fed-sr-11-7",
+    "framework_version": "SR 11-7 / OCC 2011-12 (Supervisory Guidance on Model Risk Management, April 2011)",
+    "source": "Federal Reserve SR Letter 11-7, issued jointly with the OCC as Bulletin 2011-12, is the US supervisory guidance on model risk management. Section IV governs model development, implementation, and use; Section V governs model validation (evaluation of conceptual soundness, ongoing monitoring, and outcomes analysis); Section VI governs governance, policies, and controls — including the model inventory, named ownership, change control, and effective challenge. KYE Protocol™ governs whether a model-driven output may PROCEED to a consequential decision — only a currently-validated model used within its approved scope, with the model change a named-authority decision with evidence, and every consequential decision carrying a resolvable provenance pin (model_id + version + validation reference). KYE does not develop or validate models, perform the quantitative work, or judge model quality.",
+    "license": "SR 11-7 / OCC 2011-12 is a US government work in the public domain; the KYE registry paraphrases each requirement's intent and cites the official section identifier for mapping purposes only.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 80,
+    "status_counts": {
+      "enforced": 4,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Validated-model use authority at the decision boundary": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Model change control as a named-authority decision": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Decision traceability to model version & validation reference": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Model inventory & policy controls on model use": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Quantitative model development, validation & capital mathematics": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "ffecdbe270927d4f8a674449549d1dbc34b40d08bea27a1c0ee97deeb0728a29",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

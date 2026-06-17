@@ -1,0 +1,59 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ai-caiq:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ai-caiq",
+  "framework_display_name": "AI-CAIQ (STAR-for-AI) — evidence-generated self-assessment",
+  "framework_version": "1.0",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ai-caiq",
+    "framework_version": "1.0",
+    "source": "CSA AI Consensus Assessments Initiative Questionnaire (AI-CAIQ), the self-assessment companion to the AICM and the basis for CSA STAR-for-AI listings. AICM defines the controls; KYE™ operationalises them — so each AI-CAIQ answer KYE can satisfy is GENERATED from runtime evidence, never filled by hand. Questions outside KYE's execution scope are marked not-applicable-to-KYE, never fabricated. The per-question answer registry lives at ai-caiq.registry.json.",
+    "license": "CSA AI-CAIQ is published by the Cloud Security Alliance; KYE paraphrases each question's intent and cites the AICM control identifier for mapping purposes only.",
+    "total_requirements": 2,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 1,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Questionnaire answers generated from replay-provable evidence": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Out-of-scope questions marked not applicable": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "d9cf539854baba5d7df3702e126be0e6e747c890d2ac15ec9b0bae3aac0b9a4f",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

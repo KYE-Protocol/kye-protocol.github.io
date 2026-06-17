@@ -1,0 +1,131 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:aicm:2026-06-11T01-07-26-181Z",
+  "framework_ref": "aicm",
+  "framework_display_name": "CSA AI Controls Matrix (AICM) — execution-layer resolution",
+  "framework_version": "1.0",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "aicm",
+    "framework_version": "1.0",
+    "source": "Cloud Security Alliance, AI Controls Matrix (AICM) v1.0 (2025) — 243 control objectives across 18 security domains, mapped by CSA to ISO/IEC 42001, ISO/IEC 27001, NIST AI RMF, EU AI Act and BSI AIC4. AICM defines WHAT controls should exist; KYE Protocol™ is the EXECUTION LAYER that proves HOW each control RESOLVED at the moment a consequential AI action occurred. KYE binds the AICM domains it resolves at runtime — authority, delegation, scope, oversight, evidence, replay, agent-governance and audit — and marks cloud-service-provider infrastructure controls and model-training-internal controls out of scope (KYE does not operate the cloud platform or train models).",
+    "license": "CSA AICM is published by the Cloud Security Alliance under its own terms; KYE registry paraphrases each domain's control intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 14,
+    "coverage_pct_weighted": 79,
+    "status_counts": {
+      "enforced": 11,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 3
+    },
+    "by_category": {
+      "IAM — Identity & Access Management": {
+        "total": 2,
+        "enforced": 2,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "AAC — Agentic Authority & Accountability": {
+        "total": 2,
+        "enforced": 2,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "GRC — Governance, Risk & Compliance": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "LOG — Logging & Monitoring": {
+        "total": 2,
+        "enforced": 2,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "MRM — Model Risk Management & Resilience": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 50
+      },
+      "STA — Supply Chain & Transparency": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "AIS — Application & Interface Security": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "DSP — Data Security & Privacy Lifecycle": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "IVS — Infrastructure & Virtualisation Security": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      },
+      "TVM — Threat & Vulnerability Management": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "2484e7d4cde98f829f11a60bb29364e641304e46e0c5a6d22b51a5d2b33aa41d",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

@@ -2,7 +2,7 @@
  * Cloudflare Pages Function — POST /api/partner-apply
  *
  * Backs public/site/partners.html (and the new partners-apply CTA).
- * Partner Programme intake — four tiers (technology / SI / channel /
+ * Partner Program intake — four tiers (technology / SI / channel /
  * reseller). Mirrors persona-intake handler.
  */
 import { handleIntake } from "./_lib/persona-intake.js";

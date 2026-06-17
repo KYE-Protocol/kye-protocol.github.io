@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:osha-psm:2026-06-11T01-07-26-181Z",
+  "framework_ref": "osha-psm",
+  "framework_display_name": "OSHA PSM — Process Safety Management of Highly Hazardous Chemicals (29 CFR 1910.119)",
+  "framework_version": "1992",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "osha-psm",
+    "framework_version": "1992",
+    "source": "US OSHA Process Safety Management standard 29 CFR 1910.119 governing facilities handling highly hazardous chemicals — process hazard analysis, operating procedures, mechanical integrity, and management of change. KYE governs the authority, evidence and finality of AI-recommended physical-safety actions in a PSM-covered process; KYE does not run the PSM program. Starter requirement set (Wave-Ralph-Industrial); deepen by graft.",
+    "license": "US federal regulation (public domain); KYE registry cites the CFR paragraph for mapping purposes.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 44,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 3,
+      "advisory": 1,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "1910.119(d) — Process safety information": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      },
+      "1910.119(f) — Operating procedures": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "1910.119(j) — Mechanical integrity": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "1910.119(l) — Management of change": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "75e35ed9dbccdb187760c388970a182f9294ccd1edcafed1901e1626ae269f60",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

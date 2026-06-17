@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basel Governance Hub — BCBS 239 per-principle bijection, SR 11-7 / SS1/23 model authority &amp; a live risk-report lineage proof · KYE Protocol™</title>
+  <meta name="description" content="The Basel Governance Hub maps every BCBS 239 principle (all 14) to the KYE Protocol artefact, event family, and verification gate that binds it — honest tri-state, including out-of-scope rows. Plus the SR 11-7 / PRA SS1/23 model-authority lifecycle (develop → validate → approve → use → change) and a live risk-report lineage proof with a real in-browser SHA-256 over canonical JSON." />
+  <meta name="keywords" content="KYE Protocol, Basel Governance Hub, BCBS 239, risk data aggregation, risk reporting, data lineage, SR 11-7, OCC 2011-12, PRA SS1/23, model risk management, model lifecycle, named authority, Evidence Pack, Replay-Proof, lineage proof, SHA-256" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/grc/basel-hub.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- Open Graph / Twitter — canonical social-card block (11 og + 7 twitter) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Basel Governance Hub — BCBS 239 bijection, SR 11-7 / SS1/23 model authority & a live lineage proof" />
+  <meta property="og:description" content="All 14 BCBS 239 principles mapped to the KYE artefact, event family, and gate that binds each — honest tri-state. The SR 11-7 / SS1/23 model lifecycle with the authority and evidence at every step. A live risk-report lineage proof with a real in-browser SHA-256." />
+  <meta property="og:url" content="https://kyeprotocol.com/grc/basel-hub.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Basel Governance Hub — BCBS 239 and model risk management bound to verifiable KYE evidence" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Basel Governance Hub — BCBS 239 bijection, SR 11-7 / SS1/23 model authority & a live lineage proof" />
+  <meta name="twitter:description" content="Every BCBS 239 principle bound to its KYE artefact, event family, and gate — honest tri-state — plus the model-authority lifecycle and a real SHA-256 lineage proof in the browser." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="Basel Governance Hub — risk-data lineage and model authority, replay-provable" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <!-- Content-graph + §50 discoverability -->
+  <meta name="kye-graph-parent"  content="compliance" />
+  <meta name="kye-graph-surface" content="compliance" />
+  <meta name="kye-graph-rail"    content="evidence" />
+  <meta name="kye-graph-related" content="compliance,coverage,frameworks" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye-audience"      content="ciso, auditor, regulator" />
+  <meta name="kye-stage"         content="reference" />
+  <meta name="kye-topic"         content="bcbs-239, fed-sr-11-7, pra-ss1-23, risk-data-lineage, model-risk-management" />
+  <meta name="kye-kind"          content="framework" />
+  <meta name="kye-nav-label"     content="Basel Governance Hub" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="governance" />
+  <meta name="kye:answers"       content="How does a bank prove BCBS 239 lineage and SR 11-7 / SS1/23 model authority? The hub maps every principle to the KYE artefact, event family, and gate that binds it — with a live SHA-256 lineage proof." />
+</head>
+<body class="uplift" data-page="grc-basel-hub">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="compliance"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Basel Governance Hub &middot; 14 principles &middot; honest tri-state &middot; live lineage proof</span>
+    <h1 id="hero-title" style="margin-top:18px">Basel Governance Hub — <span class="accent">model authority &amp; risk-data lineage, provable on demand.</span></h1>
+    <p class="lede">Three banking-supervision regimes converge on one question: <em>can you prove it?</em> Which exact model version produced the number (Fed SR 11-7, PRA SS1/23), and can the risk report&rsquo;s data lineage be reconstructed end-to-end (BCBS 239)? This hub maps <strong>all 14 BCBS 239 principles</strong> to the KYE<span class="tm">™</span> artefact, event family, and verification gate that binds each &mdash; honest tri-state, out-of-scope rows included &mdash; shows the <strong>SR 11-7 / SS1/23 model-authority lifecycle</strong> step by step, and lets you run a <strong>live risk-report lineage proof</strong> with a real SHA-256 computed in your browser.</p>
+    <p class="lede" style="margin-top:8px">Per-requirement registers: <a href="../compliance/bcbs-239.html">BCBS 239</a> &middot; <a href="../compliance/fed-sr-11-7.html">Fed SR 11-7</a> &middot; <a href="../compliance/pra-ss1-23.html">PRA SS1/23</a>. Productised as the <a href="../foundry/model-risk-data-governance-pack.html">KYE Model &amp; Risk-Data Governance Pack<span class="tm">™</span></a>.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-bijection">
+  <div class="container">
+    <h2 id="h-bijection" class="h-section">BCBS 239 — <span class="accent">all 14 principles, one row each</span></h2>
+    <p class="lede">Honest tri-state: <strong>Enforced</strong> rows cite the runtime artefact, the evidence events, and the verification gate that bind them. <strong>Out of scope</strong> rows name who owns the obligation instead &mdash; coverage is never inflated. The bank&rsquo;s data estate, the report&rsquo;s substance, and the supervisor-addressed principles stay honestly outside an AI-authority and evidence layer.</p>
+    <table class="cmp-table" style="margin-top:14px">
+      <thead><tr><th>Principle</th><th>Status</th><th>KYE<span class="tm">™</span> artefact</th><th>Event family</th><th>Verification gate</th></tr></thead>
+      <tbody>
+        <tr><td><code>P1</code> Governance</td><td>Enforced</td><td>Named-authority decision on every report filing (Authority Gate + Decision Map<span class="tm">™</span>)</td><td><code>kye.purpose.request.v1 · kye.purpose.admissibility.v1 · kye.evidence.decision_map.v1</code></td><td><code>self-governance-coverage</code></td></tr>
+        <tr><td><code>P2</code> Data architecture &amp; IT infrastructure</td><td>Out of scope — bank</td><td>The data warehouses, golden sources, and integration estate are the bank&rsquo;s own data and technology function</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P3</code> Accuracy &amp; integrity</td><td>Enforced</td><td>Risk-report data-lineage evidence chain — sources, transformations with actor + timestamp, integrity hash (Evidence Pack<span class="tm">™</span>)</td><td><code>kye.evidence.decision_map.v1 · kye.evidence.pack.v1 · kye.replay.context_seal.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P4</code> Completeness</td><td>Enforced</td><td>Lineage enumeration of every source, book, and entity aggregated — omissions visible, exclusions recorded with basis</td><td><code>kye.evidence.decision_map.v1 · kye.evidence.pack.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P5</code> Timeliness</td><td>Out of scope — bank</td><td>Crisis-speed aggregation capability is a property of the bank&rsquo;s data architecture and operations</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P6</code> Adaptability</td><td>Enforced</td><td>Deterministic replay of the sealed lineage chain answers ad hoc supervisory drill-downs — same bytes, offline-verifiable (Replay-Proof<span class="tm">™</span>)</td><td><code>kye.replay.context_seal.v1 · kye.replay.proof.v1 · kye.evidence.pack.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P7</code> Reporting accuracy</td><td>Enforced</td><td>Provenance pin on every embedded model output — model_id + version + validation reference — plus the report&rsquo;s integrity hash</td><td><code>kye.evidence.tool_call.v1 · kye.evidence.pack.v1 · kye.replay.context_seal.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P8</code> Comprehensiveness</td><td>Out of scope — bank</td><td>Judging which risks are material and whether the report covers them is the bank&rsquo;s risk function&rsquo;s own judgment</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P9</code> Clarity &amp; usefulness</td><td>Out of scope — bank</td><td>The report&rsquo;s editorial quality is the bank&rsquo;s reporting function&rsquo;s own craft</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P10</code> Frequency</td><td>Enforced</td><td>Sealed, WORM-retained production timestamps make the achieved cadence a deterministic query, not an assertion</td><td><code>kye.evidence.pack.v1 · kye.replay.context_seal.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P11</code> Distribution</td><td>Enforced</td><td>Each distribution recorded as evidence — report hash, recipients, timestamp, distributing authority</td><td><code>kye.evidence.decision_map.v1 · kye.evidence.pack.v1</code></td><td><code>audit-chain-emission-coverage</code></td></tr>
+        <tr><td><code>P12</code> Supervisory review</td><td>Out of scope — supervisor</td><td>Addressed to supervisors; the sealed evidence chains support the bank&rsquo;s side of the review</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P13</code> Remedial actions &amp; measures</td><td>Out of scope — supervisor</td><td>Choosing and applying supervisory measures is the supervisor&rsquo;s function; the remediation programme is the bank&rsquo;s</td><td>—</td><td>—</td></tr>
+        <tr><td><code>P14</code> Home / host cooperation</td><td>Out of scope — supervisor</td><td>Regulator-to-regulator cooperation sits entirely outside the bank&rsquo;s systems</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px;font-size:var(--type-13)">7 of 14 principles carry an engine-backed enforced binding; 7 are honestly out of scope with the owning role named. Full per-requirement register at <a href="../compliance/bcbs-239.html">/compliance/bcbs-239.html</a>.</p>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="h-lifecycle">
+  <div class="container">
+    <h2 id="h-lifecycle" class="h-section">SR 11-7 / SS1/23 — <span class="accent">the model-authority lifecycle</span></h2>
+    <p class="lede">Fed SR 11-7 and PRA SS1/23 (Principles 1&ndash;5, explicitly including AI/ML models) govern the model lifecycle. KYE<span class="tm">™</span> binds the <strong>authority and evidence</strong> at each step &mdash; the quantitative work at every step stays the bank&rsquo;s own.</p>
+    <table class="cmp-table" style="margin-top:14px">
+      <thead><tr><th>Lifecycle step</th><th>Whose authority</th><th>KYE<span class="tm">™</span> binding &amp; evidence</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Develop</strong></td><td>Bank&rsquo;s quant / model-development team</td><td>Out of scope for KYE<span class="tm">™</span> — the build, the mathematics, and the data science are the bank&rsquo;s own. The model enters governance when it is registered: a model register entry (identifier, owner, intended scope) becomes the authority-bearing record every later step resolves against (SS1/23 Principle 1).</td></tr>
+        <tr><td><strong>Validate</strong></td><td>Bank&rsquo;s independent validation function</td><td>The validation judgment is out of scope — KYE<span class="tm">™</span> binds its OUTCOME: the validation reference (which validation, by whom, valid until) is recorded on the register entry and sealed into evidence, so every later reliance can prove the validation that was in force (SR 11-7 §V; SS1/23 Principle 4). Events: <code>kye.evidence.decision_map.v1 · kye.evidence.pack.v1</code>.</td></tr>
+        <tr><td><strong>Approve</strong></td><td>Named model owner / model risk officer (SMF-accountable under SS1/23)</td><td>Approval of the model and its scope of use is a recorded named-authority decision — the approver, the approved scope, the conditions. The accountability stays personal and named; it does not transfer to the model. Events: <code>kye.purpose.request.v1 · kye.purpose.admissibility.v1 · kye.evidence.decision_map.v1</code>. Gate: <code>self-governance-coverage</code>.</td></tr>
+        <tr><td><strong>Use</strong></td><td>Named authority per consequential decision</td><td>A model-driven output proceeds to a consequential decision only when the register resolves: current validated status + use within approved scope + a provenance pin (model_id + exact version + validation reference) on the decision. An untraceable or out-of-scope output is refused with <code>model_use_authority_block</code> / <code>model_decision_provenance_pin_block</code>. Events: <code>kye.evidence.tool_call.v1 · kye.replay.context_seal.v1 · kye.evidence.pack.v1</code>. Gate: <code>audit-chain-emission-coverage</code>.</td></tr>
+        <tr><td><strong>Change</strong></td><td>Named model owner / model risk officer</td><td>A re-estimation, recalibration, AI/ML retrain, or production swap takes effect only as a recorded named-authority decision — from/to versions, rationale, revalidation outcome or interim-use restriction. The silent recalibration is refused with <code>model_change_authority_block</code> (SR 11-7 §VI; SS1/23 Principles 2 &amp; 3). Events: <code>kye.purpose.request.v1 · kye.evidence.decision_map.v1 · kye.evidence.pack.v1</code>.</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:14px;font-size:var(--type-13)">Per-requirement registers: <a href="../compliance/fed-sr-11-7.html">/compliance/fed-sr-11-7.html</a> &middot; <a href="../compliance/pra-ss1-23.html">/compliance/pra-ss1-23.html</a>.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-proof">
+  <div class="container">
+    <h2 id="h-proof" class="h-section">Live demo — <span class="accent">risk-report lineage proof</span></h2>
+    <p class="lede">A sample board credit-risk report from a fictional bank (Acme Capital Group; its largest counterparty, Globex Industrial Holdings — both fictional). The page assembles the report&rsquo;s lineage evidence chain &mdash; sources, transformations, embedded model outputs &mdash; and seals it with a <strong>real SHA-256 over canonical JSON, computed in your browser</strong>. Then tamper with the headline figure and re-verify: the recomputed hash no longer matches the seal, and the filing is refused.</p>
+    <div class="card" style="margin-top:14px;padding:18px">
+      <h3 style="margin:0 0 8px">Lineage evidence chain</h3>
+      <ul id="lineage-steps" class="biz-list" aria-live="polite"></ul>
+      <h3 style="margin:14px 0 8px">Sealed lineage hash</h3>
+      <p><code id="seal-hash" aria-live="polite">computing…</code></p>
+      <label for="tamper-value" style="display:block;margin-top:10px;font-weight:600">Tamper with the headline exposure figure (sealed value: 412.6m) — then re-verify:</label>
+      <input id="tamper-value" type="text" inputmode="decimal" placeholder="e.g. 389.0m" style="margin-top:6px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-1);color:inherit;max-width:220px" />
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button id="verify-btn" class="btn btn-primary" type="button"><span class="ms">verified</span> Re-verify lineage</button>
+        <button id="reset-btn" class="btn btn-secondary" type="button"><span class="ms">restart_alt</span> Reset to sealed report</button>
+      </div>
+      <p id="verify-result" style="margin-top:12px" aria-live="polite"></p>
+      <h3 style="margin:14px 0 8px">Evidence pack (canonical JSON is what gets hashed)</h3>
+      <pre style="padding:14px;background:var(--surface-2);border-radius:8px;overflow:auto;max-height:340px"><code id="seal-json"></code></pre>
+    </div>
+    <p class="lede" style="margin-top:18px"><strong>Honest scope.</strong> KYE Protocol<span class="tm">™</span> proves the authority and lineage of the model-driven work &mdash; it does not build or validate the quantitative models, compute capital or liquidity ratios, judge model quality, or advise on portfolio composition. The sample figures above are fictional demonstration data, not financial analysis and not investment advice.</p>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
+<script data-cfasync="false" src="../assets/basel-hub.js?v=1781900000" defer></script>
+</body>
+</html>

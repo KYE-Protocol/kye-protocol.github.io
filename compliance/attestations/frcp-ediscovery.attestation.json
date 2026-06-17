@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:frcp-ediscovery:2026-06-11T01-07-26-181Z",
+  "framework_ref": "frcp-ediscovery",
+  "framework_display_name": "FRCP e-Discovery — Rules 26 / 34 / 37 + FRE 502 (privilege)",
+  "framework_version": "FRCP (2015 e-discovery amendments; Rules 26 / 34 / 37 + FRE 502)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "frcp-ediscovery",
+    "framework_version": "FRCP (2015 e-discovery amendments; Rules 26 / 34 / 37 + FRE 502)",
+    "source": "The Federal Rules of Civil Procedure govern discovery in US federal litigation. Rule 26(b)(5) governs privilege claims; Rule 26(g) requires an attorney to certify that every discovery response is complete and reasonable; Rule 34 governs production of electronically stored information (ESI); Rule 37(e) governs sanctions for failure to preserve ESI; and Federal Rule of Evidence 502 governs privilege waiver and clawback. KYE Protocol™ governs whether an AI-assisted privilege determination / production decision / discovery certification may PROCEED to a consequential litigation action — under a named supervising attorney's authority, with chain-of-custody recorded, with a signed Evidence Pack, and a contestability record so the determination can be reconstructed and challenged. KYE does not do the legal research, judge whether a document is in fact privileged, or render the attorney's certification judgment.",
+    "license": "The Federal Rules of Civil Procedure and the Federal Rules of Evidence are US government works in the public domain; KYE registry paraphrases each requirement's intent and cites the official rule identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Named-authority on the privilege / discovery determination": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Discovery chain-of-custody for produced / withheld ESI": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Contestability & sanctions-reconstruction of the determination": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Substantive privilege judgment & attorney certification on the merits": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "f1c0c7283668dcc86e7deac1b5e2346f8d41f5f1f132ea00260c516c5041bc4e",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

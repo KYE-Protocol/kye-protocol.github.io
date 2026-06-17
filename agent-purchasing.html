@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="agent purchasing, agentic commerce, AI agent payments, delegated payment authority, virtual card token, tokenised card, agent purchasing, KYE Protocol, Authority Finality, payment authority" />
   <link rel="canonical" href="https://kyeprotocol.com/agent-purchasing.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Agent Purchasing reference architecture" />
-  <meta property="og:description" content="Before the payment is authorised, prove the agent was authorised. Independent reference architecture for AI-agent purchasing on tokenised payment instruments." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/agent-purchasing.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Agent Purchasing","item":"https://kyeprotocol.com/agent-purchasing.html"}]}</script>
@@ -27,13 +22,38 @@
   <meta name="kye-graph-depth"   content="2" />
 
   <meta name="kye:answers" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer around the agent action — complementary to pay" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, cfo, partner" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="agent-purchasing, procurement" />
+  <meta name="kye-kind"         content="landing" />
+  <meta name="kye-nav-label"    content="Agent Purchasing" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce" />
+  <meta property="og:description" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer…" />
+  <meta property="og:url" content="https://kyeprotocol.com/agent-purchasing.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Agent Purchasing reference architecture" />
-  <meta name="twitter:description" content="Before the payment is authorised, prove the agent was authorised. Independent reference architecture for AI-agent purchasing on tokenised payment instruments." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce" />
+  <meta name="twitter:description" content="Independent reference architecture for AI-agent purchasing on a tokenised card. KYE Protocol™ provides the authority + state + decision + evidence layer…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Agent Purchasing | Reference architecture for agentic commerce" />
+
 </head>
-<body data-page="agent-purchasing">
+<body class="uplift" data-page="agent-purchasing">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="agent-purchasing"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -126,7 +146,7 @@
 <section id="model" class="section alt" aria-labelledby="h-model">
         <span class="eyebrow">Section 4 &middot; KYE™ object model</span>
     <h2 id="h-model" class="h-section">Every purchase resolves into eight objects.</h2>
-      <p class="lede">You get a canonical, signed projection of Every purchase resolves into eight objects — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <ul class="who-bullets">
       <li><strong>Principal entity</strong> &mdash; cardholder or business (<code data-code="urn">kye:human:bank-z.eu:psu:alice-meier</code> / <code data-code="urn">kye:business:bank-z.eu:corp:acme-treasury-gmbh</code>).</li>
@@ -144,7 +164,7 @@
 <section id="flow" class="section" aria-labelledby="h-flow">
         <span class="eyebrow">Section 5 &middot; runtime decision flow</span>
     <h2 id="h-flow" class="h-section">Seven steps from purchase intent to signed proof.</h2>
-      <p class="lede">You get a canonical, signed projection of Seven steps from purchase intent to signed proof — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <div class="fv" data-flow-viz="agent-purchasing" aria-label="Animated agent-backed card-purchasing flow"></div>
     <details class="fv-details" style="margin-top:14px"><summary>Step-by-step text version</summary>
@@ -198,7 +218,7 @@
 <section id="why-banks" class="section" aria-labelledby="h-wb">
         <span class="eyebrow">Section 7 &middot; why banks care</span>
     <h2 id="h-wb" class="h-section">Eight teams that read this artefact.</h2>
-      <p class="lede">You get a canonical, signed projection of Eight teams that read this artefact — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <ul class="who-bullets">
       <li><strong>Agent-purchase disputes</strong> &mdash; complainant says the agent overstepped. Pull the Evidence Pack™; replay offline.</li>
@@ -231,7 +251,7 @@
 <section id="disclaimer" class="section" aria-labelledby="h-dis">
         <span class="eyebrow">Section 8 &middot; disclaimer</span>
     <h2 id="h-dis" class="h-section">Independent reference architecture, not endorsement.</h2>
-      <p class="lede">You get a canonical, signed projection of Independent reference architecture, not endorsement — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <div class="cn-card cn-card-featured">
       <p class="cn-def" style="font-size: var(--type-13);line-height:1.6"><strong>Disclaimer.</strong> This page is an <em>independent illustrative analysis</em> of public agentic-commerce announcements, with every primary claim cited to its issuing organisation&rsquo;s own press release in &sect;1. KYE Protocol™ is <strong>not affiliated with, sponsored by, endorsed by, or approved by</strong> Mastercard, Visa, Banco Santander, Microsoft, Google, Stripe, Ant International / Antom, Braintree, IBM, OnePay, Adyen, Fiserv, Worldpay, Cloudflare, the FIDO Alliance, EMVCo, or any payment network, issuer, acquirer, merchant, processor, or standards body referenced on this page. Mastercard Agent Pay™, Mastercard Verifiable Intent™, Mastercard Agentic Tokens™, Visa Trusted Agent Protocol™, Google Agent Payments Protocol (AP2)™, Universal Commerce Protocol (UCP)™, Microsoft Azure OpenAI Service™, Microsoft Copilot Studio™, and all other third-party names and trademarks belong to their respective owners. The references on this page are <em>public market context only</em> &mdash; not a statement of partnership, integration, technical compatibility, or product approval. Readers should rely on the cited primary sources for canonical product behaviour. KYE Protocol™ is independently developed and published Apache 2.0.</p>
@@ -242,7 +262,7 @@
 <section id="next" class="section alt" aria-labelledby="h-next">
         <span class="eyebrow">Where to go next</span>
     <h2 id="h-next" class="h-section">Adjacent reading.</h2>
-      <p class="lede">You get a canonical, signed projection of Adjacent reading — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <div class="hero-cta" style="margin-top:8px">
       <a href="open-banking.html"          class="btn btn-primary"><span class="ms">payments</span> Open-banking flow &rarr;</a>
@@ -261,8 +281,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-ADK-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -271,6 +291,6 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

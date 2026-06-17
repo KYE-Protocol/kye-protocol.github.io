@@ -1,0 +1,1154 @@
+<!doctype html>
+<!-- Generator: scripts/build-coverage-dashboard.mjs · do not edit by hand. -->
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PCI DSS 4.0 — Payment Card Industry Data Security Standard — KYE Protocol™ coverage</title>
+  <meta name="description" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard coverage by KYE Protocol™ — every requirement bijection-mapped to the KYE artefact that enforces it." />
+  <link rel="canonical" href="https://kyeprotocol.com/compliance/pci-dss.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard — KYE Protocol™ coverage" />
+  <meta property="og:description" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard coverage by KYE Protocol™ — every requirement bijection-mapped to the KYE artefact that enforces it." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard — KYE Protocol™ coverage" />
+  <meta property="og:url" content="https://kyeprotocol.com/compliance/pci-dss.html" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard — KYE Protocol™ coverage" />
+  <meta name="twitter:description" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard coverage by KYE Protocol™." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="PCI DSS 4.0 — Payment Card Industry Data Security Standard — KYE Protocol™ coverage" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
+  <meta name="kye-graph-parent"  content="coverage" />
+  <meta name="kye-graph-surface" content="compliance" />
+  <meta name="kye-graph-depth"   content="3" />
+  <meta name="kye-audience"      content="auditor, regulator, dpo" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="frameworks" />
+  <meta name="kye-kind"          content="framework" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-nav-label"     content="PCI DSS 4.0" />
+  <meta name="kye:answers" content="How does KYE Protocol cover PCI DSS 4.0 — Payment Card Industry Data Security Standard? Every requirement bijection-mapped to a KYE artefact." />
+</head>
+<body data-page="coverage-pci-dss">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="compliance"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> PCI DSS 4.0 — Payment Card Industry Data Security Standard</span>
+    <p style="margin-top:14px"><span class="kye-chip" data-kye-class="framework">PCI DSS 4.0 — Payment Card Industry Data Security Standard</span></p>
+    <h1 id="hero-title" style="margin-top:18px">PCI DSS 4.0 — Payment Card Industry Data Security Standard &mdash; <span class="accent">82% covered.</span></h1>
+    <p class="lede">146 requirements &middot; 111 enforced &middot; 1 designed &middot; 34 advisory &middot; 0 deferred.</p>
+    <p class="lede" style="font-size:var(--type-13)">Source: <code>PCI Security Standards Council — Payment Card Industry Data Security Standard v4.0 (March 2022, future-dated requirements effective 31 March 2025)</code></p>
+  </div>
+</section>
+<section class="section" aria-labelledby="h-cat">
+  <div class="container">
+    <h2 id="h-cat" class="h-section">By category</h2>
+    <table class="cmp-table"><thead><tr><th>Category</th><th>Reqs</th><th>Enforced</th><th>Designed</th><th>Advisory</th><th>Deferred</th><th>Coverage</th></tr></thead><tbody>
+        <tr>
+          <td>Req 1-2 Network Security &amp; Secure Configuration</td>
+          <td>19</td>
+          <td>9</td>
+          <td>0</td>
+          <td>10</td>
+          <td>0</td>
+          <td><strong>61%</strong></td>
+        </tr>
+
+        <tr>
+          <td>Req 11-12 Testing &amp; Information Security Policy</td>
+          <td>26</td>
+          <td>15</td>
+          <td>0</td>
+          <td>11</td>
+          <td>0</td>
+          <td><strong>68%</strong></td>
+        </tr>
+
+        <tr>
+          <td>Req 3-4 Cardholder Data Protection</td>
+          <td>23</td>
+          <td>21</td>
+          <td>0</td>
+          <td>2</td>
+          <td>0</td>
+          <td><strong>93%</strong></td>
+        </tr>
+
+        <tr>
+          <td>Req 5-6 Vulnerability Management</td>
+          <td>20</td>
+          <td>16</td>
+          <td>0</td>
+          <td>4</td>
+          <td>0</td>
+          <td><strong>85%</strong></td>
+        </tr>
+
+        <tr>
+          <td>Req 7-8 Access Control &amp; Authentication</td>
+          <td>33</td>
+          <td>31</td>
+          <td>1</td>
+          <td>1</td>
+          <td>0</td>
+          <td><strong>96%</strong></td>
+        </tr>
+
+        <tr>
+          <td>Req 9-10 Physical Access &amp; Logging</td>
+          <td>25</td>
+          <td>19</td>
+          <td>0</td>
+          <td>6</td>
+          <td>0</td>
+          <td><strong>82%</strong></td>
+        </tr></tbody></table>
+  </div>
+</section>
+<section class="section alt" aria-labelledby="h-reqs">
+  <div class="container">
+    <h2 id="h-reqs" class="h-section">Every requirement &rarr; the KYE<span class="tm">™</span> artefact that enforces it</h2>
+    <table class="cmp-table"><thead><tr><th>ID</th><th>Title</th><th>Status</th><th>KYE<span class="tm">™</span> enforcement</th></tr></thead><tbody>
+        <tr id="pci-dss.1.1">
+          <td><code>pci-dss.1.1</code></td>
+          <td>Install and maintain network security controls (NSCs) protecting the cardholder data environment (CDE) — Req 1.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code>, <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.2">
+          <td><code>pci-dss.1.2</code></td>
+          <td>Configuration of network security controls — documented rule-set with explicit business justification — Req 1.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.2.5">
+          <td><code>pci-dss.1.2.5</code></td>
+          <td>Documented and approved ports, protocols, and services for all NSCs — Req 1.2.5</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.3">
+          <td><code>pci-dss.1.3</code></td>
+          <td>Restrict network access between trusted/untrusted networks (deny-all default, explicit allow-list) — Req 1.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.3.1">
+          <td><code>pci-dss.1.3.1</code></td>
+          <td>Inbound CDE traffic restricted to that necessary for cardholder-data services — Req 1.3.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.3.2">
+          <td><code>pci-dss.1.3.2</code></td>
+          <td>Outbound CDE traffic restricted to that necessary — Req 1.3.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.4">
+          <td><code>pci-dss.1.4</code></td>
+          <td>Network connections between trusted and untrusted networks are controlled — Req 1.4</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.4.4">
+          <td><code>pci-dss.1.4.4</code></td>
+          <td>Stored-PAN system components are not directly accessible from untrusted networks — Req 1.4.4</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code>, <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.1.5">
+          <td><code>pci-dss.1.5</code></td>
+          <td>Risks to the CDE from computing devices that can connect to both untrusted and CDE networks are mitigated — Req 1.5</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.1">
+          <td><code>pci-dss.2.1</code></td>
+          <td>Processes and mechanisms for applying secure configurations to all system components are defined — Req 2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2">
+          <td><code>pci-dss.2.2</code></td>
+          <td>Apply secure configurations to all system components (no vendor defaults, hardening baselines) — Req 2.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/25-EDGE-GOVERNANCE.md</code>, <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.1">
+          <td><code>pci-dss.2.2.1</code></td>
+          <td>Configuration standards developed for all system components — Req 2.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.2">
+          <td><code>pci-dss.2.2.2</code></td>
+          <td>Vendor default accounts are managed — disabled or accounts removed before deployment — Req 2.2.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.3">
+          <td><code>pci-dss.2.2.3</code></td>
+          <td>Primary functions requiring different security levels are managed — Req 2.2.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/25-EDGE-GOVERNANCE.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.4">
+          <td><code>pci-dss.2.2.4</code></td>
+          <td>Only necessary services, protocols, daemons, and functions enabled — Req 2.2.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.decision_map.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.5">
+          <td><code>pci-dss.2.2.5</code></td>
+          <td>If insecure services/protocols are present, business justification is documented and additional security features deployed — Req 2.2.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.6">
+          <td><code>pci-dss.2.2.6</code></td>
+          <td>System security parameters configured to prevent misuse — Req 2.2.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.2.7">
+          <td><code>pci-dss.2.2.7</code></td>
+          <td>All non-console administrative access is encrypted using strong cryptography — Req 2.2.7</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.2.3">
+          <td><code>pci-dss.2.3</code></td>
+          <td>Wireless environments — secure configuration of any wireless networks attached to the CDE — Req 2.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.1">
+          <td><code>pci-dss.11.1</code></td>
+          <td>Processes and mechanisms for regularly testing security of systems and networks are defined — Req 11.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.2">
+          <td><code>pci-dss.11.2</code></td>
+          <td>Wireless access points are identified and monitored, unauthorised wireless access points are addressed — Req 11.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.3">
+          <td><code>pci-dss.11.3</code></td>
+          <td>External and internal vulnerability scans run at least quarterly and after any significant change (ASV scans for external) — Req 11.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.3.1">
+          <td><code>pci-dss.11.3.1</code></td>
+          <td>Internal vulnerability scans performed at least every 3 months — Req 11.3.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.3.2">
+          <td><code>pci-dss.11.3.2</code></td>
+          <td>External vulnerability scans performed at least every 3 months by an ASV — Req 11.3.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.4">
+          <td><code>pci-dss.11.4</code></td>
+          <td>External and internal penetration testing at least annually and after significant change — Req 11.4</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.4.1">
+          <td><code>pci-dss.11.4.1</code></td>
+          <td>Penetration-test methodology is defined, documented, and implemented — Req 11.4.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.4.2">
+          <td><code>pci-dss.11.4.2</code></td>
+          <td>Internal penetration testing performed at least once every 12 months — Req 11.4.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.4.3">
+          <td><code>pci-dss.11.4.3</code></td>
+          <td>External penetration testing performed at least once every 12 months — Req 11.4.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.5">
+          <td><code>pci-dss.11.5</code></td>
+          <td>Intrusion-detection and/or intrusion-prevention techniques detect and alert on suspicious activity in the CDE — Req 11.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.incident.opened.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.5.2">
+          <td><code>pci-dss.11.5.2</code></td>
+          <td>Change-detection mechanism deployed to alert on unauthorised modifications to critical files — Req 11.5.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.resilience.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.11.6">
+          <td><code>pci-dss.11.6</code></td>
+          <td>Unauthorised changes on payment pages are detected and responded to — Req 11.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.signal.incident.opened.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.1">
+          <td><code>pci-dss.12.1</code></td>
+          <td>Comprehensive information-security policy is established, published, maintained, disseminated — Req 12.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/00-INDEX.md</code>, <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.2">
+          <td><code>pci-dss.12.2</code></td>
+          <td>Acceptable-use policies for end-user technologies are defined and implemented — Req 12.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.consent.acceptance.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.3">
+          <td><code>pci-dss.12.3</code></td>
+          <td>Risk assessment of the CDE performed and documented at least annually — Req 12.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.assurance.risk_assessment.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code>, <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.4">
+          <td><code>pci-dss.12.4</code></td>
+          <td>PCI DSS compliance is managed — Req 12.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.5">
+          <td><code>pci-dss.12.5</code></td>
+          <td>PCI DSS scope is documented and validated — Req 12.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.6">
+          <td><code>pci-dss.12.6</code></td>
+          <td>Security awareness education is an ongoing activity — Req 12.6</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/10-PARTNER.md</code>, <code>constitution/39-LEARN-RAIL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.7">
+          <td><code>pci-dss.12.7</code></td>
+          <td>Personnel are screened to reduce risks from insider threats — Req 12.7</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/10-PARTNER.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.8">
+          <td><code>pci-dss.12.8</code></td>
+          <td>Risk to information assets associated with third-party service-provider (TPSP) relationships is managed — Req 12.8</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.federation.cross_org_delegation.v1</code>, <code>kye.subprocessor.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.9">
+          <td><code>pci-dss.12.9</code></td>
+          <td>Third-party service providers (TPSPs) support customers' PCI DSS compliance — Req 12.9</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.subprocessor.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.10">
+          <td><code>pci-dss.12.10</code></td>
+          <td>Incident response plan — implemented, tested, and exercised at least annually — Req 12.10</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.incident.opened.v1</code>, <code>kye.signal.incident.closed.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.10.1">
+          <td><code>pci-dss.12.10.1</code></td>
+          <td>An incident response plan exists and is ready to activate in the event of a suspected/confirmed security incident — Req 12.10.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.incident.opened.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.10.2">
+          <td><code>pci-dss.12.10.2</code></td>
+          <td>Incident response plan reviewed + tested at least every 12 months — Req 12.10.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.assurance.audit_replay_report.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.10.4">
+          <td><code>pci-dss.12.10.4</code></td>
+          <td>Personnel with incident-response responsibilities are appropriately trained — Req 12.10.4</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/39-LEARN-RAIL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.12.10.5">
+          <td><code>pci-dss.12.10.5</code></td>
+          <td>Incident response plan includes monitoring + responding to alerts from critical security control systems — Req 12.10.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.incident.opened.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.1">
+          <td><code>pci-dss.3.1</code></td>
+          <td>Processes and mechanisms for protecting stored account data are defined and documented — Req 3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.audit_retention_policy.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.2">
+          <td><code>pci-dss.3.2</code></td>
+          <td>Minimise storage of account data (data-retention and disposal policy with hard-deletion proof) — Req 3.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code>, <code>kye.audit_retention_policy.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.2.1">
+          <td><code>pci-dss.3.2.1</code></td>
+          <td>Account-data retention and disposal policies, procedures, and processes are defined — Req 3.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit_retention_policy.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.3">
+          <td><code>pci-dss.3.3</code></td>
+          <td>SAD (sensitive authentication data) — never retained after authorisation, even if encrypted — Req 3.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.tool_call_pin.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.3.1">
+          <td><code>pci-dss.3.3.1</code></td>
+          <td>SAD not retained after authorisation, even if encrypted — Req 3.3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.tool_call_pin.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.3.2">
+          <td><code>pci-dss.3.3.2</code></td>
+          <td>SAD encrypted during pre-authorisation processing using strong cryptography — Req 3.3.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.pack.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.4">
+          <td><code>pci-dss.3.4</code></td>
+          <td>PAN access by personnel restricted; masking for display — Req 3.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.tool_call_pin.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.4.1">
+          <td><code>pci-dss.3.4.1</code></td>
+          <td>PAN masked when displayed (≤ first 6 + last 4 visible) unless legitimate business need — Req 3.4.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.5">
+          <td><code>pci-dss.3.5</code></td>
+          <td>Render PAN unreadable wherever stored (strong cryptography, key-management lifecycle) — Req 3.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.pack.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.5.1">
+          <td><code>pci-dss.3.5.1</code></td>
+          <td>PAN rendered unreadable by hashing, truncation, tokenisation, or strong encryption — Req 3.5.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.pack.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.5.1.2">
+          <td><code>pci-dss.3.5.1.2</code></td>
+          <td>Disk-level or partition-level encryption used only for removable electronic media — Req 3.5.1.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.5.1.3">
+          <td><code>pci-dss.3.5.1.3</code></td>
+          <td>Logical-access management for disk-encryption keys — Req 3.5.1.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.purpose.permission.v1</code>, <code>kye.admin.api_key.issued.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.6">
+          <td><code>pci-dss.3.6</code></td>
+          <td>Cryptographic keys used to protect stored account data are secured — Req 3.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.6.1">
+          <td><code>pci-dss.3.6.1</code></td>
+          <td>Procedures defined for cryptographic-key lifecycle (generation, secure distribution, storage, retirement, …) — Req 3.6.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.7">
+          <td><code>pci-dss.3.7</code></td>
+          <td>Where cryptography is used to protect stored account data, key-management processes are defined — Req 3.7</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.7.1">
+          <td><code>pci-dss.3.7.1</code></td>
+          <td>Key-management policies for strong-cryptographic-key generation — Req 3.7.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.7.4">
+          <td><code>pci-dss.3.7.4</code></td>
+          <td>Key-management policies for periodic cryptoperiod-bound key changes — Req 3.7.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.3.7.6">
+          <td><code>pci-dss.3.7.6</code></td>
+          <td>Where manual cleartext key-management operations exist, dual-control / split-knowledge is required — Req 3.7.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.governedui.approval.v1</code>, <code>kye.governedui.action_proposal.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/36-GOVERNEDUI.md</code>, <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.4.1">
+          <td><code>pci-dss.4.1</code></td>
+          <td>Protect cardholder data with strong cryptography during transmission over open/public networks (TLS 1.2+ mandatory) — Req 4.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.4.1.1">
+          <td><code>pci-dss.4.1.1</code></td>
+          <td>Processes and mechanisms for protecting cardholder data with strong cryptography during transmission are defined — Req 4.1.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.4.1.2">
+          <td><code>pci-dss.4.1.2</code></td>
+          <td>Roles and responsibilities for transmission protection are documented, assigned, and understood — Req 4.1.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.4.2">
+          <td><code>pci-dss.4.2</code></td>
+          <td>Strong cryptography for end-user messaging technologies transmitting PAN — Req 4.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/38-COMMS-RAIL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.4.2.1">
+          <td><code>pci-dss.4.2.1</code></td>
+          <td>Certificates protecting PAN during transmission over open networks are confirmed valid — Req 4.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.1">
+          <td><code>pci-dss.5.1</code></td>
+          <td>Processes and mechanisms for protecting all systems and networks from malicious software are defined and understood — Req 5.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.2">
+          <td><code>pci-dss.5.2</code></td>
+          <td>Anti-malware solutions deployed on all system components with regular updates — Req 5.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.2.1">
+          <td><code>pci-dss.5.2.1</code></td>
+          <td>An anti-malware solution is deployed on all system components — Req 5.2.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.2.3">
+          <td><code>pci-dss.5.2.3</code></td>
+          <td>Any system components not at risk for malware are evaluated periodically — Req 5.2.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.3">
+          <td><code>pci-dss.5.3</code></td>
+          <td>Anti-malware mechanisms and processes are active, maintained, and monitored — Req 5.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.5.4">
+          <td><code>pci-dss.5.4</code></td>
+          <td>Anti-phishing mechanisms protect users against phishing attacks — Req 5.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.1">
+          <td><code>pci-dss.6.1</code></td>
+          <td>Processes and mechanisms for developing and maintaining secure systems and software are defined — Req 6.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code>, <code>constitution/41-ERROR-HORIZONS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.2">
+          <td><code>pci-dss.6.2</code></td>
+          <td>Bespoke and custom software developed securely (SSDLC, code review, static + dynamic analysis) — Req 6.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code>, <code>constitution/41-ERROR-HORIZONS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.2.1">
+          <td><code>pci-dss.6.2.1</code></td>
+          <td>Bespoke / custom software developed using industry-recognised secure-development standards — Req 6.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.2.2">
+          <td><code>pci-dss.6.2.2</code></td>
+          <td>Software-development personnel trained at least annually in secure coding — Req 6.2.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/10-PARTNER.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.2.3">
+          <td><code>pci-dss.6.2.3</code></td>
+          <td>Bespoke / custom software reviewed prior to release for vulnerabilities — Req 6.2.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.2.4">
+          <td><code>pci-dss.6.2.4</code></td>
+          <td>Software-engineering techniques used to prevent or mitigate common attacks (injection, broken access, …) — Req 6.2.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.3">
+          <td><code>pci-dss.6.3</code></td>
+          <td>Security vulnerabilities are identified and addressed — Req 6.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.3.1">
+          <td><code>pci-dss.6.3.1</code></td>
+          <td>Security vulnerabilities identified using industry-recognised sources, risk-ranked, with documented coverage — Req 6.3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.3.2">
+          <td><code>pci-dss.6.3.2</code></td>
+          <td>Inventory of bespoke / custom software, including third-party software components — Req 6.3.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.3.3">
+          <td><code>pci-dss.6.3.3</code></td>
+          <td>All system components are protected from known vulnerabilities by installing applicable security patches — Req 6.3.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.4">
+          <td><code>pci-dss.6.4</code></td>
+          <td>Public-facing web applications protected against attacks (WAF or equivalent automated technical solution) — Req 6.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code>, <code>constitution/35-STREAMING-LOGS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.4.1">
+          <td><code>pci-dss.6.4.1</code></td>
+          <td>Public-facing web applications reviewed via specialised tools (DAST) at least annually — Req 6.4.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.4.3">
+          <td><code>pci-dss.6.4.3</code></td>
+          <td>All payment-page scripts loaded and executed in consumer browser are managed — Req 6.4.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.6.5">
+          <td><code>pci-dss.6.5</code></td>
+          <td>Changes to all system components are managed securely — Req 6.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.evidence.decision_map.v1</code>, <code>kye.compliance.attestation.v1</code>, <code>kye.governedui.approval.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.1">
+          <td><code>pci-dss.7.1</code></td>
+          <td>Processes and mechanisms for restricting access by business need-to-know are defined — Req 7.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.purpose.admissibility.v1</code>, <code>kye.purpose.grant.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2">
+          <td><code>pci-dss.7.2</code></td>
+          <td>Define and assign access by role/job function with default deny-all — Req 7.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.purpose.grant.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/25-EDGE-GOVERNANCE.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2.1">
+          <td><code>pci-dss.7.2.1</code></td>
+          <td>An access-control model defines access based on job classification + function — Req 7.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.purpose.grant.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2.2">
+          <td><code>pci-dss.7.2.2</code></td>
+          <td>Access assigned based on the principles of least privilege — Req 7.2.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/25-EDGE-GOVERNANCE.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2.4">
+          <td><code>pci-dss.7.2.4</code></td>
+          <td>User-access reviews performed at least every 6 months — Req 7.2.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2.5">
+          <td><code>pci-dss.7.2.5</code></td>
+          <td>All application and system accounts and related access privileges are assigned and managed — Req 7.2.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.2.6">
+          <td><code>pci-dss.7.2.6</code></td>
+          <td>All access to query repositories of stored cardholder data is restricted via programmatic methods — Req 7.2.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.tool_call_pin.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.3">
+          <td><code>pci-dss.7.3</code></td>
+          <td>Access to system components and data is managed via an access-control system — Req 7.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code>, <code>kye.evidence.tool_call_pin.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/25-EDGE-GOVERNANCE.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.3.1">
+          <td><code>pci-dss.7.3.1</code></td>
+          <td>Access-control system covers all system components — Req 7.3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.3.2">
+          <td><code>pci-dss.7.3.2</code></td>
+          <td>Access-control system configured to enforce assigned access — Req 7.3.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.7.3.3">
+          <td><code>pci-dss.7.3.3</code></td>
+          <td>Access-control system configured with a default deny-all setting — Req 7.3.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.admissibility.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.1">
+          <td><code>pci-dss.8.1</code></td>
+          <td>Processes and mechanisms for identifying users and authenticating access are defined — Req 8.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2">
+          <td><code>pci-dss.8.2</code></td>
+          <td>User identification and related accounts for users and administrators are strictly managed — Req 8.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.admin.entitlement.expired.v1</code>, <code>kye.admin.entitlement.renewed.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.1">
+          <td><code>pci-dss.8.2.1</code></td>
+          <td>All users are assigned a unique ID before access to system components or cardholder data — Req 8.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/01-NAMING.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.2">
+          <td><code>pci-dss.8.2.2</code></td>
+          <td>Group, shared, or generic accounts are not used unless documented and managed — Req 8.2.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.4">
+          <td><code>pci-dss.8.2.4</code></td>
+          <td>Addition, deletion, modification of user IDs / accounts managed with appropriate approval — Req 8.2.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.governedui.approval.v1</code>, <code>kye.governedui.action_proposal.v1</code>, <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/36-GOVERNEDUI.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.5">
+          <td><code>pci-dss.8.2.5</code></td>
+          <td>Access for terminated users is immediately revoked — Req 8.2.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.revocation.cascaded.v1</code>, <code>kye.admin.tenant.revoked.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.6">
+          <td><code>pci-dss.8.2.6</code></td>
+          <td>Inactive user accounts are removed or disabled within 90 days — Req 8.2.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.entitlement.expired.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.2.7">
+          <td><code>pci-dss.8.2.7</code></td>
+          <td>Accounts used by third parties are managed (enabled only during use, monitored) — Req 8.2.7</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.federation.cross_org_delegation.v1</code>, <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.3">
+          <td><code>pci-dss.8.3</code></td>
+          <td>Strong authentication for all users (MFA, FIDO2/WebAuthn, no shared accounts) — Req 8.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.3.1">
+          <td><code>pci-dss.8.3.1</code></td>
+          <td>All user access to system components for users and administrators authenticated via at least one of: knowledge, possession, biometrics — Req 8.3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.3.4">
+          <td><code>pci-dss.8.3.4</code></td>
+          <td>Invalid authentication attempts limited (≤10) with account lockout for ≥30 minutes — Req 8.3.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.3.6">
+          <td><code>pci-dss.8.3.6</code></td>
+          <td>Passwords/passphrases meet minimum complexity (12 characters, alphanumeric) — Req 8.3.6</td>
+          <td><span class="pill">designed</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.3.7">
+          <td><code>pci-dss.8.3.7</code></td>
+          <td>Individuals not permitted to submit a new password identical to any of the last 4 passwords — Req 8.3.7</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.4">
+          <td><code>pci-dss.8.4</code></td>
+          <td>MFA for all non-console access to the CDE and all remote access — Req 8.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.4.1">
+          <td><code>pci-dss.8.4.1</code></td>
+          <td>MFA is implemented for non-console admin access — Req 8.4.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.4.2">
+          <td><code>pci-dss.8.4.2</code></td>
+          <td>MFA is implemented for all access into the CDE — Req 8.4.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.4.3">
+          <td><code>pci-dss.8.4.3</code></td>
+          <td>MFA implemented for all remote access originating from outside the entity's network — Req 8.4.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.5">
+          <td><code>pci-dss.8.5</code></td>
+          <td>MFA systems configured to prevent misuse (not susceptible to replay; bypass requires explicit re-authorisation) — Req 8.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.authority.grant.v1</code>, <code>kye.replay.proof.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.6">
+          <td><code>pci-dss.8.6</code></td>
+          <td>Application and system accounts (machine identities) inventoried, scoped, and rotated — Req 8.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.6.1">
+          <td><code>pci-dss.8.6.1</code></td>
+          <td>Application/system accounts authenticated by passwords/passphrases not used interactively — Req 8.6.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.6.2">
+          <td><code>pci-dss.8.6.2</code></td>
+          <td>Authentication factors for any application/system accounts are not hard-coded in scripts or source — Req 8.6.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/40-IMPLEMENTATION-CANONICAL.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.8.6.3">
+          <td><code>pci-dss.8.6.3</code></td>
+          <td>Passwords/passphrases for application/system accounts changed periodically + immediately upon suspicion of compromise — Req 8.6.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.revoked.v1</code>, <code>kye.admin.api_key.issued.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.1">
+          <td><code>pci-dss.9.1</code></td>
+          <td>Restrict physical access to systems in the cardholder data environment — Req 9.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.2">
+          <td><code>pci-dss.9.2</code></td>
+          <td>Physical access controls manage entry into facilities and systems containing cardholder data — Req 9.2</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.3">
+          <td><code>pci-dss.9.3</code></td>
+          <td>Physical access for personnel and visitors is authorised and managed — Req 9.3</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/51-NO-SPOF.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.4">
+          <td><code>pci-dss.9.4</code></td>
+          <td>Media inventoried, classified, and destroyed when no longer needed — Req 9.4</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.4.1">
+          <td><code>pci-dss.9.4.1</code></td>
+          <td>All media with cardholder data is physically secured — Req 9.4.1</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/31-DATA-GOVERNANCE-PACK.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.9.5">
+          <td><code>pci-dss.9.5</code></td>
+          <td>Point-of-interaction (POI) devices are protected from tampering and substitution — Req 9.5</td>
+          <td><span class="pill">advisory</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>constitution_refs</strong>: <code>constitution/16-EDGE-RUNTIME.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.1">
+          <td><code>pci-dss.10.1</code></td>
+          <td>Processes and mechanisms for logging and monitoring all access to system components and cardholder data are defined — Req 10.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/35-STREAMING-LOGS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2">
+          <td><code>pci-dss.10.2</code></td>
+          <td>Audit logs implemented to support detection of anomalies and forensic analysis (all user activity, all auth events, all admin actions) — Req 10.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.decision_map.v1</code>, <code>kye.evidence.tool_call_pin.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>workers</strong>: <code>kye-audit-chain-worker</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/35-STREAMING-LOGS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1">
+          <td><code>pci-dss.10.2.1</code></td>
+          <td>Audit logs enabled and active for all system components and cardholder data — Req 10.2.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1.1">
+          <td><code>pci-dss.10.2.1.1</code></td>
+          <td>Audit logs capture all individual user access to cardholder data — Req 10.2.1.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.tool_call_pin.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1.2">
+          <td><code>pci-dss.10.2.1.2</code></td>
+          <td>Audit logs capture all actions taken by any individual with root or admin privileges — Req 10.2.1.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.governedui.approval.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/36-GOVERNEDUI.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1.3">
+          <td><code>pci-dss.10.2.1.3</code></td>
+          <td>Audit logs capture all access to audit logs — Req 10.2.1.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.tool_call_pin.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1.4">
+          <td><code>pci-dss.10.2.1.4</code></td>
+          <td>Audit logs capture all invalid logical access attempts — Req 10.2.1.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.decision_map.v1</code>, <code>kye.signal.decision.denied.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.1.5">
+          <td><code>pci-dss.10.2.1.5</code></td>
+          <td>Audit logs capture all changes to identification and authentication credentials — Req 10.2.1.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.admin.api_key.issued.v1</code>, <code>kye.admin.api_key.revoked.v1</code>, <code>kye.authority.grant.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.2.2">
+          <td><code>pci-dss.10.2.2</code></td>
+          <td>Audit records include who, what, when, where, source, identity, outcome — Req 10.2.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.3">
+          <td><code>pci-dss.10.3</code></td>
+          <td>Audit-log integrity — logs cannot be altered or deleted (append-only, tamper-evident) — Req 10.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.3.1">
+          <td><code>pci-dss.10.3.1</code></td>
+          <td>Read access to audit logs is limited to those with a job-related need — Req 10.3.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.purpose.permission.v1</code>, <code>kye.evidence.decision_map.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/12-PURPOSE-PERMISSION.md</code>, <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.3.2">
+          <td><code>pci-dss.10.3.2</code></td>
+          <td>Audit log files protected against unauthorised modifications — Req 10.3.2</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.3.3">
+          <td><code>pci-dss.10.3.3</code></td>
+          <td>Audit-log files promptly backed up to a centralised log server or media that is difficult to alter — Req 10.3.3</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.audit.event.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code>, <code>constitution/35-STREAMING-LOGS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.3.4">
+          <td><code>pci-dss.10.3.4</code></td>
+          <td>File-integrity monitoring or change-detection on audit logs — Req 10.3.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.4">
+          <td><code>pci-dss.10.4</code></td>
+          <td>Audit logs reviewed to identify anomalies or suspicious activity — Req 10.4</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.signal.incident.opened.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.4.1">
+          <td><code>pci-dss.10.4.1</code></td>
+          <td>Daily review of security events and logs of all CDE system components — Req 10.4.1</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.5">
+          <td><code>pci-dss.10.5</code></td>
+          <td>Audit logs retained ≥ 12 months with 3 months immediately available for analysis — Req 10.5</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.compliance.attestation.v1</code>, <code>kye.audit_retention_policy.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/30-AUDIT-WORM-RETENTION.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.6">
+          <td><code>pci-dss.10.6</code></td>
+          <td>Time-synchronisation mechanisms support consistent time settings across all systems — Req 10.6</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.drift.detected.v1</code>, <code>kye.compliance.attestation.v1</code><br><strong>engines</strong>: <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/35-STREAMING-LOGS.md</code></td>
+        </tr>
+
+        <tr id="pci-dss.10.7">
+          <td><code>pci-dss.10.7</code></td>
+          <td>Failures of critical security control systems are detected, alerted, and addressed promptly — Req 10.7</td>
+          <td><span class="pill">enforced</span></td>
+          <td style="font-size:var(--type-12);line-height:1.5"><strong>audit_events</strong>: <code>kye.signal.incident.opened.v1</code>, <code>kye.signal.drift.detected.v1</code>, <code>kye.signal.incident.closed.v1</code><br><strong>engines</strong>: <code>internal</code>, <code>internal</code><br><strong>constitution_refs</strong>: <code>constitution/13-RESILIENCE-LOOP.md</code>, <code>constitution/51-NO-SPOF.md</code></td>
+        </tr></tbody></table>
+  </div>
+</section>
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
+</body>
+</html>

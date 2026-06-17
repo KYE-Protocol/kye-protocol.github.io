@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Integrations · what KYE composes with</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE integrations, OAuth OIDC integration, SPIFFE integration, MCP integration, AuthZEN integration, OPA Cerbos Cedar policy, KYC KYB KYA vendors, SIEM SOAR integration, OSCAL export, SCITT" />
   <link rel="canonical" href="https://kyeprotocol.com/integrations.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Integrations" />
-  <meta property="og:description" content="What KYE Protocol™ composes with: identity, policy, agent runtime, payment rails, KYC/KYB/KYA, SIEM, GRC, OSCAL, SCITT — with conformance status per integration." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/integrations.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Integrations","item":"https://kyeprotocol.com/integrations.html"}]}</script>
@@ -27,13 +22,38 @@
   <meta name="kye-graph-depth"   content="2" />
 
   <meta name="kye:answers" content="KYE™ doesn t replace your stack it binds authority across it — What KYE Protocol™ composes with: OAuth/OIDC, SAML, SPIFFE/SPIRE, mTLS, passkeys, OPA, Cerbos, Cedar, MCP, AuthZEN, payment rails, KYC/KY" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, partner" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="integrations, connectors" />
+  <meta name="kye-kind"         content="library" />
+  <meta name="kye-nav-label"    content="Integrations" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Integrations · what KYE composes with" />
+  <meta property="og:description" content="What KYE Protocol™ composes with: OAuth/OIDC, SAML, SPIFFE/SPIRE, mTLS, passkeys, OPA, Cerbos, Cedar, MCP, AuthZEN, payment rails, KYC/KYB/KYA vendors…" />
+  <meta property="og:url" content="https://kyeprotocol.com/integrations.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Integrations · what KYE composes with" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Integrations" />
-  <meta name="twitter:description" content="What KYE Protocol™ composes with: identity, policy, agent runtime, payment rails, KYC/KYB/KYA, SIEM, GRC, OSCAL, SCITT — with conformance status per integration." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Integrations · what KYE composes with" />
+  <meta name="twitter:description" content="What KYE Protocol™ composes with: OAuth/OIDC, SAML, SPIFFE/SPIRE, mTLS, passkeys, OPA, Cerbos, Cedar, MCP, AuthZEN, payment rails, KYC/KYB/KYA vendors…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Integrations · what KYE composes with" />
+
 </head>
-<body data-page="integrations">
+<body class="uplift" data-page="integrations">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="integrations"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -60,7 +80,7 @@
 <section id="identity" class="section" aria-labelledby="h-id">
         <span class="eyebrow">Identity &amp; access</span>
     <h2 id="h-id" class="h-section">OAuth 2.0 &middot; OIDC &middot; SAML &middot; SPIFFE &middot; mTLS &middot; passkeys.</h2>
-      <p class="lede">You get a canonical, signed projection of OAuth 2.0 &middot; OIDC &middot; SAML &middot; SPIFFE &middot; mTLS &middot; passkeys — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -81,7 +101,7 @@
 <section id="policy" class="section alt" aria-labelledby="h-pol">
         <span class="eyebrow">Policy engines</span>
     <h2 id="h-pol" class="h-section">OPA &middot; Cerbos &middot; AWS Cedar.</h2>
-      <p class="lede">You get a canonical, signed projection of OPA &middot; Cerbos &middot; AWS Cedar — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -98,7 +118,7 @@
 <section id="agents" class="section" aria-labelledby="h-ag">
         <span class="eyebrow">Agent runtime</span>
     <h2 id="h-ag" class="h-section">MCP &middot; agent frameworks &middot; tool gateways.</h2>
-      <p class="lede">You get a canonical, signed projection of MCP &middot; agent frameworks &middot; tool gateways — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -114,7 +134,7 @@
 <section id="payments" class="section alt" aria-labelledby="h-pay">
         <span class="eyebrow">Payment rails</span>
     <h2 id="h-pay" class="h-section">IPG / MPG / card-token / wallet / open-banking initiation.</h2>
-      <p class="lede">You get a canonical, signed projection of IPG / MPG / card-token / wallet / open-banking initiation — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -150,7 +170,7 @@
 <section id="siem" class="section alt" aria-labelledby="h-siem">
         <span class="eyebrow">SIEM &amp; SOAR</span>
     <h2 id="h-siem" class="h-section">Signed events stream into your security stack.</h2>
-      <p class="lede">You get a canonical, signed projection of Signed events stream into your security stack — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -168,7 +188,7 @@
 <section id="grc" class="section" aria-labelledby="h-grc">
         <span class="eyebrow">GRC</span>
     <h2 id="h-grc" class="h-section">Control mappings feed your governance system of record.</h2>
-      <p class="lede">You get a canonical, signed projection of Control mappings feed your governance system of record — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Integration shape</th><th>Connector type</th><th>Status</th><th>Notes</th></tr></thead>
@@ -184,7 +204,7 @@
 <section id="audit" class="section alt" aria-labelledby="h-aud">
         <span class="eyebrow">Audit / OSCAL / SCITT</span>
     <h2 id="h-aud" class="h-section">Standards the auditor already accepts.</h2>
-      <p class="lede">You get a canonical, signed projection of Standards the auditor already accepts — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Standard</th><th>Status</th><th>Notes</th></tr></thead>
@@ -203,8 +223,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -213,6 +233,6 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

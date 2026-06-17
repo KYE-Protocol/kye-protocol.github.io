@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The agent-protocol stack — KYE Protocol™ is the authority layer above MCP and A2A · KYE Protocol™</title>
+  <meta name="description" content="Agent frameworks (LangChain, CrewAI, OpenAI Agents SDK, Claude Agent SDK) and wire protocols (MCP, A2A, agent protocols) carry the calls. KYE Protocol™ sits above them as the authority layer: Action Admissibility™ at the action boundary, the delegated-authority chain, governed approval, and Evidence Pack™ / Replay-Proof™. KYE governs agents as principals — it does not run them and does not replace the protocols." />
+  <meta name="keywords" content="agent protocol stack, MCP, A2A, agent authority layer, action admissibility, evidence pack, replay-proof, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/protocol-stack.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The agent-protocol stack — KYE Protocol™ is the authority layer above MCP and A2A" />
+  <meta property="og:description" content="MCP and A2A carry the calls; KYE Protocol™ decides whether the call is authorised and proves it. The authority layer above the protocols, not a replacement for them." />
+  <meta property="og:url" content="https://kyeprotocol.com/protocol-stack.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The agent-protocol stack with KYE as the authority layer above MCP and A2A" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="The agent-protocol stack — KYE Protocol™ above MCP and A2A" />
+  <meta name="twitter:description" content="MCP and A2A carry the calls; KYE Protocol™ decides whether the call is authorised and proves it." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="The agent-protocol stack with KYE as the authority layer above MCP and A2A" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="platform" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="protocol" />
+  <meta name="kye-graph-related" content="agent-authority-stack,authority-globe,open-access-authority" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="builder, ciso, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="agent-protocols, mcp, a2a, authority-layer, evidence" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Protocol Stack" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="protocol" />
+  <meta name="kye:answers"       content="Where does KYE sit in the agent-protocol stack? Above the protocols — MCP and A2A carry the calls; KYE Protocol™ decides whether each call is admissible and proves it. It does not replace them." />
+  <style>
+    .ps-hero{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px 28px;margin:0 0 24px}
+    .ps-figure{margin:18px 0 0;border:1px solid var(--color-border,var(--border));border-radius:16px;background:var(--color-surface,var(--surface,var(--bg)));padding:14px}
+    .ps-figure svg{width:100%;height:auto;display:block}
+    .ps-cap{font-size:13px;color:var(--color-muted,var(--muted));margin:10px 4px 2px;text-align:center}
+    .ps-stack{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+    .ps-stack li{position:relative;border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 18px 14px 56px;font-size:14px;line-height:1.5}
+    .ps-stack li .ms{position:absolute;left:16px;top:13px;color:var(--brand,var(--accent,var(--accent-2)))}
+    .ps-map{width:100%;border-collapse:collapse;margin:18px 0 0;font-size:14px}
+    .ps-map th,.ps-map td{border:1px solid var(--color-border,var(--border));padding:10px 14px;text-align:left;vertical-align:top}
+    .ps-map th{font-size:13px}
+    .ps-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+    /* SVG role-token bindings — no hardcoded hex in node fills */
+    .ps-svg .lyr{fill:var(--color-surface,var(--bg));stroke:var(--color-border,var(--surface-3));stroke-width:1.5}
+    .ps-svg .lyr-key{fill:var(--brand,var(--accent-2));stroke:var(--brand,var(--accent-2));stroke-width:2}
+    .ps-svg .lyr-out{fill:none;stroke:var(--brand,var(--accent-2));stroke-width:1.5;stroke-dasharray:5 4}
+    .ps-svg .t{fill:var(--color-text,var(--text));font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    .ps-svg .t-sub{fill:var(--color-muted,var(--text-muted));font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    .ps-svg .t-key{fill:var(--bg);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    .ps-svg .flow{stroke:var(--brand,var(--accent-2));stroke-width:2;fill:none}
+    @media (prefers-reduced-motion: reduce){.ps-svg *{animation:none!important}}
+  </style>
+</head>
+<body class="uplift" data-page="protocol-stack">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="platform"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <div class="ps-hero">
+      <h1>The protocols carry the call. KYE Protocol™ decides if it is authorised.</h1>
+      <p class="lede">Agent frameworks and wire protocols — <strong>MCP</strong>, <strong>A2A</strong>, the agent
+        protocols — are the plumbing that moves an agent's calls. <strong>KYE Protocol™</strong> sits <em>above</em>
+        that plumbing as the authority layer: it checks every consequential action at the boundary, ties it to a
+        delegated-authority chain, and seals replay-verifiable evidence. When an agent calls a tool over MCP, KYE™
+        proves who authorised it — cutting an auditor's exam-prep for that action from days to minutes.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+        <a class="btn btn-secondary" href="agent-authority-stack.html">See the authority stack</a></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>The agent-protocol stack, bottom to top</h2>
+    <p>Read it as a layer cake. Each layer below KYE™ is something you bring; the keystone layer is the one the
+      protocols leave out — whether an action is admissible, and the proof that it was.</p>
+    <figure class="ps-figure">
+      <svg class="ps-svg" viewBox="0 0 900 560" role="img"
+           aria-label="A five-layer stack: frontier models at the base, then agent frameworks and wire protocols MCP and A2A, then infrastructure and runtime, then the KYE Protocol authority layer as the keystone, then admissible action and replay-verifiable evidence at the top. MCP and A2A carry the calls upward; KYE decides whether each call is authorised and emits the evidence.">
+        <!-- Layer 5 (top): output -->
+        <rect class="lyr lyr-out" x="120" y="24" width="660" height="64" rx="12"/>
+        <text class="t" x="450" y="50" text-anchor="middle" font-size="17" font-weight="700">Admissible action + replay-verifiable evidence</text>
+        <text class="t-sub" x="450" y="72" text-anchor="middle" font-size="13">the output: an action that was allowed, now — and an Evidence Pack any auditor can verify offline</text>
+
+        <!-- Layer 4: KYE keystone -->
+        <rect class="lyr lyr-key" x="90" y="112" width="720" height="92" rx="14"/>
+        <text class="t-key" x="450" y="142" text-anchor="middle" font-size="19" font-weight="800">★ KYE Protocol™ — Authority layer</text>
+        <text class="t-key" x="450" y="166" text-anchor="middle" font-size="13" opacity="0.95">Action Admissibility™ at the action boundary · delegated-authority chain · governed approval</text>
+        <text class="t-key" x="450" y="186" text-anchor="middle" font-size="13" opacity="0.95">Evidence Pack™ / Replay-Proof™ — proven from public keys alone</text>
+
+        <!-- Layer 3: infra / runtime -->
+        <rect class="lyr" x="120" y="228" width="660" height="74" rx="12"/>
+        <text class="t" x="450" y="256" text-anchor="middle" font-size="16" font-weight="700">Infrastructure / runtime</text>
+        <text class="t-sub" x="450" y="278" text-anchor="middle" font-size="13">where it runs — cloud, edge, confidential compute, sovereign infrastructure</text>
+
+        <!-- Layer 2: frameworks + wire protocols -->
+        <rect class="lyr" x="120" y="326" width="320" height="120" rx="12"/>
+        <text class="t" x="280" y="352" text-anchor="middle" font-size="15" font-weight="700">Agent frameworks</text>
+        <text class="t-sub" x="280" y="376" text-anchor="middle" font-size="12.5">LangChain · CrewAI</text>
+        <text class="t-sub" x="280" y="396" text-anchor="middle" font-size="12.5">OpenAI Agents SDK</text>
+        <text class="t-sub" x="280" y="416" text-anchor="middle" font-size="12.5">Claude Agent SDK</text>
+
+        <rect class="lyr" x="460" y="326" width="320" height="120" rx="12"/>
+        <text class="t" x="620" y="352" text-anchor="middle" font-size="15" font-weight="700">Wire protocols</text>
+        <text class="t-sub" x="620" y="376" text-anchor="middle" font-size="12.5">MCP</text>
+        <text class="t-sub" x="620" y="396" text-anchor="middle" font-size="12.5">A2A</text>
+        <text class="t-sub" x="620" y="416" text-anchor="middle" font-size="12.5">agent protocols</text>
+
+        <!-- Layer 1: models -->
+        <rect class="lyr" x="120" y="470" width="660" height="66" rx="12"/>
+        <text class="t" x="450" y="498" text-anchor="middle" font-size="16" font-weight="700">Models</text>
+        <text class="t-sub" x="450" y="520" text-anchor="middle" font-size="13">frontier LLMs — the reasoning engine</text>
+
+        <!-- Flow: calls travel up through the protocols into KYE -->
+        <path class="flow" d="M620 326 L620 210" marker-end="url(#ps-arrow)"/>
+        <text class="t-sub" x="700" y="270" font-size="12" font-weight="600">MCP / A2A carry the call</text>
+
+        <!-- KYE emits the decision + evidence upward -->
+        <path class="flow" d="M450 112 L450 92" marker-end="url(#ps-arrow)"/>
+        <text class="t-sub" x="455" y="106" font-size="12" font-weight="600">KYE decides + proves</text>
+
+        <defs>
+          <marker id="ps-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="var(--brand,#6366f1)"/>
+          </marker>
+        </defs>
+      </svg>
+      <figcaption class="ps-cap">KYE Protocol™ governs agents as principals; it does not run them, and does not replace
+        MCP or A2A — it sits above them. The protocols move the call; KYE™ decides whether the call is authorised and
+        seals the proof.</figcaption>
+    </figure>
+  </section>
+
+  <section class="container">
+    <h2>What each layer does for your agents</h2>
+    <p>Whether you are a builder wiring tools over MCP or a CISO answering for what an agent did, each layer maps to one
+      question — and only the top layer answers the regulator's.</p>
+    <ul class="ps-stack">
+      <li><span class="ms" aria-hidden="true">neurology</span><strong>Models</strong> — the frontier LLM that reasons and proposes the next step. <em>What does the agent want to do?</em></li>
+      <li><span class="ms" aria-hidden="true">hub</span><strong>Agent frameworks + wire protocols</strong> — LangChain, CrewAI, OpenAI Agents SDK and Claude Agent SDK orchestrate; <abbr title="Model Context Protocol">MCP</abbr> and <abbr title="Agent-to-Agent">A2A</abbr> carry the tool calls and inter-agent messages. <em>How does the call travel?</em></li>
+      <li><span class="ms" aria-hidden="true">dns</span><strong>Infrastructure / runtime</strong> — where it executes: cloud, edge, confidential compute, sovereign infrastructure. <em>Where does it run?</em></li>
+      <li><span class="ms" aria-hidden="true">gavel</span><strong>KYE Protocol™ — Authority layer</strong> — Action Admissibility™ checks each consequential action at the boundary against a delegated-authority chain and governed approval. <em>Is this call authorised, now?</em></li>
+      <li><span class="ms" aria-hidden="true">verified</span><strong>Admissible action + evidence</strong> — the action proceeds and an <a href="evidence-pack.html">Evidence Pack™</a> with Replay-Proof™ is sealed, verifiable from public keys alone. <em>Can you prove it independently?</em></li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>MCP and A2A carry the call. KYE Protocol™ decides and proves it.</h2>
+    <p>For a platform team the protocols are converging fast, and that is good — a shared wire format is exactly what the
+      ecosystem needed. KYE Protocol™ is not another wire protocol; it is the authority that rides above whichever one
+      you pick.</p>
+    <table class="ps-map">
+      <thead><tr><th>The protocol layer gives you</th><th>The KYE Protocol™ authority layer adds</th></tr></thead>
+      <tbody>
+        <tr><td>MCP — a standard way for an agent to call a tool</td><td>Action Admissibility™ — was this specific call <em>allowed at the moment</em> it was made?</td></tr>
+        <tr><td>A2A — a standard way for agents to message each other</td><td>A delegated-authority chain — on whose authority, and for what purpose, did the second agent act?</td></tr>
+        <tr><td>A framework's allow / deny policy hook</td><td>Replay-Proof™ — verifiable from public keys alone, not trust-the-vendor's-log</td></tr>
+        <tr><td>A transport that moves the call</td><td>An Evidence Pack™ that proves the call — tying the action to the EU AI Act™, NIST AI RMF and ISO/IEC 42001 artefact that enforces it</td></tr>
+      </tbody>
+    </table>
+    <p class="ps-note">Boundary: <a href="index.html">KYE Protocol™</a> governs agents as
+      <strong>principals</strong> — identity, authority, evidence — it does <strong>not run</strong> them and does
+      <strong>not compete</strong> with MCP, A2A, or the agent frameworks. It consumes their signals and turns them into
+      authority decisions and replay-verifiable evidence. Bring your protocols; KYE™ proves the action.</p>
+  </section>
+
+  <section class="container">
+    <h2>Why above, not inside the protocol</h2>
+    <p>A policy hook inside one framework binds only that framework; an authority layer above the protocols binds every
+      agent action regardless of which one produced it.</p>
+    <ul>
+      <li>The EU AI Act™ logging and human-oversight duties bind at runtime — KYE Protocol™ discharges them per action over MCP or A2A, not in an annual review.</li>
+      <li>Authority is decided once and proven forever: the same sealed Evidence Pack™ serves the incident responder today and the auditor next quarter.</li>
+      <li>Protocols and frameworks will keep changing; the authority record and its public-key Replay-Proof™ do not depend on which one carried the call.</li>
+    </ul>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a></p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

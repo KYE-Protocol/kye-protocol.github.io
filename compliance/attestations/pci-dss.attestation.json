@@ -1,0 +1,95 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:pci-dss:2026-06-11T01-07-26-181Z",
+  "framework_ref": "pci-dss",
+  "framework_display_name": "PCI DSS 4.0 — Payment Card Industry Data Security Standard",
+  "framework_version": "4.0",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "pci-dss",
+    "framework_version": "4.0",
+    "source": "PCI Security Standards Council — Payment Card Industry Data Security Standard v4.0 (March 2022, future-dated requirements effective 31 March 2025)",
+    "license": null,
+    "total_requirements": 146,
+    "coverage_pct_weighted": 82,
+    "status_counts": {
+      "enforced": 111,
+      "designed": 1,
+      "advisory": 34,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Req 1-2 Network Security & Secure Configuration": {
+        "total": 19,
+        "enforced": 9,
+        "designed": 0,
+        "advisory": 10,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 61
+      },
+      "Req 11-12 Testing & Information Security Policy": {
+        "total": 26,
+        "enforced": 15,
+        "designed": 0,
+        "advisory": 11,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 68
+      },
+      "Req 3-4 Cardholder Data Protection": {
+        "total": 23,
+        "enforced": 21,
+        "designed": 0,
+        "advisory": 2,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 93
+      },
+      "Req 5-6 Vulnerability Management": {
+        "total": 20,
+        "enforced": 16,
+        "designed": 0,
+        "advisory": 4,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 85
+      },
+      "Req 7-8 Access Control & Authentication": {
+        "total": 33,
+        "enforced": 31,
+        "designed": 1,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 96
+      },
+      "Req 9-10 Physical Access & Logging": {
+        "total": 25,
+        "enforced": 19,
+        "designed": 0,
+        "advisory": 6,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 82
+      }
+    }
+  },
+  "evidence_hash": "bd69f6261eab2029055a195904634562608eb2f941c1b61509458ea46fcd4a63",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

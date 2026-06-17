@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:uk-pida:2026-06-11T01-07-26-181Z",
+  "framework_ref": "uk-pida",
+  "framework_display_name": "UK PIDA — Public Interest Disclosure Act 1998 (ERA 1996 Part IVA)",
+  "framework_version": "UK Public Interest Disclosure Act 1998 (Employment Rights Act 1996, Part IVA)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "uk-pida",
+    "framework_version": "UK Public Interest Disclosure Act 1998 (Employment Rights Act 1996, Part IVA)",
+    "source": "The Public Interest Disclosure Act 1998 amended the Employment Rights Act 1996 (Part IVA) to protect workers who make a 'protected disclosure' (a qualifying disclosure made in the public interest) from detriment and from dismissal. A worker subjected to a detriment, or dismissed, on the ground that they made a protected disclosure has a claim; dismissal on that ground is automatically unfair. KYE Protocol™ governs whether an AI-assisted handling of a protected disclosure, or an adverse action that touches a worker who made one, may PROCEED — under a named handler's authority, with a recorded retaliation / detriment-risk assessment before any adverse action, and a contestability record so a detriment or dismissal claim can be reconstructed. KYE does not decide whether the disclosure qualifies, whether a detriment occurred, or adjudicate the employment claim.",
+    "license": "UK statutes are Crown copyright, reproduced under the Open Government Licence for mapping purposes; KYE registry paraphrases each requirement's intent and cites the official statute identifier.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 67,
+    "status_counts": {
+      "enforced": 2,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Named-authority on the protected-disclosure handling & detriment-risk record": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Contestability & reconstruction for a detriment / dismissal claim": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Whether the disclosure qualifies & employment-tribunal adjudication": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "c04cbbcc027b0050638dcea5ae319e8949bd967597c3e4cf8a2e4c347c932cd7",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

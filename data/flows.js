@@ -14,7 +14,7 @@ export const FLOW_SCENARIOS = {
     heroSteps: [1, 2],
     steps: [
       "Calling app calls <code>POST /v1/runtime/authorize</code> with the proposed action.",
-      "KYE<span class=\"tm\">&trade;</span> returns <code>allow_with_constraints</code> + a signed Decision Map<span class=\"tm\">&trade;</span>.",
+      "KYE<span class=\"tm\">™</span> returns <code>allow_with_constraints</code> + a signed Decision Map<span class=\"tm\">™</span>.",
       "App proceeds; the audit chain is appended in the background.",
     ],
   },
@@ -25,7 +25,7 @@ export const FLOW_SCENARIOS = {
     heroSteps: [1, 2],
     steps: [
       "Calling app calls <code>/v1/runtime/authorize</code> for a high-risk action.",
-      "KYE<span class=\"tm\">&trade;</span> returns <code>require_approval</code>.",
+      "KYE<span class=\"tm\">™</span> returns <code>require_approval</code>.",
       "An <code>Approval</code> record is created; the app holds the request until <code>POST /v1/approvals/{id}/approve</code> arrives.",
     ],
   },
@@ -36,7 +36,7 @@ export const FLOW_SCENARIOS = {
     heroSteps: [1, 2],
     steps: [
       "Earlier: a stop signal targeted the actor.",
-      "Calling app calls <code>/v1/runtime/authorize</code>; KYE<span class=\"tm\">&trade;</span> returns <code>deny</code>.",
+      "Calling app calls <code>/v1/runtime/authorize</code>; KYE<span class=\"tm\">™</span> returns <code>deny</code>.",
     ],
   },
   "deny-revoke": {

@@ -4,7 +4,7 @@
  *   require_approval       → amber (high-risk)
  *   deny                   → rose
  */
-import { FLOW_SCENARIOS } from "../data/flows.js";
+import { FLOW_SCENARIOS } from "../data/flows.js?v=1781900000";
 
 const DECISION_CLASS = {
   allow_with_constraints: "allow",

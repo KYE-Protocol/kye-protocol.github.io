@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ch-nfadp:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ch-nfadp",
+  "framework_display_name": "nFADP / revDSG — revised Federal Act on Data Protection (in force 1 Sept 2023)",
+  "framework_version": "nFADP (in force 2023)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ch-nfadp",
+    "framework_version": "nFADP (in force 2023)",
+    "source": "nFADP / revDSG — revised Federal Act on Data Protection (in force 1 Sept 2023). Switzerland is outside the EU/EEA and enacts its own GDPR-aligned data-protection statute under an EU adequacy decision; KYE maps the national deltas and edges AI/security obligations to the EU-wide frameworks where Swiss law references them.",
+    "license": null,
+    "total_requirements": 4,
+    "coverage_pct_weighted": 100,
+    "status_counts": {
+      "enforced": 4,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "National statute (non-EU, adequacy)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Supervisory authority + accountability": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Breach notification (national channel)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Cross-border transfer / adequacy (non-EU)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "ba4550262d5b3f5c357c07d9f2f0e745dc40ddd9472a1cfc9d6c3db94bd0d1d9",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Function — POST /api/trainer-apply
  *
- * Backs public/site/trainers.html. Trainer Programme intake — three
+ * Backs public/site/trainers.html. Trainer Program intake — three
  * certification levels (Trainer, Sector Specialist Trainer, Master
  * Trainer). Mirrors the canonical persona-intake pattern via the
  * shared handler at _lib/persona-intake.js.

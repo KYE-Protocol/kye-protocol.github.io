@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:sedona-principles:2026-06-11T01-07-26-181Z",
+  "framework_ref": "sedona-principles",
+  "framework_display_name": "The Sedona Principles — Best Practices for Electronic Document Production",
+  "framework_version": "The Sedona Principles, Third Edition (2018)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "sedona-principles",
+    "framework_version": "The Sedona Principles, Third Edition (2018)",
+    "source": "The Sedona Principles, Third Edition (The Sedona Conference, 2018) are the leading consensus best-practice commentary on the production of electronically stored information in US litigation. Principle 6 holds that responding parties are best situated to evaluate and select the procedures, methodologies, and technologies for preserving and producing their own ESI — placing the burden of a defensible, documented process on the producing party. KYE Protocol™ governs whether an AI-assisted production / review process may PROCEED to a consequential litigation action with a recorded, reconstructable, replay-provable process record — so the producing party can demonstrate a defensible process when challenged. KYE does not select the review methodology or judge whether the production is substantively complete.",
+    "license": "The Sedona Principles are published commentary of The Sedona Conference; KYE registry paraphrases the relevant principle's intent and cites it for mapping purposes only — no text is reproduced.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 67,
+    "status_counts": {
+      "enforced": 2,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Defensible, reconstructable AI-review process record": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Replay-provable evidence of the process when challenged": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Methodology selection & substantive production completeness": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "0bb26d9d3c23860e2c8cf6e277bae23903c38e4ec384b7105be9d96efada5d68",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

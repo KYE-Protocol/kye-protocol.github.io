@@ -1,7 +1,7 @@
 {
   "payload": {
     "schema_version": "kye.self_audit_run.v1",
-    "self_audit_id": "kye:self-audit:kye-protocol:run_2026-05-09T00-00-00Z",
+    "self_audit_id": "kye:self-audit:kye-protocol:run_2026-06-08T13-05-55Z",
     "implementation_id": "kye:implementation:kye-protocol:reference-gateway",
     "organisation_entity_id": "kye:org:kye-protocol",
     "kye_core_version": "1.0.0",
@@ -17,25 +17,34 @@
       "kye.attestation.v1",
       "kye.recovery.v1"
     ],
-    "started_at": "2026-05-09T00:00:00Z",
-    "completed_at": "2026-05-09T00:00:00Z",
+    "started_at": "2026-06-08T13:05:55.954Z",
+    "completed_at": "2026-06-08T13:05:55.954Z",
     "result": "passed",
     "summary": {
-      "tests_total": 149,
-      "tests_passed": 149,
+      "tests_total": 5,
+      "tests_passed": 5,
       "tests_failed": 0,
       "warnings": 0,
       "critical_findings": 0
     },
     "findings": [],
     "evidence_refs": [
-      "kye:evidence-pack:kye-protocol:run_2026-05-09T00-00-00Z"
-    ]
+      "kye:evidence-pack:kye-protocol:run_2026-06-08T13-05-55Z"
+    ],
+    "provenance": {
+      "derivation": "executed",
+      "command": "node scripts/self-govern-kye-on-kye.mjs --check",
+      "source": "self-govern",
+      "derived_at": "2026-06-08T13:06:09.656Z",
+      "tests_total": 5,
+      "tests_passed": 5,
+      "key_class": "ci-fixture"
+    }
   },
   "signature": {
     "alg": "EdDSA",
-    "kid": "kye:key:self-audit-fixture-2026-05",
-    "sig": "UA1X4LE4nTGX8v3tzqn4kx0lia_1e_7VQbRF_FhrPJUwqUJ8q_CVKN1FzqeGunO9LWnyU0ArFG2lMQ3WKtZTDQ",
+    "kid": "kye:key:self-audit-fixture-2026-06",
+    "sig": "DtEK8SNpVfWemRVX72axabHMPashrUJ5-jZwy1ZzMp_45uqpY4G5Ur50alihO3B8wVl0__OLg7h6Juw5K-GyBQ",
     "canonicalisation": "rfc8785-style/sorted-keys-no-ws"
   }
 }

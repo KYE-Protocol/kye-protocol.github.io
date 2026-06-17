@@ -1,0 +1,140 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:gdpr:2026-06-11T01-07-26-181Z",
+  "framework_ref": "gdpr",
+  "framework_display_name": "GDPR — General Data Protection Regulation",
+  "framework_version": "Regulation (EU) 2016/679",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "gdpr",
+    "framework_version": "Regulation (EU) 2016/679",
+    "source": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016",
+    "license": "EU Public",
+    "total_requirements": 92,
+    "coverage_pct_weighted": 88,
+    "status_counts": {
+      "enforced": 79,
+      "designed": 1,
+      "advisory": 6,
+      "deferred": 0,
+      "out-of-scope": 6
+    },
+    "by_category": {
+      "Controller & Processor (Art. 24-28, 30)": {
+        "total": 9,
+        "enforced": 8,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 92
+      },
+      "Data Subject Rights (Art. 15-22)": {
+        "total": 12,
+        "enforced": 11,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 94
+      },
+      "Chapter I — General provisions": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 81
+      },
+      "Principles & Lawfulness (Art. 5-9)": {
+        "total": 25,
+        "enforced": 25,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Transparency (Art. 12-14)": {
+        "total": 3,
+        "enforced": 2,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 83
+      },
+      "Security & Breach (Art. 32-34)": {
+        "total": 11,
+        "enforced": 10,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 93
+      },
+      "DPIA & DPO (Art. 35, 37-39)": {
+        "total": 12,
+        "enforced": 11,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 94
+      },
+      "International Transfers (Art. 44-49)": {
+        "total": 6,
+        "enforced": 6,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Chapter VI — Independent supervisory authorities": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 50
+      },
+      "Chapter VIII — Remedies, liability and penalties": {
+        "total": 7,
+        "enforced": 2,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 5,
+        "coverage_pct": 29
+      },
+      "Chapter XI — Final provisions": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      }
+    }
+  },
+  "evidence_hash": "efb2884cff19397f41ccf9bf28d1f880eab6d5db35555addcd0f0bf7c10aa3bb",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

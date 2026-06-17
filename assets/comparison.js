@@ -1,7 +1,7 @@
 /* Comparison matrix — KYE™ vs the existing protocol stack.
  * Sortable columns, hover highlights, click product to expand notes.
  */
-import { COMPARISON_DIMENSIONS, COMPARISON_PRODUCTS } from "../data/comparison.js";
+import { COMPARISON_DIMENSIONS, COMPARISON_PRODUCTS } from "../data/comparison.js?v=1781900000";
 
 const CELL = {
   Y: { cls: "cell-yes",     text: "yes" },

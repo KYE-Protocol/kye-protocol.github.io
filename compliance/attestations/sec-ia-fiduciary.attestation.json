@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:sec-ia-fiduciary:2026-06-11T01-07-26-181Z",
+  "framework_ref": "sec-ia-fiduciary",
+  "framework_display_name": "SEC Investment Adviser Fiduciary Duty — Advisers Act of 1940 (Duty of Care & Loyalty)",
+  "framework_version": "Investment Advisers Act of 1940",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "sec-ia-fiduciary",
+    "framework_version": "Investment Advisers Act of 1940",
+    "source": "Section 206 of the US Investment Advisers Act of 1940 and the SEC's 2019 Commission Interpretation Regarding Standard of Conduct for Investment Advisers establish a federal fiduciary duty for registered investment advisers — a duty of care (including a reasonable belief that advice is in the client's best interest) and a duty of loyalty — together with the books-and-records rule (Rule 204-2). KYE Protocol governs whether an AI-assisted investment decision/action is within mandate, authorised, evidenced, contestable, and final at the action boundary, and proves the basis. KYE does not produce investment intelligence, form the reasonable belief itself, judge whether advice is correct, or act as an investment adviser.",
+    "license": "The Investment Advisers Act of 1940 and SEC interpretive releases are US federal law / public documents. KYE registry cites the fiduciary-duty constructs for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Duty of care — reasonable belief best interest": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Duty of loyalty — conflicts & disclosure": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Suitability / mandate of advice": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Books & records (Rule 204-2)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "e562b1c0714dd903feb5d5723f4f385d3143ee2a2cc515ca216b82960924da9f",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

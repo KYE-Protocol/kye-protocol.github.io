@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:iso-27035:2026-06-11T01-07-26-181Z",
+  "framework_ref": "iso-27035",
+  "framework_display_name": "ISO/IEC 27035 — Incident Management",
+  "framework_version": "ISO/IEC 27035 — Information security incident management (Parts 1–3)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "iso-27035",
+    "framework_version": "ISO/IEC 27035 — Information security incident management (Parts 1–3)",
+    "source": "ISO/IEC 27035 specifies a structured approach to information-security incident management — planning, detection and reporting, assessment and decision, responses, and lessons learned — including the careful handling and preservation of incident evidence. KYE Protocol™ governs whether an AI-assisted incident decision under ISO/IEC 27035 may PROCEED to a consequential action — under a named accountable officer's authority, with incident-evidence chain-of-custody recorded, the assessment pinned to verifiable signal sources, and a contestability record for the lessons-learned reconstruction. KYE does not detect the incident, run the response tooling, or perform forensics.",
+    "license": "ISO/IEC 27035 is an ISO/IEC international standard; KYE registry paraphrases each clause's intent and cites the standard identifier for mapping purposes only. The standard text itself is copyright ISO/IEC and is not reproduced.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Incident-evidence chain-of-custody (evidence handling)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Named-authority on the assessment-and-decision response": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Contestability & lessons-learned reconstruction": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Detection, response tooling & forensic analysis": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "3d1739fc940b61c5fac48e11ec1dcb9831749d589df310f028bcd0207d76cab8",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Governance by Design — the KYE Governance Design Brief™ for AI projects · KYE Protocol™</title>
+  <meta name="description" content="For digital-transformation teams scoping AI projects: design governance in before you build. The KYE Governance Design Brief™ turns your project scope into a governance design — controls, evidence, autonomy tier and applicable frameworks — as an evidence-sealed report, crediting 100% into a pilot." />
+  <meta name="keywords" content="governance by design, AI project governance, governance design brief, AI governance scoping, digital transformation AI governance, autonomy tiering, AI governance as a service, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/governance-by-design.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Governance by Design — the KYE Governance Design Brief™" />
+  <meta property="og:description" content="Scoping an AI project? Design governance in before you build. The KYE Governance Design Brief™ turns your scope into a sealed governance design, crediting 100% into a pilot." />
+  <meta property="og:url" content="https://kyeprotocol.com/governance-by-design.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Governance by Design — design governance into an AI project before you build" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Governance by Design — KYE Governance Design Brief™" />
+  <meta name="twitter:description" content="Design governance into your AI project before you build — a sealed Governance Design Brief™ that credits into a pilot." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Governance Design Brief" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="solutions" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="solutions" />
+  <meta name="kye-graph-related" content="ai-governance-as-a-service,autonomy-tiers,evidence-pack" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="builder, ciso, cfo, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="governance-by-design, ai-project-scoping, governance-design-brief, autonomy-tiering, digital-transformation" />
+  <meta name="kye-search-aliases" content="digital transformation, digital transformation team, AI project scoping, governance scoping, design governance" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Governance by Design" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="solutions" />
+  <meta name="kye:answers"       content="What is governance by design for AI projects? KYE Protocol™ turns your project scope into a Governance Design Brief™ — controls, evidence and frameworks — before you build, crediting into a pilot." />
+  <style>
+    .gbd-hero{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px 28px;margin:0 0 24px}
+    .gbd-cards{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:18px 0 0}
+    @media (max-width:760px){.gbd-cards{grid-template-columns:1fr}}
+    .gbd-card{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.55}
+    .gbd-card h3{margin:0 0 6px;font-size:15px;display:flex;align-items:center;gap:8px}
+    .gbd-card .ms{color:var(--brand,var(--accent))}
+    .gbd-steps{display:grid;gap:12px;grid-template-columns:repeat(4,1fr);margin:18px 0 0}
+    @media (max-width:760px){.gbd-steps{grid-template-columns:1fr 1fr}}
+    .gbd-step{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 16px;font-size:13.5px;line-height:1.5}
+    .gbd-step b{display:block;margin-bottom:4px;font-size:14px}
+    .gbd-ladder{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:18px 0 0}
+    @media (max-width:760px){.gbd-ladder{grid-template-columns:1fr}}
+    .gbd-tier{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.55}
+    .gbd-tier.paid{border-color:var(--accent-line,var(--line-strong))}
+    .gbd-tier h3{margin:0 0 8px;font-size:15px}
+    .gbd-tier ul{margin:8px 0 0;padding-left:18px}
+    .gbd-tier li{margin:6px 0}
+    .gbd-note{font-size:12.5px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+  </style>
+</head>
+<body class="uplift" data-page="governance-by-design">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="solutions"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <div class="gbd-hero">
+      <h1>Design governance into your AI project &mdash; <span class="accent">before you build</span>.</h1>
+      <p class="lede">If your digital-transformation team is scoping an AI project, you are deciding capabilities, autonomy and data flows now &mdash; while governance is usually an afterthought bolted on later, at the cost of rework. <strong><a href="index.html">KYE Protocol™</a></strong> flips that: the <strong>KYE Governance Design Brief™</strong> turns your project scope into a concrete governance design &mdash; controls, evidence, autonomy tier and the frameworks that apply &mdash; as an evidence-sealed report. Design it in up front, and the fee credits 100% into your pilot.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="poc.html">Request a Brief</a>
+        <a class="btn btn-secondary" href="ai-governance-as-a-service.html">Governance as a service</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>The gap: transformation teams scope, governance arrives late</h2>
+    <p class="lede">Digital-transformation teams own the logistics and mechanics of AI projects &mdash; scope, capabilities, vendors, autonomy. But governance typically shows up after the build, when changing the design is expensive. That ordering is backwards, and it is where most AI-project risk is quietly created.</p>
+    <div class="gbd-cards">
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">warning</span> Bolted on late</h3>When governance arrives after the architecture is set, controls get retrofitted, evidence is reconstructed, and the audit later finds gaps that were designed in months earlier.</div>
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">design_services</span> Designed in early</h3>A governance design produced at scoping time tells you which actions need <a href="ai-governance-as-a-service.html">authority decisions</a>, what to log, and which frameworks apply &mdash; so the build is governable by construction.</div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>What the KYE Governance Design Brief™ delivers</h2>
+    <p class="lede">The Brief is a concrete, sealed artefact your steering committee, CISO and auditor can act on &mdash; not a slide deck. Every section is grounded in KYE Protocol™'s framework mapping, so it is defensible from day one.</p>
+    <div class="gbd-cards">
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">rule</span> Framework applicability map</h3>Which of <span data-canonical-count="frameworks">164</span> frameworks apply to your use case &mdash; EU AI Act™, NIST AI RMF, ISO/IEC 42001™, DORA &mdash; with the specific clauses your project must answer.</div>
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">speed</span> Autonomy &amp; risk tier</h3>A recommended <a href="autonomy-tiers.html">autonomy tier</a> for the agents in scope, and the controls each tier requires &mdash; so &ldquo;how autonomous&rdquo; is a governed decision, not a guess.</div>
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">checklist</span> Control + evidence plan</h3>Which actions need Purpose Permission™, what each one must capture, and the kill-switch and approval plan &mdash; the blueprint your build follows.</div>
+      <div class="gbd-card"><h3><span class="ms" aria-hidden="true">verified</span> Sealed, replay-verifiable</h3>The Brief ships as an evidence-sealed <a href="evidence-pack.html">report</a> you can re-verify from a published key &mdash; KYE Protocol™ proving its own governance, not just describing it.</div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>How it works</h2>
+    <p class="lede">From a scoping conversation to a defensible governance design, in four steps &mdash; with a free first look so you can start before any budget is committed.</p>
+    <div class="gbd-steps">
+      <div class="gbd-step"><b>1. Scope</b>Describe the planned project: use case, data sensitivity, autonomy, agent frameworks and target regulations.</div>
+      <div class="gbd-step"><b>2. Free snapshot</b>Get an instant on-screen readiness summary and the frameworks that apply &mdash; no commitment.</div>
+      <div class="gbd-step"><b>3. Brief</b>The full KYE Governance Design Brief™ &mdash; tiered, mapped, control-by-control &mdash; sealed and signed.</div>
+      <div class="gbd-step"><b>4. Pilot</b>The Brief fee credits 100% into a governed pilot that builds exactly what it specified.</div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Free snapshot, paid Brief, then a pilot</h2>
+    <p class="lede">Start free to get into the design conversation; pay for the defensible artefact; carry the fee into the build. The whole ladder is designed so governance never blocks momentum &mdash; it shapes it.</p>
+    <div class="gbd-ladder">
+      <div class="gbd-tier free">
+        <h3><span class="ms" aria-hidden="true">bolt</span> Free scoping snapshot</h3>
+        <ul>
+          <li>Instant readiness summary for your planned project.</li>
+          <li>The subset of <span data-canonical-count="frameworks">164</span> frameworks that apply.</li>
+          <li>A first view of the autonomy tier and likely controls.</li>
+        </ul>
+      </div>
+      <div class="gbd-tier paid">
+        <h3><span class="ms" aria-hidden="true">workspace_premium</span> KYE Governance Design Brief™</h3>
+        <ul>
+          <li>The full, sealed governance design for your project.</li>
+          <li>Control + evidence plan, kill-switch and approval design.</li>
+          <li>Fixed-band price; <strong>100% credits into a pilot</strong> within 60 days.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="gbd-note">The Brief is produced through KYE Protocol™'s governed reporting rail &mdash; the same evidence-sealing that backs every governed decision &mdash; so the deliverable is verifiable, not asserted. Pricing is shared on request under closed registration; <a href="poc.html">request a Brief</a> to scope your project.</p>
+  </section>
+
+  <section class="container">
+    <h2>Common questions</h2>
+    <p class="lede">What digital-transformation leads ask before commissioning a Brief.</p>
+    <div class="gbd-cards">
+      <div class="gbd-card"><strong>What is governance by design?</strong> Designing governance into an AI project at scoping time &mdash; controls, evidence and frameworks decided before the build &mdash; rather than retrofitting it after. KYE Protocol™ delivers it as the Governance Design Brief™.</div>
+      <div class="gbd-card"><strong>Who is the Brief for?</strong> Digital-transformation teams, AI program owners and the CISO/DPO who will have to defend the project &mdash; anyone deciding scope, capabilities and autonomy before a build starts.</div>
+      <div class="gbd-card"><strong>How is it different from a readiness assessment?</strong> A <a href="readiness.html">readiness assessment</a> scores an existing agent stack; the Brief designs governance into a project you have not built yet. Different point in the lifecycle.</div>
+      <div class="gbd-card"><strong>Does the fee carry into the build?</strong> Yes &mdash; the Brief fee credits 100% into a subsequent governed pilot within 60 days, so designing governance in early costs nothing extra if you proceed.</div>
+    </div>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Request a Brief</a>
+      <a class="btn btn-secondary" href="ai-governance-as-a-service.html" style="margin-left:10px">Governance as a service</a></p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "AI governance design",
+  "name": "KYE Governance Design Brief",
+  "description": "A design-phase deliverable for AI projects: turns a project scope into a governance design — controls, evidence, autonomy tier and applicable frameworks — as an evidence-sealed, replay-verifiable report. Credits into a governed pilot.",
+  "provider": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com/" },
+  "areaServed": "Global",
+  "url": "https://kyeprotocol.com/governance-by-design.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is governance by design for AI projects?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Governance by design means deciding controls, evidence and applicable frameworks at AI-project scoping time, before the build, instead of retrofitting governance afterwards. KYE Protocol™ delivers it as the Governance Design Brief™ — a sealed governance design that credits into a pilot." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is the Governance Design Brief different from a readiness assessment?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A readiness assessment scores an existing agent stack for audit-readiness. The Governance Design Brief™ designs governance into a project you have not built yet — a different point in the lifecycle, aimed at digital-transformation teams scoping new AI projects." }
+    }
+  ]
+}
+</script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

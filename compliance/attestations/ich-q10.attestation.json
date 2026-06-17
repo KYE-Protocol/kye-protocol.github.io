@@ -1,0 +1,86 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ich-q10:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ich-q10",
+  "framework_display_name": "ICH Q10 — Pharmaceutical Quality System",
+  "framework_version": "ICH Q10 (2008)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ich-q10",
+    "framework_version": "ICH Q10 (2008)",
+    "source": "ICH Q10 describes a model for an effective Pharmaceutical Quality System (PQS) based on ISO quality concepts, incorporating applicable GMP and supporting ICH Q8 and Q9. It covers management responsibility, the four PQS elements (process performance & product quality monitoring, CAPA, change management, management review), and knowledge management across the lifecycle. KYE Protocol™ governs whether an AI-generated PQS record (a CAPA record, a change-control record, a management-review input, a deviation disposition) may PROCEED to a consequential action under a named management / Quality Unit authority, with competence and justification recorded before the action and replay-provable provenance. KYE does not run the quality system, perform the CAPA investigation, or judge whether the disposition is correct.",
+    "license": "ICH guidelines are published by the International Council for Harmonisation; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 70,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 1,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Management responsibility & named-authority": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Change-management authority at the action boundary": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Management review control (sign-off gate)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Personnel competence recorded before the action": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Quality-system substance (CAPA / change science)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "620687aab2b4eda710faddf91c745ae13c4e62f182e1ab3f25222ec03b1ec55d",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

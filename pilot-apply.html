@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Apply for a KYE AI Agent Audit Pilot™</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE pilot application, KYE audit pilot, AI governance pilot, KYE Delegated Auditability pilot, closed signup KYE" />
   <link rel="canonical" href="https://kyeprotocol.com/pilot-apply.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Apply for a KYE AI Agent Audit Pilot™" />
-  <meta property="og:description" content="Closed-signup application form. Manual qualification within 2 business days." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/pilot-apply.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Audit Pilot","item":"https://kyeprotocol.com/ai-agent-auditability.html"},{"@type":"ListItem","position":3,"name":"Apply","item":"https://kyeprotocol.com/pilot-apply.html"}]}</script>
@@ -24,6 +19,13 @@
   <meta name="kye-graph-rail"    content="operating-model" />
   <meta name="kye-graph-related" content="ai-agent-auditability,shadow-mode,financial-services" />
   <meta name="kye-graph-depth"   content="2" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="ciso, cfo, dpo, counsel" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="pilot, audit-pilot, intake" />
+  <meta name="kye-kind"         content="form" />
+  <meta name="kye-nav-label"    content="Pilot program" />
+  <meta name="kye-discoverable" content="true" />
   <meta name="kye:answers" content="Apply for a KYE AI Agent Audit Pilot™. Closed-signup; manual qualification within 2 business days. Tier-1 banks, insurers, payments PSPs, healthcare and public-sector buyers only." />
   <style>
     .pilot-form { display: grid; gap: 18px; max-width: 760px; margin: 24px auto 60px; }
@@ -49,19 +51,19 @@
       gap: 6px;
       padding: 5px 12px;
       border-radius: 999px;
-      background: var(--kye-color-brand-soft, rgba(99, 102, 241, 0.10));
-      color: var(--accent, #6366f1);
-      border: 1px solid var(--kye-color-brand-line, rgba(99, 102, 241, 0.22));
+      background: var(--kye-color-brand-soft, var(--lita-6366f1-01));
+      color: var(--accent, var(--accent-2));
+      border: 1px solid var(--kye-color-brand-line, var(--lita-6366f1-022));
       cursor: pointer;
       transition: background .12s ease, color .12s ease, border-color .12s ease;
     }
     .pilot-form .multi-regimes label:hover {
-      background: var(--kye-color-brand-line, rgba(99, 102, 241, 0.22));
+      background: var(--kye-color-brand-line, var(--lita-6366f1-022));
     }
     .pilot-form .multi-regimes label:has(input:checked) {
-      background: var(--accent, #6366f1);
-      color: #fff;
-      border-color: var(--accent, #6366f1);
+      background: var(--accent, var(--accent-2));
+      color: var(--bg);
+      border-color: var(--accent, var(--accent-2));
     }
     .pilot-form .multi-regimes input { accent-color: var(--accent); }
     .pilot-form .consent { display: grid; gap: 10px; padding: 16px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; }
@@ -82,13 +84,48 @@
     .pilot-thanks h2 { margin: 0 0 8px; font-size: var(--type-22); }
     .pilot-thanks code { font-family: var(--font-mono); font-size: var(--type-12); background: var(--surface); padding: 2px 6px; border-radius: 4px; }
   </style>
+  <style>
+    /* Embed mode (Wave O) — when loaded inside the pilot-modal iframe with
+       ?embed=1, hide the chrome (header / breadcrumbs / footer / scroll-top)
+       and trim hero padding so the form is the dominant viewport content. */
+    body.is-embed > header.top-bar,
+    body.is-embed > nav.kye-breadcrumbs-host,
+    body.is-embed > footer.footer,
+    body.is-embed > #scroll-top,
+    body.is-embed > .skip-link { display: none !important; }
+    body.is-embed { padding-top: 0 !important; background: var(--bg); }
+    body.is-embed .hero { padding-top: 18px; padding-bottom: 6px; }
+    body.is-embed .hero h1 { font-size: clamp(22px, 3.2vw, 28px); margin: 8px 0; }
+    body.is-embed .hero .lede { font-size: 14px; line-height: 1.5; margin: 6px 0 0; }
+    body.is-embed main { padding: 0; }
+    body.is-embed .pilot-form { margin-top: 8px; }
+  </style>
+  <script data-cfasync="false" src="./assets/inline/b-0ef218015638.js?v=1781900000"></script>
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Apply for a KYE AI Agent Audit Pilot™" />
+  <meta property="og:description" content="Apply for a KYE AI Agent Audit Pilot™. Closed-signup; manual qualification within 2 business days" />
+  <meta property="og:url" content="https://kyeprotocol.com/pilot-apply.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Apply for a KYE AI Agent Audit Pilot™" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
   <meta name="twitter:title" content="Apply for a KYE AI Agent Audit Pilot™" />
-  <meta name="twitter:description" content="Closed-signup application form. Manual qualification within 2 business days." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:description" content="Apply for a KYE AI Agent Audit Pilot™. Closed-signup; manual qualification within 2 business days" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Apply for a KYE AI Agent Audit Pilot™" />
+
 </head>
-<body data-page="pilot-apply">
+<body class="uplift" data-page="pilot-apply">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="audit-pilot"></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -98,11 +135,12 @@
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Closed signup &middot; manual qualification</span>
     <h1 id="hero-title" style="margin-top:18px">Apply for a KYE AI Agent Audit Pilot™.</h1>
-    <p class="lede">30-day pilot. We map your top 3 controls. You get signed evidence on every call. Cancel any time.</p>
-  
+    <p class="lede">A KYE™ pilot maps your top three controls, hands you a signed Evidence Pack™ on every privileged AI agent call, and ends with a regulator-mapped report your board can sign off on. Cancel any time. <a href="pilot-overview.html?source=pilot-apply">See the full pilot anatomy &rarr;</a></p>
+
         <div class="hero-cta" style="margin-top:18px">
           <a class="btn btn-primary" href="#pilot-apply-form"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-          <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
+          <a class="btn btn-secondary" href="pilot-overview.html"><span class="ms">fact_check</span> What you receive</a>
+          <a class="btn btn-ghost" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
         </div>
       </div>
 </section>
@@ -116,7 +154,7 @@
         <label>Website (leave blank) <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
       </div>
 
-      <fieldset class="field" style="border:1px solid var(--line-strong); border-radius:12px; padding:14px 16px; margin:0;">
+      <fieldset class="field" data-kye-multiselect data-placeholder="Pick the closest fit" style="border:1px solid var(--line-strong); border-radius:12px; padding:14px 16px; margin:0;">
         <legend style="font-weight:600; padding:0 6px;">Which pilot are you applying for?<span class="req">*</span></legend>
         <p style="font-size:var(--type-13); color:var(--text-muted); margin:0 0 10px;">Pick the closest fit. The qualification team will confirm scope and send the commercial menu within 2 business days.</p>
         <div class="multi-regimes" role="radiogroup" aria-label="Pilot SKU">
@@ -126,8 +164,26 @@
           <label><input type="radio" name="sku_id" value="KYE-GOVOPS-PILOT-001" /> Governance Ops Pilot <span style="color:var(--text-muted)">(8&nbsp;wk)</span></label>
           <label><input type="radio" name="sku_id" value="KYE-EDGE-PILOT-001" /> Edge Governance Pilot <span style="color:var(--text-muted)">(8&nbsp;wk)</span></label>
           <label><input type="radio" name="sku_id" value="KYE-SANDBOX-PILOT-001" /> Strategic Sandbox <span style="color:var(--text-muted)">(12&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-CKAN-AUDIT-PILOT-001" /> CKAN / Open Data Portal Audit Pilot <span style="color:var(--text-muted)">(4&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-CKAN-GOVOPS-PILOT-001" /> CKAN Governance Pilot <span style="color:var(--text-muted)">(8&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-HAARF-PILOT-001" /> HAARF Readiness Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-NHS-PILOT-001" /> NHS Readiness Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-FDA-PILOT-001" /> FDA SaMD Readiness Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-HIPAA-PILOT-001" /> HIPAA Readiness Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-FCA-PILOT-001" /> FCA Conduct &amp; OpRes Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-OCC-PILOT-001" /> OCC / NYDFS Part 500 Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-DORA-PILOT-001" /> DORA Operational Resilience Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-CANADAHEALTH-PILOT-001" /> Canadian Health Readiness Pilot <span style="color:var(--text-muted)">(6&nbsp;wk)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-DGP-001" /> Data Governance Pack <span style="color:var(--text-muted)">(add-on)</span></label>
+          <label><input type="radio" name="sku_id" value="KYE-ADK-001" /> Agent Dev Kit <span style="color:var(--text-muted)">(add-on)</span></label>
+          <label data-tier-rank="0" data-price-band="tier-1-custom" style="opacity:0.92;background:var(--surface-2,var(--lita-6366f1-006));border:1px dashed var(--accent,var(--accent-2));"><input type="radio" name="sku_id" value="KYE-PILOT-ESTATE-T0" /> Estate Planning Tier-1 / Custom <span style="color:var(--text-muted)">(contact for pricing)</span></label>
+          <label data-tier-rank="0" data-price-band="tier-1-custom" style="opacity:0.92;background:var(--surface-2,var(--lita-6366f1-006));border:1px dashed var(--accent,var(--accent-2));"><input type="radio" name="sku_id" value="KYE-SECTOR-LEGAL-T0" /> Legal PackLegal Pack Tier-1 / Customtrade; Tier-1 / Custom <span style="color:var(--text-muted)">(contact for pricing)</span></label>
+          <label data-tier-rank="0" data-price-band="tier-1-custom" style="opacity:0.92;background:var(--surface-2,var(--lita-6366f1-006));border:1px dashed var(--accent,var(--accent-2));"><input type="radio" name="sku_id" value="KYE-PARTNER-T0" /> Strategic Partner Tier-1 / Custom <span style="color:var(--text-muted)">(contact for pricing)</span></label>
+          <label data-tier-rank="0" data-price-band="tier-1-custom" style="opacity:0.92;background:var(--surface-2,var(--lita-6366f1-006));border:1px dashed var(--accent,var(--accent-2));"><input type="radio" name="sku_id" value="KYE-AUDITOR-T0" /> Strategic Audit Firm Tier-1 / Custom <span style="color:var(--text-muted)">(contact for pricing)</span></label>
+          <label data-tier-rank="0" data-price-band="tier-1-custom" style="opacity:0.92;background:var(--surface-2,var(--lita-6366f1-006));border:1px dashed var(--accent,var(--accent-2));"><input type="radio" name="sku_id" value="KYE-TRAINER-T0" /> Strategic Trainer Tier-1 / Custom <span style="color:var(--text-muted)">(contact for pricing)</span></label>
           <label><input type="radio" name="sku_id" value="UNDECIDED" /> Not sure &mdash; help me choose</label>
         </div>
+        <div id="sku-prefill-banner" role="status" aria-live="polite" style="display:none;margin-top:10px;padding:8px 12px;border-radius:6px;background:var(--accent-soft,var(--lita-6366f1-008));color:var(--text);font-size:var(--type-13);"></div>
       </fieldset>
 
       <div class="field-row">
@@ -191,7 +247,7 @@
 
       <div class="field">
         <label>Regulatory regime(s) <span style="font-weight:400">(tick all that apply)</span></label>
-        <div class="multi-regimes" role="group" aria-label="Regulatory regimes">
+        <div class="multi-regimes" data-kye-multiselect data-placeholder="Select all that apply" role="group" aria-label="Regulatory regimes">
           <label><input type="checkbox" name="regulatory_regime" value="PRA" /> PRA</label>
           <label><input type="checkbox" name="regulatory_regime" value="FCA" /> FCA</label>
           <label><input type="checkbox" name="regulatory_regime" value="ECB" /> ECB</label>
@@ -262,7 +318,9 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
-<script data-cfasync="false" src="assets/pilot-apply-form.js?v=1779503354" defer></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+<script data-cfasync="false" src="assets/multiselect.js?v=1781900000" defer></script>
+<script data-cfasync="false" src="assets/pilot-apply-form.js?v=1781900000" defer></script>
+<script data-cfasync="false" src="./assets/inline/b-2df226d20712.js?v=1781900000"></script>
 </body>
 </html>

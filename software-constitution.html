@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Software Constitution Standard &middot; KYE Protocol&trade;</title>
+  <title>Software Constitution Standard &middot; KYE Protocol™</title>
   <meta name="description" content="Language-agnostic, provider-agnostic standard for enforcing your project's design principles at CI time. Apache 2.0. KYE Protocol™ is the reference implementation." />
   <link rel="canonical" href="https://kyeprotocol.com/software-constitution.html" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <meta name="kye-graph-parent"  content="home" />
   <meta name="kye-graph-surface" content="site" />
   <meta name="kye-graph-rail"    content="oss" />
@@ -15,16 +15,6 @@
   <meta name="kye-graph-depth"   content="1" />
   <meta name="kye:answers" content="The Software Constitution Standard is a language-agnostic specification for projects that want to enforce their own design principles at CI time, with versioned rules and drift gates." />
   <meta name="keywords" content="Software Constitution, engineering standard, CI gate, governance, conformance test, Apache 2.0, KYE Protocol" />
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="Software Constitution Standard" />
-  <meta property="og:description" content="A language-agnostic, provider-agnostic standard for enforcing your project's design principles at CI time. Apache 2.0." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/software-constitution.html" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="Software Constitution Standard" />
-  <meta name="twitter:description" content="Engineering standard for CI-enforced design principles. Apache 2.0." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,11 +22,11 @@
     "headline": "Software Constitution Standard v1.0",
     "description": "A language-agnostic, provider-agnostic standard for enforcing engineering principles at CI time.",
     "author": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com" },
-    "publisher": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com", "logo": { "@type": "ImageObject", "url": "https://kyeprotocol.com/og.png" } },
+    "publisher": { "@type": "Organization", "name": "KYE Protocol", "url": "https://kyeprotocol.com", "logo": { "@type": "ImageObject", "url": "https://kyeprotocol.com/og.png?v=1781900000" } },
     "datePublished": "2026-05-19",
     "dateModified": "2026-05-19",
     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://kyeprotocol.com/software-constitution.html" },
-    "image": "https://kyeprotocol.com/og.png",
+    "image": "https://kyeprotocol.com/og.png?v=1781900000",
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
     "about": [
       { "@type": "Thing", "name": "Software engineering standards" },
@@ -45,21 +35,58 @@
     ]
   }
   </script>
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, partner" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="software-constitution, oss, standard" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Software Constitution" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Software Constitution Standard &amp;middot; KYE Protocol™" />
+  <meta property="og:description" content="Language-agnostic, provider-agnostic standard for enforcing your project" />
+  <meta property="og:url" content="https://kyeprotocol.com/software-constitution.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Software Constitution Standard &amp;middot; KYE Protocol™" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Software Constitution Standard &amp;middot; KYE Protocol™" />
+  <meta name="twitter:description" content="Language-agnostic, provider-agnostic standard for enforcing your project" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Software Constitution Standard &amp;middot; KYE Protocol™" />
+
 </head>
-<body data-page="software-constitution">
+<body class="uplift" data-page="software-constitution">
 <header class="top-bar" role="banner" data-kye-header data-active="oss"></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
 
 <section id="top" class="hero">
   <div class="container hero-inner">
-    <span class="hero-pill"><span class="dot"></span> Open standard &middot; Apache 2.0 &middot; v1.0 Draft</span>
+    <span class="hero-pill"><span class="dot"></span> Open standard &middot; Apache 2.0 &middot; v1.1</span>
     <h1 style="margin-top:18px">Software Constitution<span class="accent">.</span></h1>
     <p class="lede">A <strong>language-agnostic, provider-agnostic, domain-agnostic</strong> standard for projects that want to enforce their own design principles at CI time — versioned rules, an implementation registry, drift gates that block merges on violation, zero-deviation mandate. Apache 2.0. KYE Protocol™ is the canonical reference implementation.</p>
     <p class="lede" style="margin-top:14px">
-      <a class="cn-pill btn-primary" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/software-constitution">Read the spec &rarr;</a>
+      <a class="cn-pill btn-primary" href="https://softwareconstitution.com" rel="noopener">softwareconstitution.com &rarr;</a>
+      <a class="cn-pill" style="margin-left:8px" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/software-constitution">Read the spec &rarr;</a>
       <a class="cn-pill" style="margin-left:8px" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/software-constitution/scct">Run the SCCT &rarr;</a>
+      <a class="cn-pill" style="margin-left:8px" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/software-constitution/kit">Constitution Kit &rarr;</a>
+      <a class="cn-pill" style="margin-left:8px" href="https://github.com/KYE-Protocol/app" rel="noopener" aria-label="Star software/constitution on GitHub">&#9733; Star on GitHub</a>
     </p>
+    <p class="lede" style="margin-top:10px;font-size:14px;opacity:0.9">
+      Drop it into any repo in seconds: <code>node public/oss/software-constitution/kit/init.mjs /path/to/target</code>. The kit scaffolds your <code>constitution-kit.json</code> manifest with the registry, single-value-concept, recipe and drift-gate seams declared by the standard; from then on, every PR that violates your declared rules fails CI.
+    </p>
+    <p class="lede" style="margin-top:6px;font-size:13px;opacity:0.75">If this is useful, a star helps other engineering teams find the standard.</p>
   </div>
 </section>
 
@@ -69,19 +96,19 @@
     <p>A specification you point at your repo to answer: <strong>"is this project governed by an explicit, machine-enforceable constitution?"</strong></p>
     <p>The standard ships with:</p>
     <ul>
-      <li><strong>The spec</strong> — 11 sections, 5 required rule classes, 3 conformance levels (L1 / L2 / L3).</li>
+      <li><strong>The spec</strong> — <span data-canonical-fact="spec_sections">12</span> sections, <span data-canonical-fact="rule_classes">6</span> required rule classes, <span data-canonical-fact="conformance_levels">5</span> conformance levels (L0 / L1 / L2 / L3 / L4).</li>
       <li><strong>Templates</strong> — copy-paste starting points for the four required canonical artefacts (00-INDEX, DEVIATIONS, DECAY-WINDOWS, implementation-registry).</li>
       <li><strong>Schemas</strong> — JSON Schema 2020-12 files that validate the structured artefacts.</li>
-      <li><strong>Reference gates</strong> — drop-in CI implementations in multiple languages (Node, Python; Go planned). Pick the one that matches your CI runtime, or write your own to the documented contract.</li>
-      <li><strong>SCCT</strong> — Software Constitution Conformance Test CLI. Runs against any candidate repo and emits a JSON verdict (L0 / L1 / L2 / L3).</li>
+      <li><strong>Reference gates</strong> — drop-in CI implementations in multiple languages. Node.js and Python shipping today; Go and Rust ports planned.</li>
+      <li><strong>SCCT</strong> — Software Constitution Conformance Test CLI. Runs against any candidate repo and emits a JSON verdict (L0 / L1 / L2 / L3 / L4).</li>
     </ul>
   </div>
 </section>
 
 <section class="section alt">
   <div class="container">
-    <h2>The five rule classes</h2>
-    <p>Every conforming constitution MUST address all five. Naming and numbering of individual rules is project-specific; the existence of at least one rule per class is the conformance bar.</p>
+    <h2>The <span data-canonical-fact="rule_classes.word">six</span> rule classes</h2>
+    <p>Every conforming constitution MUST address all <span data-canonical-fact="rule_classes.word">six</span>. Naming and numbering of individual rules is project-specific; the existence of at least one rule per class is the conformance bar. Canonical definitions live in <a href="https://github.com/KYE-Protocol/app/blob/main/public/oss/software-constitution/SPEC.md#4-the-six-rule-classes-any-constitution-must-address-all-six">SPEC.md §4</a>.</p>
     <table class="wp-table">
       <thead><tr><th style="width:30%">Class</th><th>What it locks</th></tr></thead>
       <tbody>
@@ -90,6 +117,7 @@
         <tr><td><strong>§RULE-3 — Zero Stubs / Placeholders / Mocks</strong></td><td>No TODO, FIXME, "coming soon", mock data in any production-reachable code path.</td></tr>
         <tr><td><strong>§RULE-4 — Self-Governance + Canonical-First</strong></td><td>Every privileged action emits a canonical evidence event. Every event family declared before the code that references it.</td></tr>
         <tr><td><strong>§RULE-5 — Zero-Deviation Mandate</strong></td><td>Active deviations are a regression. DEVIATIONS.md MUST keep its Active section empty by default.</td></tr>
+        <tr><td><strong>§RULE-6 — Coherent Integration / No Orphans</strong></td><td>Every named component is bidirectionally referenced — registry → component AND component → registry. Orphans on either side are violations.</td></tr>
       </tbody>
     </table>
   </div>
@@ -110,7 +138,7 @@
 <section class="section alt">
   <div class="container">
     <h2>Adoption path</h2>
-    <pre style="background:#0a0e1a;padding:18px;border-radius:8px;color:#e5e7eb;overflow-x:auto;font-size:13px;line-height:1.6"># 1. Copy the templates into your repo
+    <pre style="background:var(--text);padding:18px;border-radius:8px;color:var(--surface-3);overflow-x:auto;font-size:13px;line-height:1.6"># 1. Copy the templates into your repo
 cp -r software-constitution/templates/* your-repo/constitution/
 
 # 2. Author your rules (one document per rail, numbered 01..NN)
@@ -118,7 +146,7 @@ $EDITOR your-repo/constitution/00-INDEX.md
 $EDITOR your-repo/constitution/01-YOUR-FIRST-RAIL.md
 
 # 3. Declare your implementation registry
-$EDITOR your-repo/private/specs/implementation/registry.json
+$EDITOR your-repo/internal
 
 # 4. Wire the reference gates into your CI
 cp software-constitution/gates/*.mjs your-repo/scripts/gates/
@@ -130,22 +158,22 @@ npx scct your-repo</pre>
 
 <section class="section">
   <div class="container">
-    <h2>Reference implementation: KYE Protocol&trade;</h2>
-    <p>The KYE Protocol™ monorepo is the canonical reference implementation. Current state (validated by SCCT on this repo): <strong>L3 conformance</strong>. ~40 constitutional documents, ~80 CI gates, the full Implementation Registry pattern.</p>
+    <h2>Reference implementation: KYE Protocol™</h2>
+    <p>The KYE Protocol™ monorepo is the canonical reference implementation. Current state (validated by SCCT on this repo): <strong>L4 (Platform-bijected)</strong> — every named surface is tracked in a generated meta-index, and every privileged action emits a canonical evidence event. Precise live counts ship in the auto-generated registry, not in prose.</p>
     <p><a href="https://github.com/KYE-Protocol/app" class="cn-pill">Browse the reference implementation &rarr;</a></p>
   </div>
 </section>
 
 <section class="section alt">
   <div class="container">
-    <h2>Patent safety</h2>
-    <p>The Apache 2.0 license grants explicit patent rights for the methodology, schemas, templates, and reference gates published here. This is general engineering methodology — like 12-Factor or ADR — not patent-sensitive.</p>
-    <p>The reference implementation (KYE Protocol™) carries its own trademarks and patent portfolio covering AI-agent governance mechanisms — those are licensed separately and are NOT covered by this standard.</p>
+    <h2>IP safety</h2>
+    <p>The Apache 2.0 license grants explicit IP rights for the methodology, schemas, templates, and reference gates published here. This is general engineering methodology — like 12-Factor or ADR — not IP-sensitive.</p>
+    <p>The reference implementation (KYE Protocol™) carries its own trademarks and IP portfolio covering AI-agent governance mechanisms — those are licensed separately and are NOT covered by this standard.</p>
   </div>
 </section>
 
 </main>
 <footer class="site-footer" role="contentinfo" data-kye-footer></footer>
-<script defer src="assets/components.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

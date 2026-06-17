@@ -1,0 +1,131 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:fedramp:2026-06-11T01-07-26-181Z",
+  "framework_ref": "fedramp",
+  "framework_display_name": "FedRAMP — Federal Risk and Authorization Management Program",
+  "framework_version": "Rev 5",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "fedramp",
+    "framework_version": "Rev 5",
+    "source": "GSA FedRAMP PMO — Rev 5 baselines (Low / Moderate / High) cross-walked via NIST SP 800-53 Rev 5",
+    "license": "Public Domain (U.S. Federal Government)",
+    "total_requirements": 159,
+    "coverage_pct_weighted": 93,
+    "status_counts": {
+      "enforced": 144,
+      "designed": 0,
+      "advisory": 15,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "AC — Access Control": {
+        "total": 39,
+        "enforced": 35,
+        "designed": 0,
+        "advisory": 4,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 92
+      },
+      "AU — Audit & Accountability": {
+        "total": 20,
+        "enforced": 20,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "FedRAMP Baselines": {
+        "total": 3,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "CM — Configuration Management": {
+        "total": 10,
+        "enforced": 9,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 93
+      },
+      "CP — Contingency Planning": {
+        "total": 8,
+        "enforced": 7,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 91
+      },
+      "IR — Incident Response": {
+        "total": 9,
+        "enforced": 8,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 92
+      },
+      "RA — Risk Assessment": {
+        "total": 6,
+        "enforced": 6,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "IA — Identification & Authentication": {
+        "total": 19,
+        "enforced": 17,
+        "designed": 0,
+        "advisory": 2,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 92
+      },
+      "SC — System & Communications Protection": {
+        "total": 27,
+        "enforced": 22,
+        "designed": 0,
+        "advisory": 5,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 86
+      },
+      "SI — System & Information Integrity": {
+        "total": 18,
+        "enforced": 17,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 96
+      }
+    }
+  },
+  "evidence_hash": "ec2b066e02cc1cf27e2f3527fd92d23eafb98bf9e2252e23d4ab1071707a060b",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

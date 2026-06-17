@@ -1,26 +1,54 @@
 /* KYE Protocol™ landing — orchestrator. */
-import { initHeroStats }    from "./assets/hero-stats.js?v=1779503354";
-import { mountKyeComponents } from "./assets/components.js?v=1779503354";
-import { initBeforeAfter }  from "./assets/before-after.js?v=1779503354";
-import { initTrustGraph }   from "./assets/trust-graph.js?v=1779503354";
-import { initDecisionFlow } from "./assets/decision-flow.js?v=1779503354";
-import { initCascadeViz }   from "./assets/cascade-viz.js?v=1779503354";
-import { initDashboard }    from "./assets/dashboard.js?v=1779503354";
-import { initComparison }   from "./assets/comparison.js?v=1779503354";
-import { initUrnParser }    from "./assets/urn-parser.js?v=1779503354";
-import { initProfiles }     from "./assets/profiles.js?v=1779503354";
-import { initLifecycleSim } from "./assets/lifecycle-sim.js?v=1779503354";
-import { initVocabBrowser } from "./assets/vocab-browser.js?v=1779503354";
-import { initScrollTop }    from "./assets/scroll-top.js?v=1779503354";
-import { initQuickstart, initStarCta } from "./assets/quickstart.js?v=1779503354";
-import { initFlowViz }    from "./assets/flow-viz.js?v=1779503354";
-import { initAgentPurchaseSim } from "./assets/agent-purchase-sim.js?v=1779503354";
-import { initRoleRouter } from "./assets/role-router.js?v=1779503354";
-import { initDecisionMap } from "./assets/decision-map-viz.js?v=1779503354";
-import { initConnectorExplorer } from "./assets/connector-explorer.js?v=1779503354";
-import { initBlastRadius } from "./assets/blast-radius-viz.js?v=1779503354";
-import { initEvidencePackPreview } from "./assets/evidence-pack-preview.js?v=1779503354";
-import { initClipboard } from "./assets/clipboard.js?v=1779503354";
+import { initHeroStats }    from "./assets/hero-stats.js?v=1781900000";
+import { mountKyeComponents } from "./assets/components.js?v=1781900000";
+import { initBeforeAfter }  from "./assets/before-after.js?v=1781900000";
+import { initTrustGraph }   from "./assets/trust-graph.js?v=1781900000";
+import { initDecisionFlow } from "./assets/decision-flow.js?v=1781900000";
+import { initCascadeViz }   from "./assets/cascade-viz.js?v=1781900000";
+import { initDashboard }    from "./assets/dashboard.js?v=1781900000";
+import { initComparison }   from "./assets/comparison.js?v=1781900000";
+import { initUrnParser }    from "./assets/urn-parser.js?v=1781900000";
+import { initProfiles }     from "./assets/profiles.js?v=1781900000";
+import { initLifecycleSim } from "./assets/lifecycle-sim.js?v=1781900000";
+import { initVocabBrowser } from "./assets/vocab-browser.js?v=1781900000";
+import { initScrollTop }    from "./assets/scroll-top.js?v=1781900000";
+import { initQuickstart, initStarCta } from "./assets/quickstart.js?v=1781900000";
+import { initFlowViz }    from "./assets/flow-viz.js?v=1781900000";
+import { initAgentPurchaseSim } from "./assets/agent-purchase-sim.js?v=1781900000";
+import { initRoleRouter } from "./assets/role-router.js?v=1781900000";
+import { initDecisionMap } from "./assets/decision-map-viz.js?v=1781900000";
+import { initConnectorExplorer } from "./assets/connector-explorer.js?v=1781900000";
+import { initBlastRadius } from "./assets/blast-radius-viz.js?v=1781900000";
+import { initEvidencePackPreview } from "./assets/evidence-pack-preview.js?v=1781900000";
+import { initSelfAuditBadge } from "./assets/self-audit-badge.js?v=1781900000";
+import { initActionCaptureHero } from "./assets/action-capture-hero.js?v=1781900000";
+import { initClipboard } from "./assets/clipboard.js?v=1781900000";
+import { initAutonomyLadder } from "./assets/autonomy-ladder.js?v=1781900000";
+import { initJourneyBoard, initLifecycleStrip } from "./assets/journey-board.js?v=1781900000";
+import { initLibrary } from "./assets/library.js?v=1781900000";
+// Side-effect import — auto-arms the in-page pilot apply modal so every
+// <a href="pilot-apply.html?sku=…"> on every page opens an iframe modal
+// instead of redirecting. Wave O.
+import "./assets/pilot-modal.js?v=1781900000";
+
+// ── One-time auto-heal (runs on every page) ──────────────────────────────
+// A pre-2026-05 landing registered a service worker that pins some devices to
+// stale HTML out of Cache Storage — they keep seeing the old, broken UI no
+// matter what is deployed. The site no longer uses a service worker, so on
+// every fresh page load we unregister any surviving worker and drop its
+// caches. This un-pins returning users automatically (the /reset route +
+// Clear-Site-Data header remain the guaranteed manual fallback). Harmless when
+// nothing is registered; never touches the ?v=-versioned HTTP asset cache.
+try {
+  if (typeof navigator !== "undefined" && "serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations()
+      .then((regs) => { for (const r of regs) r.unregister(); })
+      .catch(() => {});
+  }
+  if (typeof caches !== "undefined" && caches.keys) {
+    caches.keys().then((keys) => { for (const k of keys) caches.delete(k); }).catch(() => {});
+  }
+} catch (_) { /* never block page init on the heal */ }
 
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -62,10 +90,16 @@ safe("initDecisionMap", initDecisionMap);
 safe("initConnectorExplorer", initConnectorExplorer);
 safe("initBlastRadius", initBlastRadius);
 safe("initEvidencePackPreview", initEvidencePackPreview);
+safe("initSelfAuditBadge", initSelfAuditBadge);
+safe("initActionCaptureHero", initActionCaptureHero);
 safe("initClipboard", initClipboard);
+safe("initAutonomyLadder", initAutonomyLadder);
+safe("initJourneyBoard", initJourneyBoard);
+safe("initLifecycleStrip", initLifecycleStrip);
+safe("initLibrary", initLibrary);
 
 /* WebMCP: expose KYE Protocol™ tools to AI agents via the browser. */
-import { initWebMcp } from "./assets/webmcp.js?v=1779503354";
+import { initWebMcp } from "./assets/webmcp.js?v=1781900000";
 safe("initWebMcp", initWebMcp);
 
 // Re-scan for sandbox links once every other initializer has finished

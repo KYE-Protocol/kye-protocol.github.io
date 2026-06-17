@@ -197,7 +197,7 @@
         "bands": [
           { "min":   0, "label": "Curious newcomer",       "verdict": "You're learning the space — every governance professional started here.",                "recommendation": "Start with the KYE Protocol™ whitepaper (12-min read).",                                    "matched_poc_tier": "none" },
           { "min":  40, "label": "Operator",               "verdict": "You know the field. Solid working knowledge.",                                          "recommendation": "Read the GovernedUI™ module catalogue — you'll recognise the patterns.",                    "matched_poc_tier": "none" },
-          { "min":  80, "label": "Senior practitioner",    "verdict": "You're at the regulator-conversation level.",                                            "recommendation": "Consider the Audit Pilot programme — your team is buyer-ready.",                             "matched_poc_tier": "PoC-S" },
+          { "min":  80, "label": "Senior practitioner",    "verdict": "You're at the regulator-conversation level.",                                            "recommendation": "Consider the Audit Pilot program — your team is buyer-ready.",                             "matched_poc_tier": "PoC-S" },
           { "min": 100, "label": "AI Governance authority","verdict": "You wrote the playbook (or could).",                                                     "recommendation": "Talk to us about a Consultant Partner certification — your firm's name on a KYE-anchored auditor.","matched_poc_tier": "none" }
         ]
       }

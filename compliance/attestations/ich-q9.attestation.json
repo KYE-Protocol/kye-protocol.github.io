@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ich-q9:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ich-q9",
+  "framework_display_name": "ICH Q9(R1) — Quality Risk Management",
+  "framework_version": "ICH Q9(R1) (2023)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ich-q9",
+    "framework_version": "ICH Q9(R1) (2023)",
+    "source": "ICH Q9(R1) Quality Risk Management provides principles and tools for a systematic process for the assessment, control, communication and review of risks to the quality of a medicinal product across its lifecycle. It anchors risk-based decision-making (formality of the risk assessment, subjectivity of risk decisions, and the role of risk in supply chain and product availability). KYE Protocol™ governs whether an AI-generated QRM output (a risk assessment, a risk-based decision, an FMEA record) may PROCEED to a consequential action — Quality-Unit approval, reliance in a dossier, or use to release a lot — under a named Quality Unit / QP authority, with the risk-decision justification recorded before the action and replay-provable provenance. KYE does not perform the risk science, set the risk thresholds, or judge whether the risk decision is correct.",
+    "license": "ICH guidelines are published by the International Council for Harmonisation; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Risk-based decision authority at the action boundary": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Risk-decision justification recorded before the action": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Replay-provable QRM provenance": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Risk-assessment science & control-strategy selection": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "8c8ecbeb8b7f46a66f8164cd8f6e2a4fefce259b9d8468198fe3d3a638a05f71",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

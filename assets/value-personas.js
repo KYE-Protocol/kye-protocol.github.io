@@ -41,7 +41,7 @@
     regulator: {
       title: 'Regulator / supervisor',
       before: 'Six vendors, six audit formats, six definitions of "authorised". Reverse-engineer each.',
-      after:  '289 control mappings across 13 frameworks. Same evidence-pack format from any conformant gateway.',
+      after:  '289 control mappings across 20 frameworks. Same evidence-pack format from any conformant gateway.',
     },
     si: {
       title: 'SI / consultancy',

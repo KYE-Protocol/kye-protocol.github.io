@@ -1,10 +1,10 @@
 {
   "payload": {
     "schema_version": "kye.audit_integrity_check.v1",
-    "check_id": "kye:audit-check:kye-protocol:run_2026-05-09T00-00-00Z",
+    "check_id": "kye:audit-check:kye-protocol:run_2026-06-08T13-05-55Z",
     "period": {
-      "from": "2026-05-09T00:00:00Z",
-      "to": "2026-05-09T00:00:00Z"
+      "from": "2026-06-08T13:05:55.954Z",
+      "to": "2026-06-08T13:05:55.954Z"
     },
     "events_checked": 0,
     "hash_chain_status": "valid",
@@ -16,8 +16,8 @@
   },
   "signature": {
     "alg": "EdDSA",
-    "kid": "kye:key:self-audit-fixture-2026-05",
-    "sig": "w9bFGtSmtds8Nc2-cVdCnTf7MIqCz8dSgLAGxbs_2ijjmr9KaYxZ6_fhRoWEnM61BxzqSqfFAibO_ttIwuyJDg",
+    "kid": "kye:key:self-audit-fixture-2026-06",
+    "sig": "-1cBSNkCj0vhMzqt40a5rro4nwToSTaYuULw9TuqAxBcSpxKKrkI12usFta5SRRqGgr9WyGcTv14yxgS83sWBQ",
     "canonicalisation": "rfc8785-style/sorted-keys-no-ws"
   }
 }

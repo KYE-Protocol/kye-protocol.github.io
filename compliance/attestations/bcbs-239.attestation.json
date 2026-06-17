@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:bcbs-239:2026-06-11T01-07-26-181Z",
+  "framework_ref": "bcbs-239",
+  "framework_display_name": "BCBS 239 — Risk Data Aggregation & Risk Reporting Principles",
+  "framework_version": "BCBS 239 (Principles for effective risk data aggregation and risk reporting, January 2013)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "bcbs-239",
+    "framework_version": "BCBS 239 (Principles for effective risk data aggregation and risk reporting, January 2013)",
+    "source": "The Basel Committee on Banking Supervision's Principles for effective risk data aggregation and risk reporting (BCBS 239, January 2013) set 14 principles across four areas: overarching governance and infrastructure (P1 governance, P2 data architecture & IT infrastructure), risk data aggregation capabilities (P3 accuracy & integrity, P4 completeness, P5 timeliness, P6 adaptability), risk reporting practices (P7 accuracy, P8 comprehensiveness, P9 clarity & usefulness, P10 frequency, P11 distribution), and supervisory review (P12 review, P13 remedial actions & supervisory measures, P14 home/host cooperation). KYE Protocol™ governs the EVIDENCE side of the principles: every risk report bound to its data-lineage evidence chain before filing or reliance, every embedded number traceable to model_id + version + validation reference, production and distribution provably timestamped, and the whole chain reconstructable offline from published keys. KYE does not build the bank's data architecture, aggregate the risk data, or compute the risk numbers.",
+    "license": "BCBS 239 is published by the Bank for International Settlements and is publicly available; the KYE registry paraphrases each principle's intent and cites the official principle number for mapping purposes only.",
+    "total_requirements": 14,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 7,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 7
+    },
+    "by_category": {
+      "Overarching governance & infrastructure (P1–P2)": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 50
+      },
+      "Risk data aggregation capabilities (P3–P6)": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 75
+      },
+      "Risk reporting practices (P7–P11)": {
+        "total": 5,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 2,
+        "coverage_pct": 60
+      },
+      "Supervisory review, tools & cooperation (P12–P14)": {
+        "total": 3,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 3,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "ee23c8cba6fb1e402c7329a7911ad31a1aefc7cfbd3de1d76fe05f57bb287fcb",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

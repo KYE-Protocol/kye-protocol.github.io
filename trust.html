@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Trust Center · what is verifiable, by whom, today</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE trust center, KYE security, Tier-1 bank readiness, government agency readiness, SOC 2, ISO 27001, FedRAMP, KYE penetration test, KYE attestation, KYE compliance" />
   <link rel="canonical" href="https://kyeprotocol.com/trust.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Trust Center" />
-  <meta property="og:description" content="What is verifiable today, what is in progress, what requires external attestation. Every claim reproducible from a shell command." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/trust.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Trust Center","item":"https://kyeprotocol.com/trust.html"}]}</script>
@@ -23,13 +18,13 @@
     .tc-status-row { display: flex; align-items: center; gap: 8px; }
     .tc-pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 999px; font-size: var(--type-11); font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
     .tc-pill.live  { background: color-mix(in srgb, var(--color-brand-500) 14%, transparent); color: var(--color-brand-500); }
-    .tc-pill.prog  { background: color-mix(in srgb, #B47200 14%, transparent); color: #B47200; }
-    .tc-pill.todo  { background: color-mix(in srgb, #6b7280 14%, transparent); color: #6b7280; }
-    .tc-pill.req   { background: color-mix(in srgb, #C5221F 12%, transparent); color: #C5221F; }
+    .tc-pill.prog  { background: color-mix(in srgb, var(--warning) 14%, transparent); color: var(--warning); }
+    .tc-pill.todo  { background: color-mix(in srgb, var(--text-dim) 14%, transparent); color: var(--text-dim); }
+    .tc-pill.req   { background: color-mix(in srgb, var(--danger) 12%, transparent); color: var(--danger); }
     .tc-tablewrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
     .tc-table { width: 100%; border-collapse: collapse; margin: 0; font-size: var(--type-13); }
-    .tc-table th, .tc-table td { padding: 8px 10px; vertical-align: top; border-top: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); text-align: left; }
-    .tc-table thead th { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted, #6b7280); border-bottom: 1px solid color-mix(in srgb, var(--text-muted, #888) 28%, transparent); border-top: 0; padding-bottom: 8px; }
+    .tc-table th, .tc-table td { padding: 8px 10px; vertical-align: top; border-top: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); text-align: left; }
+    .tc-table thead th { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-muted, var(--text-dim)); border-bottom: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 28%, transparent); border-top: 0; padding-bottom: 8px; }
     .tc-table code { font-size: var(--type-12); background: var(--paper-2, var(--color-neutral-100)); padding: 2px 6px; border-radius: 4px; word-break: break-word; }
     @media (max-width: 720px) {
       .tc-table { min-width: 640px; }
@@ -37,9 +32,9 @@
     }
     .tc-summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 20px 0 8px; }
     @media (max-width: 760px) { .tc-summary { grid-template-columns: repeat(2, 1fr); } }
-    .tc-summary > div { background: var(--paper, var(--color-paper)); border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); border-radius: 10px; padding: 14px; }
+    .tc-summary > div { background: var(--paper, var(--color-paper)); border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); border-radius: 10px; padding: 14px; }
     .tc-summary strong { display: block; font-size: var(--type-28); color: var(--accent, var(--color-brand-500)); line-height: 1; }
-    .tc-summary span { display: block; font-size: var(--type-12); color: var(--text-muted, #6b7280); margin-top: 6px; }
+    .tc-summary span { display: block; font-size: var(--type-12); color: var(--text-muted, var(--text-dim)); margin-top: 6px; }
   </style>
   <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
   <meta name="kye-graph-parent"  content="directory" />
@@ -49,13 +44,38 @@
   <meta name="kye-graph-depth"   content="2" />
 
   <meta name="kye:answers" content="KYE Protocol™ Trust Center — the procurement-grade summary. What is verifiable today (with reproducible commands), what is in progress, what requires external attestation. Hardening register" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="ciso, dpo, auditor" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="trust, overview" />
+  <meta name="kye-kind"         content="landing" />
+  <meta name="kye-nav-label"    content="Trust Center" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Trust Center · what is verifiable, by whom, today" />
+  <meta property="og:description" content="KYE Protocol™ Trust Center — the procurement-grade summary. What is verifiable today (with reproducible commands), what is in progress, what requires…" />
+  <meta property="og:url" content="https://kyeprotocol.com/trust.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Trust Center · what is verifiable, by whom, today" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Trust Center" />
-  <meta name="twitter:description" content="What is verifiable today, what is in progress, what requires external attestation. Every claim reproducible from a shell command." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Trust Center · what is verifiable, by whom, today" />
+  <meta name="twitter:description" content="KYE Protocol™ Trust Center — the procurement-grade summary. What is verifiable today (with reproducible commands), what is in progress, what requires…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Trust Center · what is verifiable, by whom, today" />
+
 </head>
-<body data-page="trust">
+<body class="uplift" data-page="trust">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="trust"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -80,7 +100,7 @@
       <a href="#govagency" class="cn-pill"><span class="ms">gavel</span> Gov agency readiness</a>
     </div>
     <div class="hero-cta" style="margin-top:18px">
-        <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+        <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-AUDIT-PILOT-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
         <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
       </div>
   </div>
@@ -97,9 +117,9 @@
     <table class="tc-table">
       <thead><tr><th>Public repo</th><th>Status</th><th>Reproduce</th></tr></thead>
       <tbody>
-        <tr><td><strong>JSON Schemas</strong> &mdash; <code>KYE-Protocol/schemas</code></td><td><span class="tc-pill live">69 / 69</span> validate against examples</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/schemas &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
-        <tr><td><strong>OpenAPI surface</strong> &mdash; <code>KYE-Protocol/openapi</code></td><td><span class="tc-pill live">193 ops</span> redocly-clean, three specs</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/openapi &amp;&amp; npm ci &amp;&amp; npm run lint</code></td></tr>
-        <tr><td><strong>Conformance pack</strong> &mdash; <code>KYE-Protocol/conformance</code></td><td><span class="tc-pill live">41 / 41</span> black-box scenarios</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/conformance &amp;&amp; npm ci &amp;&amp; npm run run</code></td></tr>
+        <tr><td><strong>JSON Schemas</strong> &mdash; <code>KYE-Protocol/schemas</code></td><td><span class="tc-pill live">69 / 69</span> validate against examples</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
+        <tr><td><strong>OpenAPI surface</strong> &mdash; <code>KYE-Protocol/openapi</code></td><td><span class="tc-pill live">193 ops</span> redocly-clean, three specs</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm run lint</code></td></tr>
+        <tr><td><strong>Conformance pack</strong> &mdash; <code>KYE-Protocol/conformance</code></td><td><span class="tc-pill live">41 / 41</span> black-box scenarios</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm run run</code></td></tr>
         <tr><td><strong>TypeScript SDK</strong> &mdash; <code>KYE-Protocol/sdk-typescript</code></td><td><span class="tc-pill live">67 / 67</span> tests</td><td><code>git clone https://github.com/KYE-Protocol/sdk-typescript &amp;&amp; cd sdk-typescript &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
         <tr><td><strong>Python SDK</strong> &mdash; <code>KYE-Protocol/sdk-python</code></td><td><span class="tc-pill live">51 / 53</span> (2 skipped — async/network)</td><td><code>git clone https://github.com/KYE-Protocol/sdk-python &amp;&amp; cd sdk-python &amp;&amp; python3 -m pip install -e . &amp;&amp; pytest -q</code></td></tr>
         <tr><td><strong>Go SDK</strong> &mdash; <code>KYE-Protocol/sdk-go</code></td><td><span class="tc-pill live">core surface pass</span></td><td><code>git clone https://github.com/KYE-Protocol/sdk-go &amp;&amp; cd sdk-go &amp;&amp; go test ./...</code></td></tr>
@@ -130,7 +150,7 @@
 <!-- ================ Frameworks ================ -->
 <section id="compliance" class="section alt" aria-labelledby="h-comp">
   <div class="container">
-    <span class="eyebrow">3 &middot; Framework mappings &middot; 289 controls × 13 frameworks</span>
+    <span class="eyebrow">3 &middot; Framework mappings &middot; 289 controls × <span data-canonical-count="frameworks">164</span> frameworks</span>
     <h2 id="h-comp" class="h-section">Where the protocol artefacts <span class="accent">satisfy each control</span>.</h2>
     <p class="lede">Each row maps a KYE™ artefact (entity record · delegation · scope · credential · attestation · audit event · proof bundle · signal · transparency receipt · capability grant · recovery proof · break-glass grant · compromise report · state transition) to the control it satisfies and the endpoint to extract it. The control-mapping register is published as part of the public <code>KYE-Protocol/conformance</code> repo; the source-of-truth normative spec ships under commercial licence.</p>
     <div class="tc-tablewrap">
@@ -216,26 +236,21 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-AUDIT-PILOT-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
 
 <section class="section alt">
   <div class="container">
-    <h2>Machine-readable tier-1 readiness</h2>
-    <p class="lede">Procurement teams: fetch the canonical compliance + readiness state directly as JSON. Schema <code>kye.tier1_readiness.v1</code>. Generated from the canonical control mappings; updated on every merge to main.</p>
-    <p><a class="btn btn-primary" href="/trust.json"><span class="ms">data_object</span> Open <code>/trust.json</code> &rarr;</a> · also reachable at the Constitution Gateway™: <a href="https://constitution.kyeprotocol.com/v1/snapshot"><code>constitution.kyeprotocol.com/v1/snapshot</code></a></p>
-    <pre style="background:#0a0e1a;padding:18px;border-radius:8px;color:#e5e7eb;overflow-x:auto;font-size:13px;line-height:1.6;margin-top:16px">curl -s https://kyeprotocol.com/trust.json | jq .summary
+    <h2>Machine-readable trust posture</h2>
+    <p class="lede">Procurement teams can fetch a machine-readable trust posture as JSON. Detailed control attestations and procurement artefacts are shared with qualified buyers under NDA via this Trust Centre.</p>
+    <pre style="background:var(--text);padding:18px;border-radius:8px;color:var(--surface-3);overflow-x:auto;font-size:13px;line-height:1.6;margin-top:16px">curl -s https://kyeprotocol.com/trust.json
 {
-  "total_items": 38,
-  "shipped": 6,
-  "partial": 8,
-  "missing": 16,
-  "external_work_required": 5,
-  "pilot_grade": "READY",
-  "production_grade_tier1": "BLOCKED — pending SOC 2 / ISO 27001 / pentest / insurance"
+  "schema": "kye.trust_posture.v1",
+  "posture": "Pilot-ready. Enterprise certifications (SOC 2 Type II, ISO/IEC 27001) and independent assurance are in progress.",
+  "trust_centre": "https://kyeprotocol.com/trust.html"
 }</pre>
   </div>
 </section>
@@ -244,6 +259,6 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

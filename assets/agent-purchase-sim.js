@@ -22,7 +22,7 @@
  * and is not modelled here.
  */
 
-import { renderDecisionMap } from './decision-map-viz.js?v=1779503354';
+import { renderDecisionMap } from './decision-map-viz.js?v=1781900000';
 
 const MERCHANT_RISK = {
   groceries:        { label: 'Groceries / supermarket',  risk: 'low'  },

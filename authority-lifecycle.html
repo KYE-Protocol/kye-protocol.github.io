@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Authority Lifecycle — KYE Protocol™ end-to-end state visualisation</title>
+  <meta name="description" content="The full KYE™ authority lifecycle, end to end — from entity declaration to Authority Finality™. Ten signed states, every transition observable, every Evidence Pack™ replayable from public keys alone." />
+  <meta name="keywords" content="KYE authority lifecycle, Authority Finality, Evidence Pack, delegation chain, gateway commit boundary, six-dimension state vector, signed authority, replay-proof" />
+  <link rel="canonical" href="https://kyeprotocol.com/authority-lifecycle.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Protocol overview","item":"https://kyeprotocol.com/protocol.html"},{"@type":"ListItem","position":3,"name":"Authority Lifecycle","item":"https://kyeprotocol.com/authority-lifecycle.html"}]}</script>
+  <meta name="kye-graph-parent"  content="protocol" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="authority" />
+  <meta name="kye-graph-related" content="protocol,evidence-pack-demo,architecture" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="The full KYE authority lifecycle — ten signed states from entity declaration to Authority Finality and a replayable Evidence Pack. Control planes see step 5; KYE owns the whole timeline." />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="ciso, builder, counsel, auditor" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="authority, lifecycle, evidence, finality" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Authority Lifecycle" />
+  <meta name="kye-discoverable" content="true" />
+  <meta name="kye-tier1-group"  content="protocol" />
+  <style>
+    /* ----------------------------------------------------------------
+       Authority Lifecycle — page-local (.al-*) classes.
+       Single-file usage; not registered in color-mapping.json
+       structural_class_bindings (§0.9 trigger is >=2 files).
+       Every color reference resolves to a design-system token —
+       no hardcoded hex per §55 color-canonical rule.
+       ---------------------------------------------------------------- */
+    .al-hero-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: var(--type-12); font-weight: 600; }
+    .al-hero-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+
+    .al-lede-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 22px; }
+    .al-lede-tile { padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+    .al-lede-tile strong { display: block; color: var(--accent); font-size: var(--type-12); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+    .al-lede-tile span { color: var(--text-muted); font-size: var(--type-14); line-height: 1.5; }
+
+    /* ----- Desktop: vertical timeline with alternating cards ----- */
+    .al-timeline { position: relative; max-width: 1100px; margin: 36px auto 0; padding: 0 16px; }
+    .al-timeline::before {
+      content: ""; position: absolute; left: 50%; top: 0; bottom: 0;
+      width: 2px; background: linear-gradient(180deg, var(--accent-line) 0%, var(--line) 50%, var(--success) 100%);
+      transform: translateX(-50%);
+    }
+    .al-row { position: relative; display: grid; grid-template-columns: 1fr 64px 1fr; gap: 0; padding: 16px 0; }
+    .al-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; box-shadow: 0 1px 0 var(--line-soft); }
+    .al-row.al-left .al-card  { grid-column: 1; margin-right: 12px; }
+    .al-row.al-right .al-card { grid-column: 3; margin-left: 12px; }
+    .al-row.al-left .al-spacer  { grid-column: 3; }
+    .al-row.al-right .al-spacer { grid-column: 1; }
+    .al-node { grid-column: 2; display: flex; align-items: flex-start; justify-content: center; position: relative; padding-top: 14px; }
+    .al-node .al-num {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--surface-2); border: 2px solid var(--accent);
+      color: var(--accent); font-weight: 700; font-size: var(--type-14);
+      display: inline-flex; align-items: center; justify-content: center;
+      z-index: 1; position: relative;
+    }
+    .al-card .al-name { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: var(--type-16); font-weight: 700; color: var(--accent); }
+    .al-card .al-name .ms { color: var(--accent); font-size: 20px; }
+    .al-card .al-desc { color: var(--text-muted); font-size: var(--type-14); line-height: 1.5; margin: 0 0 12px; }
+    .al-proof {
+      display: block; background: var(--surface-3); border: 1px solid var(--line-soft); border-radius: 8px;
+      padding: 10px 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: var(--type-12); color: var(--text); overflow-x: auto; white-space: pre;
+    }
+    .al-proof-label { display: block; margin-bottom: 6px; font-size: var(--type-12); text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+
+    /* ----- State-specific tints (verdict, finality, revocation) ----- */
+    .al-card.al-verdict  .al-num  { border-color: var(--warning); color: var(--warning); }
+    .al-card.al-verdict  .al-name { color: var(--warning); }
+    .al-card.al-verdict  .al-name .ms { color: var(--warning); }
+    .al-row.al-verdict   .al-num  { border-color: var(--warning); color: var(--warning); }
+
+    .al-card.al-finality .al-num  { border-color: var(--success); color: var(--success); }
+    .al-card.al-finality .al-name { color: var(--success); }
+    .al-card.al-finality .al-name .ms { color: var(--success); }
+    .al-row.al-finality  .al-num  { border-color: var(--success); color: var(--success); background: var(--success-soft); }
+
+    .al-card.al-revocation .al-num  { border-color: var(--danger); color: var(--danger); }
+    .al-card.al-revocation .al-name { color: var(--danger); }
+    .al-card.al-revocation .al-name .ms { color: var(--danger); }
+    .al-row.al-revocation  .al-num  { border-color: var(--danger); color: var(--danger); }
+
+    /* ----- Mobile: horizontal scroll-snap row of state cards ----- */
+    @media (max-width: 860px) {
+      .al-timeline::before { display: none; }
+      .al-timeline { padding: 0; margin-top: 24px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+      .al-timeline-inner { display: flex; gap: 14px; padding: 8px 16px 24px; min-width: max-content; }
+      .al-row { display: block; padding: 0; }
+      .al-row .al-spacer { display: none; }
+      .al-card { width: 78vw; max-width: 320px; scroll-snap-align: start; margin: 0 !important; }
+      .al-node { display: none; }
+      .al-row::before {
+        content: attr(data-step) " ·"; display: block; color: var(--accent); font-weight: 700; font-size: var(--type-12); margin-bottom: 4px;
+      }
+    }
+
+    .al-contrast { margin: 48px auto 0; padding: 22px 24px; background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 8px; max-width: 920px; }
+    .al-contrast strong { color: var(--accent); }
+    .al-contrast p { margin: 6px 0; color: var(--text); font-size: var(--type-14); line-height: 1.6; }
+
+    .al-related { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 24px; }
+    .al-related a { display: block; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; color: var(--text); text-decoration: none; transition: border-color 120ms ease; }
+    .al-related a:hover { border-color: var(--accent); }
+    .al-related a strong { display: block; color: var(--accent); margin-bottom: 4px; }
+    .al-related a span { color: var(--text-muted); font-size: var(--type-13); }
+  </style>
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Authority Lifecycle — KYE Protocol™ end-to-end state visualisation" />
+  <meta property="og:description" content="The full KYE™ authority lifecycle, end to end — from entity declaration to Authority Finality™. Ten signed states, every transition observable, every Evidence Pack™ replayable from public keys alone." />
+  <meta property="og:url" content="https://kyeprotocol.com/authority-lifecycle.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Authority Lifecycle" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Authority Lifecycle — KYE Protocol™ end-to-end state visualisation" />
+  <meta name="twitter:description" content="The full KYE™ authority lifecycle, end to end — from entity declaration to Authority Finality™. Ten signed states, every transition observable, every Evidence Pack™ replayable from public keys alone." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Authority Lifecycle" />
+
+</head>
+<body class="uplift" data-page="authority-lifecycle">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="protocol"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <span class="al-hero-pill"><span class="dot"></span> The full authority lifecycle, end to end</span>
+    <h1 id="hero-title" style="margin-top:18px">From entity declaration to <span class="accent">Authority Finality<span class="tm">™</span></span> &mdash; every state visible, every transition signed.</h1>
+    <p class="lede">Behavioural control planes intercept at one point in the chain &mdash; the gateway check. KYE Protocol<span class="tm">™</span> owns the whole timeline: ten signed states from the moment an entity declares its key material through to the Evidence Pack<span class="tm">™</span> that any auditor can replay from public keys alone.</p>
+    <div class="al-lede-grid">
+      <div class="al-lede-tile"><strong>Signed at T=0</strong><span>Every state transition emits a signed event onto the audit chain at the moment it occurs &mdash; not a post-hoc log scrape.</span></div>
+      <div class="al-lede-tile"><strong>Replayable from public keys</strong><span>An Evidence Pack<span class="tm">™</span> can be re-verified by any third party with nothing but the JWKS and the bundle.</span></div>
+      <div class="al-lede-tile"><strong>Commit-boundary enforced</strong><span>The Authority Gateway<span class="tm">™</span> sits on the integrating system's commit boundary &mdash; before the action executes, not after.</span></div>
+      <div class="al-lede-tile"><strong>Six-dimension state vector</strong><span>Identity, authority, delegation, credential, recovery and risk transition independently &mdash; a single failure changes the right dimension without nuking the rest.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="section">
+  <div class="container">
+    <span class="eyebrow">Why this matters</span>
+    <h2 class="h-section">Authentication answers <em>who logged in</em>. The lifecycle answers <span class="accent">who is authorised to act, right now, under what scope, with what evidence</span>.</h2>
+    <p class="lede">An AI agent action is not a single event. It is a chain: a principal delegated authority, an agent attenuated it, a tool was called, a gateway evaluated, a verdict issued, an Evidence Pack<span class="tm">™</span> sealed. A control plane that intercepts only at the gateway has no answer for the seven hops before and after. KYE Protocol<span class="tm">™</span> declares each one explicitly, signs each transition, and makes the whole timeline replayable.</p>
+  </div>
+</section>
+
+<section id="lifecycle" class="section" aria-labelledby="h-lifecycle">
+  <div class="container">
+    <span class="eyebrow">The ten states</span>
+    <h2 id="h-lifecycle" class="h-section">From declaration to finality &mdash; <span class="accent">ten signed states</span>, one continuous chain.</h2>
+    <p class="lede">Each card carries a real artefact: a JWKS URL, a delegation envelope fragment, a state-vector value, an Evidence Pack<span class="tm">™</span> hash. These are the shapes that traverse the wire &mdash; not pseudo-code, not "imagine if".</p>
+
+    <div class="al-timeline" role="list">
+      <div class="al-timeline-inner">
+
+      <!-- 1. Entity declares -->
+      <div class="al-row al-left" role="listitem" data-step="State 1">
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">how_to_reg</span> 1. Entity declares</h3>
+          <p class="al-desc">An organisation publishes its key material under a canonical KYE<span class="tm">™</span> ID and a JWKS endpoint. This is the root of trust every downstream signature resolves to.</p>
+          <span class="al-proof-label">Proof artefact &middot; JWKS endpoint</span>
+          <code class="al-proof">GET https://acme.example/.well-known/kye/jwks.json
+&rarr; { "keys": [ { "kid": "kye:org:gb:acme#sig-2026", "alg": "EdDSA", ... } ] }</code>
+        </article>
+        <div class="al-node"><span class="al-num">01</span></div>
+        <div class="al-spacer"></div>
+      </div>
+
+      <!-- 2. Principal grants -->
+      <div class="al-row al-right" role="listitem" data-step="State 2">
+        <div class="al-spacer"></div>
+        <div class="al-node"><span class="al-num">02</span></div>
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">verified_user</span> 2. Principal grants</h3>
+          <p class="al-desc">A human or service principal signs a delegation envelope: who, to whom, what scope, what expiry, what attenuation rules. The envelope is published to the audit chain at the moment of signing.</p>
+          <span class="al-proof-label">Proof artefact &middot; <code>kye.delegation.v1</code> envelope</span>
+          <code class="al-proof">{
+  "delegator": "kye:org:gb:acme",
+  "delegatee": "kye:agent:gb:acme:purchasing-bot-7",
+  "scope":     ["payment.prepare:&lt;=1000GBP", "supplier:approved-list"],
+  "expires":   "2026-06-15T00:00:00Z",
+  "sig":       "ed25519:..."
+}</code>
+        </article>
+      </div>
+
+      <!-- 3. Chain hop -->
+      <div class="al-row al-left" role="listitem" data-step="State 3">
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">link</span> 3. Chain hop</h3>
+          <p class="al-desc">The agent may sub-delegate to a tool, a sub-agent, or a downstream service &mdash; but only with attenuated scope. Every hop appends a signed link; no hop can widen what its parent granted.</p>
+          <span class="al-proof-label">Proof artefact &middot; attenuation rule</span>
+          <code class="al-proof">parent.scope &supseteq; child.scope    &larr; enforced at sign-time
+parent.expires &ge; child.expires  &larr; enforced at sign-time
+chain_depth &le; 5                  &larr; policy-bound</code>
+        </article>
+        <div class="al-node"><span class="al-num">03</span></div>
+        <div class="al-spacer"></div>
+      </div>
+
+      <!-- 4. Agent intends action -->
+      <div class="al-row al-right" role="listitem" data-step="State 4">
+        <div class="al-spacer"></div>
+        <div class="al-node"><span class="al-num">04</span></div>
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">flash_on</span> 4. Agent intends action</h3>
+          <p class="al-desc">The agent forms an intent: call a tool, prepare a payment, draft a document. The intent is itself a signed object &mdash; the runtime captures it before any side effect is attempted.</p>
+          <span class="al-proof-label">Proof artefact &middot; intent envelope</span>
+          <code class="al-proof">{
+  "actor":  "kye:agent:gb:acme:purchasing-bot-7",
+  "action": "payment.prepare",
+  "target": "supplier:acme-supplier-00482",
+  "amount": { "value": 950, "currency": "GBP" },
+  "delegation_chain": ["env:abc...", "env:def..."]
+}</code>
+        </article>
+      </div>
+
+      <!-- 5. Gateway checks -->
+      <div class="al-row al-left" role="listitem" data-step="State 5">
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">policy</span> 5. Gateway checks</h3>
+          <p class="al-desc">The KYE Authority Gateway<span class="tm">™</span> intercepts at the commit boundary &mdash; the moment the action would cross into the world. It loads the delegation chain, the state vector, the scope and the applicable policy bundle.</p>
+          <span class="al-proof-label">Proof artefact &middot; commit-boundary hook</span>
+          <code class="al-proof">POST /kye/authority/check
+  X-Kye-Intent-Sig: ed25519:...
+  body: { intent, chain, state_vector_snapshot }
+&rarr; 200 (admit | deny | escalate | evidence-insufficient)</code>
+        </article>
+        <div class="al-node"><span class="al-num">05</span></div>
+        <div class="al-spacer"></div>
+      </div>
+
+      <!-- 6. State vector resolved -->
+      <div class="al-row al-right" role="listitem" data-step="State 6">
+        <div class="al-spacer"></div>
+        <div class="al-node"><span class="al-num">06</span></div>
+        <article class="al-card">
+          <h3 class="al-name"><span class="ms">dashboard</span> 6. State vector resolved</h3>
+          <p class="al-desc">The six independent dimensions are snapshotted at decision time. Each one cascades independently &mdash; expire a credential, watch only <code>credential_state</code> flip; freeze authority, only <code>authority_state</code> moves.</p>
+          <span class="al-proof-label">Proof artefact &middot; six-dimension state vector</span>
+          <code class="al-proof">entity_state:     active
+authority_state:  scoped
+delegation_state: active
+credential_state: valid
+recovery_state:   healthy
+risk_state:       nominal</code>
+        </article>
+      </div>
+
+      <!-- 7. Verdict issued -->
+      <div class="al-row al-left al-verdict" role="listitem" data-step="State 7">
+        <article class="al-card al-verdict">
+          <h3 class="al-name"><span class="ms">gavel</span> 7. Verdict issued</h3>
+          <p class="al-desc">One of four verdicts is returned &mdash; <code>admit</code>, <code>deny</code>, <code>escalate</code>, or <code>evidence-insufficient</code> &mdash; with a signed Decision Map<span class="tm">™</span> citing every rule that fired and every state value that influenced the outcome.</p>
+          <span class="al-proof-label">Proof artefact &middot; verdict + decision map</span>
+          <code class="al-proof">{
+  "verdict": "admit",
+  "decision_map_sha256": "9f3e...",
+  "rules_fired": ["scope.in_bounds", "amount.under_cap", "supplier.approved"],
+  "signed_at":  "2026-05-30T11:02:14Z"
+}</code>
+        </article>
+        <div class="al-node"><span class="al-num">07</span></div>
+        <div class="al-spacer"></div>
+      </div>
+
+      <!-- 8. Action executes -->
+      <div class="al-row al-right al-finality" role="listitem" data-step="State 8">
+        <div class="al-spacer"></div>
+        <div class="al-node"><span class="al-num">08</span></div>
+        <article class="al-card al-finality">
+          <h3 class="al-name"><span class="ms">task_alt</span> 8. Action executes &mdash; Authority Finality<span class="tm">™</span></h3>
+          <p class="al-desc">The integrating system either executes the action or refuses. Either way, the outcome is sealed: the moment the gateway returned a verdict, the authority decision became final and immutable. Nothing downstream can mutate it.</p>
+          <span class="al-proof-label">Proof artefact &middot; finality marker</span>
+          <code class="al-proof">finality_reached_at: 2026-05-30T11:02:14.218Z
+verdict_sha256:      a14c...
+downstream_action:   committed | refused
+mutability:          immutable (verdict frozen at T=0)</code>
+        </article>
+      </div>
+
+      <!-- 9. Evidence Pack sealed -->
+      <div class="al-row al-left al-finality" role="listitem" data-step="State 9">
+        <article class="al-card al-finality">
+          <h3 class="al-name"><span class="ms">inventory_2</span> 9. Evidence Pack<span class="tm">™</span> sealed</h3>
+          <p class="al-desc">The runtime composes the intent, the delegation chain, the state vector snapshot, the policy bundle hash, the verdict and the execution outcome into one signed bundle. Any auditor can replay it from public keys alone &mdash; no live KYE<span class="tm">™</span> call required.</p>
+          <span class="al-proof-label">Proof artefact &middot; Evidence Pack<span class="tm">™</span> seal</span>
+          <code class="al-proof">{
+  "pack_id":    "ep:2026-05-30:purchasing-bot-7:11020014",
+  "bundle_sha": "c8d2...",
+  "replay_seed":"4f0a...",
+  "issuer_kid": "kye:org:gb:acme#sig-2026",
+  "sig":        "ed25519:..."
+}</code>
+        </article>
+        <div class="al-node"><span class="al-num">09</span></div>
+        <div class="al-spacer"></div>
+      </div>
+
+      <!-- 10. Lifecycle event -->
+      <div class="al-row al-right al-revocation" role="listitem" data-step="State 10">
+        <div class="al-spacer"></div>
+        <div class="al-node"><span class="al-num">10</span></div>
+        <article class="al-card al-revocation">
+          <h3 class="al-name"><span class="ms">replay</span> 10. Lifecycle event</h3>
+          <p class="al-desc">After finality, the lifecycle continues. Revocations propagate recursively down delegation chains; expiries trigger automatic <code>delegation_state: expired</code> transitions; audits replay sealed packs years later from the JWKS alone.</p>
+          <span class="al-proof-label">Proof artefact &middot; revocation event</span>
+          <code class="al-proof">{
+  "event":   "delegation.revoked",
+  "subject": "kye:agent:gb:acme:purchasing-bot-7",
+  "cascade": ["env:abc...", "env:def..."],
+  "reason":  "principal.requested",
+  "emitted": "2026-05-30T14:48:02Z"
+}</code>
+        </article>
+      </div>
+
+      </div><!-- /al-timeline-inner -->
+    </div><!-- /al-timeline -->
+
+    <div class="al-contrast">
+      <p><strong>Why the whole timeline matters.</strong> A behavioural-control plane that intercepts only at state 5 (the gateway check) cannot answer: <em>where did this authority come from?</em> (states 1&ndash;3), <em>what was the intent we evaluated?</em> (state 4), <em>what was the decision shape?</em> (states 6&ndash;7), <em>what evidence survives?</em> (state 9), <em>what happens when authority is revoked tomorrow?</em> (state 10). KYE Protocol<span class="tm">™</span> declares each one as a signed state &mdash; not as a log line.</p>
+    </div>
+  </div>
+</section>
+
+<section id="related" class="section">
+  <div class="container">
+    <span class="eyebrow">Related</span>
+    <h2 class="h-section">Three pages that complete the picture.</h2>
+    <div class="al-related">
+      <a href="/evidence-pack-demo.html"><strong>Evidence Pack<span class="tm">™</span> demo &rarr;</strong><span>A live, signed bundle of an Observed Action, Shadow Evaluation, Authority Gap and Guard Recommendation. The artefact from state 9, in detail.</span></a>
+      <a href="/protocol.html"><strong>Protocol overview &rarr;</strong><span>The full protocol map &mdash; the six-dimension state vector from state 6 with its 15 lifecycle values, plus the conformance pack vocabulary.</span></a>
+      <a href="/architecture.html"><strong>Architecture &rarr;</strong><span>One canonical root, many projections. How this lifecycle fits inside the three macro groups and the eight public surfaces.</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

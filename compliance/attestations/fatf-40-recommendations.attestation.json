@@ -1,0 +1,86 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:fatf-40-recommendations:2026-06-11T01-07-26-181Z",
+  "framework_ref": "fatf-40-recommendations",
+  "framework_display_name": "FATF 40 Recommendations — International AML/CFT Standards",
+  "framework_version": "2012 (as amended)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "fatf-40-recommendations",
+    "framework_version": "2012 (as amended)",
+    "source": "The Financial Action Task Force (FATF) 40 Recommendations are the global authority anchor for anti-money-laundering and counter-terrorist-financing (AML/CFT). They require a risk-based approach (R.1), customer due diligence and beneficial-ownership identification (R.10), record-keeping (R.11), the FATF Travel Rule for wire transfers and virtual-asset transfers (R.16), and suspicious-transaction reporting to the financial intelligence unit (R.20). KYE Protocol(TM) governs WHETHER an AI agent's AML action may proceed at the action boundary - alert triage, sanctions screening, SAR/STR drafting, KYC/CDD - under a named compliance officer's authority, with due diligence recorded before the action and replay-provable provenance, and section-36 two-person sign-off on consequential filings (SAR/STR). KYE does not run transaction-monitoring models, does not decide whether a transaction is truly money-laundering, and does not replace the institution's AML program.",
+    "license": "The FATF Recommendations are published by the Financial Action Task Force; KYE registry cites their recommendation numbers for mapping purposes.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 5,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Risk-based approach": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Customer due diligence & beneficial ownership": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Record-keeping": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Travel Rule (wire / virtual-asset transfers)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Suspicious transaction reporting": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "1ed2eee76f67406d8438d539c9e0f61a0c05fd29927b6064bee53c98938a3aaa",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

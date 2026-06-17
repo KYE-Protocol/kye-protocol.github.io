@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:bg-pdpa:2026-06-11T01-07-26-181Z",
+  "framework_ref": "bg-pdpa",
+  "framework_display_name": "Personal Data Protection Act (amended 2019 to implement the GDPR)",
+  "framework_version": "PDPA (amended 2019)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "bg-pdpa",
+    "framework_version": "PDPA (amended 2019)",
+    "source": "Personal Data Protection Act (amended 2019 to implement the GDPR). National statute implementing/supplementing Regulation (EU) 2016/679 (GDPR) in Bulgaria. Substantive obligations resolve to the deep GDPR per-article registry (internal) reused via the framework__jurisdiction edge; this registry maps only the Bulgaria-specific national deltas.",
+    "license": null,
+    "total_requirements": 3,
+    "coverage_pct_weighted": 100,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "GDPR transposition (national basis)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Supervisory authority + accountability": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Breach notification (national channel)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "77c55f3460b21888ed92051d1960ce5e970798442f14ece51dd03487477fac6e",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

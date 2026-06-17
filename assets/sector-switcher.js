@@ -76,7 +76,7 @@ function selectSector(key) {
   document.getElementById('ss-sector-tag').textContent = sec.tagline;
   document.getElementById('ss-c-entries').textContent = sec.entries.length;
   document.getElementById('ss-gh-link').href =
-    `https://github.com/KYE-Protocol/app/tree/main/private/specs/state-library/${key}`;
+    `https://github.com/KYE-Protocol/app/tree/main/internal${key}`;
   renderResources(key);
   renderMachinePicker(sec);
   selectMachine(0);

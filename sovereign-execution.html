@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sovereign Execution™ — sovereignty of the decision, not just the data · KYE Protocol™</title>
+  <meta name="description" content="Data sovereignty answers where AI runs. Sovereign Execution™ answers who is allowed to act — and proves it. KYE Protocol™ sits above confidential compute and sovereign infrastructure: even when a workload is hardware-attested and isolated, the action it triggers still needs authority, evidence, finality and replay-verifiable proof. KYE does not provide data residency or confidential compute; it is the authority and evidence layer on top of whoever does." />
+  <meta name="keywords" content="sovereign execution, data sovereignty, confidential AI, confidential compute, sovereign AI, EU AI Act, authority, evidence, replay-proof, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/sovereign-execution.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sovereign Execution™ — sovereignty of the decision, not just the data" />
+  <meta property="og:description" content="Confidential AI protects the computation; KYE Protocol™ governs the consequence. Data sovereignty answers where AI runs; Sovereign Execution™ answers who is allowed to act — and proves it." />
+  <meta property="og:url" content="https://kyeprotocol.com/sovereign-execution.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sovereign Execution — the authority and evidence layer above the sovereign AI stack" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Sovereign Execution™ — KYE Protocol™" />
+  <meta name="twitter:description" content="Data sovereignty answers where AI runs; Sovereign Execution™ answers who is allowed to act — and proves it. KYE governs the consequence above confidential AI." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="Sovereign Execution by KYE Protocol" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="governance" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="governance" />
+  <meta name="kye-graph-related" content="authority-sourcing,evidence-pack,knowledge-graph" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="ciso, cfo, counsel, regulator, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="sovereign-execution, data-sovereignty, confidential-ai, authority, evidence" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Sovereign Execution" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="governance" />
+  <meta name="kye:answers"       content="What is Sovereign Execution? Data sovereignty answers where AI runs; Sovereign Execution governs who is allowed to act on that decision — proven from public keys, above confidential compute." />
+  <style>
+    .se-hero{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:34px 28px;margin:0 0 24px}
+    .se-fig{border:1px solid var(--color-border,var(--border));border-radius:14px;padding:18px 16px;margin:18px 0 0;background:var(--color-surface-2,var(--surface-2,transparent))}
+    .se-fig figcaption{font-size:13px;color:var(--color-muted,var(--muted));margin-top:10px}
+    .se-svg{width:100%;height:auto;display:block;font-family:inherit}
+    .se-node{fill:var(--color-surface,var(--surface,var(--bg)));stroke:var(--color-border,var(--border,var(--surface-3)))}
+    .se-edge{stroke:var(--color-border,var(--border,var(--surface-3)));stroke-width:1.5;fill:none}
+    .se-t-text{fill:var(--color-text,var(--text,var(--text)))}
+    .se-t-dim{fill:var(--color-muted,var(--muted,var(--text-dim)))}
+    .se-infra{fill:var(--color-surface-2,var(--surface-2,var(--surface-3)))}
+    .se-kye{fill:var(--accent,var(--accent-2))}
+    .se-kye-text{fill:var(--bg)}
+    .se-admit{fill:var(--success,var(--sku))}
+    .se-grid{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:18px 0 0}
+    @media (max-width:720px){.se-grid{grid-template-columns:1fr}}
+    .se-card{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5}
+    .se-card .ms{color:var(--brand,var(--accent,var(--accent-2)))}
+    .se-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+    .se-split{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:18px 0 0}
+    @media (max-width:720px){.se-split{grid-template-columns:1fr}}
+    .se-col{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:16px 18px}
+    .se-col h3{margin:0 0 6px;font-size:16px}
+    .se-col .se-q{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--color-muted,var(--muted));font-weight:700}
+  </style>
+</head>
+<body class="uplift" data-page="sovereign-execution">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="governance"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <div class="se-hero">
+      <h1>Sovereignty of the decision, not just the data.</h1>
+      <p class="lede">Data sovereignty answers <em>where</em> AI runs — confidential compute, hardware-attested enclaves, in-region residency. <strong>Sovereign Execution™</strong> answers the harder question your regulator actually asks: <em>who is allowed to act</em> — and proves it. <strong>KYE Protocol™</strong> sits above the sovereign stack. Even when a workload is isolated and attested, the action it triggers still needs authority, evidence, finality and replay-verifiable proof. <strong>Confidential AI protects the computation; KYE Protocol™ governs the consequence.</strong></p>
+      <div class="hero-cta"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+        <a class="btn btn-secondary" href="authority-sourcing.html">See how authority is proven</a></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Two different questions — and you need both answered</h2>
+    <p class="lede">If you are a CISO or counsel buying sovereign AI for a UK or EU institution, you are stitching together two layers that are often confused. KYE Protocol™ does not compete with the first; it completes the second.</p>
+    <div class="se-split">
+      <div class="se-col">
+        <span class="se-q">Data sovereignty</span>
+        <h3>Where does the AI run?</h3>
+        <p>Confidential compute, trusted execution environments (<abbr title="Trusted Execution Environment">TEE</abbr>s), on-premises or in-region <abbr title="Virtual Private Cloud">VPC</abbr> deployment, and data residency. This is what confidential-AI and sovereign-infrastructure vendors solve: the model weights and the prompt never leave a boundary you control, and the hardware attests to it.</p>
+      </div>
+      <div class="se-col">
+        <span class="se-q">Sovereign Execution™</span>
+        <h3>Who is allowed to act — and can you prove it?</h3>
+        <p>Was this agent authorised for this specific action, under this purpose and scope, at the moment it happened? Sovereign Execution™ binds every consequential action to a sealed <a href="authority-sourcing.html">Authority Sourcing™</a> record, an <a href="evidence-pack.html">Evidence Pack™</a>, and a Replay-Proof™ verdict anyone can re-check offline.</p>
+      </div>
+    </div>
+    <p class="se-note"><strong>Honesty boundary for a CISO.</strong> KYE Protocol™ does <em>not</em> provide data residency, confidential compute, or infrastructure sovereignty. It is the authority and evidence layer that runs <em>on top of</em> whoever does. KYE Protocol™ is complementary to confidential AI and sovereign infrastructure — never a replacement for them.</p>
+  </section>
+
+  <section class="container">
+    <h2>KYE Protocol™ sits above the sovereign stack</h2>
+    <p class="lede">The sovereign-AI conversation usually stops at the infrastructure boundary. But a confidential, isolated, hardware-attested workload can still trigger a wire transfer, a denied claim, or a clinical recommendation — and none of that infrastructure tells you whether the <em>action</em> was permitted. Sovereign Execution™ is the layer that does.</p>
+    <figure class="se-fig">
+      <svg class="se-svg" viewBox="0 0 760 420" role="img" aria-labelledby="se-stack-title">
+        <title id="se-stack-title">The sovereign AI stack: models, agents and infrastructure sit beneath a data-sovereignty layer that answers where compute runs, with Sovereign Execution by KYE above it answering who may act and producing replay-verifiable evidence</title>
+        <!-- Models -->
+        <rect x="180" y="20" width="400" height="46" rx="9" class="se-node"/>
+        <text x="380" y="42" text-anchor="middle" class="se-t-text" font-size="14" font-weight="700">Models</text>
+        <text x="380" y="59" text-anchor="middle" class="se-t-dim" font-size="11">foundation &amp; fine-tuned weights</text>
+        <line x1="380" y1="66" x2="380" y2="80" class="se-edge"/>
+        <!-- Agents -->
+        <rect x="180" y="80" width="400" height="46" rx="9" class="se-node"/>
+        <text x="380" y="102" text-anchor="middle" class="se-t-text" font-size="14" font-weight="700">Agents</text>
+        <text x="380" y="119" text-anchor="middle" class="se-t-dim" font-size="11">first-class principals that propose actions</text>
+        <line x1="380" y1="126" x2="380" y2="140" class="se-edge"/>
+        <!-- Infrastructure -->
+        <rect x="180" y="140" width="400" height="46" rx="9" class="se-infra"/>
+        <text x="380" y="162" text-anchor="middle" class="se-t-text" font-size="14" font-weight="700">Infrastructure</text>
+        <text x="380" y="179" text-anchor="middle" class="se-t-dim" font-size="11">compute, networking, orchestration</text>
+        <line x1="380" y1="186" x2="380" y2="200" class="se-edge"/>
+        <!-- Data sovereignty -->
+        <rect x="120" y="200" width="520" height="56" rx="9" class="se-infra" stroke-width="2"/>
+        <text x="380" y="224" text-anchor="middle" class="se-t-text" font-size="14" font-weight="700">Data sovereignty &mdash; where it runs</text>
+        <text x="380" y="243" text-anchor="middle" class="se-t-dim" font-size="11">confidential compute &middot; TEEs &middot; in-region residency &middot; VPC / on-prem</text>
+        <line x1="380" y1="256" x2="380" y2="272" class="se-edge" stroke-width="2"/>
+        <!-- Sovereign Execution / KYE -->
+        <rect x="100" y="272" width="560" height="60" rx="10" class="se-kye"/>
+        <text x="380" y="297" text-anchor="middle" class="se-kye-text" font-size="15" font-weight="800">Sovereign Execution&#8482; &mdash; KYE Protocol&#8482;</text>
+        <text x="380" y="318" text-anchor="middle" class="se-kye-text" font-size="11">who may act &middot; purpose &amp; scope &middot; admissibility &middot; finality &middot; proof</text>
+        <line x1="380" y1="332" x2="380" y2="348" class="se-edge" stroke-width="2"/>
+        <!-- Evidence -->
+        <rect x="240" y="348" width="280" height="52" rx="9" class="se-node" stroke-width="2"/>
+        <text x="380" y="370" text-anchor="middle" class="se-t-text" font-size="14" font-weight="700">Evidence</text>
+        <text x="380" y="388" text-anchor="middle" class="se-admit" font-size="11" font-weight="700">Replay-Proof&#8482; &mdash; verifiable from public keys</text>
+      </svg>
+      <figcaption>The bottom-up sovereign stack. Confidential AI hardens everything up to and including the data-sovereignty layer; Sovereign Execution™ governs the consequence above it and emits replay-verifiable evidence. KYE Protocol™ never replaces the layers below — it depends on them.</figcaption>
+    </figure>
+  </section>
+
+  <section class="container">
+    <h2>What Sovereign Execution™ adds above confidential AI</h2>
+    <p class="lede">Confidential compute makes the workload trustworthy to run; it says nothing about whether the action was permitted, irreversible-by-design, or defensible afterwards. Sovereign Execution™ closes those four gaps, each as part of the fixed KYE Protocol™ evidence family of 7 signed JSON schemas mapped to the EU AI Act™ Article 12 logging duty, NIST AI RMF and ISO/IEC 42001™.</p>
+    <ul>
+      <li><strong>Authority — who may act.</strong> Every action is checked at the moment it happens against the acting principal's purpose, scope and limits via <a href="authority-sourcing.html">Authority Sourcing™</a>, not against a config row someone could overwrite.</li>
+      <li><strong>Evidence — what actually happened.</strong> The inputs, the rules they hit, and the outcome are sealed into an <a href="evidence-pack.html">Evidence Pack™</a> with an Ed25519 context seal, under write-once retention — so a confidential decision is still an auditable one.</li>
+      <li><strong>Finality — what cannot be quietly undone.</strong> Authority Finality™ means an irreversible action carries dual-channel sign-off and a revocation is itself a recorded event, so "who turned it off, and when" is never a guess.</li>
+      <li><strong>Proof — defensible to a third party.</strong> Replay-Proof™ lets a regulator or auditor re-verify the verdict offline from published keys alone, with no trust in KYE Protocol™ and no access to your confidential enclave.</li>
+    </ul>
+    <p class="se-note">This is not a new engine and not a parallel system. Sovereign Execution™ is the positioning name for what KYE Protocol™ already does — the <a href="evidence-pack.html">Evidence Pack™</a> chain, the <a href="knowledge-graph.html">Authority Graph™</a>, write-once audit retention and replay verification — framed for the sovereign-AI buyer who has already chosen where their compute runs.</p>
+  </section>
+
+  <section class="container">
+    <h2>Operationalize the regulation — don't route around it</h2>
+    <p class="lede">For a UK or EU buyer, sovereignty is a means to a compliance end, not the end itself. Sovereign Execution™ is the tool that turns a framework obligation into a per-action control you can show a regulator, mapped across <span data-canonical-count="frameworks">164</span> frameworks.</p>
+    <div class="se-grid">
+      <div class="se-card"><span class="ms" aria-hidden="true">gavel</span> <strong>EU AI Act™</strong> — Article 12 requires automatic event logging over a high-risk system's lifetime. Sovereign Execution™ emits that log per action as signed, replayable evidence, rather than as best-effort application logs.</div>
+      <div class="se-card"><span class="ms" aria-hidden="true">security</span> <strong>For a CISO</strong> — when a confidential agent does something it should not have, you replay the exact failed control and revoke mid-flight with Authority Finality™. Isolation alone gives you neither.</div>
+      <div class="se-card"><span class="ms" aria-hidden="true">payments</span> <strong>For a CFO</strong> — every consequential spend an autonomous agent triggers carries a sealed authority record, so finance can answer "on whose authority was this paid?" as a query, not an investigation.</div>
+      <div class="se-card"><span class="ms" aria-hidden="true">balance</span> <strong>For counsel &amp; a regulator</strong> — a Replay-Proof™ Evidence Pack™ discharges NIST AI RMF and ISO/IEC 42001™ clause 6 obligations as portable evidence that survives outside the enclave it was produced in.</div>
+    </div>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+      <a class="btn btn-secondary" href="evidence-pack.html" style="margin-left:10px">See a sealed decision</a></p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

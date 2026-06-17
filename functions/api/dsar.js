@@ -289,7 +289,7 @@ export async function onRequestPost(context) {
       `https://kyeprotocol.com/dsar.html\n`;
     const ackHtml = `<!doctype html><html><body style="font-family:system-ui,sans-serif;line-height:1.55;color:#0b0f1c;max-width:600px;margin:0 auto;padding:24px;background:#fbfbfd">
       <div style="background:#0b0f1c;color:#fff;padding:18px 22px;border-radius:12px 12px 0 0">
-        <div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol&trade;</div>
+        <div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol™</div>
         <div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc;margin-top:4px">DSAR INTAKE</div>
       </div>
       <div style="background:#fff;padding:24px 22px;border:1px solid #e8eaed;border-top:0;border-radius:0 0 12px 12px">

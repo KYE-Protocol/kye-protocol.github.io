@@ -1,0 +1,21 @@
+{
+  "schema": "kye.canonical_counts.v1",
+  "version": "1.0",
+  "generated_at": "2026-06-16T14:37:43.734Z",
+  "generator": "scripts/build-canonical-counts.mjs",
+  "constitution_ref": "constitution/00-INDEX.md §0 + §0.14.3 (cascade root elimination)",
+  "doctrine": "Single source of truth for every numeric claim in marketing pages. Hydrated client-side via public/site/assets/canonical-counts.js.",
+  "counts": {
+    "schemas": 556,
+    "fixtures": 133,
+    "example_payloads": 708,
+    "openapi_operations": 550,
+    "rule_packs": 57,
+    "dictionaries": 185,
+    "sector_packs": 49,
+    "profiles": 0,
+    "trademarks": 299,
+    "frameworks": 164,
+    "requirements": 0
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:pcmltfa-fintrac:2026-06-11T01-07-26-181Z",
+  "framework_ref": "pcmltfa-fintrac",
+  "framework_display_name": "PCMLTFA / FINTRAC — Anti-Money-Laundering & Terrorist-Financing",
+  "framework_version": "PCMLTFA — Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17, and its Regulations (consolidated current-to-2024), administered by FINTRAC",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "pcmltfa-fintrac",
+    "framework_version": "PCMLTFA — Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17, and its Regulations (consolidated current-to-2024), administered by FINTRAC",
+    "source": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17, and the PCMLTFA Regulations, administered by the Financial Transactions and Reports Analysis Centre of Canada (FINTRAC). Client identification + know-your-client (PCMLTFR Part 1), ongoing monitoring + business relationships, suspicious-transaction reporting (s.7), and record-keeping (s.6 + Regulations).",
+    "license": null,
+    "total_requirements": 4,
+    "coverage_pct_weighted": 100,
+    "status_counts": {
+      "enforced": 4,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Client identification + KYC": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Ongoing monitoring": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Suspicious transaction reporting (s.7)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Record-keeping (s.6)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "d19ae59fcbffbef2970b5577bcf5a7d12a222f1386f2b148130ff43b44584d48",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

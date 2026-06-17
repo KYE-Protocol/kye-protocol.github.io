@@ -5,7 +5,7 @@
  * category is active (or all). The results list is compact two-column rows,
  * not full cards, so the section stays short even when 70+ terms exist.
  */
-import { VOCAB } from "../data/vocab.js";
+import { VOCAB } from "../data/vocab.js?v=1781900000";
 
 const CAT_ORDER = [
   "entity_type", "lifecycle", "decision", "action",

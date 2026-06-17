@@ -46,6 +46,21 @@
           thanks.classList.add('is-visible');
           thanks.scrollIntoView({ behavior: 'smooth', block: 'start' });
           msg.textContent = '';
+          // Wave P — postMessage to the parent window when running inside
+          // the pilot-modal iframe so the modal can dismiss + show a toast.
+          // No-op when loaded standalone (top === self). Origin-pinned on
+          // the receiver side so this is safe.
+          if (window.top && window.top !== window) {
+            try {
+              var sku = (form.elements && form.elements.sku_id && form.elements.sku_id.value) || '';
+              window.top.postMessage({
+                type: 'kye:pilot-apply',
+                event: 'submit-success',
+                sku: sku,
+                application_id: (res.body && res.body.application_id) || null,
+              }, window.location.origin);
+            } catch (_) { /* same-origin postMessage rarely fails; non-blocking */ }
+          }
         } else {
           msg.className = 'form-msg is-error';
           msg.textContent = errFor((res.body && res.body.error) || 'unknown');

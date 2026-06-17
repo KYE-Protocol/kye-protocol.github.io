@@ -1,0 +1,104 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:us-state-chatbot-laws:2026-06-11T01-07-26-181Z",
+  "framework_ref": "us-state-chatbot-laws",
+  "framework_display_name": "US State AI-Chatbot Laws — consumer chatbot safeguards",
+  "framework_version": "2024-2026",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "us-state-chatbot-laws",
+    "framework_version": "2024-2026",
+    "source": "The wave of US state AI-chatbot statutes enacted across 13+ states (2024-2026) — including California SB 243 (companion-chatbot safeguards: AI disclosure, crisis referral, minor protections), the Utah AI Mental Health Chatbot Act, and comparable Acts in New York, Illinois, and other states. Four control themes recur: (1) mental-health / crisis protocols, (2) minor protections, (3) deception / manipulation prevention (disclosure + anthropomorphism), and (4) liability — with 7 of 14 enacted laws carrying a PRIVATE RIGHT OF ACTION at roughly $1,000 per violation, making real lawsuits the driver. KYE Protocol(TM) governs the AUTHORITY + EVIDENCE of the chatbot safeguard actions at the moment the interaction occurs: whether the applicable jurisdiction was resolved, the crisis-escalation authorised & triggered, the minor-profile applied, the disclosure shown, and litigation-grade evidence captured & replay-provable. KYE does NOT provide the chatbot / LLM, the clinical crisis-counselling content, or the GRC program.",
+    "license": "US state statutes are public-record law; KYE registry cites the recurring chatbot-safeguard obligations for mapping purposes. Statutory text is paraphrased to the action-boundary authority/evidence slice KYE governs.",
+    "total_requirements": 9,
+    "coverage_pct_weighted": 56,
+    "status_counts": {
+      "enforced": 5,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 4
+    },
+    "by_category": {
+      "Jurisdiction-aware safeguard resolution": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Mental-health / crisis protocol": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 50
+      },
+      "Minor protections": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 50
+      },
+      "Deception / disclosure / anthropomorphism": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Liability / private right of action — litigation evidence": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Clinical crisis-counselling substance (out of scope)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      },
+      "Chatbot / model behaviour & UX (out of scope)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "fcc97d61c7c134ca8b449eb72615e3166d0140b5d4ab3fffbaab3fa943c3c8ae",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

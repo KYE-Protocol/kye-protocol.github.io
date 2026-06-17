@@ -52,7 +52,7 @@ function escapeHtml(s) {
     .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
-// Schema authority: private/runtime/d1/migrations/008_consultant_programme.sql
+// Schema authority: internal
 // is the single source of truth for `consultant_leads` and
 // `consultant_lead_audit`. Constitution §0 / zero competing systems.
 // Apply migrations via:
@@ -139,7 +139,7 @@ async function onRequestPostInner(context) {
     return jsonResponse({
       "ok": false,
       "error": "not_provisioned",
-      "hint": "D1 binding KYE_DB is not yet attached. Apply private/runtime/d1/migrations/008_consultant_programme.sql against the kye-protocol D1 instance, then attach as KYE_DB in wrangler.toml / Pages project settings.",
+      "hint": "D1 binding KYE_DB is not yet attached. Apply internal against the kye-protocol D1 instance, then attach as KYE_DB in wrangler.toml / Pages project settings.",
     }, 503);
   }
 
@@ -178,7 +178,7 @@ async function onRequestPostInner(context) {
     const safeMsg = message || "(no message)";
 
     try {
-      const subject = `[KYE Protocol™] Consultant Programme™ — new lead from ${safeName}`;
+      const subject = `[KYE Protocol™] Consultant Program™ — new lead from ${safeName}`;
       // §27 §4 Dual-Channel Admin — one-click Approve/Reject buttons
       // that work BOTH from email AND in the admin panel.
       let actionButtonsHtml = "";
@@ -198,7 +198,7 @@ async function onRequestPostInner(context) {
         actionButtonsHtml = `<p style="color:#6b7280;font-size:13px;margin-top:16px">Open queue: <a href="https://admin.kyeprotocol.com/consultants/leads.html" style="color:#6366f1">admin.kyeprotocol.com/consultants/leads</a></p>`;
       }
       const text =
-        `New consultant programme lead\n` +
+        `New consultant program lead\n` +
         `=============================\n\n` +
         `Name:         ${safeName}\n` +
         `Email:        ${email}\n` +
@@ -212,7 +212,7 @@ async function onRequestPostInner(context) {
         actionButtonsText;
       const html =
         `<div style="font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0b0f1c;max-width:640px">` +
-        `<h2 style="margin:0 0 6px;font-size:18px">Consultant Programme&trade; &mdash; new lead</h2>` +
+        `<h2 style="margin:0 0 6px;font-size:18px">Consultant Program™ &mdash; new lead</h2>` +
         `<p style="color:#6b7280;font-size:13px;margin:0 0 16px">Submitted ${escapeHtml(submittedAt)}</p>` +
         `<table cellpadding="6" cellspacing="0" style="border-collapse:collapse;font-size:14px;margin-bottom:14px">` +
         `<tr><td style="color:#6b7280">Name</td><td><strong>${escapeHtml(safeName)}</strong></td></tr>` +
@@ -244,7 +244,7 @@ async function onRequestPostInner(context) {
         template_id: "consultant-lead.routing.v1",
         to: [opTo],
         params: {
-          service: "Consultant Programme™",
+          service: "Consultant Program™",
           name,
           organisation,
           fields_html: fieldsHtmlInner,
@@ -308,7 +308,7 @@ async function onRequestPostInner(context) {
     "ok": true,
     "id": id,
     "status": "captured",
-    "message": "Thanks. We've received your enquiry and emailed you a receipt. A programme manager will reply within 3 business days.",
+    "message": "Thanks. We've received your enquiry and emailed you a receipt. A program manager will reply within 3 business days.",
   });
 }
 

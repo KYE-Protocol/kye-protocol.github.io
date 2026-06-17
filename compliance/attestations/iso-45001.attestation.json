@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:iso-45001:2026-06-11T01-07-26-181Z",
+  "framework_ref": "iso-45001",
+  "framework_display_name": "ISO 45001 — Occupational Health & Safety Management Systems",
+  "framework_version": "2018",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "iso-45001",
+    "framework_version": "2018",
+    "source": "ISO 45001:2018, the international standard for occupational health & safety (OH&S) management systems — operational planning and control, hazard identification, worker participation, and incident investigation. KYE governs the authority, evidence and finality of AI-authored or AI-approved HSE documents (permits-to-work, risk assessments, method statements) that discharge an OH&S management-system control; KYE does not run the firm's OH&S management system. Starter requirement set (KYE HSE Authority Pack™); deepen by graft.",
+    "license": "ISO standard text is copyrighted by ISO; KYE registry cites clause numbers for mapping purposes only and reproduces no clause text.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Clause 8.1 — Operational planning and control": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 8.1.2 — Eliminating hazards and reducing OH&S risks": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 8.2 — Emergency preparedness and response": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 10.2 — Incident, nonconformity and corrective action": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "3c84b59587c6c7f718a06496f67e882c7e934008b51808e9121658c09aede825",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

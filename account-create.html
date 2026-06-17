@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create a free KYE™ account — 3 signed Authority Finality™ reports per month</title>
+  <meta name="description" content="Create a free KYE™ account. Free tier: 3 signed kye.report.v1 envelopes per month per email, generated from your Authority Finality™ Diagnostic answers, verifiable offline by any third party with the published JWKS." />
+  <link rel="canonical" href="https://kyeprotocol.com/account-create.html" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Create a free KYE™ account" />
+  <meta property="og:description" content="Free tier: 3 signed Authority Finality™ Diagnostic envelopes per month per email." />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:url" content="https://kyeprotocol.com/account-create.html" />
+  <meta name="kye-graph-parent"  content="diagnostic" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="adopt" />
+  <meta name="kye-graph-related" content="diagnostic,pilot-apply,oss" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="Create a free KYE™ account. Free tier: 3 signed Authority Finality™ Diagnostic envelopes per month per email, verifiable offline." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <style>
+    .acct-form { display: grid; gap: 14px; max-width: 520px; margin: 24px auto 60px; }
+    .acct-form .field { display: grid; gap: 6px; }
+    .acct-form label { font-size: var(--type-13); font-weight: 600; color: var(--text); }
+    .acct-form input[type="email"], .acct-form input[type="text"] {
+      width: 100%; padding: 9px 12px; border-radius: 8px;
+      border: 1px solid var(--line-strong); background: var(--surface);
+      color: var(--text); font-size: var(--type-14); font-family: var(--font-ui);
+    }
+    .acct-form input:focus { outline: none; border-color: var(--accent); box-shadow: var(--focus-ring); }
+    .acct-form .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; font-size: var(--type-13); }
+    .acct-form .submit-row { display: flex; gap: 10px; align-items: center; margin-top: 6px; }
+    .acct-form .help { color: var(--text-muted); font-size: var(--type-13); }
+  </style>
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-discoverable" content="false" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Create a free KYE™ account — 3 signed Authority Finality™ reports per month","item":"https://kye-protocol.github.io/account-create.html"}]}</script>
+</head>
+<body class="uplift" data-page="account-create">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="adopt"><!-- canonical chrome injected --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Free tier &middot; 3 signed reports / month / email</span>
+    <h1 id="hero-title" style="margin-top:18px">Create a free KYE<span class="tm">™</span> account &mdash; <span class="accent">unlock signed Authority Finality<span class="tm">™</span> reports.</span></h1>
+    <p class="lede">The free account gives you <strong>three signed <code>kye.report.v1</code> envelopes per month per email</strong>. Each envelope is generated from your <a href="diagnostic.html">Authority Finality<span class="tm">™</span> Diagnostic</a> answer set on the server side, applying the production weighting algorithm, and signed Ed25519 so any third party with the published <a href="/.well-known/jwks.json">JWKS</a> can verify it offline &mdash; auditor, procurement, regulator. No portal log-in needed by the verifier.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="h-form">
+  <div class="container">
+    <h2 id="h-form" class="h-section">Sign up</h2>
+    <form id="account-form" class="acct-form" autocomplete="on">
+      <div class="field">
+        <label for="email">Work email</label>
+        <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com" />
+        <span class="help">Quota is enforced per email. Free-tier disposable-domain detection applies.</span>
+      </div>
+      <div class="field">
+        <label for="org">Organisation name</label>
+        <input type="text" id="org" name="organisation" required autocomplete="organization" placeholder="Acme Payments Ltd" />
+      </div>
+      <div class="field">
+        <label for="source">How did you find the diagnostic?</label>
+        <select id="source" name="source" autocomplete="off">
+          <option value="direct">Direct (typed the URL)</option>
+          <option value="claude-code-plugin">Claude Code plugin</option>
+          <option value="mcp-server">MCP server</option>
+          <option value="cli">kye CLI</option>
+          <option value="openai-gpt">OpenAI GPT</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="accept_terms" required />
+        <span>I accept the <a href="legal/tos.html">Terms of Service</a> and the <a href="legal/privacy.html">Privacy Policy</a>, and I understand the free tier is rate-limited to 3 signed envelopes per month per email.</span>
+      </label>
+      <div class="submit-row">
+        <button type="submit" id="account-submit" class="btn btn-primary">Create account &rarr;</button>
+        <a class="btn" href="pilot-apply.html?sku=KYE-DISCOVERY-001">Or: apply for a paid pilot (unlimited)</a>
+      </div>
+      <p id="account-error" class="help" style="display:none;color:var(--danger,var(--danger));margin-top:14px"></p>
+    </form>
+    <div id="account-success" class="acct-success" style="display:none">
+      <h3 style="margin-top:0">Account created &mdash; copy your API key now</h3>
+      <p class="help">This key is shown ONCE. Store it in your password manager or paste it into your tool now. We do not retain the plaintext server-side.</p>
+      <pre class="api-key-block"><code id="api-key-out"></code></pre>
+      <p>Use it in: <code>kye auth login --api-key &lt;KEY&gt;</code>, or paste into the Claude Code plugin via <code>/kye:config --api-key &lt;KEY&gt;</code>.</p>
+      <p class="help">Check your inbox for a confirmation email from <code>no-reply@kyeprotocol.com</code> &mdash; clicking the link upgrades the account from <code>pending_verification</code> to <code>active</code>.</p>
+    </div>
+    <p class="help" style="margin-top:14px">Account creation is closed-signup-by-default per constitution &sect;27 commercial-lifecycle. The free tier rolls out gradually; if signup is paused for your tenant domain you'll see an error explaining the next step.</p>
+    <script src="./assets/inline/b-8474e83bd6ad.js?v=1781900000"></script>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="h-what-you-get">
+  <div class="container">
+    <h2 id="h-what-you-get" class="h-section">What the free signed report contains</h2>
+    <ul class="lede" style="margin-top:14px;line-height:1.7">
+      <li><strong>Composite Authority Finality<span class="tm">™</span> Score</strong> &mdash; 0..100 with band classification (Pre-authority / Implicit / Developing / Strong / Authority Finality<span class="tm">™</span> achieved).</li>
+      <li><strong>Per-lens scores</strong> &mdash; Entity Verification, Chain of Authority, Scoped Delegation, Runtime Policy Resolution, Evidence &amp; Replay, Authority Finality<span class="tm">™</span>.</li>
+      <li><strong>Framework crosswalk</strong> &mdash; for every lens below 60, the NIST 800-53 Rev 5 controls + framework clauses (EU AI Act, DORA, GDPR, SOC 2, ISO 27001/42001, HAARF, etc.) the gap maps to.</li>
+      <li><strong>Auditor-grade one-pager</strong> &mdash; pyramid summary on a single signed HTML page.</li>
+      <li><strong>Offline verifiability</strong> &mdash; canonical bytes + Ed25519 signature; verifier kit published in the <code>@kye-protocol/sdk</code> npm package.</li>
+    </ul>
+    <p class="lede" style="margin-top:14px">Need to close the gaps the diagnostic finds? <a href="pilot-apply.html?sku=KYE-DISCOVERY-001">Apply for a paid pilot</a> &mdash; unlimited signed envelopes plus the runtime that closes them.</p>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

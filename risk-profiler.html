@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Authority Risk Profiler — see your own agentic-authority exposure · KYE Protocol™</title>
+  <meta name="description" content="The KYE Authority Risk Profiler™: a read-only, customer-curated risk profile of your AI-agent estate. See your own clutter, overlaps, concentrations, bottlenecks, and painpoints mapped against the agentic-governance lifecycle — and decide. You control what you share; nothing leaves your hands." />
+  <meta name="keywords" content="AI agent risk profile, authority risk, agentic governance, risk map, read-only assessment, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/risk-profiler.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Authority Risk Profiler — see your own agentic-authority exposure" />
+  <meta property="og:description" content="A read-only, customer-curated risk profile of your AI-agent estate: your clutter, overlaps, concentrations, bottlenecks, and painpoints mapped against the agentic-governance lifecycle. You control what you share." />
+  <meta property="og:url" content="https://kyeprotocol.com/risk-profiler.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Authority Risk Profiler™" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Authority Risk Profiler — see your own agentic-authority exposure" />
+  <meta name="twitter:description" content="A read-only, customer-curated risk profile of your AI-agent estate. You control what you share." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Authority Risk Profiler™" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="products" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="governance" />
+  <meta name="kye-graph-related" content="customer-sovereignty,authority-risk-register,shadow-mode" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="ciso, dpo, builder, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="risk-profile, authority-risk, estate-map, read-only-assessment" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Risk Profiler" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="governance" />
+  <meta name="kye:answers"       content="What is the KYE Authority Risk Profiler? A read-only, customer-curated profile of your AI-agent estate that maps your clutter, overlaps, concentrations, bottlenecks, and painpoints so you can decide." />
+  <style>
+    .rp-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:10px 14px;margin:0 0 18px}
+    .rp-gauge{display:flex;align-items:center;gap:18px;border:1px solid var(--color-border,var(--border));border-radius:14px;padding:18px 20px;background:var(--color-surface,var(--surface))}
+    .rp-score{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+    .rp-tier{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:4px 12px;white-space:nowrap}
+    .rp-t-minimal{color:color-mix(in srgb,var(--success) 60%,var(--text));background:color-mix(in srgb,var(--success) 16%,transparent);border:1px solid color-mix(in srgb,var(--success) 40%,transparent)}
+    .rp-t-limited{color:color-mix(in srgb,var(--warning) 50%,var(--text));background:color-mix(in srgb,var(--warning) 18%,transparent);border:1px solid color-mix(in srgb,var(--warning) 42%,transparent)}
+    .rp-t-high,.rp-t-unacceptable,.rp-t-prohibited{color:color-mix(in srgb,var(--danger) 65%,var(--text));background:color-mix(in srgb,var(--danger) 14%,transparent);border:1px solid color-mix(in srgb,var(--danger) 40%,transparent)}
+    .rp-life{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+    .rp-stage{display:flex;align-items:center;gap:8px;border:1px solid var(--color-border,var(--border));border-left:4px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13px}
+    .rp-stage .ms{font-size:18px}
+    .rp-stage--governed{border-left-color:color-mix(in srgb,var(--success) 60%,var(--line))}
+    .rp-stage--governed .ms{color:var(--success)}
+    .rp-stage--ungoverned{border-left-color:color-mix(in srgb,var(--danger) 60%,var(--line));background:color-mix(in srgb,var(--danger) 4%,var(--color-surface,var(--surface)))}
+    .rp-stage--ungoverned .ms{color:var(--danger)}
+    .rp-estate{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+    .rp-find{border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 16px;background:var(--color-surface,var(--surface))}
+    .rp-find-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+    .rp-dim{font-size:14px;font-weight:700;display:flex;align-items:center;gap:7px;text-transform:capitalize}
+    .rp-sev{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 9px}
+    .rp-sev-low{color:var(--color-muted,var(--muted));border:1px solid var(--color-border,var(--border))}
+    .rp-sev-medium{color:color-mix(in srgb,var(--warning) 50%,var(--text));background:color-mix(in srgb,var(--warning) 16%,transparent);border:1px solid color-mix(in srgb,var(--warning) 40%,transparent)}
+    .rp-sev-high{color:color-mix(in srgb,var(--danger) 65%,var(--text));background:color-mix(in srgb,var(--danger) 14%,transparent);border:1px solid color-mix(in srgb,var(--danger) 40%,transparent)}
+    .rp-find p{margin:2px 0 0;font-size:12.5px;color:var(--color-muted,var(--muted))}
+    .rp-find code{font-size:11.5px}
+    .rp-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+    .rp-li{display:flex;align-items:center;gap:10px;border:1px solid var(--color-border,var(--border));border-radius:10px;padding:9px 12px;font-size:13px}
+  </style>
+</head>
+<body class="uplift" data-page="risk-profiler">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="products"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <h1>See your own agentic-authority exposure</h1>
+    <p class="lede">The Authority Risk Profiler™ turns an inventory of your AI agents, tools, workflows,
+      and data access into one read-only risk profile — so you can see where your authority is
+      ungoverned, and decide. You curate the input; nothing leaves your hands (<a href="customer-sovereignty.html">customer sovereignty</a>).</p>
+    <p class="lede"><strong>Edit the inventory below and your profile recomputes live, in your browser.</strong>
+      The same deterministic scorer KYE Protocol™ runs server-side runs here — nothing is sent anywhere. It loads
+      with a sample bank estate so you can see it working; replace it with your own.</p>
+  </section>
+
+  <section class="container">
+    <h2>Your inventory</h2>
+    <p class="lede">A <a href="customer-sovereignty.html">customer-curated</a> <code>kye.risk_profile_input.v1</code> —
+      include only what you choose (agents · tools · workflows · data access · the controls you already have).
+      It is read-only and stays in your browser.</p>
+    <textarea data-rp-input class="rp-editor" spellcheck="false" aria-label="Risk profile input (JSON)"
+      style="width:100%;min-height:280px;font-family:var(--font-mono);font-size:12.5px;line-height:1.5;border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px;background:var(--color-surface,var(--surface));color:var(--text);resize:vertical"></textarea>
+    <p data-rp-error role="alert" style="color:var(--danger);font-size:13px;min-height:1.2em;margin:8px 0 0"></p>
+    <p style="margin:12px 0 0;display:flex;flex-wrap:wrap;gap:10px">
+      <button type="button" class="btn btn-primary" data-rp-compute><span class="ms" aria-hidden="true">play_arrow</span> Compute profile</button>
+      <button type="button" class="btn btn-ghost" data-rp-loadsample><span class="ms" aria-hidden="true">restart_alt</span> Load sample</button>
+      <button type="button" class="btn btn-ghost" data-rp-dl-input><span class="ms" aria-hidden="true">download</span> Download input</button>
+      <button type="button" class="btn btn-ghost" data-rp-dl-profile><span class="ms" aria-hidden="true">download</span> Download profile</button>
+    </p>
+  </section>
+
+  <section class="container">
+    <p class="rp-note" data-rp-note>Loading a sample profile…</p>
+    <h2>Your posture at a glance</h2>
+    <p class="lede">One number, honestly derived. The tier maps to the EU AI Act risk floor.</p>
+    <div data-rp-gauge></div>
+  </section>
+
+  <section class="container">
+    <h2>Where you're governed — across the lifecycle</h2>
+    <p class="lede">Every consequential action travels the agentic-governance lifecycle. A stage with no
+      declared control is ungoverned authority. Green is governed; red is a gap.</p>
+    <div class="rp-life" data-rp-lifecycle></div>
+  </section>
+
+  <section class="container">
+    <h2>Your estate — clutter, overlaps, concentrations, bottlenecks, painpoints</h2>
+    <p class="lede">This is the structural picture of your own systems, derived from what you included.
+      It helps you understand your estate and act — a single overloaded tool, two redundant agents, a
+      concentration of high-risk authority.</p>
+    <div class="rp-estate" data-rp-estate></div>
+  </section>
+
+  <section class="container">
+    <h2>Top exposures &amp; what to add</h2>
+    <p class="lede">The sharpest individual risks, ranked — and the controls KYE™ would govern to
+      close each gap, additive to your stack.</p>
+    <div class="rp-life" style="grid-template-columns:1fr 1fr">
+      <div><h3 style="font-size:15px">Top exposures</h3><ul class="rp-list" data-rp-exposures></ul></div>
+      <div><h3 style="font-size:15px">Recommended controls</h3><ul class="rp-list" data-rp-controls></ul></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

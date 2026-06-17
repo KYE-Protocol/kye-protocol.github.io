@@ -92,6 +92,13 @@ function randomNonce(bytes = 16) {
 const DEFAULT_TTL_SECONDS = {
   approve:     7 * 24 * 60 * 60,
   reject:      7 * 24 * 60 * 60,
+  // request_changes is the canonical persona-intake secondary action (every
+  // trainer/partner/auditor/foundry/subscriber/poc/engage-access admin email
+  // mints an approve + request_changes pair via renderAdminActionButtons) and
+  // is in the admin queue-handler ALLOWED_ACTIONS set. It was missing here, so
+  // every persona-intake admin-email mint threw unknown_action:request_changes
+  // → HTTP 500. Added to close that wiring gap (modal-wiring §0.29).
+  request_changes: 7 * 24 * 60 * 60,
   activate:   30 * 24 * 60 * 60,
   refund:     60 * 24 * 60 * 60,
   reissue:    14 * 24 * 60 * 60,

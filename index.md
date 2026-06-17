@@ -64,9 +64,9 @@ chain, one decision vocabulary, one cascade, one append-only audit chain.
   Payments
 - 3 payment overlays: EU (PSD2/3), Card (PCI DSS 4.0), High-Assurance
   (ISO 20022)
-- 112 OpenAPI operations across 87+ runtime endpoints
-- 272 JSON Schemas (JSON Schema 2020-12) with 282 validated examples
-- 37 black-box conformance fixtures (37/37 pass)
+- 550 OpenAPI operations across 87+ runtime endpoints
+- 556 JSON Schemas (JSON Schema 2020-12) with 708 example payloads (validated in CI)
+- 133 conformance fixtures (black-box)
 - 289 control mappings: SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3,
   DORA, NIS2, EU AI Act, NIST 800-207, HIPAA
 - Reference Gateway (Node.js, no Express, zero runtime deps), 67/67 tests

@@ -1,5 +1,5 @@
 /**
- * consultant-emails.js — server-side renderers for KYE Consultant Programme™ mail.
+ * consultant-emails.js — server-side renderers for KYE Consultant Program™ mail.
  *
  * Each renderer is a pure function: `payload -> { subject, text, html }`.
  * No external dependencies, no fetches, no env access — the calling
@@ -9,7 +9,7 @@
  *  - NO external CSS, NO web fonts (system stack only).
  *  - Max 600px wide.
  *  - Color contrast ≥ AA on white background.
- *  - Header band with KYE wordmark + "KYE Consultant Programme™" sub-band.
+ *  - Header band with KYE wordmark + "KYE Consultant Program™" sub-band.
  *  - Body palette: #fbfbfd / #fff / #0b0f1c / #555a72 / #6366f1.
  *  - Plain-text version mirrors HTML structure.
  *  - Always includes a receipt table at the bottom.
@@ -65,17 +65,17 @@ function shell(innerHtml) {
   return (
     `<div style="font-family:${FONT_STACK};color:${PALETTE.ink};line-height:1.55;max-width:600px;margin:0 auto;padding:24px;background:${PALETTE.bg}">` +
     innerHtml +
-    `<p style="margin:14px 0 0;font-size:11px;color:${PALETTE.hairline};text-align:center">KYE Protocol&trade; &middot; <a href="https://kyeprotocol.com" style="color:${PALETTE.accent}">kyeprotocol.com</a></p>` +
+    `<p style="margin:14px 0 0;font-size:11px;color:${PALETTE.hairline};text-align:center">KYE Protocol™ &middot; <a href="https://kyeprotocol.com" style="color:${PALETTE.accent}">kyeprotocol.com</a></p>` +
     `</div>`
   );
 }
 
-/** Header band — KYE wordmark + Consultant Programme sub-badge. */
+/** Header band — KYE wordmark + Consultant Program sub-badge. */
 function headerBand() {
   return (
     `<div style="background:${PALETTE.ink};color:#fff;padding:18px 22px;border-radius:12px 12px 0 0;display:flex;align-items:center;justify-content:space-between">` +
-    `<div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol&trade;</div>` +
-    `<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc">KYE Consultant Programme&trade;</div>` +
+    `<div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol™</div>` +
+    `<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc">KYE Consultant Program™</div>` +
     `</div>`
   );
 }
@@ -129,9 +129,9 @@ export function renderWelcomeLead(payload) {
   // Embed snippet that will activate once the firm is approved + certified.
   // Pre-certification it renders empty (the widget displays a "preview blank"
   // placeholder). Mirrors the expert-wall ready-to-paste-embed pattern.
-  const embedSnippet = `<iframe src="https://kyeprotocol.com/widgets/consultant-card/v1/?id=${encodeURIComponent(leadId)}" width="360" height="160" frameborder="0" loading="lazy" title="KYE Consultant Programme — firm card"></iframe>`;
+  const embedSnippet = `<iframe src="https://kyeprotocol.com/widgets/consultant-card/v1/?id=${encodeURIComponent(leadId)}" width="360" height="160" frameborder="0" loading="lazy" title="KYE Consultant Program — firm card"></iframe>`;
 
-  const subject = "Thanks — your KYE Consultant Programme™ enquiry is logged";
+  const subject = "Thanks — your KYE Consultant Program™ enquiry is logged";
 
   const benefits = [
     ["Permanent attribution", "Every advisory action you sign is hash-linked to you. Cite-able in regulator response, board pack, court."],
@@ -145,7 +145,7 @@ export function renderWelcomeLead(payload) {
 
   const text =
     `Hi ${name},\n\n` +
-    `Thanks for your interest in the KYE Consultant Programme™${firm ? ` on behalf of ${firm}` : ""}.\n\n` +
+    `Thanks for your interest in the KYE Consultant Program™${firm ? ` on behalf of ${firm}` : ""}.\n\n` +
     `We'll be in touch within 2 business days. In the meantime — here's what you unlock when your firm is approved:\n\n` +
     `WHAT YOU UNLOCK\n` +
     `───────────────\n` +
@@ -161,7 +161,7 @@ export function renderWelcomeLead(payload) {
     `(Renders a "preview blank" placeholder until your firm is certified — then activates live.)\n\n` +
     `WHAT HAPPENS NEXT\n` +
     `─────────────────\n` +
-    `Within 2 business days a programme manager emails you with a 30-min scoping call invite. ` +
+    `Within 2 business days a program manager emails you with a 30-min scoping call invite. ` +
     `Founder-tier applications are reviewed personally; Partner-tier applications are routed to the GTM team.\n\n` +
     (message ? `WHAT YOU TOLD US\n────────────────\n${message}\n\n` : "") +
     `RECEIPT\n───────\n` +
@@ -173,7 +173,7 @@ export function renderWelcomeLead(payload) {
     ]) + "\n\n" +
     `See the Consultant Marketplace:  https://kyeprotocol.com/marketplace/consultants.html\n` +
     `Track your application:           ${trackUrl}\n\n` +
-    `— KYE Protocol™ Consultant Programme™\n` +
+    `— KYE Protocol™ Consultant Program™\n` +
     `https://kyeprotocol.com/solutions/consultants.html\n`;
 
   const benefitsHtml = benefits.map((b) =>
@@ -184,14 +184,14 @@ export function renderWelcomeLead(payload) {
     headerBand() +
     bodyOpen() +
     `<p style="margin:0 0 12px;font-size:16px">Hi <strong>${escapeHtml(name)}</strong>,</p>` +
-    `<p style="margin:0 0 18px;font-size:15px;line-height:1.6">Thanks for your interest in the KYE Consultant Programme&trade;${firm ? ` on behalf of <strong>${escapeHtml(firm)}</strong>` : ""}. A member of the team will follow up within <strong>2 business days</strong>.</p>` +
+    `<p style="margin:0 0 18px;font-size:15px;line-height:1.6">Thanks for your interest in the KYE Consultant Program™${firm ? ` on behalf of <strong>${escapeHtml(firm)}</strong>` : ""}. A member of the team will follow up within <strong>2 business days</strong>.</p>` +
 
     `<h3 style="margin:24px 0 12px;font-size:13px;letter-spacing:0.04em;color:${PALETTE.ink}">What KYE gives you as a consultant</h3>` +
     `<ol style="margin:0 0 22px;padding-left:22px;font-size:14px;line-height:1.65;color:${PALETTE.ink}">${benefitsHtml}</ol>` +
 
     `<h3 style="margin:0 0 10px;font-size:13px;letter-spacing:0.04em;color:${PALETTE.ink}">Read first</h3>` +
     `<div style="margin:0 0 22px;display:flex;gap:10px;flex-wrap:wrap">` +
-      ctaPrimary("https://kyeprotocol.com/solutions/consultants.html", "Programme overview →") +
+      ctaPrimary("https://kyeprotocol.com/solutions/consultants.html", "Program overview →") +
       ctaSecondary("https://kyeprotocol.com/solutions/consultants/brief.html", "Consultant brief") +
     `</div>` +
 
@@ -228,13 +228,13 @@ export function renderCertificationAwarded(payload) {
 
   const listingUrl = `https://kyeprotocol.com/marketplace/consultants/${encodeURIComponent(consultantId)}.html`;
   const badgeEmbedUrl = `https://kyeprotocol.com/widgets/consultant-badge/v1/?id=${encodeURIComponent(consultantId)}`;
-  const badgeSnippet = `<iframe src="${badgeEmbedUrl}" width="320" height="120" frameborder="0" loading="lazy" title="KYE Consultant Programme — certification badge"></iframe>`;
+  const badgeSnippet = `<iframe src="${badgeEmbedUrl}" width="320" height="120" frameborder="0" loading="lazy" title="KYE Consultant Program — certification badge"></iframe>`;
 
-  const subject = `You're certified — KYE Consultant Programme™ (${level})`;
+  const subject = `You're certified — KYE Consultant Program™ (${level})`;
 
   const text =
     `Hi ${name},\n\n` +
-    `You're now a ${level.toUpperCase()} consultant in the KYE Consultant Programme™${firm ? ` (${firm})` : ""}.\n\n` +
+    `You're now a ${level.toUpperCase()} consultant in the KYE Consultant Program™${firm ? ` (${firm})` : ""}.\n\n` +
     `WHAT'S LIVE NOW\n` +
     `───────────────\n` +
     `• Your marketplace listing:  ${listingUrl}\n` +
@@ -254,14 +254,14 @@ export function renderCertificationAwarded(payload) {
       ["Event", "consultant.certification.awarded"],
     ]) + "\n\n" +
     `Recertification window opens 60 days before expiry. We'll email you.\n\n` +
-    `— KYE Protocol™ Consultant Programme™\n` +
+    `— KYE Protocol™ Consultant Program™\n` +
     `https://kyeprotocol.com/marketplace/consultants.html\n`;
 
   const html = shell(
     headerBand() +
     bodyOpen() +
     `<p style="margin:0 0 12px;font-size:16px">Hi <strong>${escapeHtml(name)}</strong>,</p>` +
-    `<p style="margin:0 0 16px;font-size:15px;line-height:1.6">You're now <strong>${escapeHtml(level)}</strong> in the KYE Consultant Programme&trade;${firm ? ` on behalf of <strong>${escapeHtml(firm)}</strong>` : ""}. The signed certification pack is in the public action chain.</p>` +
+    `<p style="margin:0 0 16px;font-size:15px;line-height:1.6">You're now <strong>${escapeHtml(level)}</strong> in the KYE Consultant Program™${firm ? ` on behalf of <strong>${escapeHtml(firm)}</strong>` : ""}. The signed certification pack is in the public action chain.</p>` +
 
     `<div style="background:${PALETTE.bg};border:1px solid ${PALETTE.border};border-radius:10px;padding:16px;margin:0 0 22px">` +
       `<div style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:${PALETTE.muted};margin-bottom:6px">Certification</div>` +
@@ -309,11 +309,11 @@ export function renderSuspended(payload) {
   const suspendedAt = p.suspended_at || new Date().toISOString();
   const appealEmail = String(p.appeal_email || "appeals@kyeprotocol.com");
 
-  const subject = "Your KYE Consultant Programme™ status is suspended";
+  const subject = "Your KYE Consultant Program™ status is suspended";
 
   const text =
     `Hi ${name},\n\n` +
-    `Your status in the KYE Consultant Programme™ is suspended, effective ${fmtDate(suspendedAt)}.\n\n` +
+    `Your status in the KYE Consultant Program™ is suspended, effective ${fmtDate(suspendedAt)}.\n\n` +
     `REASON\n` +
     `──────\n` +
     `${reason || "(no detailed reason recorded — contact appeals for context)"}\n\n` +
@@ -334,13 +334,13 @@ export function renderSuspended(payload) {
       ["Can re-apply", fmtDay(canReapplyAt)],
       ["Event", "consultant.suspended"],
     ]) + "\n\n" +
-    `— KYE Protocol™ Consultant Programme™\n`;
+    `— KYE Protocol™ Consultant Program™\n`;
 
   const html = shell(
     headerBand() +
     bodyOpen() +
     `<p style="margin:0 0 12px;font-size:16px">Hi <strong>${escapeHtml(name)}</strong>,</p>` +
-    `<p style="margin:0 0 16px;font-size:15px;line-height:1.6">Your status in the KYE Consultant Programme&trade; is <strong>suspended</strong>, effective <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px">${escapeHtml(fmtDate(suspendedAt))}</code>.</p>` +
+    `<p style="margin:0 0 16px;font-size:15px;line-height:1.6">Your status in the KYE Consultant Program™ is <strong>suspended</strong>, effective <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px">${escapeHtml(fmtDate(suspendedAt))}</code>.</p>` +
 
     `<h3 style="margin:18px 0 8px;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:${PALETTE.muted}">Reason</h3>` +
     `<blockquote style="margin:0 0 18px;padding:10px 14px;border-left:3px solid ${PALETTE.accent};background:${PALETTE.bg};border-radius:0 6px 6px 0;font-size:13.5px;line-height:1.55;color:${PALETTE.ink}">${escapeHtml(reason || "(no detailed reason recorded — contact appeals for context)")}</blockquote>` +
@@ -390,7 +390,7 @@ export function renderTenantLinked(payload) {
     : `https://app.kyeprotocol.com/consultants.html`;
 
   const subject = audience === "consultant"
-    ? `You've been attested into ${tenantName} — KYE Consultant Programme™`
+    ? `You've been attested into ${tenantName} — KYE Consultant Program™`
     : `${consultantName} has been added as your KYE consultant`;
 
   const body = audience === "consultant"
@@ -420,7 +420,7 @@ export function renderTenantLinked(payload) {
       ["Audience", audience],
       ["Event", "consultant.tenant.linked"],
     ]) + "\n\n" +
-    `— KYE Protocol™ Consultant Programme™\n`;
+    `— KYE Protocol™ Consultant Program™\n`;
 
   const html = shell(
     headerBand() +
@@ -468,7 +468,7 @@ export function renderTenantRevoked(payload) {
   const chainUrl = `https://kyeprotocol.com/audit/chain.html?tenant=${encodeURIComponent(tenantId)}&consultant=${encodeURIComponent(consultantId)}`;
 
   const subject = audience === "consultant"
-    ? `Your access to ${tenantName} has been revoked — KYE Consultant Programme™`
+    ? `Your access to ${tenantName} has been revoked — KYE Consultant Program™`
     : `${consultantName}'s access to ${tenantName} has been revoked`;
 
   const introText = audience === "consultant"
@@ -494,7 +494,7 @@ export function renderTenantRevoked(payload) {
       ["Audience", audience],
       ["Event", "consultant.tenant.revoked"],
     ]) + "\n\n" +
-    `— KYE Protocol™ Consultant Programme™\n`;
+    `— KYE Protocol™ Consultant Program™\n`;
 
   const html = shell(
     headerBand() +

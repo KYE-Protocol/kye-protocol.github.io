@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:dodd-frank-whistleblower:2026-06-11T01-07-26-181Z",
+  "framework_ref": "dodd-frank-whistleblower",
+  "framework_display_name": "Dodd-Frank §922 + SEC Rule 21F — Whistleblower Programme",
+  "framework_version": "Dodd-Frank Act §922 (15 U.S.C. §78u-6) + SEC Rules 21F (whistleblower programme)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "dodd-frank-whistleblower",
+    "framework_version": "Dodd-Frank Act §922 (15 U.S.C. §78u-6) + SEC Rules 21F (whistleblower programme)",
+    "source": "Section 922 of the Dodd-Frank Act (codified at 15 U.S.C. §78u-6) and SEC Rules 21F establish the SEC whistleblower programme: the SEC must protect the confidentiality of a whistleblower's identity to the extent possible, the statute prohibits retaliation against a whistleblower, and SEC Rule 21F-17 prohibits any action impeding an individual from communicating directly with the SEC about a possible securities-law violation (including via confidentiality / severance agreements). KYE Protocol™ governs whether an AI-assisted access to a whistleblower's identity or a consequential case action may PROCEED — on a recorded need-to-know authority, with confidentiality evidence captured, a signed Evidence Pack, and a contestability record. KYE does not assess the securities-law tip on its merits or adjudicate the §922 / Rule 21F claim.",
+    "license": "The Dodd-Frank Act, the United States Code, and SEC rules are US government works in the public domain; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 67,
+    "status_counts": {
+      "enforced": 2,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Confidentiality & anti-impediment evidence for a whistleblower's identity": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Contestability & reconstruction of the handling / retaliation determination": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Securities-law merits, bounty award & Rule 21F adjudication": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "fa48d4f42affcf1ed0c8b75b00b9b8be3d450f95f8ac6f566efd5c89f4516a17",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

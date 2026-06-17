@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Interactive demos</title>
   <meta name="description" content="Interactive demos for KYE Protocol™: decision flow, cascade visualizer, URN parser, trust graph, dashboard counters, and vocabulary browser." />
   <link rel="canonical" href="https://kyeprotocol.com/demos.html" />
   <meta name="robots" content="index, follow" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Interactive demos","item":"https://kyeprotocol.com/demos.html"}]}</script>
@@ -20,10 +20,40 @@
   <meta name="kye-graph-related" content="build,sandbox,developers" />
   <meta name="kye-graph-depth"   content="1" />
 
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general, builder, ciso" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="demos, walkthrough" />
+  <meta name="kye-kind"         content="library" />
+  <meta name="kye-nav-label"    content="Interactive demos" />
+  <meta name="kye-discoverable" content="true" />
   <meta name="kye:answers" content="See yourself in KYE — Interactive demos for KYE Protocol™: decision flow, cascade visualizer, URN parser, trust graph, dashboard counters, and vocabulary browser." />
   <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™, Interactive demos for KYE Protocol™" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Interactive demos" />
+  <meta property="og:description" content="Interactive demos for KYE Protocol™: decision flow, cascade visualizer, URN parser, trust graph, dashboard counters, and vocabulary browser." />
+  <meta property="og:url" content="https://kyeprotocol.com/demos.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Interactive demos" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Interactive demos" />
+  <meta name="twitter:description" content="Interactive demos for KYE Protocol™: decision flow, cascade visualizer, URN parser, trust graph, dashboard counters, and vocabulary browser." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Interactive demos" />
+
 </head>
-<body data-page="demos">
+<body class="uplift" data-page="demos">
 <header class="top-bar" role="banner" data-kye-header data-active="demos"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 
@@ -37,10 +67,10 @@
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Interactive demos &middot; stakeholder tours</span>
     <h1 id="hero-title" style="margin-top:18px">
-      See yourself in KYE&trade;. <span class="accent">In 60 seconds.</span>
+      See yourself in KYE™. <span class="accent">In 60 seconds.</span>
     </h1>
     <p class="lede">
-      Two surfaces in one. <strong>Stakeholder tours</strong> below show consultants, auditors, trainers, and partners how KYE&trade; turns into more deals, faster audits, and certified curriculum revenue. <strong>Technical demos</strong> further down show the runtime &mdash; decision flow, cascade revocation, URN parser, trust graph, dashboard counters, vocabulary browser. All driven by the same canonical schemas and signed evidence the production runtime emits.
+      Two surfaces in one. <strong>Stakeholder tours</strong> below show consultants, auditors, trainers, and partners how KYE™ turns into more deals, faster audits, and certified curriculum revenue. <strong>Technical demos</strong> further down show the runtime &mdash; decision flow, cascade revocation, URN parser, trust graph, dashboard counters, vocabulary browser. All driven by the same canonical schemas and signed evidence the production runtime emits.
     </p>
     <div class="hero-cta">
       <a href="#tours" class="btn btn-primary">Start with your role &darr;</a>
@@ -67,156 +97,156 @@
 <!-- ───── STAKEHOLDER TOURS ─────────────────────────────────────────── -->
 <section id="tours" class="section" aria-labelledby="h-tours">
   <style>
-    .tour-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:6px;background:var(--paper-2,rgba(255,255,255,0.04));border:1px solid var(--line,rgba(255,255,255,0.08));border-radius:14px}
-    .tour-tab{appearance:none;font:inherit;cursor:pointer;border:none;background:transparent;color:var(--text-muted,#8a93b0);padding:12px 16px;border-radius:10px;font-size:var(--type-13);font-weight:600;display:inline-flex;align-items:center;gap:8px;transition:background .15s,color .15s;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:44px}
-    .tour-tab[aria-selected="true"]{background:var(--paper,rgba(255,255,255,0.06));color:var(--text,#fff);box-shadow:0 1px 0 rgba(255,255,255,0.04)}
-    .tour-tab:active{background:color-mix(in srgb,var(--accent,#6366f1) 14%,transparent);color:var(--text,#fff)}
-    .tour-tab:focus-visible{outline:2px solid var(--accent,#6366f1);outline-offset:2px}
+    .tour-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:6px;background:var(--paper-2,var(--litw-004));border:1px solid var(--line,var(--litw-008));border-radius:14px}
+    .tour-tab{appearance:none;font:inherit;cursor:pointer;border:none;background:transparent;color:var(--text-muted,var(--text-dim));padding:12px 16px;border-radius:10px;font-size:var(--type-13);font-weight:600;display:inline-flex;align-items:center;gap:8px;transition:background .15s,color .15s;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:44px}
+    .tour-tab[aria-selected="true"]{background:var(--paper,var(--litw-006));color:var(--text,var(--bg));box-shadow:0 1px 0 var(--text)}
+    .tour-tab:active{background:color-mix(in srgb,var(--accent,var(--accent-2)) 14%,transparent);color:var(--text,var(--bg))}
+    .tour-tab:focus-visible{outline:2px solid var(--accent,var(--accent-2));outline-offset:2px}
     .tour-tab[disabled]{opacity:0.55;cursor:not-allowed}
-    .tour-tab .soon{font-size:var(--type-10);text-transform:uppercase;letter-spacing:0.6px;padding:2px 6px;border-radius:999px;background:color-mix(in srgb,var(--text-muted,#888) 20%,transparent);color:var(--text-muted,#888);margin-left:4px}
+    .tour-tab .soon{font-size:var(--type-10);text-transform:uppercase;letter-spacing:0.6px;padding:2px 6px;border-radius:999px;background:color-mix(in srgb,var(--text-muted,var(--text-dim)) 20%,transparent);color:var(--text-muted,var(--text-dim));margin-left:4px}
     .tour-panel{display:none}
     .tour-panel[aria-current="true"]{display:block}
     .tour-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:6px}
     @media (max-width:900px){.tour-grid{grid-template-columns:1fr}}
-    .tour-card{background:var(--paper,rgba(255,255,255,0.04));border:1px solid var(--line,rgba(255,255,255,0.08));border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:340px}
-    .tour-step{display:inline-flex;align-items:center;gap:6px;font-size:var(--type-10);text-transform:uppercase;letter-spacing:0.6px;color:var(--accent,#818cf8);font-weight:700}
-    .tour-step .num{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:color-mix(in srgb,var(--accent,#6366f1) 22%,transparent);color:var(--accent,#818cf8);font-size:10px}
+    .tour-card{background:var(--paper,var(--litw-004));border:1px solid var(--line,var(--litw-008));border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-height:340px}
+    .tour-step{display:inline-flex;align-items:center;gap:6px;font-size:var(--type-10);text-transform:uppercase;letter-spacing:0.6px;color:var(--accent,var(--accent-2));font-weight:700}
+    .tour-step .num{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:color-mix(in srgb,var(--accent,var(--accent-2)) 22%,transparent);color:var(--accent,var(--accent-2));font-size:10px}
     .tour-card h3{margin:2px 0 0;font-size:var(--type-18);font-weight:700;letter-spacing:-0.01em}
-    .tour-card p{margin:0;color:var(--text-muted,#aab2cc);font-size:var(--type-13);line-height:1.55}
-    .tour-stage{margin-top:auto;background:var(--surface-3,#0a0e1a);border:1px solid var(--line,rgba(255,255,255,0.08));border-radius:10px;padding:14px;position:relative;min-height:148px;overflow:hidden}
-    .tour-card.is-active .tour-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 80% -10%,color-mix(in srgb,var(--accent,#6366f1) 14%,transparent),transparent 55%);pointer-events:none}
+    .tour-card p{margin:0;color:var(--text-muted,var(--surface-3));font-size:var(--type-13);line-height:1.55}
+    .tour-stage{margin-top:auto;background:var(--surface-3,var(--text));border:1px solid var(--line,var(--litw-008));border-radius:10px;padding:14px;position:relative;min-height:148px;overflow:hidden}
+    .tour-card.is-active .tour-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 80% -10%,color-mix(in srgb,var(--accent,var(--accent-2)) 14%,transparent),transparent 55%);pointer-events:none}
 
     /* ── shared mini-screenshot primitives ── */
-    .mini{font-family:var(--mono,ui-monospace,monospace);font-size:11px;color:#cbd5e1}
-    .mini-row{display:flex;align-items:center;gap:6px;padding:5px 7px;border-radius:6px;background:rgba(255,255,255,0.03);margin-top:5px}
-    .mini-row.head{background:transparent;color:var(--text-muted,#8a93b0);padding:0 7px 4px;font-size:10px;text-transform:uppercase;letter-spacing:0.6px;margin-top:0}
-    .mini-tag{font-size:9.5px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--text-muted,#888) 14%,transparent);color:var(--text-muted,#aab2cc);text-transform:uppercase;letter-spacing:0.4px}
-    .mini-tag.ok{background:color-mix(in srgb,#10b981 18%,transparent);color:#34d399}
-    .mini-tag.warn{background:color-mix(in srgb,#f59e0b 18%,transparent);color:#fbbf24}
-    .mini-tag.bad{background:color-mix(in srgb,#ef4444 16%,transparent);color:#f87171}
-    .mini-bar{height:6px;background:rgba(255,255,255,0.08);border-radius:3px;overflow:hidden;margin-top:4px}
-    .mini-bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent,#6366f1),#34d399);transform-origin:left;animation:tour-grow 1.6s ease-out forwards}
+    .mini{font-family:var(--mono,ui-monospace,monospace);font-size:11px;color:var(--surface-3)}
+    .mini-row{display:flex;align-items:center;gap:6px;padding:5px 7px;border-radius:6px;background:var(--text);margin-top:5px}
+    .mini-row.head{background:transparent;color:var(--text-muted,var(--text-dim));padding:0 7px 4px;font-size:10px;text-transform:uppercase;letter-spacing:0.6px;margin-top:0}
+    .mini-tag{font-size:9.5px;padding:1px 7px;border-radius:999px;background:color-mix(in srgb,var(--text-muted,var(--text-dim)) 14%,transparent);color:var(--text-muted,var(--surface-3));text-transform:uppercase;letter-spacing:0.4px}
+    .mini-tag.ok{background:color-mix(in srgb,var(--template) 18%,transparent);color:var(--template)}
+    .mini-tag.warn{background:color-mix(in srgb,var(--jurisdiction) 18%,transparent);color:var(--jurisdiction)}
+    .mini-tag.bad{background:color-mix(in srgb,var(--sector) 16%,transparent);color:var(--jurisdiction)}
+    .mini-bar{height:6px;background:var(--text);border-radius:3px;overflow:hidden;margin-top:4px}
+    .mini-bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent,var(--accent-2)),var(--template));transform-origin:left;animation:tour-grow 1.6s ease-out forwards}
     @keyframes tour-grow{from{transform:scaleX(0)}to{transform:scaleX(var(--w,1))}}
-    .mini-num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--text,#fff);font-size:14px}
+    .mini-num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--text,var(--bg));font-size:14px}
     .mini-num.big{font-size:22px;letter-spacing:-0.02em}
 
     /* Card #1: redacted PDF stack with attribution slipping away */
     .stage-pdf{display:flex;align-items:flex-end;justify-content:center;gap:8px;height:120px;position:relative}
-    .pdf{width:54px;height:74px;background:rgba(255,255,255,0.11);border:1px solid var(--line);border-radius:6px;position:relative;animation:tour-pdf-drift 4s ease-in-out infinite}
-    .pdf::before{content:"PDF";position:absolute;top:6px;left:6px;font-size:8.5px;color:#f87171;font-weight:700;letter-spacing:0.6px}
+    .pdf{width:54px;height:74px;background:var(--text);border:1px solid var(--line);border-radius:6px;position:relative;animation:tour-pdf-drift 4s ease-in-out infinite}
+    .pdf::before{content:"PDF";position:absolute;top:6px;left:6px;font-size:8.5px;color:var(--jurisdiction);font-weight:700;letter-spacing:0.6px}
     .pdf:nth-child(1){animation-delay:0s} .pdf:nth-child(2){animation-delay:0.2s} .pdf:nth-child(3){animation-delay:0.4s}
-    .stage-pdf::after{content:"attribution lost ↘";position:absolute;bottom:4px;right:8px;font-size:10px;color:#f87171;opacity:0.85}
+    .stage-pdf::after{content:"attribution lost ↘";position:absolute;bottom:4px;right:8px;font-size:10px;color:var(--jurisdiction);opacity:0.85}
     @keyframes tour-pdf-drift{0%,100%{transform:translateY(0) rotate(-2deg);opacity:0.65}50%{transform:translateY(-4px) rotate(2deg);opacity:1}}
 
     /* Card #2: signed envelope with stamp animation */
     .stage-sig{position:relative;height:124px}
-    .sig-card{position:absolute;inset:8px;background:rgba(0,0,0,0.18);border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px}
-    .sig-seal{position:absolute;top:-14px;right:-10px;width:64px;height:64px;border-radius:50%;border:2px solid #34d399;display:grid;place-items:center;color:#34d399;font-size:9px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;background:radial-gradient(circle,rgba(16,185,129,0.16),transparent 70%);transform:scale(0) rotate(-25deg);animation:tour-seal 1.4s cubic-bezier(.34,1.56,.64,1) forwards 0.5s;line-height:1.1;text-align:center}
+    .sig-card{position:absolute;inset:8px;background:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px}
+    .sig-seal{position:absolute;top:-14px;right:-10px;width:64px;height:64px;border-radius:50%;border:2px solid var(--template);display:grid;place-items:center;color:var(--template);font-size:9px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;background:radial-gradient(circle,var(--text),transparent 70%);transform:scale(0) rotate(-25deg);animation:tour-seal 1.4s cubic-bezier(.34,1.56,.64,1) forwards 0.5s;line-height:1.1;text-align:center}
     @keyframes tour-seal{to{transform:scale(1) rotate(-12deg)}}
-    .sig-line{height:8px;background:rgba(255,255,255,0.12);border-radius:3px}
+    .sig-line{height:8px;background:var(--text);border-radius:3px}
     .sig-line.short{width:55%}
-    .sig-kid{font-family:var(--mono);font-size:9px;color:#34d399;margin-top:auto}
+    .sig-kid{font-family:var(--mono);font-size:9px;color:var(--template);margin-top:auto}
 
     /* Card #3: pipeline bar growth */
     .stage-pipe{display:flex;flex-direction:column;gap:10px;height:124px;justify-content:center}
     .pipe-row{display:flex;align-items:center;gap:10px;font-size:10.5px;color:var(--text-muted)}
     .pipe-row .name{width:64px}
-    .pipe-bar{flex:1;height:8px;background:rgba(255,255,255,0.11);border-radius:4px;overflow:hidden}
-    .pipe-bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent,#6366f1),#34d399);transform-origin:left;animation:tour-grow 1.6s ease-out forwards;animation-delay:0.4s}
+    .pipe-bar{flex:1;height:8px;background:var(--text);border-radius:4px;overflow:hidden}
+    .pipe-bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent,var(--accent-2)),var(--template));transform-origin:left;animation:tour-grow 1.6s ease-out forwards;animation-delay:0.4s}
     .pipe-row .v{font-variant-numeric:tabular-nums;color:var(--text);font-weight:700;width:50px;text-align:right}
 
     /* ── Auditor card #1: scattered evidence emails (drifting) ── */
     .stage-emails{position:relative;height:124px}
-    .email{position:absolute;width:80px;height:48px;background:rgba(255,255,255,0.10);border:1px solid var(--line);border-radius:5px;padding:5px 6px;font-size:7.5px;color:var(--text-muted,#8a93b0);overflow:hidden;line-height:1.2;animation:tour-em-float 5s ease-in-out infinite}
-    .email::before{content:"";display:block;width:18px;height:3px;background:rgba(248,113,113,0.55);border-radius:2px;margin-bottom:4px}
+    .email{position:absolute;width:80px;height:48px;background:var(--text);border:1px solid var(--line);border-radius:5px;padding:5px 6px;font-size:7.5px;color:var(--text-muted,var(--text-dim));overflow:hidden;line-height:1.2;animation:tour-em-float 5s ease-in-out infinite}
+    .email::before{content:"";display:block;width:18px;height:3px;background:var(--text);border-radius:2px;margin-bottom:4px}
     .email:nth-child(1){top:6px;left:6px;transform:rotate(-3deg);animation-delay:0s}
     .email:nth-child(2){top:18px;left:74px;transform:rotate(2deg);animation-delay:0.4s}
     .email:nth-child(3){top:50px;left:30px;transform:rotate(-2deg);animation-delay:0.8s}
     .email:nth-child(4){top:60px;left:108px;transform:rotate(4deg);animation-delay:1.2s}
     .email:nth-child(5){top:8px;left:158px;transform:rotate(-4deg);animation-delay:1.6s}
     @keyframes tour-em-float{0%,100%{opacity:0.55;transform:translate(0,0) var(--rot,rotate(0))}50%{opacity:0.9;transform:translate(2px,-3px)}}
-    .stage-emails::after{content:"hunt → forward → ask again ↘";position:absolute;bottom:4px;right:8px;font-size:10px;color:#f87171;opacity:0.85}
+    .stage-emails::after{content:"hunt → forward → ask again ↘";position:absolute;bottom:4px;right:8px;font-size:10px;color:var(--jurisdiction);opacity:0.85}
 
     /* Auditor card #2: pack → audit pass badge (consolidation animation) */
     .stage-pack{position:relative;height:124px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 10px}
     .pack-row{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:9.5px;color:var(--text-muted);transform:translateX(-20px);opacity:0;animation:tour-pack-in 0.5s ease-out forwards}
     .pack-row:nth-child(1){animation-delay:0.1s} .pack-row:nth-child(2){animation-delay:0.3s} .pack-row:nth-child(3){animation-delay:0.5s} .pack-row:nth-child(4){animation-delay:0.7s}
-    .pack-row .dot{width:8px;height:8px;border-radius:50%;background:#34d399;flex-shrink:0;box-shadow:0 0 8px rgba(52,211,153,0.4)}
-    .pack-row code{font-size:9.5px;color:#cbd5e1}
-    .pack-row .ok{margin-left:auto;font-size:9px;color:#34d399;font-weight:700}
+    .pack-row .dot{width:8px;height:8px;border-radius:50%;background:var(--template);flex-shrink:0;box-shadow:0 0 8px var(--text)}
+    .pack-row code{font-size:9.5px;color:var(--surface-3)}
+    .pack-row .ok{margin-left:auto;font-size:9px;color:var(--template);font-weight:700}
     @keyframes tour-pack-in{to{transform:translateX(0);opacity:1}}
 
     /* Auditor card #3: stopwatch + days saved */
     .stage-stopwatch{height:124px;display:flex;align-items:center;justify-content:center;gap:18px}
     .stopwatch{position:relative;width:74px;height:74px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center}
-    .stopwatch::before{content:"";position:absolute;top:50%;left:50%;width:3px;height:30px;background:var(--accent,#818cf8);transform-origin:50% 0;transform:translate(-50%,0) rotate(0);animation:tour-sw-spin 2.4s cubic-bezier(.4,0,.2,1) infinite;border-radius:2px}
+    .stopwatch::before{content:"";position:absolute;top:50%;left:50%;width:3px;height:30px;background:var(--accent,var(--accent-2));transform-origin:50% 0;transform:translate(-50%,0) rotate(0);animation:tour-sw-spin 2.4s cubic-bezier(.4,0,.2,1) infinite;border-radius:2px}
     .stopwatch::after{content:"";position:absolute;top:-6px;left:50%;width:14px;height:6px;background:var(--line);border-radius:2px 2px 0 0;transform:translateX(-50%)}
     @keyframes tour-sw-spin{0%{transform:translate(-50%,0) rotate(0)}100%{transform:translate(-50%,0) rotate(360deg)}}
     .sw-info{font-size:11px;color:var(--text-muted)}
-    .sw-info .big{font-size:24px;color:#34d399;font-weight:800;display:block;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+    .sw-info .big{font-size:24px;color:var(--template);font-weight:800;display:block;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 
     /* ── Trainer card #1: certificate PDF nobody can verify ── */
     .stage-cert{position:relative;height:124px;display:grid;place-items:center}
-    .cert{width:140px;height:90px;background:#0e1320;border:1px solid var(--line);border-radius:6px;padding:8px;position:relative;overflow:hidden}
+    .cert{width:140px;height:90px;background:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px;position:relative;overflow:hidden}
     .cert::before{content:"CERTIFICATE";position:absolute;top:8px;left:0;right:0;text-align:center;font-size:8px;letter-spacing:1.2px;color:var(--text-muted);font-weight:700}
-    .cert::after{content:"?";position:absolute;bottom:6px;right:8px;font-size:34px;color:#f87171;font-weight:900;line-height:1;animation:tour-q 1.6s ease-in-out infinite}
+    .cert::after{content:"?";position:absolute;bottom:6px;right:8px;font-size:34px;color:var(--jurisdiction);font-weight:900;line-height:1;animation:tour-q 1.6s ease-in-out infinite}
     @keyframes tour-q{0%,100%{opacity:0.4}50%{opacity:0.9}}
-    .cert-line{height:5px;background:rgba(255,255,255,0.08);border-radius:2px;margin-top:24px}
+    .cert-line{height:5px;background:var(--text);border-radius:2px;margin-top:24px}
     .cert-line.short{width:50%;margin:6px auto 0}
 
     /* Trainer card #2: signed completion record */
     .stage-completion{position:relative;height:124px;display:grid;place-items:center}
-    .compl{width:160px;background:rgba(0,0,0,0.18);border:1px solid var(--line);border-radius:8px;padding:12px;position:relative;display:flex;flex-direction:column;gap:5px}
-    .compl::after{content:"verified";position:absolute;top:-9px;right:-6px;font-size:8px;text-transform:uppercase;letter-spacing:0.8px;font-weight:800;color:#0a0e1a;background:#34d399;padding:3px 8px;border-radius:999px;transform:scale(0);animation:tour-stamp 0.6s cubic-bezier(.34,1.56,.64,1) forwards 0.4s}
+    .compl{width:160px;background:var(--text);border:1px solid var(--line);border-radius:8px;padding:12px;position:relative;display:flex;flex-direction:column;gap:5px}
+    .compl::after{content:"verified";position:absolute;top:-9px;right:-6px;font-size:8px;text-transform:uppercase;letter-spacing:0.8px;font-weight:800;color:var(--text);background:var(--template);padding:3px 8px;border-radius:999px;transform:scale(0);animation:tour-stamp 0.6s cubic-bezier(.34,1.56,.64,1) forwards 0.4s}
     @keyframes tour-stamp{to{transform:scale(1)}}
     .compl .row{display:flex;justify-content:space-between;font-size:9px;color:var(--text-muted)}
     .compl .row strong{color:var(--text);font-weight:700}
-    .compl-bar{height:4px;background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden;margin-top:4px}
-    .compl-bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent,#6366f1),#34d399);transform-origin:left;animation:tour-grow 1.4s ease-out forwards;animation-delay:0.6s;transform:scaleX(0)}
+    .compl-bar{height:4px;background:var(--text);border-radius:2px;overflow:hidden;margin-top:4px}
+    .compl-bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent,var(--accent-2)),var(--template));transform-origin:left;animation:tour-grow 1.4s ease-out forwards;animation-delay:0.6s;transform:scaleX(0)}
 
     /* Trainer card #3: tuition revenue bars */
     .stage-tuition{display:flex;align-items:flex-end;justify-content:center;gap:10px;height:124px;padding-bottom:20px;position:relative}
-    .tuition-bar{width:22px;background:linear-gradient(180deg,#818cf8,#34d399);border-radius:4px 4px 0 0;transform-origin:bottom;transform:scaleY(0);animation:tour-bar-up 1s ease-out forwards}
+    .tuition-bar{width:22px;background:linear-gradient(180deg,var(--accent-2),var(--template));border-radius:4px 4px 0 0;transform-origin:bottom;transform:scaleY(0);animation:tour-bar-up 1s ease-out forwards}
     .tuition-bar:nth-child(1){height:30px;animation-delay:0.1s}
     .tuition-bar:nth-child(2){height:48px;animation-delay:0.25s}
     .tuition-bar:nth-child(3){height:64px;animation-delay:0.4s}
     .tuition-bar:nth-child(4){height:82px;animation-delay:0.55s}
     @keyframes tour-bar-up{to{transform:scaleY(1)}}
-    .stage-tuition::after{content:"+128% YoY";position:absolute;bottom:4px;right:14px;font-size:10.5px;color:#34d399;font-weight:700}
+    .stage-tuition::after{content:"+128% YoY";position:absolute;bottom:4px;right:14px;font-size:10.5px;color:var(--template);font-weight:700}
 
     /* ── Partner card #1: lost lead → black hole ── */
     .stage-lost{position:relative;height:124px;display:grid;place-items:center;overflow:hidden}
-    .lost-orb{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(248,113,113,0.18),transparent 70%);position:relative}
-    .lost-orb::before,.lost-orb::after{content:"lead";position:absolute;top:50%;left:50%;font-size:9.5px;color:#f87171;font-weight:700;transform:translate(-50%,-50%);animation:tour-suck 2.6s ease-in infinite}
+    .lost-orb{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 50% 50%,var(--text),transparent 70%);position:relative}
+    .lost-orb::before,.lost-orb::after{content:"lead";position:absolute;top:50%;left:50%;font-size:9.5px;color:var(--jurisdiction);font-weight:700;transform:translate(-50%,-50%);animation:tour-suck 2.6s ease-in infinite}
     .lost-orb::before{animation-delay:0s}
     .lost-orb::after{content:"deal";animation-delay:1.3s}
     @keyframes tour-suck{0%{transform:translate(-180%,-200%) scale(1);opacity:1}80%{transform:translate(-50%,-50%) scale(0.4);opacity:0.7}100%{transform:translate(-50%,-50%) scale(0);opacity:0}}
-    .stage-lost::after{content:"no attribution · no share";position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:10px;color:#f87171;opacity:0.8}
+    .stage-lost::after{content:"no attribution · no share";position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:10px;color:var(--jurisdiction);opacity:0.8}
 
     /* Partner card #2: deal registration card */
     .stage-deal{position:relative;height:124px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:10px;color:var(--text-muted)}
     .deal-head{display:flex;justify-content:space-between;align-items:center;color:var(--text);font-weight:700;font-size:11px}
-    .deal-head .badge{font-size:8px;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,#10b981 18%,transparent);color:#34d399;letter-spacing:0.6px;text-transform:uppercase;font-weight:800;transform:scale(0);animation:tour-stamp 0.5s cubic-bezier(.34,1.56,.64,1) forwards 0.3s}
+    .deal-head .badge{font-size:8px;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,var(--template) 18%,transparent);color:var(--template);letter-spacing:0.6px;text-transform:uppercase;font-weight:800;transform:scale(0);animation:tour-stamp 0.5s cubic-bezier(.34,1.56,.64,1) forwards 0.3s}
     .deal-meta{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;font-family:var(--mono);font-size:9px}
-    .deal-meta div{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px dashed rgba(255,255,255,0.05)}
+    .deal-meta div{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px dashed var(--text)}
     .deal-meta div span:last-child{color:var(--text)}
 
     /* Partner card #3: recurring revenue waveform */
     .stage-wave{position:relative;height:124px;display:flex;align-items:flex-end;justify-content:space-between;padding:8px 12px;gap:3px}
-    .wave-bar{flex:1;background:linear-gradient(180deg,var(--accent,#818cf8),rgba(129,140,248,0));border-radius:2px 2px 0 0;transform-origin:bottom;transform:scaleY(0);animation:tour-wave 0.8s ease-out forwards;min-height:8px}
-    .stage-wave::after{content:"+£0 → £18k/mo recurring";position:absolute;bottom:4px;right:12px;font-size:10px;color:#34d399;font-weight:700}
+    .wave-bar{flex:1;background:linear-gradient(180deg,var(--accent,var(--accent-2)),var(--text));border-radius:2px 2px 0 0;transform-origin:bottom;transform:scaleY(0);animation:tour-wave 0.8s ease-out forwards;min-height:8px}
+    .stage-wave::after{content:"+£0 → £18k/mo recurring";position:absolute;bottom:4px;right:12px;font-size:10px;color:var(--template);font-weight:700}
     @keyframes tour-wave{to{transform:scaleY(1)}}
 
     /* CTA strip */
     .tour-cta{margin-top:22px;padding:18px;border:1px dashed var(--line);border-radius:12px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
     .tour-cta strong{font-size:var(--type-15);color:var(--text)}
     .tour-cta .row{display:flex;gap:10px;flex-wrap:wrap}
-    .tour-widget-wrap{margin-top:18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface-2,#0a0e1a);position:relative}
+    .tour-widget-wrap{margin-top:18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface-2,var(--text));position:relative}
     .tour-widget-wrap header{padding:10px 14px;font-size:var(--type-12);color:var(--text-muted);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-    .tour-widget-wrap header .live{font-size:9px;text-transform:uppercase;letter-spacing:0.8px;color:#34d399;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,#10b981 16%,transparent);font-weight:700}
-    .tour-widget-wrap header .live.pending{color:#fbbf24;background:color-mix(in srgb,#f59e0b 16%,transparent)}
-    .tour-widget-frame{width:100%;height:330px;border:0;display:block;background:var(--surface-2,#0a0e1a)}
-    .tour-widget-fallback{display:none;padding:34px 22px;color:var(--text-muted);font-size:var(--type-13);line-height:1.6;text-align:center;background:var(--surface-2,#0a0e1a)}
+    .tour-widget-wrap header .live{font-size:9px;text-transform:uppercase;letter-spacing:0.8px;color:var(--template);padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--template) 16%,transparent);font-weight:700}
+    .tour-widget-wrap header .live.pending{color:var(--jurisdiction);background:color-mix(in srgb,var(--jurisdiction) 16%,transparent)}
+    .tour-widget-frame{width:100%;height:330px;border:0;display:block;background:var(--surface-2,var(--text))}
+    .tour-widget-fallback{display:none;padding:34px 22px;color:var(--text-muted);font-size:var(--type-13);line-height:1.6;text-align:center;background:var(--surface-2,var(--text))}
     .tour-widget-fallback strong{color:var(--text);display:block;margin-bottom:6px;font-size:var(--type-14)}
     .tour-widget-wrap.is-fallback .tour-widget-frame{display:none}
     .tour-widget-wrap.is-fallback .tour-widget-fallback{display:block}
@@ -228,7 +258,7 @@
   <div class="container">
     <span class="eyebrow">Stakeholder tours</span>
     <h2 id="h-tours" class="h-section">Pick your role. <span class="accent">See your win in 60 seconds.</span></h2>
-    <p class="lede">Four 3-step tours. Each shows the pain you have today, the KYE&trade; surface that fixes it, and the new revenue line it unlocks. Every tour ends with a live, embeddable widget &mdash; the actual product, not a screenshot.</p>
+    <p class="lede">Four 3-step tours. Each shows the pain you have today, the KYE™ surface that fixes it, and the new revenue line it unlocks. Every tour ends with a live, embeddable widget &mdash; the actual product, not a screenshot.</p>
 
     <div class="tour-tabs" role="tablist" aria-label="Stakeholder tours">
       <button class="tour-tab" role="tab" aria-selected="true"  aria-controls="tour-consultant" data-tour="consultant"><span class="ms">support_agent</span> Consultant</button>
@@ -255,13 +285,13 @@
 
         <!-- Step 2: KYE surface -->
         <article class="tour-card is-active">
-          <span class="tour-step"><span class="num">2</span> With KYE&trade;</span>
-          <h3>Every deliverable carries your signed Consultant Card&trade;.</h3>
+          <span class="tour-step"><span class="num">2</span> With KYE™</span>
+          <h3>Every deliverable carries your signed Consultant Card™.</h3>
           <p>The Card is a signed <code>kye.consultant.profile.v1</code> envelope &mdash; your name, firm, certification level, signed <code>kid</code>. Drops into any deliverable, any partner portal, any auditor's evidence pack. Replays from your public key alone.</p>
           <div class="tour-stage" aria-hidden="true">
             <div class="stage-sig">
               <div class="sig-card">
-                <div style="font-size:10.5px;color:var(--text);font-weight:700">Consultant Card&trade;</div>
+                <div style="font-size:10.5px;color:var(--text);font-weight:700">Consultant Card™</div>
                 <div class="sig-line"></div>
                 <div class="sig-line short"></div>
                 <div class="sig-line"></div>
@@ -303,12 +333,12 @@
 
       <div class="tour-cta">
         <div>
-          <strong>Ready to embed your own Consultant Card&trade;?</strong>
-          <div style="font-size:var(--type-13);color:var(--text-muted);margin-top:4px">Free for KYE&trade;-certified consultants. Sign up via the Engagement Programme.</div>
+          <strong>Ready to embed your own Consultant Card™?</strong>
+          <div style="font-size:var(--type-13);color:var(--text-muted);margin-top:4px">Free for KYE™-certified consultants. Sign up via the Engagement Program.</div>
         </div>
         <div class="row">
-          <a href="solutions/consultants.html" class="btn btn-primary"><span class="ms">support_agent</span> Consultant Programme&trade;</a>
-          <a href="marketplace/consultants.html" class="btn btn-secondary"><span class="ms">storefront</span> Consultant Marketplace&trade;</a>
+          <a href="solutions/consultants.html" class="btn btn-primary"><span class="ms">support_agent</span> Consultant Program™</a>
+          <a href="marketplace/consultants.html" class="btn btn-secondary"><span class="ms">storefront</span> Consultant Marketplace™</a>
           <a href="certification.html" class="btn btn-ghost">Certification ladder &rarr;</a>
         </div>
       </div>
@@ -333,9 +363,9 @@
         </article>
 
         <article class="tour-card is-active">
-          <span class="tour-step"><span class="num">2</span> With KYE&trade;</span>
-          <h3>One signed Evidence Pack&trade; per decision.</h3>
-          <p>Every governed action emits a <code>kye.evidence.pack.v1</code> envelope. Open the Replay-Proof Viewer&trade;: re-execute the decision offline from the publisher's public keys alone. No vendor cooperation. Done in seconds.</p>
+          <span class="tour-step"><span class="num">2</span> With KYE™</span>
+          <h3>One signed Evidence Pack™ per decision.</h3>
+          <p>Every governed action emits a <code>kye.evidence.pack.v1</code> envelope. Open the Replay-Proof Viewer™: re-execute the decision offline from the publisher's public keys alone. No vendor cooperation. Done in seconds.</p>
           <div class="tour-stage" aria-hidden="true">
             <div class="stage-pack">
               <div class="pack-row"><span class="dot"></span><code>kye.purpose.request.v1</code><span class="ok">verified</span></div>
@@ -374,7 +404,7 @@
 
       <div class="tour-cta">
         <div>
-          <strong>Audit firms: become a KYE&trade;-anchored assurance provider.</strong>
+          <strong>Audit firms: become a KYE™-anchored assurance provider.</strong>
           <div style="font-size:var(--type-13);color:var(--text-muted);margin-top:4px">Verify any KYE-anchored decision offline. Charge for the opinion, not the email chase.</div>
         </div>
         <div class="row">
@@ -403,13 +433,13 @@
         </article>
 
         <article class="tour-card is-active">
-          <span class="tour-step"><span class="num">2</span> With KYE&trade;</span>
+          <span class="tour-step"><span class="num">2</span> With KYE™</span>
           <h3>Every completion is a signed record.</h3>
           <p>Drop the Training Integration widget into your LMS. Each pass emits a <code>kye.training.completion.v1</code> envelope, signed by your training-org <code>kid</code>, replayable from your public key. The buyer pastes it into their evidence pack and stops asking.</p>
           <div class="tour-stage" aria-hidden="true">
             <div class="stage-completion">
               <div class="compl">
-                <div class="row"><span>Cohort</span><strong>KYE&trade; L3 &middot; 2026 Q2</strong></div>
+                <div class="row"><span>Cohort</span><strong>KYE™ L3 &middot; 2026 Q2</strong></div>
                 <div class="row"><span>Pass rate</span><strong>92%</strong></div>
                 <div class="compl-bar"><i style="--w:0.92"></i></div>
                 <div class="row"><span>Signed by</span><strong>kye:kid:academy:2026Q2</strong></div>
@@ -421,7 +451,7 @@
         <article class="tour-card">
           <span class="tour-step"><span class="num">3</span> Outcome</span>
           <h3>Certification revenue. <span class="accent">On rails.</span></h3>
-          <p>Verifiable certificates become a primary product. Buyers buy seats up-front to satisfy regulator expectations. Annual recertification is a recurring line. Curriculum partners pay you to be on the KYE&trade; certification ladder.</p>
+          <p>Verifiable certificates become a primary product. Buyers buy seats up-front to satisfy regulator expectations. Annual recertification is a recurring line. Curriculum partners pay you to be on the KYE™ certification ladder.</p>
           <div class="tour-stage" aria-hidden="true">
             <div class="stage-tuition">
               <div class="tuition-bar"></div>
@@ -448,11 +478,11 @@
 
       <div class="tour-cta">
         <div>
-          <strong>Training orgs: list your curriculum on the KYE&trade; certification ladder.</strong>
+          <strong>Training orgs: list your curriculum on the KYE™ certification ladder.</strong>
           <div style="font-size:var(--type-13);color:var(--text-muted);margin-top:4px">Apply once. Sign once. Sell recurring certification + recertification seats.</div>
         </div>
         <div class="row">
-          <a href="training.html" class="btn btn-primary"><span class="ms">school</span> Training programme</a>
+          <a href="training.html" class="btn btn-primary"><span class="ms">school</span> Training program</a>
           <a href="certification.html" class="btn btn-secondary"><span class="ms">workspace_premium</span> Certification ladder</a>
           <a href="working-groups.html" class="btn btn-ghost">Sector working groups &rarr;</a>
         </div>
@@ -472,12 +502,12 @@
         </article>
 
         <article class="tour-card is-active">
-          <span class="tour-step"><span class="num">2</span> With KYE&trade;</span>
+          <span class="tour-step"><span class="num">2</span> With KYE™</span>
           <h3>Every deal is registered against your <code>kid</code>.</h3>
           <p>Open the Partner Registry widget. Register the deal in 90 seconds: customer, stage, expected close. The registration is a signed <code>kye.deal_registration.v1</code> envelope. From that moment, the marketplace knows the deal is yours &mdash; quarter-end, renewal, expansion, no exceptions.</p>
           <div class="tour-stage" aria-hidden="true">
             <div class="stage-deal">
-              <div class="deal-head"><span>Deal: Acme &rarr; KYE&trade; Audit Pilot</span><span class="badge">registered</span></div>
+              <div class="deal-head"><span>Deal: Acme &rarr; KYE™ Audit Pilot</span><span class="badge">registered</span></div>
               <div class="deal-meta">
                 <div><span>stage</span><span>qualifying</span></div>
                 <div><span>close</span><span>2026-Q3</span></div>
@@ -530,9 +560,9 @@
           <div style="font-size:var(--type-13);color:var(--text-muted);margin-top:4px">Default 30% revenue share on first-year contract value. Recorded on the public marketplace ledger.</div>
         </div>
         <div class="row">
-          <a href="partners.html" class="btn btn-primary"><span class="ms">handshake</span> Partner Programme</a>
-          <a href="partner-rail.html" class="btn btn-secondary"><span class="ms">route</span> Partner Rail</a>
-          <a href="engage.html" class="btn btn-ghost">Engagement programme &rarr;</a>
+          <a href="partners.html" class="btn btn-primary"><span class="ms">handshake</span> Partner Program</a>
+          <a href="counterparty-governance-rail.html" class="btn btn-secondary"><span class="ms">route</span> Counterparty Governance Rail</a>
+          <a href="engage.html" class="btn btn-ghost">Engagement program &rarr;</a>
         </div>
       </div>
     </div>
@@ -540,7 +570,7 @@
   </div>
 </section>
 
-<script data-cfasync="false" src="assets/demos.js?v=1779503354" defer></script>
+<script data-cfasync="false" src="assets/demos.js?v=1781900000" defer></script>
 <!-- ───── /STAKEHOLDER TOURS ─────────────────────────────────────────── -->
 
 <section id="flow" class="section" aria-labelledby="h-flow">
@@ -613,7 +643,7 @@
         <!-- 2: KYE -> App (decision) -->
         <g>
           <line class="seq-msg-line" x1="450" y1="160" x2="124" y2="160" stroke="#6366f1" stroke-dasharray="6 3" marker-end="url(#arr-indigo)"/>
-          <text class="seq-msg-text" x="288" y="154" text-anchor="middle" fill="#4338ca">verdict + signed Decision Map&trade;</text>
+          <text class="seq-msg-text" x="288" y="154" text-anchor="middle" fill="#4338ca">verdict + signed Decision Map™</text>
           <circle cx="480" cy="160" r="10" fill="#6366f1" class="seq-step-num-bg"/><text class="seq-step-num" x="480" y="163" text-anchor="middle">2</text>
         </g>
 
@@ -631,7 +661,7 @@
           <circle cx="480" cy="270" r="10" fill="#10b981" class="seq-step-num-bg"/><text class="seq-step-num" x="480" y="273" text-anchor="middle">4</text>
         </g>
       </svg>
-      <p style="margin-top:10px;font-size:var(--type-13);color:var(--text-muted)">Three-actor view. The internal KYE Protocol&trade; runtime architecture (edge PDP, central PDP, embedded-PDP cacheability rules, signal-bus fan-out, and audit-chain construction) is part of the patent track and is not disclosed in this repository.</p>
+      <p style="margin-top:10px;font-size:var(--type-13);color:var(--text-muted)">Three-actor view. The internal KYE Protocol™ runtime architecture (edge PDP, central PDP, embedded-PDP cacheability rules, signal-bus fan-out, and audit-chain construction) is proprietary and is not disclosed in this repository.</p>
     </div>
   </div>
 </section>
@@ -641,7 +671,7 @@
   <div class="container">
     <span class="eyebrow">Cascade visualizer</span>
     <h2 id="h-cascade" class="h-section">Compromise an agent? <span class="accent">Stop it once. Stop it everywhere.</span></h2>
-    <p class="lede">A single signal on the KYE™ bus causes every downstream-derived authority &mdash; dependent delegations, payment authorities, resource grants, capability grants &mdash; to become unusable within milliseconds. No orphaned authority. No stale grant. No &ldquo;we missed one&rdquo;. The propagation algorithm is part of the patent track and is not disclosed in this demo.</p>
+    <p class="lede">A single signal on the KYE™ bus causes every downstream-derived authority &mdash; dependent delegations, payment authorities, resource grants, capability grants &mdash; to become unusable within milliseconds. No orphaned authority. No stale grant. No &ldquo;we missed one&rdquo;. The propagation algorithm is proprietary and is not disclosed in this demo.</p>
 
     <div class="cascade-wrap">
       <div class="cascade-stage" id="cascade-stage"></div>
@@ -789,8 +819,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -806,7 +836,7 @@
      ordering puts d3 in scope before initTrustGraph runs. Without this,
      trust-graph silently bails and nodes never render on a cold mobile load. -->
 <script data-cfasync="false" src="https://cdn.jsdelivr.net/npm/d3@7" defer></script>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
 </body>
 </html>

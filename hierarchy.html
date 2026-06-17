@@ -1,20 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Entity Hierarchy — KYE Protocol™</title>
   <meta name="description" content="The v3 KYE Protocol™ entity containment tree: Tenant siblings, Workspace siblings, and first-class Model, Tool, External App, and Audit Stream entities" />
   <link rel="canonical" href="https://kyeprotocol.com/hierarchy.html" />
   <meta name="robots" content="index, follow, max-snippet:-1" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Entity Hierarchy — KYE Protocol™" />
-  <meta property="og:description" content="v3 KYE™ entity tree: 14 first-class entity classes across Tenant and Workspace levels. Model, Tool, External App, and Audit Stream are now first-class." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/hierarchy.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"KYE Protocol","item":"https://kyeprotocol.com/protocol.html"},{"@type":"ListItem","position":3,"name":"Entity Hierarchy","item":"https://kyeprotocol.com/hierarchy.html"}]}</script>
@@ -25,14 +20,39 @@
   <meta name="kye-graph-related" content="state-registry.html,vocabulary.html,state-library.html" />
   <meta name="kye-graph-depth"   content="2" />
   <meta name="kye:answers" content="The v3 KYE Protocol™ entity containment tree: Tenant siblings, Workspace siblings, and first-class Model, Tool, External App, and Audit Stream entities — each with its own ID, state machine" />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, auditor" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="hierarchy, authority" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Entity Hierarchy" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Entity Hierarchy — KYE Protocol™" />
+  <meta property="og:description" content="The v3 KYE Protocol™ entity containment tree: Tenant siblings, Workspace siblings, and first-class Model, Tool, External App, and Audit Stream entities" />
+  <meta property="og:url" content="https://kyeprotocol.com/hierarchy.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Entity Hierarchy" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
   <meta name="twitter:title" content="Entity Hierarchy — KYE Protocol™" />
-  <meta name="twitter:description" content="v3 KYE™ entity tree: 14 first-class entity classes across Tenant and Workspace levels. Model, Tool, External App, and Audit Stream are now first-class." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
-  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™" />
+  <meta name="twitter:description" content="The v3 KYE Protocol™ entity containment tree: Tenant siblings, Workspace siblings, and first-class Model, Tool, External App, and Audit Stream entities" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Entity Hierarchy" />
+
 </head>
-<body data-page="hierarchy">
+<body class="uplift" data-page="hierarchy">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="hierarchy"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -57,7 +77,7 @@
     <span class="eyebrow">1 &middot; The containment tree</span>
     <h2 id="h-tree" class="h-section">One tree. 14 entity classes. <span class="accent">No orphans.</span></h2>
     <p class="lede">Every entity lives at exactly one node. The parent chain is required at every level. You can traverse from any leaf up to the Tenant root in at most four hops.</p>
-    <pre style="background:var(--kye-surface-alt,#f5f7fa);border-radius:10px;padding:20px 24px;overflow-x:auto;font-size:0.85rem;line-height:1.8;margin-top:16px"><code>Tenant                          (kye:tenant:…)    — billing + isolation root
+    <pre style="background:var(--kye-surface-alt,var(--surface-3));border-radius:10px;padding:20px 24px;overflow-x:auto;font-size:0.85rem;line-height:1.8;margin-top:16px"><code>Tenant                          (kye:tenant:…)    — billing + isolation root
   ├── Legal Entity              (kye:lglent:…)    — registered legal person
   ├── Billing Account           (kye:bill:…)      — Stripe customer + payment
   ├── Domains                   (kye:dom:…)       — verified DNS domains
@@ -65,7 +85,7 @@
   └── Workspaces                (kye:wsp:…)       — environment / dataspace
         ├── Projects            (kye:prj:…)       — units of work
         ├── Teams               (kye:team:…)      — RBAC + ownership group
-        ├── Resources           (kye:res:…)       — D1 / R2 / queue / connector
+        ├── Resources           (kye:res:…)       — datastore / object store / queue / connector
         ├── Principals          (kye:prin:…)      — Human / System / Agent
         ├── Models              (kye:model:…)     — inference artefacts (v3)
         ├── Tools               (kye:tool:…)      — named callables (v3)
@@ -121,25 +141,25 @@
       </div>
       <div class="prim-card">
         <strong>Resource</strong> <code class="muted">kye:res:…</code>
-        <p>A D1 table, R2 bucket, queue, or connector owned by the Workspace. Resources are leaves — they do not contain other entities.</p>
+        <p>A datastore table, object-store bucket, queue, or connector owned by the Workspace. Resources are leaves — they do not contain other entities.</p>
       </div>
       <div class="prim-card">
         <strong>Principal</strong> <code class="muted">kye:prin:…</code>
         <p>The acting party in a Decision Map™. In v3, Principal subtypes are: <code>human</code>, <code>system</code>, <code>agent</code>. Model, Tool, and External App are now separate entity classes.</p>
       </div>
-      <div class="prim-card" style="border-color:var(--kye-accent,#1a73e8)">
+      <div class="prim-card" style="border-color:var(--kye-accent,var(--app))">
         <strong>Model <span class="version-pill" style="font-size:0.7rem;padding:1px 7px">v3</span></strong> <code class="muted">kye:model:…</code>
         <p>A versioned inference artefact (LLM, vision model, embedding model). Carries <code>provider</code>, <code>family</code>, <code>version</code>, and <code>weights_hash</code>.</p>
       </div>
-      <div class="prim-card" style="border-color:var(--kye-accent,#1a73e8)">
+      <div class="prim-card" style="border-color:var(--kye-accent,var(--app))">
         <strong>Tool <span class="version-pill" style="font-size:0.7rem;padding:1px 7px">v3</span></strong> <code class="muted">kye:tool:…</code>
         <p>A named callable (function, MCP tool, API endpoint). Carries <code>function_signature</code>, <code>declared_capabilities[]</code>, and <code>side_effects[]</code>.</p>
       </div>
-      <div class="prim-card" style="border-color:var(--kye-accent,#1a73e8)">
+      <div class="prim-card" style="border-color:var(--kye-accent,var(--app))">
         <strong>External App <span class="version-pill" style="font-size:0.7rem;padding:1px 7px">v3</span></strong> <code class="muted">kye:extapp:…</code>
         <p>A 3rd-party integration or partner connector acting on behalf of the Tenant. Carries <code>partner_org_id</code>, <code>connector_kind</code>, and <code>oauth_subject</code>.</p>
       </div>
-      <div class="prim-card" style="border-color:var(--kye-accent,#1a73e8)">
+      <div class="prim-card" style="border-color:var(--kye-accent,var(--app))">
         <strong>Audit Stream <span class="version-pill" style="font-size:0.7rem;padding:1px 7px">v3</span></strong> <code class="muted">kye:audstream:…</code>
         <p>An append-only event-log destination (SIEM, S3, Splunk, Kafka topic) the Workspace writes to. Governed by an authority grant, not an IAM binding.</p>
       </div>

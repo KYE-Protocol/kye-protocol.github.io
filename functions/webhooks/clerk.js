@@ -26,7 +26,7 @@
  * Note on Svix verification (this implements the publicly-documented Svix v1
  * wire format, which is the vendor's signature scheme — not a KYE mechanism).
  * The KYE Protocol audit-chain, evidence-pack and proof-bundle constructions
- * are normative and not published in this repository (see private/mechanisms/).
+ * are normative and not published in this repository (see internal).
  */
 
 // 18 events we policy-care about (emit kye.evidence.* + persist to D1).
@@ -108,7 +108,7 @@ export async function onRequestPost(context) {
 export async function onRequestGet() {
   return json({
     ok: true,
-    message: 'POST a Clerk webhook here. See private/runbooks/email-and-clerk-dns.md §5.',
+    message: 'POST a Clerk webhook here. See internal §5.',
     routed_events: Array.from(ROUTED_EVENTS),
   }, 200);
 }
@@ -234,7 +234,17 @@ async function handleEvent(env, type, payload) {
 //
 // This is Svix's vendor protocol — not disclosed here as a KYE mechanism.
 // ---------------------------------------------------------------------------
-async function verifySvix(secret, svixId, svixTimestamp, svixSignature, body) {
+async function verifySvix(secret, svixId, svixTimestamp, svixSignature, body, toleranceSeconds = 300) {
+  // Replay-window enforcement (Svix recommends ±5 min). The svix-timestamp is
+  // part of the signed content, so a captured-but-validly-signed delivery is
+  // otherwise replayable forever; reject anything outside the tolerance window
+  // BEFORE the (more expensive) HMAC check. Mirrors the Stripe receiver's
+  // verifyStripeSignature() tolerance check.
+  const ts = parseInt(svixTimestamp, 10);
+  if (!Number.isFinite(ts)) return false;
+  const now = Math.floor(Date.now() / 1000);
+  if (Math.abs(now - ts) > toleranceSeconds) return false;
+
   // Strip whsec_ prefix if present.
   const keyB64 = secret.startsWith('whsec_') ? secret.slice('whsec_'.length) : secret;
   const rawKey = base64Decode(keyB64);

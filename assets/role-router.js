@@ -65,9 +65,9 @@ const ROLES = [
     id:    'consultant',
     icon:  'work',
     label: 'Independent Consultant',
-    you:   'You want a delivery toolkit and a partner programme so you can run KYE™ pilots for clients.',
+    you:   'You want a delivery toolkit and a partner program so you can run KYE™ pilots for clients.',
     ctas: [
-      { href: 'partners.html',  label: 'Partner programme' },
+      { href: 'partners.html',  label: 'Partner program' },
       { href: 'training.html',  label: 'Train-the-trainer' },
       { href: 'engage.html#enterprises', label: 'Pilot scoping' },
     ],
@@ -100,7 +100,7 @@ const ROLES = [
     label: 'Partner / Integrator',
     you:   'You want a documented integration profile, a conformance fixture, and a public registry listing.',
     ctas: [
-      { href: 'partners.html',     label: 'Partner programme' },
+      { href: 'partners.html',     label: 'Partner program' },
       { href: 'connectors.html',   label: 'Connector Hub™' },
       { href: 'certification.html', label: 'Certification ladder' },
     ],

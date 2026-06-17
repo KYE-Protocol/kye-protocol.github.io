@@ -7,7 +7,7 @@
  * render the live directory.
  *
  * Schema source (constitution §0):
- *   private/runtime/d1/migrations/008_consultant_programme.sql
+ *   internal
  *     CREATE TABLE consultants (id, display_name, email, country,
  *       sectors_json, languages_json, bio, website, linkedin,
  *       status, certification_level, ...).

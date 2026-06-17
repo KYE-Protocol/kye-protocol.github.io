@@ -1,6 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
+  <script src="assets/error-beacon.js?v=1781900000"></script>
   <!--
     KYE-stale-cache killer — runs SYNCHRONOUSLY before anything else.
     Unregisters every service worker, deletes every Cache Storage
@@ -17,57 +18,28 @@
 
     Idempotent: re-running on a clean browser is a no-op.
   -->
-  <script data-cfasync="false">
-    (function(){
-      try {
-        if ('serviceWorker' in navigator) {
-          navigator.serviceWorker.getRegistrations().then(function(regs){
-            for (var i = 0; i < regs.length; i++) { regs[i].unregister(); }
-          }).catch(function(){});
-        }
-        if (typeof caches !== 'undefined' && caches.keys) {
-          caches.keys().then(function(keys){
-            for (var i = 0; i < keys.length; i++) { caches.delete(keys[i]); }
-          }).catch(function(){});
-        }
-        // Drop legacy "pink"-era theme keys; the canonical key is
-        // `kye-theme` set by assets/theme-bootstrap.js. Anything else
-        // is stale and safe to remove.
-        try {
-          var canonical = ['kye-theme', 'kye-theme-user-chose'];
-          var keep = {}; for (var i=0;i<canonical.length;i++) keep[canonical[i]] = true;
-          for (var k = 0; k < localStorage.length; k++) {
-            var key = localStorage.key(k);
-            if (key && !keep[key] && /^(regunav|pink|legacy)/i.test(key)) {
-              localStorage.removeItem(key);
-              k--;
-            }
-          }
-        } catch (e) { /* private mode / quota */ }
-      } catch (e) { /* never let this break the page */ }
-    })();
-  </script>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="./assets/inline/b-5da332121efe.js?v=1781900000"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KYE Protocol™ — The Entity Authority Protocol for AI Governance | Authority Finality™</title>
-  <meta name="description" content="KYE Protocol™ — the Entity Authority Protocol for AI governance. Proves who or what acted, on behalf of whom, with what authority, in what state, with what…" />
+  <title>KYE Protocol™ — Agentic Governance™ with Authority Finality™</title>
+  <meta name="description" content="KYE Protocol™ — Agentic Governance™ with Authority Finality™. Enforces authority while the action is forming — refuses out-of-scope AI-agent action before the side effect commits. Every refusal and approval signed, replayable, verifiable offline." />
   <meta name="keywords" content="KYE Protocol, Know Your Entity, Authority Finality, AI agent identity, AI agent authority, AI governance protocol, AI agent audit, agentic AI accountability, KYC KYB KYA unified, AI delegation chain, signed evidence pack, conformance certification" />
   <meta name="author" content="KYE Protocol" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://kyeprotocol.com/" />
   <link rel="manifest" href="./manifest.json" />
-  <meta name="theme-color" content="#6366f1" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="mask-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" color="#6366f1" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="mask-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" color="#6366f1" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — The Entity Authority Protocol for AI Governance" />
-  <meta property="og:description" content="Authority Finality™ for AI agents — replayable proof of who or what acted, on behalf of whom, using which capability, under what authority, in what state, and with what audit trail. The technical and evidentiary foundation for accountability, compliance, dispute resolution, and legally defensible audit trails." />
+  <meta property="og:title" content="KYE Protocol™ — Agentic Governance™ with Authority Finality™" />
+  <meta property="og:description" content="Authority Finality™ for AI agents — KYE enforces authority while the action is forming. Authority expires, context drifts, legitimacy disappears mid-flight; KYE refuses out-of-scope action before the side effect commits. Signed, replayable evidence on every refusal and approval, verifiable offline against published JWKS." />
   <meta property="og:url" content="https://kyeprotocol.com/" />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -79,11 +51,11 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
   <meta name="twitter:creator" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Entity Authority Protocol for AI Governance | Authority Finality™" />
-  <meta name="twitter:description" content="Authority Finality™ for AI agents — replayable proof of who or what acted, on behalf of whom, using which capability, under what authority, in what state, with what audit trail." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:title" content="KYE Protocol™ — Agentic Governance™ with Authority Finality™" />
+  <meta name="twitter:description" content="KYE enforces AI-agent authority while the action is forming — refuses out-of-scope action before it commits. Signed, replayable evidence on every refusal + approval. Verifiable offline." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
   <meta name="twitter:image:alt" content="KYE Protocol — Authority Finality for AI Governance, EU AI Act compliance, signed evidence packs" />
-  <link rel="image_src" href="https://kyeprotocol.com/og.png" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
   <!-- hreflang alternates — same English content, different locales (Google + Bing geo-targeting) -->
   <link rel="alternate" hreflang="en-gb" href="https://kyeprotocol.com/" />
   <link rel="alternate" hreflang="en-us" href="https://kyeprotocol.com/" />
@@ -94,7 +66,7 @@
   <meta name="geo.region" content="GB" />
   <meta name="geo.placename" content="London" />
   <meta name="ICBM" content="51.5074, -0.1278" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">
@@ -109,11 +81,11 @@
         "url": "https://kyeprotocol.com/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://kyeprotocol.com/og.png",
+          "url": "https://kyeprotocol.com/og.png?v=1781900000",
           "width": 1200,
           "height": 630
         },
-        "image": "https://kyeprotocol.com/og.png",
+        "image": "https://kyeprotocol.com/og.png?v=1781900000",
         "sameAs": [
           "https://github.com/KYE-Protocol",
           "https://github.com/KYE-Protocol/Discussions/discussions",
@@ -133,7 +105,7 @@
           "AI Agent Auditability",
           "Authority Finality",
           "Replay-Proof",
-          "Evidence Pack",
+          "Evidence Pack™",
           "Decision Map",
           "Authority Graph",
           "Banking-Grade AI",
@@ -155,7 +127,7 @@
         "@id": "https://kyeprotocol.com/#website",
         "url": "https://kyeprotocol.com/",
         "name": "KYE Protocol",
-        "description": "The Entity Authority Protocol for AI Governance — Authority Finality™ for AI agents, evidence packs verifiable from public keys alone, conformance with EU AI Act, NIST AI RMF, ISO 42001, DORA, SOC 2.",
+        "description": "Agentic Governance™ with Authority Finality™ for AI agents, evidence packs verifiable from public keys alone, conformance with EU AI Act, NIST AI RMF, ISO 42001, DORA, SOC 2.",
         "publisher": { "@id": "https://kyeprotocol.com/#org" },
         "inLanguage": ["en-GB", "en-US", "en-AU", "en-IE"],
         "potentialAction": {
@@ -231,7 +203,7 @@
             "name": "Is KYE Protocol™ production-ready?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "v1.0 ships 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries (Core, Gateway, Payments, Federation, Credentials, Attestation, Signals, Transparency, Conformance, Treasury, Custody, Healthcare, Telemetry, Capability, Recovery, plus sector overlays), 174 OpenAPI operations across 87+ runtime endpoints, 338 JSON Schemas with 282 validated examples, a reference Gateway, embedded PDP, PEP middleware, three SDKs (TypeScript / Python / Go), 133 conformance fixtures, and 289 control mappings across 13 horizontal frameworks (SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3, DORA, NIS2, EU AI Act, ISO 42001, NIST AI RMF, NIST 800-207, NIST CSF, GDPR, FedRAMP) plus sector overlays. Apache 2.0."
+              "text": "v1.0 ships 10 canonical profiles &#43; 57 rule packs &#43; 49 sector packs &#43; 185 dictionaries (Core, Gateway, Payments, Federation, Credentials, Attestation, Signals, Transparency, Conformance, Treasury, Custody, Healthcare, Telemetry, Capability, Recovery, plus sector overlays), 550 OpenAPI operations across 87+ runtime endpoints, 556 JSON Schemas with 282 validated examples, a reference Gateway, embedded PDP, PEP middleware, three SDKs (TypeScript / Python / Go), 133 conformance fixtures, and 289 control mappings across 13 horizontal frameworks (SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3, DORA, NIS2, EU AI Act, ISO 42001, NIST AI RMF, NIST 800-207, NIST CSF, GDPR, FedRAMP) plus sector overlays. Apache 2.0."
             }
           },
           {
@@ -298,7 +270,7 @@
           {
             "@type": "Question",
             "name": "How does the canonical structure compose?",
-            "acceptedAnswer": { "@type": "Answer", "text": "10 canonical profiles (core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay) define the conformance contract — they never shift. 23 rule packs add behaviour (eu-ai-act, financial-services, healthcare, cargo-routing, compliance-evidence, …). 17 sector packs bundle vocabulary + obligations per regulated sector. 27 dictionaries carry every canonical term. 5 manifests define the installable surface (purpose, scope, state, delegation, data-use). KYE Rules Gateway evaluates the chosen stack deterministically. Layering, not forking." }
+            "acceptedAnswer": { "@type": "Answer", "text": "10 canonical profiles (core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay) define the conformance contract — they never shift. 57 rule packs add behaviour (eu-ai-act, financial-services, healthcare, cargo-routing, compliance-evidence, …). 49 sector packs bundle vocabulary + obligations per regulated sector. 185 dictionaries carry every canonical term. 5 manifests define the installable surface (purpose, scope, state, delegation, data-use). KYE Rules Gateway evaluates the chosen stack deterministically. Layering, not forking." }
           },
           {
             "@type": "Question",
@@ -308,7 +280,7 @@
           {
             "@type": "Question",
             "name": "Roadmap to v1.1 — what's changing?",
-            "acceptedAnswer": { "@type": "Answer", "text": "v1.1: sector overlays for healthcare (clinical / payer / research, 42 CFR Part 2); conformance-report.json + conformance-fixture.json schemas; extended signal-bus durability options. v1.2: certification programme + independent test-vector runners + vendor self-attestation portal. v2.0: Federation v2 with multi-hop attenuation; patent-track algorithms move to royalty-free open standard. v1.0 contract surface is stable; v1.1 is purely additive." }
+            "acceptedAnswer": { "@type": "Answer", "text": "v1.1: sector overlays for healthcare (clinical / payer / research, 42 CFR Part 2); conformance-report.json + conformance-fixture.json schemas; extended signal-bus durability options. v1.2: certification program + independent test-vector runners + vendor self-attestation portal. v2.0: Federation v2 with multi-hop attenuation; patent-track algorithms move to royalty-free open standard. v1.0 contract surface is stable; v1.1 is purely additive." }
           },
           {
             "@type": "Question",
@@ -343,36 +315,36 @@
     .hz-cols { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
     @media (max-width: 880px) { .hz-cols { grid-template-columns: 1fr; gap: 20px; } }
     .hz-title { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.06; margin: 10px 0 8px; letter-spacing: -0.02em; }
-    .hz-lede  { font-size: var(--type-16); line-height: 1.5; color: var(--text, #111); max-width: 56ch; margin: 0 0 14px; }
+    .hz-lede  { font-size: var(--type-16); line-height: 1.5; color: var(--text, var(--text)); max-width: 56ch; margin: 0 0 14px; }
     @media (max-width: 600px) { .hz-lede { font-size: var(--type-14); } }
     .hz-roles { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
-    .hz-role  { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 25%, transparent); background: var(--paper, var(--color-paper)); color: var(--text, #111); text-decoration: none; font-size: var(--type-13); font-weight: 600; transition: background .15s, border-color .15s, transform .15s; }
+    .hz-role  { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 25%, transparent); background: var(--paper, var(--color-paper)); color: var(--text, var(--text)); text-decoration: none; font-size: var(--type-13); font-weight: 600; transition: background .15s, border-color .15s, transform .15s; }
     .hz-role:hover { background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 8%, transparent); border-color: var(--accent, var(--color-brand-500)); color: var(--accent, var(--color-brand-500)); transform: translateY(-1px); }
     .hz-role .ms   { font-size: var(--type-16); }
     /* Primary-grade audience CTAs in the hero (merged from the retired
        .hz-cta row 2026-05-18). */
     /* Persona CTA — UX audit 2026-05-19: previously inherited
-       --accent-ink (#5B3DF5) giving ~2.9:1 purple-on-purple. Now
-       locked to #ffffff for 7.4:1 AA-AAA contrast on the violet
+       --accent-ink (var(--accent)) giving ~2.9:1 purple-on-purple. Now
+       locked to var(--bg) for 7.4:1 AA-AAA contrast on the violet
        brand background. Linear-gradient matches .btn.btn-primary
        for visual consistency across the site. */
     .hz-role-cta {
-      background: linear-gradient(135deg, #7B5CFF 0%, #5B3DF5 100%);
+      background: linear-gradient(135deg, var(--accent-2) 0%, var(--accent) 100%);
       border-color: transparent;
-      color: #ffffff !important;
+      color: var(--bg) !important;
       padding: 10px 18px;
       font-size: var(--type-14);
-      box-shadow: 0 4px 14px -2px rgba(123,92,255,0.45);
+      box-shadow: 0 4px 14px -2px var(--text);
     }
     .hz-role-cta:hover {
       filter: brightness(1.08);
-      box-shadow: 0 8px 22px -2px rgba(123,92,255,0.60), 0 0 0 3px rgba(123,92,255,0.20);
+      box-shadow: 0 8px 22px -2px var(--text), 0 0 0 3px var(--text);
       transform: translateY(-1px);
-      color: #ffffff !important;
+      color: var(--bg) !important;
     }
     .hz-role-ghost {
       border-color: transparent;
-      color: var(--text-muted, #6b7280);
+      color: var(--text-muted, var(--text-dim));
       background: transparent;
     }
     .hz-role-ghost:hover {
@@ -380,9 +352,9 @@
       background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 6%, transparent);
     }
     .hz-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
-    .hz-trust { list-style: none; margin: 18px 0 0; padding: 12px 0 0; display: flex; flex-wrap: wrap; gap: 14px 24px; border-top: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); font-size: var(--type-13); color: var(--text-muted, #6b7280); }
+    .hz-trust { list-style: none; margin: 18px 0 0; padding: 12px 0 0; display: flex; flex-wrap: wrap; gap: 14px 24px; border-top: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); font-size: var(--type-13); color: var(--text-muted, var(--text-dim)); }
     .hz-trust li { padding: 0; }
-    .hz-trust strong { color: var(--text, #111); font-weight: 700; margin-right: 4px; }
+    .hz-trust strong { color: var(--text, var(--text)); font-weight: 700; margin-right: 4px; }
 
     /* Demo strip — 5 frames cycle every 12 s, fade in/out */
     .hz-demo {
@@ -391,7 +363,7 @@
       background: linear-gradient(140deg, color-mix(in srgb, var(--accent, var(--color-brand-500)) 14%, var(--paper, var(--color-paper))) 0%, var(--paper, var(--color-paper)) 65%);
       border: 1px solid color-mix(in srgb, var(--accent, var(--color-brand-500)) 30%, transparent);
       border-radius: 14px; padding: 22px; overflow: hidden;
-      text-decoration: none; color: var(--text, #111);
+      text-decoration: none; color: var(--text, var(--text));
       box-shadow: 0 8px 32px -16px color-mix(in srgb, var(--accent, var(--color-brand-500)) 40%, transparent);
       transition: transform .25s ease, box-shadow .25s ease;
     }
@@ -413,10 +385,10 @@
     }
     .hz-demo-step  { display: inline-block; font-size: var(--type-11); font-weight: 700; color: var(--accent, var(--color-brand-500)); text-transform: uppercase; letter-spacing: 0.6px; }
     .hz-demo strong{ font-size: var(--type-22); line-height: 1.15; font-weight: 700; }
-    .hz-demo-line  { font-size: var(--type-13); color: var(--text-muted, #6b7280); line-height: 1.45; }
+    .hz-demo-line  { font-size: var(--type-13); color: var(--text-muted, var(--text-dim)); line-height: 1.45; }
     .hz-demo-chip  { align-self: flex-start; font-size: var(--type-11); padding: 4px 10px; border-radius: 999px; font-weight: 600; }
-    .hz-demo-chip.warn { background: rgba(180,114,0,0.14);  color: #B47200; }
-    .hz-demo-chip.info { background: rgba(99,102,241,0.14); color: #6366f1; }
+    .hz-demo-chip.warn { background: var(--text);  color: var(--warning); }
+    .hz-demo-chip.info { background: var(--text); color: var(--accent-2); }
     .hz-demo-chip.ok   { background: color-mix(in srgb, var(--color-accent-soft) 16%, transparent);  color: var(--color-brand-500); }
     /* High-contrast pill — was failing WCAG AA at ~1.5:1 (audit 2026-05-19).
        Now: white text on solid brand pill, lift on hover, AA-compliant
@@ -424,36 +396,36 @@
     .hz-demo-tap   {
       position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
       padding: 8px 18px; border-radius: 999px;
-      background: linear-gradient(135deg, #7B5CFF 0%, #5B3DF5 100%);
-      box-shadow: 0 4px 14px -2px rgba(123,92,255,0.55);
-      color: #ffffff !important; text-transform: none; letter-spacing: 0.01em;
+      background: linear-gradient(135deg, var(--accent-2) 0%, var(--accent) 100%);
+      box-shadow: 0 4px 14px -2px var(--text);
+      color: var(--bg) !important; text-transform: none; letter-spacing: 0.01em;
       font-size: var(--type-13); font-weight: 700; white-space: nowrap;
       transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
       display: inline-flex; align-items: center; gap: 8px;
     }
-    .hz-demo:hover .hz-demo-tap { transform: translateX(-50%) translateY(-2px); filter: brightness(1.08); box-shadow: 0 8px 22px -2px rgba(123,92,255,0.65); }
+    .hz-demo:hover .hz-demo-tap { transform: translateX(-50%) translateY(-2px); filter: brightness(1.08); box-shadow: 0 8px 22px -2px var(--text); }
     .hz-demo.is-loading .hz-demo-tap { color: transparent !important; }
     .hz-demo.is-loading .hz-demo-tap::after {
       content: ""; position: absolute; top: 50%; left: 50%;
       width: 18px; height: 18px; margin: -9px 0 0 -9px;
-      border: 2px solid rgba(255,255,255,0.30); border-top-color: #ffffff;
+      border: 2px solid var(--text); border-top-color: var(--bg);
       border-radius: 50%; animation: kye-spin 0.7s linear infinite;
     }
     .hz-demo-wrap { position: relative; }
-    .hz-demo-error { display: none; position: absolute; inset: 0; background: rgba(127, 29, 29, 0.92); color: #FECACA; padding: 22px; flex-direction: column; gap: 12px; justify-content: center; align-items: center; text-align: center; border-radius: inherit; z-index: 2; }
+    .hz-demo-error { display: none; position: absolute; inset: 0; background: var(--text); color: var(--surface-3); padding: 22px; flex-direction: column; gap: 12px; justify-content: center; align-items: center; text-align: center; border-radius: inherit; z-index: 2; }
     .hz-demo-wrap.is-error .hz-demo-error { display: flex; }
     .hz-demo-wrap.is-error .hz-demo { pointer-events: none; opacity: 0.4; }
-    .hz-demo-error .hz-retry { padding: 8px 16px; background: #fff; color: #7F1D1D; border-radius: 6px; font-weight: 600; cursor: pointer; border: none; font-size: var(--type-13); }
+    .hz-demo-error .hz-retry { padding: 8px 16px; background: var(--bg); color: var(--stakeholder); border-radius: 6px; font-weight: 600; cursor: pointer; border: none; font-size: var(--type-13); }
 
     /* Six-primitive grid */
     .cn-card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     @media (max-width: 720px) { .cn-card-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 460px) { .cn-card-grid { grid-template-columns: 1fr; } }
-    .cn-card { display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); background: var(--paper, var(--color-paper)); text-decoration: none; color: var(--text, #111); transition: border-color .15s, transform .15s; }
+    .cn-card { display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); background: var(--paper, var(--color-paper)); text-decoration: none; color: var(--text, var(--text)); transition: border-color .15s, transform .15s; }
     .cn-card:hover { border-color: var(--accent, var(--color-brand-500)); transform: translateY(-1px); }
     .cn-card .ms { font-size: var(--type-22); color: var(--accent, var(--color-brand-500)); }
     .cn-card strong { font-size: var(--type-14); }
-    .cn-card span { font-size: var(--type-13); color: var(--text-muted, #6b7280); }
+    .cn-card span { font-size: var(--type-13); color: var(--text-muted, var(--text-dim)); }
 
     /* Two-up value-list grid (.vl-grid) — flatten on mobile */
     .vl-grid { display: grid; }
@@ -465,11 +437,22 @@
   <meta name="kye-graph-rail"    content="operating-model" />
   <meta name="kye-graph-related" content="" />
   <meta name="kye-graph-depth"   content="0" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general, ciso, cfo, counsel, auditor" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="purpose-permission, evidence, agent-authority" />
+  <meta name="kye-search-aliases" content="what is KYE, start here, overview, getting started, KYE explained" />
+  <meta name="kye-kind"         content="landing" />
+  <meta name="kye-nav-label"    content="The Entity Authority" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- §0.10 Founding organising principle — explicit tier1 macro tag.
+       Homepage is the root of the Protocol macro. -->
+  <meta name="kye-tier1-group"  content="protocol" />
   <!-- Five-second answer (CONTENT-CONSTITUTION.md §13) -->
-  <meta name="kye:answers" content="AI agents are acting on your behalf — how do you prove what they did and whether they were authorised?" />
+  <meta name="kye:answers" content="How do you refuse out-of-scope AI-agent action while it is forming, not reconstruct it after? KYE enforces authority at the moment of the action; refusals are signed, replayable." />
 
 </head>
-<body data-page="home">
+<body class="uplift" data-page="home">
 
 <a href="#main" class="skip-link">Skip to main content</a>
 
@@ -485,40 +468,207 @@
 
     <div class="hz-cols">
       <div class="hz-text">
-        <span class="hero-pill"><span class="dot"></span> KYE Protocol&trade; &middot; open standard &middot; Apache 2.0</span>
+        <span class="hero-pill"><span class="dot"></span> <a href="trust-layer.html" class="hero-pill-link">The trust layer for consequential action</a></span>
+        <!-- Live ticker (landing uplift wave, 2026-05-28). Mounted by
+             assets/live-ticker.js. The inline contents are the no-JS /
+             pre-fetch fallback: real numbers from the canonical
+             snapshot baked into the stats endpoint (kept in sync via
+             scripts/build-public-stats-snapshot if regenerated). -->
+        <div data-kye-live-ticker role="status" aria-live="polite" aria-label="KYE Protocol live counters">
+          <span class="kye-live-ticker-dot" aria-hidden="true"></span>
+          <span class="kye-live-ticker-num" data-stat="evidence_packs_verified" data-target="286">286</span>
+          <span class="kye-live-ticker-label">evidence packs verified</span>
+          <span class="kye-live-ticker-sep" aria-hidden="true">·</span>
+          <span class="kye-live-ticker-num" data-stat="decisions_governed" data-target="24">24</span>
+          <span class="kye-live-ticker-label">decisions governed</span>
+          <span class="kye-live-ticker-sep" aria-hidden="true">·</span>
+          <span class="kye-live-ticker-num" data-stat="frameworks_mapped" data-target="20">20</span>
+          <span class="kye-live-ticker-label">frameworks mapped</span>
+          <span class="kye-live-ticker-sep" aria-hidden="true">·</span>
+          <span class="kye-live-ticker-meta">last 24h</span>
+        </div>
         <!-- Self-governance trust signal (constitution §0.3) +
              machine-readable coverage badge. Both link to live,
              publicly-verifiable surfaces — the receipts page and the
              per-requirement framework-coverage map respectively. -->
-        <p style="margin:8px 0 0;display:flex;flex-wrap:wrap;gap:8px">
-          <a href="self-governance.html" class="sg-badge" aria-label="The KYE Protocol governs itself — see the live transparency log">
-            <span class="sg-dot" aria-hidden="true"></span>
+        <!-- Trust signals as quiet inline links (not pills) — the hero already
+             carries an eyebrow pill + the live stats ticker; rendering these as
+             two more pills was pill-soup (CEO feedback). -->
+        <p class="hz-trustline">
+          <a href="self-governance.html" class="hz-trustlink" aria-label="The KYE Protocol governs itself — see the live transparency log">
             <span class="ms" aria-hidden="true">verified</span>
-            <span>Self-governed &middot; live signed receipts &rarr;</span>
+            <span>Self-governed &middot; live signed receipts</span>
+            <span class="hz-trustlink-arrow" aria-hidden="true">&rarr;</span>
           </a>
-          <a href="compliance/coverage.html" class="sg-badge" aria-label="Live per-requirement framework coverage — HAARF, MHRA, FDA, EU AI Act and more bijection-mapped to KYE artefacts">
-            <span class="sg-dot" aria-hidden="true"></span>
+          <a href="compliance/coverage.html" class="hz-trustlink" aria-label="Live per-requirement framework coverage — HAARF, MHRA, FDA, EU AI Act and more bijection-mapped to KYE artefacts">
             <span class="ms" aria-hidden="true">fact_check</span>
-            <span>Framework coverage &middot; machine-readable &rarr;</span>
+            <span>Framework coverage &middot; machine-readable</span>
+            <span class="hz-trustlink-arrow" aria-hidden="true">&rarr;</span>
           </a>
         </p>
-        <h1 id="hero-title" class="hz-title">AI agents are acting on your behalf. <span class="accent">Prove what they did</span> &mdash; and whether they were allowed.</h1>
-        <p class="hz-lede">KYE Protocol&trade; turns every AI-agent action into <strong>signed, replayable evidence</strong>. Anyone with the public keys can verify <em>who authorised what, when</em>, and under which policy &mdash; without trusting a vendor's logs.</p>
+        <p class="hz-kicker positioning-tagline" data-positioning-variant="primary" aria-label="Positioning tagline">Agentic Governance<span class="tm">™</span> with Authority Finality<span class="tm">™</span>.</p>
+        <h1 id="hero-title" class="hz-title">AI agents are acting on your behalf. <span class="accent">Refuse what they&rsquo;re not allowed to do</span> &mdash; at the moment of the action, not after.</h1>
+        <p class="hz-lede">Governance without enforcement is a recommendation. KYE Protocol™ enforces authority <strong>while the action is forming</strong> &mdash; before the wire transfer commits, before the clinical recommendation issues, before the contract is signed. Authority expires, context drifts, legitimacy disappears mid-flight; KYE™ refuses out-of-scope action <em>before</em> the side effect lands. Every refusal and every approval is signed, replayable evidence &mdash; but the enforcement is the primitive, not the receipt.</p>
 
         <!-- One audience-routed CTA layer (was two — role chips + duplicate primary
              buttons routed to the SAME 3 hubs). Chips are now styled as
              primary-grade CTAs via `.hz-role-cta`; the whitepaper sits inline
              as a small ghost link. Saves ~50px vertical without losing any link. -->
-        <div class="hz-roles hero-cta" role="tablist" aria-label="Pick your role">
+        <div class="hz-roles hero-cta" role="tablist" aria-label="Pick your role" data-who-you-are-router>
           <a href="buyers.html"     class="hz-role hz-role-cta btn-primary" role="tab" aria-label="For buyers: boards, CIOs, risk, compliance, legal, banking"><span class="ms">business_center</span><span>I evaluate AI risk &rarr;</span></a>
           <a href="developers.html" class="hz-role hz-role-cta btn-primary" role="tab" aria-label="For builders: engineers, architects, integrators"><span class="ms">code</span><span>I build with AI &rarr;</span></a>
           <a href="auditors.html"   class="hz-role hz-role-cta btn-primary" role="tab" aria-label="For auditors and regulators: GRC, internal audit, regulators, dispute panels"><span class="ms">verified_user</span><span>I audit or regulate &rarr;</span></a>
           <a href="whitepaper.html" class="hz-role hz-role-ghost btn-secondary"><span class="ms">menu_book</span><span>Whitepaper</span></a>
         </div>
+
+        <!-- Refuse-mid-action animation — the visceral demonstration of the
+             runtime-enforcement primitive. Loops a calm 6s cycle on
+             viewport entry (refuse → admit → reset) so the refusal story
+             stays visible; prefers-reduced-motion collapses to a static
+             refuse snapshot. Pure inline SVG + CSS, no JS deps. -->
+        <figure class="rma" aria-label="KYE refuses out-of-scope AI-agent action before the side effect commits">
+          <!-- Colours are token-driven via CSS (the .rma colour block in
+               styles.css): zero hardcoded hex in this SVG — every fill/stroke
+               resolves to a design token so the figure tracks the active theme. -->
+          <svg class="rma-svg" viewBox="-10 0 920 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="rma-flow" x1="0" x2="1" y1="0" y2="0">
+                <stop class="rma-flow-stop" offset="0%"  stop-opacity="0"/>
+                <stop class="rma-flow-stop" offset="50%" stop-opacity="1"/>
+                <stop class="rma-flow-stop" offset="100%" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="rma-glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+
+            <!-- Agent node (left) -->
+            <g class="rma-agent" transform="translate(50,110)">
+              <rect class="rma-chip" x="-40" y="-40" width="80" height="80" rx="14" stroke-width="2"/>
+              <path class="rma-accent-fill" d="M -10 -10 L 0 -20 L 10 -10 L 18 -2 L 10 6 L 0 16 L -10 6 L -18 -2 Z" opacity="0.85"/>
+              <circle class="rma-ink-dot" cx="0" cy="-2" r="3"/>
+              <text class="rma-label" x="0" y="60" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">AI agent</text>
+            </g>
+
+            <!-- Action label travelling toward enforcement -->
+            <g class="rma-action">
+              <rect class="rma-chip rma-chip-accentline" x="130" y="92" width="220" height="36" rx="18" stroke-width="1"/>
+              <text class="rma-ink-text" x="240" y="115" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">wire €182,400 → Supplier-X</text>
+            </g>
+
+            <!-- Flow line (pulse traces) -->
+            <line class="rma-flow-bg" x1="90" y1="110" x2="430" y2="110" stroke-width="2" stroke-dasharray="6 6"/>
+            <line class="rma-flow-pulse" x1="90" y1="110" x2="430" y2="110" stroke="url(#rma-flow)" stroke-width="3"/>
+
+            <!-- KYE shield (centre) -->
+            <g class="rma-shield" transform="translate(470,110)" filter="url(#rma-glow)">
+              <path class="rma-chip" d="M 0 -54 L 46 -38 L 46 4 C 46 30 24 50 0 56 C -24 50 -46 30 -46 4 L -46 -38 Z" stroke-width="2.5"/>
+              <text class="rma-ink-text" x="0" y="6" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="800" letter-spacing="0.04em">KYE</text>
+              <text class="rma-label" x="0" y="78" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600">PDP · admissibility check</text>
+            </g>
+
+            <!-- Verdict line (refuse) -->
+            <g class="rma-verdict rma-verdict-refuse">
+              <line class="rma-beam-danger" x1="520" y1="110" x2="760" y2="110" stroke-width="2" stroke-dasharray="4 4"/>
+              <g transform="translate(820,110)">
+                <circle class="rma-disc-danger" cx="0" cy="0" r="40" stroke-width="2.5"/>
+                <path class="rma-mark-danger" d="M -14 -14 L 14 14 M 14 -14 L -14 14" stroke-width="3" stroke-linecap="round"/>
+                <text class="rma-text-danger" x="0" y="60" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700">Refused</text>
+                <text class="rma-label" x="0" y="76" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11">out of scope · signed envelope</text>
+              </g>
+            </g>
+
+            <!-- Verdict line (admit) — flips into view on the loop's second beat -->
+            <g class="rma-verdict rma-verdict-admit">
+              <line class="rma-beam-success" x1="520" y1="110" x2="760" y2="110" stroke-width="2" stroke-dasharray="4 4"/>
+              <g transform="translate(820,110)">
+                <circle class="rma-disc-success" cx="0" cy="0" r="40" stroke-width="2.5"/>
+                <path class="rma-mark-success" d="M -15 0 L -4 12 L 16 -12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <text class="rma-text-success" x="0" y="60" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700">Admitted</text>
+                <text class="rma-label" x="0" y="76" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11">within scope · signed evidence</text>
+              </g>
+            </g>
+          </svg>
+          <!-- Mobile-only stack — the 880×220 SVG above scales down to
+               ~90px tall on small viewports and the labels become
+               unreadable / shield clips. Hide the SVG on small screens
+               and render the same idiom as a CSS-only vertical stack. -->
+          <div class="rma-mobile" aria-hidden="false">
+            <div class="rma-m-row">
+              <span class="rma-m-tile rma-m-agent">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M 12 1 L 20 5 L 20 13 C 20 18 16 22 12 23 C 8 22 4 18 4 13 L 4 5 Z"/></svg>
+                <strong>AI agent</strong>
+              </span>
+              <span class="rma-m-arrow" aria-hidden="true">↓</span>
+            </div>
+            <div class="rma-m-row">
+              <span class="rma-m-action">wire €182,400 → Supplier-X</span>
+              <span class="rma-m-arrow" aria-hidden="true">↓</span>
+            </div>
+            <div class="rma-m-row">
+              <span class="rma-m-tile rma-m-shield">
+                <strong>KYE™</strong>
+                <span>PDP · admissibility check</span>
+              </span>
+              <span class="rma-m-arrow" aria-hidden="true">↓</span>
+            </div>
+            <div class="rma-m-row rma-m-verdict-row">
+              <span class="rma-m-tile rma-m-verdict rma-m-refuse">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+                <strong>Refused</strong>
+                <span>out of scope · signed envelope</span>
+              </span>
+              <span class="rma-m-tile rma-m-verdict rma-m-admit">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 12 10 18 20 6"/></svg>
+                <strong>Admitted</strong>
+                <span>within scope · signed evidence</span>
+              </span>
+            </div>
+          </div>
+          <figcaption class="rma-caption">
+            <strong>Runtime enforcement, not after-the-fact audit.</strong>
+            KYE Protocol™ intercepts every AI-agent privileged action at the admissibility layer — out-of-scope refused, in-scope admitted — each decision signed and verifiable offline.
+          </figcaption>
+        </figure>
+
+        <!-- Above-the-fold trust tiles. Answer the regulator buyer's first
+             question ("can I verify what your agents did without trusting
+             your logs?") before they scroll. Three claims, each linked to
+             its own deep page where the implication is unpacked. -->
+        <div class="hero-trust-tiles" aria-label="Regulator-grade trust claims">
+          <a class="hero-trust-tile" href="sovereign-ai/">
+            <span class="ms" aria-hidden="true">public</span>
+            <strong>Jurisdiction-aware</strong>
+            <span>17 locales &middot; 8 Stage-A regulator-mapped &middot; cross-border evidence automatic</span>
+            <em>Why this matters &rarr;</em>
+          </a>
+          <a class="hero-trust-tile" href="why.html#worm">
+            <span class="ms" aria-hidden="true">lock</span>
+            <strong>WORM audit trail</strong>
+            <span>Object-store immutability with per-table retention years framework-justified: SEC 17a-4 &middot; FINRA 4511 &middot; DORA Art 28 &middot; EU AI Act Art 12</span>
+            <em>Why this matters &rarr;</em>
+          </a>
+          <a class="hero-trust-tile" href="evidence-pack-demo.html">
+            <span class="ms" aria-hidden="true">verified</span>
+            <strong>Evidence Pack™ &mdash; verify offline</strong>
+            <span>Ed25519-signed envelope. Anyone with the public key can verify what happened &mdash; no portal log-in, no vendor cooperation</span>
+            <em>Why this matters &rarr;</em>
+          </a>
+          <a class="hero-trust-tile" href="risk-profiler.html">
+            <span class="ms" aria-hidden="true">radar</span>
+            <strong>Authority Risk Profiler™ &mdash; see your exposure</strong>
+            <span>Read-only, customer-curated risk profile of your AI-agent estate &mdash; clutter, overlaps, concentrations, bottlenecks, painpoints &mdash; mapped to the agentic-governance lifecycle</span>
+            <em>Open the profiler &rarr;</em>
+          </a>
+          <a class="hero-trust-tile" href="customer-sovereignty.html">
+            <span class="ms" aria-hidden="true">handshake</span>
+            <strong>Customer Sovereignty &mdash; adopt by free will</strong>
+            <span>Keep your existing stack, control exactly what you share &mdash; KYE Protocol™ composes with your systems, it never replaces them. Read-only by default</span>
+            <em>How adoption works &rarr;</em>
+          </a>
+        </div>
       </div>
 
       <div class="hz-demo-wrap">
-      <a href="sandbox.html" class="hz-demo launch-cta" data-async-feedback aria-label="Live demo: agent request → KYE check → approval → Decision Map → Evidence Pack. Click to open the sandbox.">
+      <a href="sandbox.html" class="hz-demo launch-cta" data-async-feedback aria-label="Live demo: agent request → KYE check → approval → Decision Map → Evidence Pack™. Click to open the sandbox.">
         <div class="hz-demo-frame f1">
           <span class="hz-demo-step">1 · Request</span>
           <strong>Shopping Agent</strong>
@@ -553,8 +703,8 @@
       </a>
       <div class="hz-demo-error" role="alert" aria-live="polite">
         <strong style="font-size:15px">Couldn't load the sandbox.</strong>
-        <span style="font-size:13px;color:#FEE2E2">Check your connection or refresh. The demo works offline once loaded.</span>
-        <button type="button" class="hz-retry" onclick="document.querySelector('.hz-demo-wrap').classList.remove('is-error'); window.location.href='sandbox.html';">Retry →</button>
+        <span style="font-size:13px;color:var(--surface-3)">Check your connection or refresh. The demo works offline once loaded.</span>
+        <button type="button" class="hz-retry" data-hz-retry>Retry →</button>
       </div>
       </div>
     </div>
@@ -562,11 +712,538 @@
     <ul class="hz-trust" aria-label="Trust chips — KYE Protocol™ shipped surface metrics">
       <li title="50 canonical profile bindings — KYE Core™ + the 10 canonical profiles + sector packs"><strong>50</strong> profiles</li>
       <li title="41 of 41 black-box conformance fixtures pass against the reference Gateway"><strong>41 / 41</strong> conformance fixtures</li>
-      <li title="289 regulatory control rows mapped from canonical KYE™ artefacts across 13 frameworks"><strong>289</strong> control mappings</li>
+      <li title="289 regulatory control rows mapped from canonical KYE™ artefacts across 164 frameworks"><strong>289</strong> control mappings</li>
       <li title="13 regulatory frameworks bound (SOC 2, ISO 27001, EU AI Act, DORA, PSD3, PCI DSS, ISO 42001, NIS2, HIPAA, NIST 800-207, NIST AI RMF, GDPR, FedRAMP)"><strong>13</strong> compliance frameworks</li>
       <li title="3 SDKs: TypeScript + Python + Go, all Apache-2.0"><strong>3</strong> Apache-2.0 SDKs</li>
       <li title="v1.0 frozen Apr 2026 — backwards-compatible until the next major"><strong>v1.0</strong> contract, frozen Apr 2026</li>
     </ul>
+  </div>
+</section>
+
+<!-- @landing-spine:start (generated by scripts/build-landing-spine.mjs — do not edit) -->
+<style>
+  .lsp { padding: 56px 0; border-top: 1px solid var(--line); }
+  .lsp-lede { max-width: 760px; margin: 6px 0 26px; color: var(--text-muted); font-size: var(--type-18); line-height: 1.5; }
+  .lsp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 880px) { .lsp-grid { grid-template-columns: 1fr; } }
+  .lsp-pillar { border: 1px solid var(--line); border-top: 3px solid var(--chip-c, var(--accent)); border-radius: 14px; padding: 22px 22px 18px; background: var(--surface); display: flex; flex-direction: column; }
+  .lsp-pillar-head { display: flex; gap: 12px; align-items: flex-start; }
+  .lsp-pillar-ico { font-size: 26px; color: var(--chip-c, var(--accent)); }
+  .lsp-pillar-name { margin: 0; font-size: var(--type-22); font-weight: 800; }
+  .lsp-pillar-q { margin: 2px 0 0; color: var(--text-muted); font-size: var(--type-14); }
+  .lsp-pillar-outcome { margin: 14px 0 10px; font-size: var(--type-16); line-height: 1.5; font-weight: 600; }
+  .lsp-pillar-points { margin: 0 0 16px; padding-left: 18px; color: var(--text-muted); font-size: var(--type-14); line-height: 1.55; }
+  .lsp-pillar-points li { margin: 5px 0; }
+  .lsp-pillar-link { margin-top: auto; font-weight: 600; text-decoration: none; color: var(--chip-c, var(--accent)); }
+  .lsp-pillar-link:hover { text-decoration: underline; }
+</style>
+<section class="lsp container" aria-labelledby="h-lsp">
+  <h2 id="h-lsp" class="h-section">Three questions decide whether an AI action is <span class="accent">legitimate</span>.</h2>
+  <p class="lsp-lede">Three questions decide whether an AI action is legitimate. Everything else KYE Protocol<span class="tm">™</span> does sits under one of them.</p>
+  <div class="lsp-grid">
+      <article class="lsp-pillar" data-kye-class="accent">
+        <div class="lsp-pillar-head">
+          <span class="lsp-pillar-ico ms" aria-hidden="true">verified_user</span>
+          <div>
+            <h3 class="lsp-pillar-name">Authority</h3>
+            <p class="lsp-pillar-q">Was this action allowed?</p>
+          </div>
+        </div>
+        <p class="lsp-pillar-outcome">Stop an unauthorised AI action before it commits — not after the regulator asks.</p>
+        <ul class="lsp-pillar-points">
+        <li>Every consequential action is checked at the moment it happens, against who delegated what, to whom, within what limits.</li>
+        <li>Authority is traced across the whole chain — the organisation, the agent, the tool it calls, the human who approves.</li>
+        <li>It is jurisdiction-aware: the action answers to the rules of where it lands.</li>
+        </ul>
+        <a class="lsp-pillar-link" href="authority-governance.html">Authority Governance<span class="tm">™</span> <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="lsp-pillar" data-kye-class="success">
+        <div class="lsp-pillar-head">
+          <span class="lsp-pillar-ico ms" aria-hidden="true">fact_check</span>
+          <div>
+            <h3 class="lsp-pillar-name">Evidence</h3>
+            <p class="lsp-pillar-q">Can you prove it?</p>
+          </div>
+        </div>
+        <p class="lsp-pillar-outcome">Turn every action into proof an auditor can verify in seconds — without trusting your word for it.</p>
+        <ul class="lsp-pillar-points">
+        <li>Each decision is sealed into a signed record anyone can verify offline, from published keys alone.</li>
+        <li>Audit exam-prep drops from days of reconstruction to a single verifiable pack.</li>
+        <li>Nothing is asserted that isn't proven — no claim without its source.</li>
+        </ul>
+        <a class="lsp-pillar-link" href="evidence-pack.html">Evidence Pack<span class="tm">™</span> <span aria-hidden="true">&rarr;</span></a>
+      </article>
+      <article class="lsp-pillar" data-kye-class="warning">
+        <div class="lsp-pillar-head">
+          <span class="lsp-pillar-ico ms" aria-hidden="true">gavel</span>
+          <div>
+            <h3 class="lsp-pillar-name">Finality</h3>
+            <p class="lsp-pillar-q">Did it legitimately close?</p>
+          </div>
+        </div>
+        <p class="lsp-pillar-outcome">Let irreversible actions reach signed closure — contestable later, never deniable.</p>
+        <ul class="lsp-pillar-points">
+        <li>High-stakes actions can require a second approver, or be held from becoming final until authority is re-anchored.</li>
+        <li>Closure means it legitimately ended under the authority and evidence that existed then.</li>
+        <li>Provenance is kept: the action can still be contested in the future, never quietly erased.</li>
+        </ul>
+        <a class="lsp-pillar-link" href="agentic-governance-lifecycle.html">Authority Finality<span class="tm">™</span> <span aria-hidden="true">&rarr;</span></a>
+      </article>
+  </div>
+</section>
+<!-- @landing-spine:end -->
+
+<!-- ============================================================
+     SYSTEM-AT-A-GLANCE — colour-coded orientation for first-time
+     visitors (CEO directive: make the landing legible, not busier).
+     Reuses the canonical .kye-chip[data-kye-class] component so every
+     element type carries its ONE §55 colour (token-only, no hex →
+     color-canonical stays green; §0 no parallel colour system). Plain
+     buyer-language one-liners; links to the full colour taxonomy.
+     ============================================================ -->
+<style>
+  .sysmap { padding: 44px 0; border-top: 1px solid var(--line); }
+  .sysmap-lede { max-width: 760px; margin: 6px 0 22px; color: var(--text-muted); }
+  .sysmap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 880px) { .sysmap-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .sysmap-grid { grid-template-columns: 1fr; } }
+  .sysmap-cell { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--surface); }
+  .sysmap-cell p { margin: 8px 0 0; font-size: var(--type-14); color: var(--text-muted); line-height: 1.5; }
+</style>
+<section class="sysmap container" aria-labelledby="h-sysmap">
+  <h2 id="h-sysmap" class="h-section">What KYE Protocol™ is made of &mdash; <span class="accent">colour-coded</span>.</h2>
+  <p class="sysmap-lede">New here? The protocol is a small set of building blocks, and each one always wears the same colour across the whole site. Learn the nine colours once and the rest of KYE Protocol™ reads itself.</p>
+  <div class="sysmap-grid">
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="rail">Rail</span><p>A governed lane of capability &mdash; Evidence, Billing, Onboarding, Comms.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="engine">Engine</span><p>The runtime that actually decides or computes &mdash; the working parts.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="agent">Agent</span><p>An autonomous actor KYE™ governs as a first-class principal.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="sku">SKU</span><p>Something you can buy &mdash; a product, pilot or add-on.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="framework">Framework</span><p>A regulation or standard KYE™ maps to &mdash; EU AI Act™, SOC 2, DORA.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="sector">Sector</span><p>An industry pack &mdash; banking, healthcare, insurance, public sector.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="report">Report</span><p>A sealed, replay-verifiable document you can defend to an auditor.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="app">App</span><p>A customer-facing application surface you log in and use.</p></div>
+    <div class="sysmap-cell"><span class="kye-chip" data-kye-class="profile">Profile</span><p>A canonical entity profile &mdash; how KYE™ recognises who or what acts.</p></div>
+  </div>
+  <p style="margin-top:16px"><a class="btn btn-secondary" href="design-system/color-taxonomy.html">See the full colour taxonomy <span aria-hidden="true">&rarr;</span></a></p>
+</section>
+
+<!-- ============================================================
+     SELF-GOVERNANCE PROOF BAND — Constitution §0.3 ("the protocol
+     governs itself"), surfaced above the fold per CEO feedback: it is
+     KYE™'s deepest credibility proof and belongs near the hero, not
+     buried in the bottom fold. The band STATES the thesis crisply, then
+     PROVES it with the latest signed self-audit snapshot (status · test
+     and engine tallies · signing-key id · timestamp) read live by
+     assets/self-audit-badge.js from the SAME published, EdDSA-signed
+     artefacts the canonical self-governance.html + trust-self-audit.html
+     surfaces read — no new endpoint, no new data source (§0). The values
+     here are the real committed snapshot baked in as a no-JS fallback,
+     not placeholders. Honest framing (§0.25/§70): "evidenced · governed
+     · replay-verifiable", never "trust us" — a visitor can verify the
+     signature themselves, offline, against the published JWKS. The band
+     LINKS to the canonical surface (self-governance.html) rather than
+     re-describing it at length (§0.12). Token-only colours (no literal
+     hex → color-canonical stays green). External JS only (CSP-safe).
+     ============================================================ -->
+<style>
+  .sgp-band { padding: 44px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .sgp-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center; }
+  @media (max-width: 880px) { .sgp-grid { grid-template-columns: 1fr; gap: 22px; } }
+  .sgp-eyebrow { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px; border-radius: 999px; font-size: var(--type-12); font-weight: 700; letter-spacing: 0.3px; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line); }
+  .sgp-eyebrow .ms { font-size: 16px; }
+  .sgp-title { margin: 14px 0 8px; font-size: var(--type-28, 1.7rem); line-height: 1.18; font-weight: 800; }
+  .sgp-lede { margin: 0 0 16px; color: var(--text-muted); max-width: 56ch; }
+  .sgp-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .sgp-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: var(--paper); box-shadow: 0 1px 0 var(--line); }
+  .sgp-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .sgp-card-title { display: inline-flex; align-items: center; gap: 8px; font-size: var(--type-13); font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted); }
+  .sgp-card-title .ms { font-size: 18px; color: var(--accent); }
+  .sgp-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px; font-size: var(--type-12); font-weight: 800; letter-spacing: 0.3px; text-transform: uppercase; }
+  .sgp-chip .ms { font-size: 15px; }
+  .sgp-chip.is-pass { color: var(--success); background: var(--success-soft); }
+  .sgp-chip.is-review { color: var(--accent); background: var(--accent-soft); }
+  .sgp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 4px; }
+  @media (max-width: 460px) { .sgp-stats { grid-template-columns: 1fr 1fr; } }
+  .sgp-stat { border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; background: var(--surface); }
+  .sgp-stat b { display: block; font-size: var(--type-18); font-weight: 800; line-height: 1.1; }
+  .sgp-stat span { font-size: var(--type-11); color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.3px; }
+  .sgp-meta { margin: 12px 0 0; font-size: var(--type-12); color: var(--text-muted); line-height: 1.6; }
+  .sgp-meta code { word-break: break-all; }
+  .sgp-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); }
+  .sgp-link { display: inline-flex; align-items: center; gap: 6px; font-size: var(--type-13); font-weight: 600; color: var(--accent); text-decoration: none; }
+  .sgp-link:hover { text-decoration: underline; }
+  .sgp-link .ms { font-size: 16px; }
+</style>
+<section id="self-governance-proof" class="sgp-band" aria-labelledby="h-sgp-proof">
+  <div class="container">
+    <div class="sgp-grid">
+      <div>
+        <span class="sgp-eyebrow"><span class="ms" aria-hidden="true">verified_user</span> Constitution &sect;0.3 &middot; the protocol governs itself</span>
+        <h2 id="h-sgp-proof" class="sgp-title">KYE Protocol™ holds <span class="accent">itself</span> to the exact bar it holds your AI&rsquo;s actions to.</h2>
+        <p class="sgp-lede">Every privileged action this codebase takes &mdash; a CI gate, a deploy, a schema migration, a key rotation &mdash; is admissibility-checked, evidence-emitting, and <strong>Replay-Proof™</strong> verifiable from public keys alone. Not "trust us": evidenced, governed, and verifiable by you, offline. See the full receipts on the <a href="self-governance.html">self-governance page</a>.</p>
+        <div class="sgp-cta">
+          <a href="self-governance.html" class="btn btn-primary"><span class="ms" aria-hidden="true">gavel</span> How KYE™ governs itself &rarr;</a>
+          <a href="trust-self-audit.html#verify" class="btn btn-secondary"><span class="ms" aria-hidden="true">terminal</span> Verify it yourself &rarr;</a>
+        </div>
+      </div>
+      <div class="sgp-card" data-self-audit-badge aria-label="Latest signed self-audit snapshot — live, publicly verifiable">
+        <div class="sgp-card-head">
+          <span class="sgp-card-title"><span class="ms" aria-hidden="true">fingerprint</span> Latest signed self-audit</span>
+          <span class="sgp-chip is-pass" data-sab-chip><span class="ms" aria-hidden="true">verified</span> <span data-sab-chip-label>passing</span></span>
+        </div>
+        <div class="sgp-stats">
+          <div class="sgp-stat"><b data-sab-tests>5 / 5</b><span>checks passed</span></div>
+          <div class="sgp-stat"><b data-sab-engines>13 / 13</b><span>engines healthy</span></div>
+          <div class="sgp-stat"><b data-sab-profiles>10</b><span>profiles tested</span></div>
+        </div>
+        <p class="sgp-meta">EdDSA over RFC&nbsp;8785-canonical JSON &middot; signing key <code data-sab-kid>kye:key:self-audit-fixture-2026-06</code> &middot; published <time data-sab-when datetime="2026-06-08T13:05:55.954Z" title="2026-06-08T13:05:55.954Z">2026-06-08</time>. Verify the signature against the published JWKS &mdash; no portal log-in, no vendor cooperation.</p>
+        <div class="sgp-links">
+          <a class="sgp-link" href="/self-audit-runs/index.json"><span class="ms" aria-hidden="true">receipt_long</span> Live transparency log</a>
+          <a class="sgp-link" href="trust/self-audit-jwks.json"><span class="ms" aria-hidden="true">key</span> Public JWKS</a>
+          <a class="sgp-link" href="trust/self-audit/self-audit-run.json"><span class="ms" aria-hidden="true">data_object</span> Signed run record</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GOVERNANCE BY DESIGN BAND — top-of-funnel entry for digital-
+     transformation teams scoping AI projects. Links to the canonical
+     governance-by-design.html journey (KYE Governance Design Brief™
+     entry SKU). Token-coloured (no literal hex), no inline script.
+     ============================================================ -->
+<section id="governance-by-design-band" class="section alt" aria-labelledby="h-gbd-band" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow" style="display:block;text-align:center;margin-bottom:12px">Scoping an AI project?</span>
+    <h2 id="h-gbd-band" class="h-section" style="text-align:center;font-size:1.35rem;line-height:1.5;max-width:880px;margin:0 auto 8px">Design governance <span class="accent">in before you build</span> &mdash; the KYE Governance Design Brief<span class="tm">™</span>.</h2>
+    <p class="lede" style="text-align:center;max-width:800px;margin:12px auto 0;color:var(--text-muted)">Digital-transformation teams decide scope, capabilities and autonomy long before governance shows up. <a href="/governance-by-design.html">KYE Protocol<span class="tm">™</span></a> turns your project scope into a sealed governance design &mdash; controls, evidence, autonomy tier and the frameworks that apply &mdash; and the fee credits 100% into a pilot.</p>
+    <p style="text-align:center;margin:28px auto 0"><a href="/governance-by-design.html" class="btn btn-primary"><span class="ms">design_services</span> Design governance in &rarr;</a>
+      <a href="/ai-governance-as-a-service.html" class="btn btn-secondary" style="margin-left:10px"><span class="ms">cloud</span> Governance as a service</a></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     KYE ACTION CAPTURE HERO — the protocol's primitive in one glance:
+     SELECT any AI-agent action → RESOLVE its authority as it forms →
+     SEAL the decision as signed evidence. Cursor-led 4-flow capture card
+     built by assets/action-capture-hero.js (CSP-clean: self-hosted ES
+     module, Web Animations API + CSS, zero deps). Token-coloured (no
+     literal hex → color-canonical stays green), reduced-motion-aware
+     (collapses to one static resolved card), patent-safe (contract
+     surface only — entity/action/scope/policy/approver/status/evidence,
+     never a mechanism internal).
+     ============================================================ -->
+<section id="action-capture" class="section ach" aria-labelledby="h-ach" style="padding:56px 0">
+  <div class="container">
+    <h2 id="h-ach" class="h-section">Select any action. Resolve its authority. Seal the evidence.</h2>
+    <div class="ach-band">
+      <p class="ach-lede">The protocol resolves four kinds of AI-agent action at the moment they form — a <strong>wire transfer</strong>, a <strong>payment</strong>, a <strong>clinical decision</strong>, an <strong>audit replay</strong>. Each is checked against its authority contract and sealed as signed evidence: out-of-scope refused, in-scope admitted, every decision verifiable offline from published keys alone.</p>
+      <div data-kye-action-capture role="img" aria-label="KYE Action Capture demonstration: an AI-agent action is selected, its authority contract — entity, action, scope, policy, approver, status — is resolved at the moment of the action, and the decision is sealed as a signed Evidence Pack. Out-of-scope actions are refused; in-scope actions are admitted; audit replays are verified offline."></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WORLD THAT ENDED — the visceral "machine speed" framing.
+     5-second-test design: one big number (40,000), one sentence
+     of context, and a tick-counter that animates 0→40,000 on
+     viewport entry to make the speed felt rather than read.
+     CSS-only animation via @property + counter-reset; reduced-
+     motion collapses to the static end-state.
+     ============================================================ -->
+<style>
+@property --we-count { syntax: '<integer>'; initial-value: 0; inherits: false; }
+.we-section { padding: 88px 0; background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); position: relative; isolation: isolate; }
+.we-section::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, var(--text), transparent 60%); pointer-events: none; z-index: -1; }
+.we-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 860px) { .we-grid { grid-template-columns: 1fr; gap: 32px; } }
+.we-eyebrow { display: inline-block; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 18px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; }
+.we-big { font-size: clamp(72px, 14vw, 144px); font-weight: 800; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; background: linear-gradient(180deg, var(--text) 0%, var(--text-muted) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; counter-reset: weCount var(--we-count, 40000); }
+.we-big::after { content: counter(weCount); }
+.we-big-unit { font-size: clamp(18px, 2.4vw, 28px); font-weight: 600; color: var(--text-muted); margin-top: 6px; letter-spacing: -0.01em; }
+.we-section.is-visible .we-big { animation: weTick 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+@keyframes weTick { from { --we-count: 0; } to { --we-count: 40000; } }
+@media (prefers-reduced-motion: reduce) { .we-section .we-big { --we-count: 40000; animation: none; } }
+.we-h { font-size: clamp(26px, 3.4vw, 38px); font-weight: 700; line-height: 1.18; letter-spacing: -0.02em; margin: 0 0 14px; }
+.we-h em { font-style: normal; color: var(--accent); }
+.we-lede { color: var(--text-muted); font-size: 17px; line-height: 1.6; margin: 0 0 16px; max-width: 52ch; }
+.we-quote { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 14px 0 0; color: var(--text-muted); font-size: 14.5px; font-style: italic; max-width: 50ch; }
+</style>
+<section id="world-that-ended" class="we-section" aria-labelledby="h-we">
+  <div class="we-grid">
+    <div class="we-number-col">
+      <span class="we-eyebrow"><span class="ms" aria-hidden="true" style="font-size:14px;vertical-align:-2px;margin-right:6px">bolt</span>per hour, before lunch</span>
+      <div class="we-big" aria-label="forty thousand decisions per hour"></div>
+      <div class="we-big-unit">decisions, every hour, one agent</div>
+    </div>
+    <div class="we-text-col">
+      <h2 id="h-we" class="we-h">The world where humans review the books in six months <em>has already ended.</em></h2>
+      <p class="we-lede">An insurance AI agent triages 40,000 claims an hour. Six months later, the compliance team sits down with the auditor. They cannot review what was done — the speed broke the model. <strong>Post-facto governance is forensics, not control.</strong></p>
+      <p class="we-lede">Once execution moves at machine speed, authority has to be resolved <em>before</em> the action commits — not in the audit log it leaves behind.</p>
+      <blockquote class="we-quote">&ldquo;That world has already ended without people even realising it had ended.&rdquo;</blockquote>
+    </div>
+  </div>
+</section>
+<script src="./assets/inline/b-7a9ab95b98f5.js?v=1781900000"></script>
+
+<!-- ============================================================
+     HIGHWAY CODE — the category-defining metaphor table.
+     Side-by-side: what everyone is building vs. what KYE is.
+     6 rows of icon + label pairs; the last (KYE) is highlighted.
+     Pure CSS, no JS — the visual contrast carries the meaning.
+     ============================================================ -->
+<style>
+.hc-section { padding: 88px 0; background: var(--bg); }
+.hc-inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.hc-eyebrow { display: block; text-align: center; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; }
+.hc-headline { text-align: center; font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; line-height: 1.14; letter-spacing: -0.03em; max-width: 18ch; margin: 0 auto 12px; }
+.hc-headline em { font-style: normal; color: var(--accent); }
+.hc-sub { text-align: center; color: var(--text-muted); font-size: 16.5px; max-width: 58ch; margin: 0 auto 44px; line-height: 1.55; }
+.hc-table { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 880px; margin: 0 auto; }
+@media (max-width: 720px) { .hc-table { grid-template-columns: 1fr; } }
+/* Each competitor card carries a distinct semantic colour (--c) so the
+   section reads colourful + meaningful, not pale; KYE keeps the accent
+   gradient below as the answer. All tokens — no hardcoded hex. */
+.hc-cell { --c: var(--accent); --c-soft: var(--accent-soft); padding: 20px 22px; display: flex; align-items: center; gap: 16px; border: 1px solid var(--line); border-left: 4px solid color-mix(in srgb, var(--c) 62%, var(--line)); border-radius: 14px; background: color-mix(in srgb, var(--c) 5%, var(--surface)); box-shadow: 0 1px 2px var(--text); transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease; }
+.hc-cell:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); border-color: color-mix(in srgb, var(--c) 45%, var(--line)); border-left-color: var(--c); }
+.hc-table .hc-cell:nth-child(1) { --c: var(--danger);   --c-soft: var(--danger-soft); }
+.hc-table .hc-cell:nth-child(2) { --c: var(--warning);  --c-soft: var(--warning-soft); }
+.hc-table .hc-cell:nth-child(3) { --c: var(--info);     --c-soft: var(--info-soft); }
+.hc-table .hc-cell:nth-child(4) { --c: var(--success);  --c-soft: var(--success-soft); }
+.hc-table .hc-cell:nth-child(5) { --c: var(--accent-2); --c-soft: var(--accent-soft); }
+.hc-icon { width: 42px; height: 42px; display: inline-flex; align-items: center; justify-content: center; border-radius: 11px; background: var(--c-soft); color: var(--c); flex-shrink: 0; }
+.hc-icon .ms { font-size: 22px; }
+.hc-label { font-size: 15.5px; line-height: 1.4; }
+.hc-label strong { display: block; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+.hc-label span { color: var(--text-muted); font-size: 13.5px; }
+.hc-cell.hc-kye { --c: var(--accent); --c-soft: var(--accent-soft); grid-column: 1 / -1; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 14%, var(--surface)), color-mix(in srgb, var(--accent) 5%, var(--surface))); border-color: var(--accent); border-left-width: 1px; box-shadow: inset 0 0 0 1px var(--accent), var(--shadow-2); }
+.hc-cell.hc-kye .hc-icon { background: var(--accent); color: var(--accent-ink, var(--bg)); width: 44px; height: 44px; }
+.hc-cell.hc-kye .hc-icon .ms { font-size: 24px; }
+.hc-cell.hc-kye .hc-label strong { color: var(--accent); font-size: 16px; }
+.hc-cell.hc-kye .hc-label span { color: var(--text); font-weight: 500; font-size: 14px; }
+.hc-coda { text-align: center; margin: 36px auto 0; color: var(--text-muted); font-size: 16px; max-width: 56ch; line-height: 1.55; }
+.hc-coda strong { color: var(--text); font-weight: 600; }
+</style>
+<section id="highway-code" class="hc-section" aria-labelledby="h-hc">
+  <div class="hc-inner">
+    <span class="hc-eyebrow">The category that has not been built</span>
+    <h2 id="h-hc" class="hc-headline">Everyone is making the car parts. <em>Nobody wrote the highway code.</em></h2>
+    <p class="hc-sub">AI safety, observability, guardrails, compliance frameworks &mdash; every layer of the agent stack is being built in parallel. None of them answer who is authorised to act, on whose behalf, with what evidence, at the moment the action executes.</p>
+
+    <ul class="hc-table" aria-label="What everyone is building versus what KYE is">
+      <li class="hc-cell hc-left"><span class="hc-icon" aria-hidden="true"><span class="ms">shield</span></span><span class="hc-label"><strong>AI safety frameworks</strong><span>Seatbelts &mdash; reduce harm if an action goes wrong</span></span></li>
+      <li class="hc-cell"><span class="hc-icon" aria-hidden="true"><span class="ms">airline_seat_recline_normal</span></span><span class="hc-label"><strong>Guardrails + prompt engineering</strong><span>Airbags &mdash; soften the impact, don't refuse the action</span></span></li>
+      <li class="hc-cell hc-left"><span class="hc-icon" aria-hidden="true"><span class="ms">monitor_heart</span></span><span class="hc-label"><strong>Observability + monitoring</strong><span>Dashcam &mdash; records what happened, not authority to do it</span></span></li>
+      <li class="hc-cell"><span class="hc-icon" aria-hidden="true"><span class="ms">verified</span></span><span class="hc-label"><strong>Compliance attestations</strong><span>MOT certificate &mdash; vehicle roadworthy, doesn't drive it</span></span></li>
+      <li class="hc-cell hc-left"><span class="hc-icon" aria-hidden="true"><span class="ms">paid</span></span><span class="hc-label"><strong>Agentic commerce SDKs</strong><span>Toll booth &mdash; collects payment, doesn't grant right-of-way</span></span></li>
+      <li class="hc-cell hc-kye"><span class="hc-icon" aria-hidden="true"><span class="ms">policy</span></span><span class="hc-label"><strong>KYE Protocol<span class="tm">™</span></strong><span>The highway code + the driver's licence</span></span></li>
+    </ul>
+
+    <p class="hc-coda">Without highway code, the rest is logistics. <strong>KYE Protocol<span class="tm">™</span> answers the questions nobody else is answering:</strong> who is authorised to act, within what scope, under which delegation, against which policy &mdash; resolved at the speed the agent acts.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     AUTHORITY LIFECYCLE PREVIEW — three-state surface that links
+     into the full /authority-lifecycle.html ten-state timeline.
+     §0.10 projection of the existing authority concepts onto a
+     timeline visual; uses canonical .journey-flow / .journey-step
+     classes (no new homepage CSS).
+     ============================================================ -->
+<section id="authority-lifecycle-preview" class="section" aria-labelledby="h-alp" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow" style="display:block;text-align:center;margin-bottom:12px">The full authority lifecycle, end to end</span>
+    <h2 id="h-alp" class="h-section" style="text-align:center;font-size:1.35rem;line-height:1.5;max-width:880px;margin:0 auto 8px">From entity declaration to <span class="accent">Authority Finality<span class="tm">™</span></span> &mdash; ten signed states.</h2>
+    <p class="lede" style="text-align:center;max-width:780px;margin:12px auto 0;color:var(--text-muted)">Behavioural control planes intercept at one point in the chain. KYE Protocol<span class="tm">™</span> owns the whole timeline. Here are the three anchor states &mdash; the full ten are on the dedicated page.</p>
+
+    <ul class="journey-flow" style="max-width:880px;margin:24px auto 0;list-style:none;padding:0">
+      <li class="journey-step"><span class="journey-num">01</span><div><strong>Entity declares</strong><span><code>kye:org:gb:acme</code> publishes key material to its JWKS &mdash; the root of trust every downstream signature resolves to.</span></div></li>
+      <li class="journey-step journey-step--accent"><span class="journey-num">08</span><div><strong>Authority Finality<span class="tm">™</span> reached</strong><span>The gateway returns a signed verdict at the integrating system's commit boundary. The authority decision is immutable from that moment.</span></div></li>
+      <li class="journey-step"><span class="journey-num">09</span><div><strong>Evidence Pack<span class="tm">™</span> sealed</strong><span>Intent, delegation chain, state vector, decision map and outcome composed into one signed bundle. Replayable from public keys alone.</span></div></li>
+    </ul>
+
+    <p style="text-align:center;margin:28px auto 0"><a href="/authority-lifecycle.html" class="btn btn-secondary"><span class="ms">timeline</span> See the full lifecycle &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     GOVERNANCE LIFECYCLE STRIP — compact horizontal 10-stage flow.
+     A projection of the canonical lifecycle registry (§0.9/§0.10)
+     rendered by assets/journey-board.js initLifecycleStrip().
+     No inline script, no hardcoded hex, reduced-motion-aware.
+     Links to the full lifecycle page for each stage.
+     ============================================================ -->
+<section id="governance-lifecycle" class="section alt" aria-labelledby="h-gov-lifecycle" style="padding:40px 0">
+  <div class="container">
+    <span class="eyebrow" style="display:block;text-align:center;margin-bottom:10px">The full authority governance lifecycle</span>
+    <h2 id="h-gov-lifecycle" class="h-section" style="text-align:center;font-size:1.2rem;line-height:1.5;max-width:880px;margin:0 auto 6px">Ten governed stages &mdash; from <span class="accent">Intent</span> to <span class="accent">Revocation</span>.</h2>
+    <p class="lede" style="text-align:center;max-width:680px;margin:8px auto 16px;color:var(--text-muted);font-size:var(--type-14)">Each stage is a governed checkpoint. KYE Protocol<span class="tm">™</span> spans the full spine. Click any stage for its canonical surface.</p>
+    <div data-kye-lifecycle-strip style="justify-content:center;max-width:960px;margin:0 auto" aria-label="KYE Agentic Governance Lifecycle — 10 stages from Intent to Renewal/Revocation"></div>
+    <p style="text-align:center;margin:18px auto 0"><a href="agentic-governance-lifecycle.html" class="btn btn-secondary" style="font-size:var(--type-13)"><span class="ms">timeline</span> Explore the full lifecycle &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     PARTNER JOURNEY BOARD — serpentine snake/ladder view of the
+     KYE Agentic Governance Lifecycle™. Rendered by
+     assets/journey-board.js initJourneyBoard() which is already
+     called by main.js. Mount presence triggers initialisation.
+     Same board as /agentic-governance-lifecycle.html and
+     /sector-pack-foundry.html — no competing system.
+     ============================================================ -->
+<section id="journey-board" class="section alt" aria-labelledby="h-journey-board" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow" style="display:block;text-align:center;margin-bottom:10px">The governed path — end to end</span>
+    <h2 id="h-journey-board" class="h-section" style="text-align:center;font-size:1.25rem;line-height:1.5;max-width:880px;margin:0 auto 8px">Partner Journey Board<span class="tm">™</span> &mdash; ten stages across four phases.</h2>
+    <p class="lede" style="text-align:center;max-width:720px;margin:8px auto 20px;color:var(--text-muted);font-size:var(--type-14)">Every KYE Protocol<span class="tm">™</span> integration traverses the same lifecycle — from Intent through Authority Finality<span class="tm">™</span> to Renewal or Revocation. Up-arrows show advancement; dashed exits show revocation paths.</p>
+    <div data-kye-journey-board aria-label="KYE Agentic Governance Lifecycle™ — serpentine journey board showing ten governed stages across four phases: Intake, Authority, Evidence, and Continuity. Up-arrows show advancement; dashed exit arrows show revocation or rollback paths."></div>
+    <p style="text-align:center;margin:20px auto 0"><a href="agentic-governance-lifecycle.html" class="btn btn-secondary" style="font-size:var(--type-13)"><span class="ms">timeline</span> Explore the full lifecycle &rarr;</a></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     POSITIONING — the wedge + the 6-layer stack.
+     A 3-line rhetorical block that compresses the thesis, followed
+     by a stack diagram that shows where KYE™ sits in the
+     delegated-action chain. Tone: KYE-original; not a competitor
+     copycat. Patent-track disclaimer covers the per-layer
+     construction; layer NAMES are public, mechanism is not.
+     ============================================================ -->
+<section id="federated-authority" class="section" aria-labelledby="h-fed" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow">Federated authority</span>
+    <h2 id="h-fed" class="h-section">Authority that crosses trust domains.</h2>
+    <p class="lede">A consequential action's authority almost never lives in one place. It spans the principal organisation, the delegated agent, the external tool it calls, the vendor behind that tool, the human who must approve, and the regulator who can later challenge it. A local tool-call guard sees only its own boundary. KYE Protocol<span class="tm">™</span> resolves — and signs — authority across <strong>every domain the action touches</strong>.</p>
+    <ul class="fed-chain" aria-label="The six trust domains a consequential action spans">
+      <li class="fed-node"><span class="fed-role">Principal</span><span class="fed-name">Organisation</span></li>
+      <li class="fed-node"><span class="fed-role">Delegate</span><span class="fed-name">AI agent</span></li>
+      <li class="fed-node"><span class="fed-role">Calls</span><span class="fed-name">External tool</span></li>
+      <li class="fed-node"><span class="fed-role">Behind it</span><span class="fed-name">Vendor</span></li>
+      <li class="fed-node"><span class="fed-role">Approves</span><span class="fed-name">Human reviewer</span></li>
+      <li class="fed-node"><span class="fed-role">Can challenge</span><span class="fed-name">Regulator / auditor</span></li>
+    </ul>
+    <div class="fed-flow" aria-hidden="true"><span class="fed-flow-pulse"></span></div>
+    <div class="fed-bar"><strong>KYE<span class="tm">™</span> resolves authority across all six</strong> — delegation chain, scope, policy, evidence and Authority Finality<span class="tm">™</span> — Replay-Proof<span class="tm">™</span> from public keys alone. A local guard governs one hop; KYE<span class="tm">™</span> governs the chain.</div>
+  </div>
+</section>
+
+<section id="entity-model" class="section alt" aria-labelledby="h-entity" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow">Entity model</span>
+    <h2 id="h-entity" class="h-section">One governed hierarchy — tenant to principal.</h2>
+    <p class="lede">Authority only means something if every actor resolves to a known place in one tree. In KYE Protocol<span class="tm">™</span> the <strong>Tenant</strong> is the billing and isolation root; every workspace, team, resource, model, tool and acting party resolves up a parent chain to exactly one Tenant. Nothing acts from nowhere.</p>
+    <ul class="biz-list" aria-label="The KYE entity containment hierarchy">
+      <li><strong>Tenant</strong> <span class="muted">(<code>kye:tenant:…</code>)</span> — billing + isolation root; owns legal entities, billing, domains and policies.</li>
+      <li><strong>Workspace</strong> <span class="muted">(<code>kye:wsp:…</code>)</span> — an environment / dataspace owned by a Tenant.</li>
+      <li><strong>Within it</strong> — Projects, Teams, Resources, Models, Tools, External Apps and Audit Streams, each with its own canonical ID.</li>
+      <li><strong>Principal</strong> <span class="muted">(<code>kye:prin:…</code>)</span> — the acting party; every decision, tool call and audit row resolves to exactly one.</li>
+    </ul>
+    <p class="lede" style="margin-top:8px">A Principal is exactly one of four classes — the same governance applies whether the actor is a person or a piece of software:</p>
+    <ul class="fed-chain" aria-label="The four principal classes">
+      <li class="fed-node"><span class="fed-role">Principal</span><span class="fed-name">Human</span></li>
+      <li class="fed-node"><span class="fed-role">Principal</span><span class="fed-name">System</span></li>
+      <li class="fed-node"><span class="fed-role">Principal</span><span class="fed-name">Agent</span></li>
+      <li class="fed-node"><span class="fed-role">Principal</span><span class="fed-name">External app</span></li>
+    </ul>
+    <div class="fed-bar"><strong>Every action resolves to one Principal inside one Tenant</strong> — Replay-Proof<span class="tm">™</span> to its parent chain. <a href="hierarchy.html">See the full entity tree &rarr;</a></div>
+  </div>
+</section>
+
+<section id="positioning" class="section" aria-labelledby="h-positioning" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow" style="display:block;text-align:center;margin-bottom:12px">The wedge &middot; in three lines</span>
+    <h2 id="h-positioning" class="h-section" style="text-align:center;font-size:1.35rem;line-height:1.5;max-width:880px;margin:0 auto 8px">
+      Authentication is not authority.<br>
+      Audit is not governance.<br>
+      Logs are not evidence.
+    </h2>
+    <p class="lede" style="text-align:center;max-width:780px;margin:12px auto 0;color:var(--text-muted)">KYE Protocol<span class="tm">™</span> proves who or what acted, on whose behalf, under what authority, inside what scope, with what decision and what evidence &mdash; <em>before</em> the action executes, not after the regulator asks.</p>
+
+    <!-- 6-layer stack visual. Layer NAMES are public; the construction
+         of each layer is part of the patent track and is not disclosed
+         in this repository. -->
+    <div class="six-layer-stack" role="img" aria-label="Six-layer stack: Identity at the base, then Authority, Runtime Governance, Continuity, Evidence, Execution Control. KYE Protocol governs layers 2 to 5; layer 1 is the customer's IAM and layer 6 is the integrating system's execution-control boundary.">
+      <div class="sls-title">THE DELEGATED-ACTION CHAIN</div>
+
+      <div class="sls-layer sls-ext sls-top">
+        <span class="sls-num">6</span>
+        <div class="sls-text">
+          <strong>Execution Control</strong>
+          <span>the integrating system's commit boundary &mdash; the moment a decision crosses into the world</span>
+        </div>
+        <span class="sls-side">downstream</span>
+      </div>
+
+      <div class="sls-kye-frame">
+        <div class="sls-kye-label">KYE PROTOCOL™ &middot; runtime authority + evidence</div>
+
+        <div class="sls-layer sls-kye sls-op-95">
+          <span class="sls-num">5</span>
+          <div class="sls-text">
+            <strong>Evidence</strong>
+            <span>signed Decision Map™ &middot; Evidence Pack™ &middot; Replay Proof™ &middot; Authority Proof Bundle™</span>
+          </div>
+        </div>
+        <div class="sls-layer sls-kye sls-op-85">
+          <span class="sls-num">4</span>
+          <div class="sls-text">
+            <strong>Continuity</strong>
+            <span>intent, interpretation, meaning continuity, drift detection across the action chain</span>
+          </div>
+        </div>
+        <div class="sls-layer sls-kye sls-op-75">
+          <span class="sls-num">3</span>
+          <div class="sls-text">
+            <strong>Runtime Governance</strong>
+            <span>purpose, scope, state, policy &mdash; resolved at decision time, not in a wiki page</span>
+          </div>
+        </div>
+        <div class="sls-layer sls-kye sls-op-65">
+          <span class="sls-num">2</span>
+          <div class="sls-text">
+            <strong>Authority</strong>
+            <span>delegation, attenuation, revocation &mdash; provable on demand from the publisher's JWKS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sls-layer sls-ext sls-bot">
+        <span class="sls-num">1</span>
+        <div class="sls-text">
+          <strong>Identity</strong>
+          <span>your IAM &mdash; OIDC, SAML, mTLS, agent credentials, customer KMS</span>
+        </div>
+        <span class="sls-side">upstream</span>
+      </div>
+
+      <p class="sls-caption">KYE™ governs the chain before execution becomes consequence.</p>
+      <p class="sls-footer">Layer names are public; the per-layer construction is part of the patent track and is not disclosed in this repository.</p>
+    </div>
+
+    <!-- 'What KYE is NOT / What KYE IS' rhetorical pair -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:32px;max-width:960px;margin-left:auto;margin-right:auto">
+      <div style="border:1px solid var(--color-line,var(--litw-009));border-left:4px solid color-mix(in srgb,var(--danger) 55%,var(--line));border-radius:14px;padding:20px;background:color-mix(in srgb,var(--danger) 6%,var(--surface))">
+        <h3 style="margin:0 0 10px;font-size:0.95rem;letter-spacing:0.06em;color:var(--danger);text-transform:uppercase">What KYE<span class="tm">™</span> is not</h3>
+        <ul style="margin:0;padding-left:18px;color:var(--text-muted);font-size:0.95rem;line-height:1.65">
+          <li>another IAM layer</li>
+          <li>another OAuth scope vocabulary</li>
+          <li>another audit log</li>
+          <li>another GRC spreadsheet</li>
+          <li>another SIEM event stream</li>
+        </ul>
+      </div>
+      <div style="border:1px solid var(--app);border-radius:14px;padding:20px;background:linear-gradient(135deg,var(--text),var(--text))">
+        <h3 style="margin:0 0 10px;font-size:0.95rem;letter-spacing:0.06em;color:var(--accent-2);text-transform:uppercase">What KYE<span class="tm">™</span> is</h3>
+        <ul style="margin:0;padding-left:18px;font-size:0.95rem;line-height:1.65">
+          <li>runtime authority for delegated action</li>
+          <li>policy + purpose + scope + state at decision time</li>
+          <li>continuity + drift detection across the chain</li>
+          <li>signed, replayable evidence per action</li>
+          <li>revocation that propagates &mdash; provably</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -575,19 +1252,358 @@
      Every property is a real surface in the protocol, not a slogan.
      The §0 contract: every property appears exactly once, end-to-end.
      ============================================================ -->
+
+<!-- ============================================================
+     Stakeholder report gallery — 8 representative kye.report.v1
+     envelopes. Each is signature-covered HTML; visitors can
+     view, download, and verify offline with @kye/report-verifier.
+     Synthetic-tenant data; mechanism details stay on the patent track.
+     ============================================================ -->
+<section id="beyond-agent-identity" class="section alt" aria-labelledby="h-bai" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow">Beyond agent identity</span>
+    <h2 id="h-bai" class="h-section">Identity is the first layer. <span class="accent">Authority is the missing layer.</span></h2>
+    <p class="lede">Giving an AI agent a cryptographic identity is necessary — and the enterprise is already racing to do it. Uber has publicly described building agent identity, an AI Agent Mesh, a Security Token Service and an MCP gateway that propagate the full actor-chain (originating human &rarr; agents &rarr; tool) through every hop. That answers <em>who is acting</em>. It does not answer <em>whether the action was allowed</em>.</p>
+    <p class="lede">An authenticated agent with a valid key may still lack authority to approve a refund, release a legal document, call a sensitive tool, read protected memory, spend budget, merge code, or trigger a regulated workflow. KYE Protocol<span class="tm">™</span> extends agent identity into <strong>runtime authority</strong>:</p>
+    <ul class="check-list">
+      <li><strong>Who or what is acting</strong>, and on whose authority?</li>
+      <li><strong>Under which delegation</strong> &mdash; scoped, current, and revocable?</li>
+      <li><strong>Within what scope</strong>, against which policy version?</li>
+      <li>Was the proposed action <strong>admissible</strong> before it executed?</li>
+      <li>Was the tool / model / memory / data use <strong>within scope</strong>?</li>
+      <li>Was <strong>evidence captured at T=0</strong> &mdash; signed, replay-derivable?</li>
+      <li>Can the action reach <strong>Authority Finality<span class="tm">™</span></strong> &mdash; and be contested, replayed, or revoked?</li>
+    </ul>
+    <div style="margin-top:18px;padding:14px 18px;border:1px solid color-mix(in srgb,var(--accent,var(--color-brand-500)) 35%,transparent);border-radius:12px;background:color-mix(in srgb,var(--accent,var(--color-brand-500)) 6%,var(--surface))">
+      <strong style="color:var(--accent)">Identity proves the caller. KYE<span class="tm">™</span> proves the authority of the action.</strong> Agent-identity layers &mdash; enterprise meshes like Uber's, agent-identity products, runtime tool-call guards &mdash; establish <em>who</em> and <em>what</em>. KYE<span class="tm">™</span> is the layer above: it resolves <em>whether</em> the action had authority, and seals the proof. It consumes their identity and audit signals as inputs to Action Admissibility<span class="tm">™</span> &mdash; it does not compete at their altitude.
+    </div>
+  </div>
+</section>
+
+<section id="governed-research" class="section" aria-labelledby="h-gres" style="padding:48px 0">
+  <div class="container">
+    <span class="eyebrow">KYE Governed Research Rail<span class="tm">™</span> &middot; publisher of authority</span>
+    <h2 id="h-gres" class="h-section">Research you can <span class="accent">replay-verify</span> &mdash; not assert-and-trust.</h2>
+    <p class="lede">KYE Protocol<span class="tm">™</span> publishes governed AI research held to the same bar as a regulated decision: every claim traces to a pinned source, every edition is sealed and Ed25519-signed over the published keys, and any reader can verify the seal offline. Subscribe to the editions that match your sector and role &mdash; the categories are drawn live from the canonical report matrix, never a hand-kept list.</p>
+    <div class="hero-cta" style="margin-top:18px">
+      <button type="button" class="btn btn-primary" data-report-subscribe-open><span class="ms" aria-hidden="true">mark_email_read</span> Subscribe to governed research</button>
+      <a class="btn btn-secondary" href="library.html"><span class="ms" aria-hidden="true">menu_book</span> Browse the report library</a>
+    </div>
+  </div>
+</section>
+
+<section id="report-gallery" class="section report-gallery-section" aria-labelledby="h-report-gallery">
+  <div class="container">
+    <span class="eyebrow" style="display:block;margin-bottom:8px">Sample reports &middot; verify the signature yourself</span>
+    <h2 id="h-report-gallery" class="h-section">One protocol &middot; <span class="accent">ten stakeholder views.</span></h2>
+    <p style="color:var(--text-muted);max-width:780px;font-size:var(--type-16)">Pick a stakeholder tab. Each tabpanel is one unified <code>kye.report.v1</code> executive summary &mdash; verdict-first, role-specific findings, signature-covered bytes. Auditors verify the signature offline with the published <code>assembler_kid</code> public key. No portal log-in.</p>
+    <div class="report-tabs" id="report-tabs">
+      <div class="report-tabs-strip" role="tablist" aria-label="Sample reports by stakeholder role">
+        <button type="button" role="tab" id="rtab-dpo" aria-controls="rpanel-dpo" aria-selected="true" tabindex="0" class="report-tab" style="--report-accent:var(--app)">
+          <span class="ms" aria-hidden="true">privacy_tip</span><span>DPO</span>
+        </button>
+        <button type="button" role="tab" id="rtab-ciso" aria-controls="rpanel-ciso" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--accent-2)">
+          <span class="ms" aria-hidden="true">shield</span><span>CISO</span>
+        </button>
+        <button type="button" role="tab" id="rtab-board" aria-controls="rpanel-board" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--jurisdiction)">
+          <span class="ms" aria-hidden="true">corporate_fare</span><span>Board</span>
+        </button>
+        <button type="button" role="tab" id="rtab-auditor" aria-controls="rpanel-auditor" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--template)">
+          <span class="ms" aria-hidden="true">fact_check</span><span>Auditor</span>
+        </button>
+        <button type="button" role="tab" id="rtab-regulator" aria-controls="rpanel-regulator" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--sector)">
+          <span class="ms" aria-hidden="true">gavel</span><span>Regulator</span>
+        </button>
+        <button type="button" role="tab" id="rtab-partner" aria-controls="rpanel-partner" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--adopter)">
+          <span class="ms" aria-hidden="true">handshake</span><span>Partner</span>
+        </button>
+        <button type="button" role="tab" id="rtab-consultant" aria-controls="rpanel-consultant" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--template)">
+          <span class="ms" aria-hidden="true">groups</span><span>Consultant</span>
+        </button>
+        <button type="button" role="tab" id="rtab-customer" aria-controls="rpanel-customer" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--accent-2)">
+          <span class="ms" aria-hidden="true">verified_user</span><span>Customer</span>
+        </button>
+        <button type="button" role="tab" id="rtab-general-counsel" aria-controls="rpanel-general-counsel" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--adopter)">
+          <span class="ms" aria-hidden="true">balance</span><span>General Counsel</span>
+        </button>
+        <button type="button" role="tab" id="rtab-dispute-resolution" aria-controls="rpanel-dispute-resolution" aria-selected="false" tabindex="-1" class="report-tab" style="--report-accent:var(--adopter)">
+          <span class="ms" aria-hidden="true">gavel</span><span>Dispute Resolution</span>
+        </button>
+      </div>
+      <div class="report-tabs-panels">
+
+        <div role="tabpanel" id="rpanel-dpo" aria-labelledby="rtab-dpo" class="report-panel" style="--report-accent:var(--app)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">privacy_tip</span>
+            <div>
+              <h3>DPO Report™</h3>
+              <p>What a Data Protection Officer receives from a KYE™ pilot.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> GDPR Art 30 RoPA, Art 28 sub-processor register, and Art 12&ndash;22 data-subject rights are continuously evidenced &mdash; 0 lawful-basis gaps across 47 processing activities, 12 DPIAs current, 1 DSAR closed in 22 days.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Processing inventory</strong> &middot; 47 activities active &middot; 0 missing lawful basis &middot; 12 high-risk DPIA-required (all DPIAs current).</li>
+              <li><strong>Cross-border transfers</strong> &middot; 3 active (US, Canada, Singapore) &middot; each carries a signed <code>kye.lawful_basis.v1</code> envelope citing SCCs + adequacy.</li>
+              <li><strong>DSAR queue</strong> &middot; 1 received &middot; 1 answered &middot; median response 22 days &middot; 0 erasure backlog &middot; every rights-of-data-subject flow audit-chained.</li>
+              <li><strong>Consent records</strong> &middot; 11,247 active &middot; 388 withdrawn &middot; every withdrawal propagated to downstream processors within 24h.</li>
+              <li><strong>Sub-processors</strong> &middot; 18 declared &middot; 0 changes this period &middot; all carry current Art 28 contracts.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/dpo.html">View full DPO report <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-ciso" aria-labelledby="rtab-ciso" class="report-panel is-hidden" style="--report-accent:var(--accent-2)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">shield</span>
+            <div>
+              <h3>CISO Report™</h3>
+              <p>What a Chief Information Security Officer receives from a KYE™ pilot.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> ISO 27001 Statement of Applicability is 93/93 controls operational &mdash; 0 sev-high incidents, 0 stale privileged credentials, 100% fleet at current minor version, DORA Art 28 register synchronised across 18 sub-processors.</p>
+            <ul class="report-panel-findings">
+              <li><strong>SoA coverage</strong> &middot; 93/93 declared controls operational &middot; 4 findings open (2 informational, 2 low) &middot; every finding carries owner + deadline.</li>
+              <li><strong>Incident posture</strong> &middot; 0 sev-high &middot; 0 sev-critical &middot; 7 sev-low (median MTTR 1h12m) &middot; each closed with a signed <code>incident_evidence_pack</code>.</li>
+              <li><strong>Access management</strong> &middot; 1,419 humans &middot; 87 service principals &middot; 0 stale credentials &middot; privileged sessions JIT-elevated only &middot; break-glass triggered 2&times; (both audit-chained).</li>
+              <li><strong>Patch posture</strong> &middot; 100% of fleet at current minor version &middot; CVE backlog 0 critical / 0 high / 3 medium (all within SLA).</li>
+              <li><strong>Third-party risk</strong> &middot; 18 sub-processors &middot; all carry current SOC 2 Type II + ISO 27001 attestations &middot; DORA Art 28 register synchronised.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/ciso.html">View full CISO report <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-board" aria-labelledby="rtab-board" class="report-panel is-hidden" style="--report-accent:var(--jurisdiction)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">corporate_fare</span>
+            <div>
+              <h3>Board Report™</h3>
+              <p>What a Board director receives at the quarterly governance review.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> 14/14 declared regulatory frameworks L3-conforming, 0 material findings, 0 board-reportable incidents, pilot pipeline +18% QoQ &mdash; the protocol is regulator-ready and commercially compounding.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Regulator readiness</strong> &middot; 14/14 frameworks L3-conforming &middot; 0 material findings &middot; MHRA SaMD + EU AI Act Annex IV both green.</li>
+              <li><strong>Incident severity profile</strong> &middot; 0 board-reportable &middot; 0 customer-impacting &middot; 7 internal sev-low (all MTTR &lt; 2h).</li>
+              <li><strong>Commercial</strong> &middot; pilot pipeline +18% QoQ &middot; 4 active enterprise pilots &middot; 2 signed sovereign-AI MoUs (Canada Health + a UK NHS partner).</li>
+              <li><strong>Risk register</strong> &middot; 0 high-tier outstanding &middot; 2 medium-tier under remediation &middot; each carries deadline + owner + flag-gate.</li>
+              <li><strong>Auditor relationship</strong> &middot; 0 open auditor findings &middot; last regulator walkthrough Q1 closed with zero adverse comment.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/board.html">View full Board report <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-auditor" aria-labelledby="rtab-auditor" class="report-panel is-hidden" style="--report-accent:var(--template)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">fact_check</span>
+            <div>
+              <h3>Auditor View</h3>
+              <p>What an external SOC 2 / ISO 27001 auditor receives as the per-control evidence packet.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> SOC 2 Trust Services Criteria CC1 through A1 are operating effectively across the audit window &mdash; 47/47 in-scope controls effective, 2 informational observations, 0 deviations, all evidence retrievable by control ID.</p>
+            <ul class="report-panel-findings">
+              <li><strong>CC1 (Control environment)</strong> &middot; 8/8 controls effective &middot; 1 informational observation (training-completion tracking refinement).</li>
+              <li><strong>CC6 (Logical access)</strong> &middot; 12/12 controls effective &middot; 0 deviations.</li>
+              <li><strong>CC7 (System operations)</strong> &middot; 11/11 controls effective &middot; 1 informational observation (incident classification taxonomy).</li>
+              <li><strong>CC8 (Change management)</strong> &middot; 9/9 controls effective &middot; the &sect;0.2 stub-free CI gate operated continuously across the audit window.</li>
+              <li><strong>A1 (Availability)</strong> &middot; 7/7 controls effective &middot; uptime 99.97% (commitment 99.5%).</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/auditor.html">View full Auditor evidence pack <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-regulator" aria-labelledby="rtab-regulator" class="report-panel is-hidden" style="--report-accent:var(--sector)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">gavel</span>
+            <div>
+              <h3>Regulator Walkthrough™</h3>
+              <p>What an EU AI Act / sectoral regulator receives during an Annex IV inspection.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> Annex IV technical documentation is complete for all 8 high-risk systems, every Article 9&ndash;13 obligation has a signed evidence artefact, and Art 50 disclosures are 100% covered &mdash; the deployer can be inspected today without a portal log-in.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Annex IV technical doc</strong> &middot; 8/8 high-risk systems documented &middot; each carries a Decision Map™ + Evidence Pack™.</li>
+              <li><strong>Art 9 risk management</strong> &middot; per-system risk assessment + mitigation plan, signed and WORM-archived.</li>
+              <li><strong>Art 12 record-keeping</strong> &middot; per-decision logs retained 7 years &middot; object-store immutability enforced (WORM).</li>
+              <li><strong>Art 13 transparency</strong> &middot; all deployer-facing systems carry the disclosure surface (<code>transparency_log.v1</code>).</li>
+              <li><strong>Art 50 &mdash; interaction with natural persons</strong> &middot; 0 missing disclosures &middot; the per-call admissibility envelope confirms.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/regulator.html">View full Regulator walkthrough <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-partner" aria-labelledby="rtab-partner" class="report-panel is-hidden" style="--report-accent:var(--adopter)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">handshake</span>
+            <div>
+              <h3>Partner QBR™</h3>
+              <p>What a KYE™ channel partner receives at the quarterly business review.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> The partnership is producing &mdash; 7 active pilots, 4 advanced to PoC, 1 closed-won at $612k attributed ARR, 12 consultants L2+ certified, 0 deal-collision findings.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Pipeline</strong> &middot; 7 active pilots &middot; 4 advanced to PoC &middot; 1 closed-won &middot; $612k attributed ARR.</li>
+              <li><strong>Certification</strong> &middot; 12 consultants L2+ certified &middot; 3 currently in L3 training &middot; 2 certification renewals due this quarter.</li>
+              <li><strong>Co-sell hygiene</strong> &middot; 3 accounts properly registered &middot; 0 deal-collision findings &middot; 0 attribution disputes.</li>
+              <li><strong>MSA compliance</strong> &middot; 0 findings &middot; every engagement scoped via a signed SoW envelope &middot; sub-processor list current.</li>
+              <li><strong>Portal posture</strong> &middot; MFA 100% &middot; 0 stale credentials &middot; 0 unauthorised access attempts.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/partner.html">View full Partner QBR <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-consultant" aria-labelledby="rtab-consultant" class="report-panel is-hidden" style="--report-accent:var(--template)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">groups</span>
+            <div>
+              <h3>Consultant Engagement™</h3>
+              <p>What a certified KYE™ consultant receives as their quarterly portfolio summary.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> The portfolio is healthy &mdash; 18 active engagements, 92% billable utilisation, 0 high-tier risk, L3 certification current, every Approval Brief™ client- and consultant-signed and WORM-archived.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Active engagements</strong> &middot; 18 &middot; 3 closed this quarter &middot; 1 escalated to L3.</li>
+              <li><strong>Utilisation</strong> &middot; 92% billable &middot; 8% training/admin &middot; within target band.</li>
+              <li><strong>Portfolio risk</strong> &middot; 0 high-tier &middot; 1 medium-tier (mitigation plan signed) &middot; 14 low-tier.</li>
+              <li><strong>Certifications</strong> &middot; L3 current &middot; L4 in-progress (75% complete) &middot; no expiry events this quarter.</li>
+              <li><strong>Approval Briefs™ delivered</strong> &middot; 4 &middot; each signed by client + consultant &middot; all archived in WORM.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/consultant.html">View full Consultant engagement <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-customer" aria-labelledby="rtab-customer" class="report-panel is-hidden" style="--report-accent:var(--accent-2)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">verified_user</span>
+            <div>
+              <h3>Customer Trust Report™</h3>
+              <p>What a buyer receives every month as proof their SLA + per-decision guarantees held.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> Every contractual guarantee held &mdash; 99.97% availability vs 99.5% commitment, p95 latency 38ms, 14.8M decisions each with a signed evidence pack a buyer's auditor can verify offline.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Availability</strong> &middot; 99.97% measured &middot; 99.5% committed &middot; 4 brief planned-maintenance windows (all pre-notified).</li>
+              <li><strong>Latency</strong> &middot; p50 11.2ms &middot; p95 38ms &middot; p99 71ms &middot; within commitment band.</li>
+              <li><strong>Decision volume</strong> &middot; 14.8M decisions &middot; 0 manual override &middot; 8,402 <code>require_approval</code> flows resolved.</li>
+              <li><strong>Data residency</strong> &middot; 0 breaches &middot; all EU-tenant data stayed in EU region &middot; every cross-border carries a signed envelope.</li>
+              <li><strong>Per-decision evidence</strong> &middot; 14.8M signed evidence packs &middot; all public-key verifiable offline.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/customer.html">View full Customer trust report <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-general-counsel" aria-labelledby="rtab-general-counsel" class="report-panel is-hidden" style="--report-accent:var(--adopter)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">balance</span>
+            <div>
+              <h3>General Counsel Report™</h3>
+              <p>What a General Counsel receives as proof the agent estate is contractually defensible.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> Every one of 14.8M agent actions traces back to a named human principal &mdash; 0 orphan actions, 0 out-of-scope actions, every subpoena answered with a signed Evidence Pack™ within 24h, 2 of 3 cases settled pre-litigation.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Delegation chain integrity</strong> &middot; 14.8M agent actions &middot; 14.8M with traceable delegation back to a named human principal &middot; 0 orphan actions.</li>
+              <li><strong>Purpose scope compliance</strong> &middot; 4,711 actions attenuated to a narrower scope than the parent delegation allowed (correct) &middot; 0 actions exceeded scope.</li>
+              <li><strong>Revocation propagation</strong> &middot; 12 revocations issued &middot; all propagated to live agents within 8s p95 &middot; 1 dispute traced to revocation lag (resolved, see Dispute #2026-Q2-04).</li>
+              <li><strong>Subpoena response time</strong> &middot; 3 subpoenas received Q2 &middot; all 3 answered with a signed Evidence Pack™ within 24h &middot; 2 settled pre-litigation (signed packs accepted by counterparty counsel).</li>
+              <li><strong>Jurisdiction binding</strong> &middot; 0 cross-border data movements without a signed cross-border-evidence envelope &middot; 100% EU-resident data stayed in EU.</li>
+              <li><strong>Insurance posture</strong> &middot; all 4 active AI E&amp;O policies recognise the Evidence Pack™ as in-scope proof under &sect;V (Insured Event Demonstration).</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/general-counsel.html">View full General Counsel report <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="rpanel-dispute-resolution" aria-labelledby="rtab-dispute-resolution" class="report-panel is-hidden" style="--report-accent:var(--adopter)">
+          <header class="report-panel-header">
+            <span class="ms report-panel-icon" aria-hidden="true">gavel</span>
+            <div>
+              <h3>Dispute Resolution Pack™</h3>
+              <p>What a litigator or insurer receives when one agent decision becomes a $1M question.</p>
+            </div>
+          </header>
+          <div class="report-panel-body">
+            <p class="report-panel-verdict"><strong>Verdict:</strong> The counterparty's agent-impersonation claim is refuted on the bytes &mdash; decision <code>kye:decision:01HZAQX-procure-q2-07</code> carries a verifiable authority chain back to the named CFO, a matched purpose-permission, an unchanged supplier IBAN, and a settlement signed in 48h with &euro;0 legal cost above retainer.</p>
+            <ul class="report-panel-findings">
+              <li><strong>Decision identified</strong> &middot; <code>kye:decision:01HZAQX-procure-q2-07</code> &middot; timestamp 2026-04-18T14:22:11Z &middot; agent <code>kye:agent:acme:procurement-bot-v2</code>.</li>
+              <li><strong>Authority chain</strong> &middot; agent &rarr; delegation <code>kye:delegation:01HZA22-cfo</code> &rarr; human principal <code>kye:human:acme:cfo-priya-shah</code> &middot; all 3 signatures verifiable against published JWKS.</li>
+              <li><strong>Purpose permission</strong> &middot; <code>kye:purpose-permission:acme:supplier-payment:eur-100k-500k</code> &middot; matched &middot; scope respected.</li>
+              <li><strong>Supplier identifier check</strong> &middot; <code>kye:entity:supplier:counterparty-bv</code> &middot; matched the human-approved supplier list at decision time &middot; NO substitution.</li>
+              <li><strong>Bank account</strong> &middot; IBAN matches the value on file in <code>kye:entity:supplier:counterparty-bv</code> at decision time &middot; signed audit-chain entry confirms no change in the 90 days before the payment.</li>
+              <li><strong>Result</strong> &middot; counterparty's claim of agent-impersonation refuted by chain &middot; settlement letter signed within 48h &middot; &euro;0 legal cost above retainer &middot; 0 discovery cost.</li>
+            </ul>
+            <div class="report-panel-signature">
+              <span class="ms" aria-hidden="true">verified</span>
+              <span><strong>Signature-covered:</strong> Ed25519 over RFC 8785. Verify offline with the published <code>assembler_kid</code> public key.</span>
+            </div>
+            <a class="report-panel-cta" href="stakeholders/example-reports/dispute-resolution.html">View full Dispute Resolution pack <span class="ms" aria-hidden="true">arrow_forward</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <p class="lede" style="margin-top:20px;text-align:center">New for legal teams: <a href="sectors/legal.html">explore the Legal sector page</a> &mdash; agent-as-contracting-party + UNCITRAL MLES + FRE 901 + GDPR Art 22 crosswalk, all answered by one signed Evidence Pack<span class="tm">™</span>.</p>
+  </div>
+</section>
+
 <section id="property-strip" class="section property-strip-section" aria-labelledby="h-property-strip" style="padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)">
   <div class="container">
     <span class="eyebrow" style="display:block;text-align:center;margin-bottom:8px">Built for trust and scale &middot; every property below is a shipped surface, not a promise</span>
     <h2 id="h-property-strip" class="visually-hidden" style="position:absolute;left:-9999px">KYE Protocol™ first-class properties</h2>
     <div class="property-grid" data-stagger style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:8px">
-      <div class="property-pill" title="Every privileged action runs through the Decision Engine + Purpose Engine; deny-by-default; §0.3 audit emission on every verdict"><span class="ms" style="color:var(--accent)">verified_user</span><b>Governance-first</b><span>Every action runs the Decision + Purpose engines</span></div>
-      <div class="property-pill" title="258 JSON schemas in private/specs/schemas/; every public artefact validates against one"><span class="ms" style="color:var(--accent)">schema</span><b>Schema-first</b><span>258 canonical JSON schemas</span></div>
+      <div class="property-pill" title="Every privileged action runs through the Decision Engine + Purpose Engine; deny-by-default; audit emission on every verdict"><span class="ms" style="color:var(--accent)">verified_user</span><b>Governance-first</b><span>Every action runs the Decision + Purpose engines</span></div>
+      <div class="property-pill" title="258 JSON schemas in internal; every public artefact validates against one"><span class="ms" style="color:var(--accent)">schema</span><b>Schema-first</b><span>258 canonical JSON schemas</span></div>
       <div class="property-pill" title="11 OpenAPI rail specs + core + extensions; every endpoint declared before it ships"><span class="ms" style="color:var(--accent)">api</span><b>API-first</b><span>11 OpenAPI rails + core</span></div>
       <div class="property-pill" title="The whole protocol is designed for AI-native systems: AI agents acting through delegated authority, not humans logging in"><span class="ms" style="color:var(--accent)">auto_awesome</span><b>AI-first</b><span>Built for AI-native systems</span></div>
-      <div class="property-pill" title="tenant_id column on every D1 table; api_keys resolve tenant; tenant_entitlements gate every privileged op"><span class="ms" style="color:var(--accent)">groups</span><b>Multitenant</b><span>Per-tenant scope on every row</span></div>
-      <div class="property-pill" title="§0.2 no-stubs / no-placeholders / no-mocks — CI gate proves 0 violations across public + private/runtime"><span class="ms" style="color:var(--accent)">verified</span><b>Production-grade</b><span>§0.2 no-stubs gate &middot; 0 violations</span></div>
-      <div class="property-pill" title="§0.4 deny-by-default; dual-channel sign-off on irreversibles; Ed25519 signing kid registry; Replay-Proof™ derivable from public keys alone"><span class="ms" style="color:var(--accent)">account_balance</span><b>Banking-grade</b><span>§0.4 dual-channel &middot; public-key replay</span></div>
-      <div class="property-pill" title="19 framework mappings: SOC 2, ISO 27001, ISO 42001, EU AI Act, DORA, FCA OpRes, NIST CSF, NIST AI RMF, PCI DSS, PSD2, GDPR, HIPAA, FedRAMP, BCBS-239, SR 11-7, NIS2, ISO 23894, EBA GL 2019-02, NIST 800-207"><span class="ms" style="color:var(--accent)">gavel</span><b>100% Framework Mappings</b><span>19 frameworks &middot; OSCAL exporter</span></div>
+      <div class="property-pill" title="tenant_id column on every datastore table; api_keys resolve tenant; tenant_entitlements gate every privileged op"><span class="ms" style="color:var(--accent)">groups</span><b>Multitenant</b><span>Per-tenant scope on every row</span></div>
+      <div class="property-pill" title="Single canonical jurisdictions registry (internal) — 8 stage-A jurisdictions (uk · us · eu · gulf · canada · public-sector · global · international). Every SKU, framework, agent, evidence pack and data-use manifest declares its jurisdiction. Cross-border calls emit a signed lawful-basis envelope (GDPR Art. 44-49 mechanism) automatically — transfer-impact assessment IS the evidence pack."><span class="ms" style="color:var(--accent)">public</span><b>Jurisdiction-aware</b><span>8 jurisdictions &middot; cross-border evidence automatic</span></div>
+      <div class="property-pill" title="No stubs / no placeholders / no mocks — CI gate proves 0 violations across public + internal"><span class="ms" style="color:var(--accent)">verified</span><b>Production-grade</b><span>No-stubs gate &middot; 0 violations</span></div>
+      <div class="property-pill" title="Deny-by-default; dual-channel sign-off on irreversibles; Ed25519 signing kid registry; Replay-Proof™ derivable from public keys alone"><span class="ms" style="color:var(--accent)">account_balance</span><b>Banking-grade</b><span>Dual-channel &middot; public-key replay</span></div>
+      <div class="property-pill" title="164 framework mappings: SOC 2, ISO 27001, ISO 42001, EU AI Act, DORA, FCA OpRes, NIST CSF, NIST AI RMF, PCI DSS, PSD2, GDPR, HIPAA, FedRAMP, BCBS-239, SR 11-7, NIS2, ISO 23894, EBA GL 2019-02, NIST 800-207"><span class="ms" style="color:var(--accent)">gavel</span><b>100% Framework Mappings</b><span>19 frameworks &middot; OSCAL exporter</span></div>
     </div>
     <details class="property-strip-more" style="margin-top:12px">
       <summary class="property-strip-more-summary" style="cursor:pointer;text-align:center;font-size:var(--type-13);font-weight:600;color:var(--text-muted);padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);transition:border-color .15s,color .15s;display:inline-block">Show the other 21 first-class properties &rarr;</summary>
@@ -599,20 +1615,20 @@
       <div class="property-pill" title="19 SKUs in the canonical commercial manifest; closed registration; CI gate enforces"><span class="ms" style="color:var(--accent)">receipt_long</span><b>SKU-first</b><span>19 canonical SKUs</span></div>
       <div class="property-pill" title="16 governed agents (onboarding, audit pilot, DSAR evidence, commercial lifecycle, …) each with a kill-switch endpoint"><span class="ms" style="color:var(--accent)">smart_toy</span><b>Agent-first</b><span>16 governed agents</span></div>
       <div class="property-pill" title="74 GitHub Actions workflows; PR-based ops; every privileged change reviewed at PR time"><span class="ms" style="color:var(--accent)">hub</span><b>GitHub-first</b><span>74 CI/CD workflows</span></div>
-      <div class="property-pill" title="53 Cloudflare Workers + 2 D1 databases + 15 R2 buckets + 10 queues + KV + 10 Pages projects"><span class="ms" style="color:var(--accent)">cloud</span><b>Cloudflare-native</b><span>Workers + D1 + R2 + Queues</span></div>
+      <div class="property-pill" title="53 edge runtimes + structured datastore + object store + message queues — fully managed serverless edge"><span class="ms" style="color:var(--accent)">cloud</span><b>Edge-native</b><span>Serverless edge runtime</span></div>
       <div class="property-pill" title="No VMs, no containers, no servers — 100% serverless edge runtime"><span class="ms" style="color:var(--accent)">bolt</span><b>Serverless</b><span>Zero VMs &middot; zero containers</span></div>
       <div class="property-pill" title="10 canonical engines + 16 agents + 18 widgets — composable building blocks; service-binding fan-out"><span class="ms" style="color:var(--accent)">extension</span><b>Composable</b><span>10 engines &middot; 16 agents &middot; 18 widgets</span></div>
-      <div class="property-pill" title="Cloudflare edge-deployed globally; D1 + R2 + Queues are managed; auto-scales per isolate"><span class="ms" style="color:var(--accent)">trending_up</span><b>Scaleable</b><span>Global edge &middot; auto-scale</span></div>
+      <div class="property-pill" title="Edge-deployed globally; structured datastore + object store + queues are managed; auto-scales per isolate"><span class="ms" style="color:var(--accent)">trending_up</span><b>Scaleable</b><span>Global edge &middot; auto-scale</span></div>
       <div class="property-pill" title="Clerk OIDC + mTLS + admin RBAC; tenant-scoped queries; scoped CSP; HSTS; X-Frame-Options DENY"><span class="ms" style="color:var(--accent)">corporate_fare</span><b>Enterprise-grade</b><span>OIDC &middot; mTLS &middot; RBAC &middot; CSP-strict</span></div>
       <div class="property-pill" title="kye-oscal-exporter + kye-conformance-runner — own compliance engine ships the attestation artefacts"><span class="ms" style="color:var(--accent)">policy</span><b>Own Compliance Engine</b><span>OSCAL exporter &middot; Conformance runner</span></div>
       <div class="property-pill" title="Decision Engine + Purpose Engine + Entitlements Agent + Edge Arbiter + requireEntitlement() — own governance engine live on the public perimeter"><span class="ms" style="color:var(--accent)">shield</span><b>Own Governance Engine</b><span>Live on the public perimeter</span></div>
-      <div class="property-pill" title="§30 WORM: 18 BEFORE DELETE / BEFORE UPDATE triggers on append-only D1 tables; R2 Object Lock COMPLIANCE mode with retain-until policy"><span class="ms" style="color:var(--accent)">lock</span><b>Immutable Audit (WORM)</b><span>D1 triggers &middot; R2 Object Lock</span></div>
+      <div class="property-pill" title="WORM: 18 structural triggers on append-only tables; object-store immutability (COMPLIANCE retention) with retain-until policy"><span class="ms" style="color:var(--accent)">lock</span><b>Immutable Audit (WORM)</b><span>structural triggers &middot; object-store immutability</span></div>
       <div class="property-pill" title="43 patent claim families filed or drafted across UK/EU/US/AU jurisdictions; runtime artefacts under continuous claim audit"><span class="ms" style="color:var(--accent)">workspace_premium</span><b>Patent-secured</b><span>43 claim families &middot; UK/EU/US/AU</span></div>
       <div class="property-pill" title="Data Classification Engine — six-element lattice (public / internal / confidential / restricted / top_secret / special_category) with GDPR Art. 9 detection, Ed25519-signed assignments, WORM persistence, runtime floor-gate composable with Rules Engine"><span class="ms" style="color:var(--accent)">labels</span><b>Data Classification</b><span>6-element lattice &middot; GDPR Art. 9</span></div>
-      <div class="property-pill" title="Risk Engine — five-tier EU AI Act-aligned vocabulary (minimal / limited / high / unacceptable / prohibited) + deterministic 0..100 score + per-framework floors (DORA, GDPR, NIST AI RMF, ISO 42001, FCA OpRes, PCI DSS, SOX) + framework_floor_dominates precedence + prohibited-tier hard-stop"><span class="ms" style="color:var(--accent)">crisis_alert</span><b>Risk Engine</b><span>5 tiers &middot; 8-framework floor map</span></div>
-      <div class="property-pill" title="KYE Native Search Engine™ — signed result envelopes replayable offline from per-tenant public keys. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">search</span><b>KYE Native Search&trade;</b><span>Signed result envelope</span></div>
-      <div class="property-pill" title="KYE Memory Engine™ — classification-coupled retention; per-record signed receipts. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">memory</span><b>KYE Memory Engine&trade;</b><span>Retention-bounded</span></div>
-      <div class="property-pill" title="KYE Reporting Engine™ — per-framework compliance report synthesis; signed report envelope; opt-in auto-delivery. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">summarize</span><b>KYE Reporting Engine&trade;</b><span>Per-framework reports</span></div>
+      <div class="property-pill" title="Risk Engine — five-tier EU AI Act-aligned vocabulary (minimal / limited / high / unacceptable / prohibited) + 0..100 score + per-framework floors (DORA, GDPR, NIST AI RMF, ISO 42001, FCA OpRes, PCI DSS, SOX). Precedence ordering is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">crisis_alert</span><b>Risk Engine</b><span>5 tiers &middot; 8-framework floor map</span></div>
+      <div class="property-pill" title="KYE Native Search Engine™ — signed result envelopes replayable offline from per-tenant public keys. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">search</span><b>KYE Native Search™</b><span>Signed result envelope</span></div>
+      <div class="property-pill" title="KYE Memory Engine™ — classification-coupled retention; per-record signed receipts. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">memory</span><b>KYE Memory Engine™</b><span>Retention-bounded</span></div>
+      <div class="property-pill" title="KYE Reporting Engine™ — per-framework compliance report synthesis; signed report envelope; opt-in auto-delivery. Mechanism is part of the patent track and is not disclosed in this repository."><span class="ms" style="color:var(--accent)">summarize</span><b>KYE Reporting Engine™</b><span>Per-framework reports</span></div>
       </div>
     </details>
   </div>
@@ -762,8 +1778,20 @@
   .kye-wow-panel {
     padding: 22px 28px;
     display: none;
+    border-radius: 12px;
+    border-left: 4px solid var(--line);
   }
   .kye-wow-panel[data-active] { display: block; }
+  .kye-wow-panel[data-panel="without"] {
+    border-left-color: var(--danger);
+    background: color-mix(in srgb, var(--danger) 6%, var(--surface));
+  }
+  .kye-wow-panel[data-panel="without"] .kye-wow-h { color: var(--danger); }
+  .kye-wow-panel[data-panel="with"] {
+    border-left-color: var(--success);
+    background: color-mix(in srgb, var(--success) 7%, var(--surface));
+  }
+  .kye-wow-panel[data-panel="with"] .kye-wow-h { color: var(--success); }
   .kye-wow-h {
     font-size: clamp(18px, 2.2vw, 22px);
     font-weight: 700;
@@ -788,10 +1816,10 @@
     <div class="kye-wow" data-kye-wow>
       <div class="kye-wow-tabs" role="tablist" aria-label="Auditing AI agents — without vs with KYE Protocol">
         <button type="button" class="kye-wow-tab" role="tab" data-target="without" aria-pressed="true" id="h-ba">
-          <span class="ms" aria-hidden="true">history_toggle_off</span> Without KYE&trade;
+          <span class="ms" aria-hidden="true">history_toggle_off</span> Without KYE™
         </button>
         <button type="button" class="kye-wow-tab" role="tab" data-target="with" aria-pressed="false">
-          <span class="ms" aria-hidden="true">verified</span> With KYE Protocol&trade;
+          <span class="ms" aria-hidden="true">verified</span> With KYE Protocol™
         </button>
       </div>
       <div class="kye-wow-panel" data-panel="without" data-active>
@@ -800,7 +1828,7 @@
       </div>
       <div class="kye-wow-panel" data-panel="with">
         <h3 class="kye-wow-h">3 days. One signed evidence pack.</h3>
-        <p class="kye-wow-b">The auditor fetches one URL, verifies the signature with public keys, replays every decision, and maps it to 289 controls across 13 frameworks.</p>
+        <p class="kye-wow-b">The auditor fetches one URL, verifies the signature with public keys, replays every decision, and maps it to 289 controls across <span data-canonical-count="frameworks">164</span> frameworks.</p>
       </div>
     </div>
   </div>
@@ -814,17 +1842,17 @@
      from the CTA and from the drawer Protocol group). -->
 <section id="why-kye" class="section alt" aria-labelledby="h-why-kye">
   <div class="container">
-    <span class="eyebrow">Why KYE&trade;</span>
-    <h2 id="h-why-kye" class="h-section">From KYX to KYE&trade;. <span class="accent">From categories to a protocol.</span></h2>
-    <p class="lede">KYC, KYB and KYA verify categories of actors. KYE&trade; governs entities capable of action.</p>
+    <span class="eyebrow">Why KYE™</span>
+    <h2 id="h-why-kye" class="h-section">From KYX to KYE™. <span class="accent">From categories to a protocol.</span></h2>
+    <p class="lede">KYC, KYB and KYA verify categories of actors. KYE™ governs entities capable of action.</p>
     <ol class="kyx-ladder" aria-label="From category verification to entity governance">
       <li><strong>KYC</strong> verifies the <em>customer</em>. A human, at onboarding.</li>
       <li><strong>KYB</strong> verifies the <em>business</em>. A legal entity, at onboarding.</li>
       <li><strong>KYA</strong> verifies the <em>agent</em>. A single AI agent, at the moment it is registered.</li>
       <li><strong>KYX</strong> generalises the pattern. Verify any new category.</li>
-      <li><strong>KYE&trade;</strong> &mdash; <em>govern</em> any entity capable of delegated action. Runtime, signed, replayable.</li>
+      <li><strong>KYE™</strong> &mdash; <em>govern</em> any entity capable of delegated action. Runtime, signed, replayable.</li>
     </ol>
-    <p>Once AI agents, tools, workflows and APIs act through delegated authority chains at machine speed, governance cannot remain a post-facto stitching of IAM, OAuth, SIEM logs and GRC systems. KYE Protocol&trade; provides the runtime authority and evidence layer for delegated AI actions &mdash; one signed delegation chain, one Decision Map&trade;, one Evidence Pack&trade;, one Replay Proof&trade; &mdash; under a single open contract.</p>
+    <p>Once AI agents, tools, workflows and APIs act through delegated authority chains at machine speed, governance cannot remain a post-facto stitching of IAM, OAuth, SIEM logs and GRC systems. KYE Protocol™ provides the runtime authority and evidence layer for delegated AI actions &mdash; one signed delegation chain, one Decision Map™, one Evidence Pack™, one Replay Proof™ &mdash; under a single open contract.</p>
     <div class="hero-cta" style="margin-top:14px">
       <a class="btn btn-primary" href="thesis.html"><span class="ms">menu_book</span> Read the full thesis &rarr;</a>
       <a class="btn btn-secondary" href="protocol.html"><span class="ms">architecture</span> Read the protocol</a>
@@ -833,7 +1861,7 @@
 </section>
 
 <details class="home-fold" id="home-fold-protocol">
-<summary class="home-fold-summary"><span class="ms" aria-hidden="true">expand_more</span> Tell me more about KYE Protocol&trade;</summary>
+<summary class="home-fold-summary"><span class="ms" aria-hidden="true">expand_more</span> Tell me more about KYE Protocol™</summary>
 
 <section id="simulate-before-action" class="section alt" aria-labelledby="h-sba">
   <div class="container">
@@ -857,17 +1885,116 @@
 
 <section id="consultants" class="section alt" aria-labelledby="h-cons">
   <div class="container">
-    <span class="hero-pill"><span class="dot"></span> KYE Consultant Programme™ &middot; multiply your governance practice</span>
+    <span class="hero-pill"><span class="dot"></span> KYE Consultant Program™ &middot; multiply your governance practice</span>
     <h2 id="h-cons" class="h-section" style="margin-top:14px">Offer KYE™ to your clients &mdash; <span class="accent">without rebuilding the substrate.</span></h2>
     <p class="lede">If you advise on AI governance, data privacy, or security, you bring the regulator credibility. KYE™ brings the cryptographically-signed substrate. Together your clients get evidence-grade governance in weeks, not the 12 months it takes to build from scratch. The KYE Consultant Toolkit™, a multi-tenant console, signed attribution on every action, and a public marketplace listing &mdash; for CISO, DPO, and AI-governance practices.</p>
     <div class="cn-quick" style="margin-top:14px">
-      <a href="solutions/consultants.html" class="cn-pill"><span class="ms">groups</span> Consultant Programme™</a>
+      <a href="solutions/consultants.html" class="cn-pill"><span class="ms">groups</span> Consultant Program™</a>
       <a href="marketplace/consultants.html" class="cn-pill"><span class="ms">storefront</span> Consultant Marketplace™</a>
     </div>
   </div>
 </section>
 
-<section id="adopt" class="section" aria-labelledby="h-adopt">
+<!-- ============================================================
+     PROGRAMS — surfaces the two flagship participation programs
+     (KYE Sector Pack Foundry™ + Get Certified) on the homepage body.
+     Reuses the canonical cn-card-grid / cn-card / cn-pill / hero-pill
+     components — no competing card or section system (§0).
+     Foundry source-of-truth: /sector-pack-foundry.html.
+     ============================================================ -->
+<section id="programs" class="section" aria-labelledby="h-programs" style="padding:48px 0">
+  <div class="container">
+    <span class="hero-pill"><span class="dot"></span> Programs &middot; build on KYE™ &mdash; or get certified on it</span>
+    <h2 id="h-programs" class="h-section" style="margin-top:14px">Turn your expertise into a <span class="accent">product &mdash; or your team into certified practitioners.</span></h2>
+    <p class="lede">Two ways to go beyond adopting KYE Protocol<span class="tm">™</span>: productise a governance framework you own through the KYE Sector Pack Foundry<span class="tm">™</span>, or get your people formally certified to deploy and operate the protocol.</p>
+    <div class="cn-card-grid" style="margin-top:18px">
+      <a class="cn-card" href="sector-pack-foundry.html">
+        <span class="ms">factory</span>
+        <strong>KYE Sector Pack Foundry<span class="tm">™</span></strong>
+        <span>The productisation rail for expert governance frameworks. Bring the framework you own; we turn it into a KYE-Powered Pack<span class="tm">™</span> on a revenue-share program &mdash; Scout, Build, and Venture tiers.</span>
+      </a>
+      <a class="cn-card" href="sector-pack-foundry/apply.html">
+        <span class="ms">draft</span>
+        <strong>Apply to the Foundry</strong>
+        <span>Qualification-gated, invite-only intake. Eleven questions to assess ownable IP, buyer network, and Pack fit before any commercial conversation.</span>
+      </a>
+      <a class="cn-card" href="certification.html">
+        <span class="ms">verified</span>
+        <strong>Get Certified</strong>
+        <span>Formal KYE Protocol<span class="tm">™</span> certification for practitioners and teams &mdash; signed, verifiable credentials that prove you can deploy and operate the substrate.</span>
+      </a>
+      <a class="cn-card" href="training.html">
+        <span class="ms">school</span>
+        <strong>Training</strong>
+        <span>Structured learning paths that take your team from the fundamentals to deployment-ready &mdash; the on-ramp to certification.</span>
+      </a>
+    </div>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="sector-pack-foundry.html" class="cn-pill"><span class="ms">factory</span> Sector Pack Foundry<span class="tm">™</span></a>
+      <a href="certification.html" class="cn-pill"><span class="ms">verified</span> Get Certified</a>
+    </div>
+  </div>
+</section>
+
+<section id="sovereign-pilots" class="section" aria-labelledby="h-sov-pilots">
+  <div class="container">
+    <span class="eyebrow">Sovereign AI &middot; per-jurisdiction</span>
+    <h2 id="h-sov-pilots" class="h-section">Runtime authority, <span class="accent">jurisdiction-tuned.</span></h2>
+    <p class="lede">Every jurisdiction running a serious AI program is converging on the same expectation: AI must <strong>prove</strong> its authority at runtime, not declare it in a policy. KYE Protocol<span class="tm">™</span> ships per-region reference pages mapping the protocol to the regulators each jurisdiction reads first.</p>
+    <div class="cn-card-grid" style="margin-top:18px">
+      <a class="cn-card" href="sovereign-ai/united-kingdom.html"><span class="ms">policy</span><strong>United Kingdom</strong><span>FCA · PRA · MHRA · NHS DSPT · DSIT · AISI · HAARF.</span></a>
+      <a class="cn-card" href="sovereign-ai/european-union.html"><span class="ms">policy</span><strong>European Union</strong><span>EU AI Act · GDPR · DORA · NIS2 · ISO 42001 · EDPB.</span></a>
+      <a class="cn-card" href="sovereign-ai/gulf.html"><span class="ms">policy</span><strong>Gulf region</strong><span>UAE PDPL · Saudi PDPL/SAMA · Bahrain · Qatar · DIFC · ADGM.</span></a>
+      <a class="cn-card" href="sovereign-ai/public-sector.html"><span class="ms">apartment</span><strong>Public sector</strong><span>ATRS · OECD AI Principles · NIST AI RMF · UK Data Use Act 2025.</span></a>
+    </div>
+    <p style="margin-top:18px;text-align:center;font-size:var(--type-13);color:var(--text-muted)">Plus sector pilots: <a href="clinical-ai.html" style="color:var(--accent-2);font-weight:600">Clinical AI &middot; KYE HAARF Readiness Pilot™</a> &middot; <a href="financial-services.html" style="color:var(--accent-2);font-weight:600">Financial services</a> &middot; <a href="trust-center.html" style="color:var(--accent-2);font-weight:600">Trust Center</a></p>
+  </div>
+</section>
+
+<section id="try-now" class="section" aria-labelledby="h-try-now">
+  <div class="container">
+    <span class="eyebrow">Free, in your IDE, in 60 seconds</span>
+    <h2 id="h-try-now" class="h-section">Try the Authority Finality<span class="tm">™</span> Diagnostic &mdash; <span class="accent">free, signed, replayable.</span></h2>
+    <p class="lede">Run the <strong>free 24-question / 6-lens self-assessment</strong> from any IDE that speaks Claude Code, MCP, or our CLI. Get an unsigned score instantly. Sign up for a free KYE<span class="tm">™</span> account and convert it into a signed <code>kye.report.v1</code> envelope &mdash; auditor-grade, regulator-grade, verifiable offline against our published <a href="/.well-known/jwks.json">JWKS</a>. <strong>3 signed envelopes / month / email</strong> on free tier.</p>
+    <div class="cn-card-grid" style="margin-top:18px">
+      <a class="cn-card" href="diagnostic.html">
+        <span class="ms">checklist</span>
+        <strong>1. Diagnose</strong>
+        <span>24 questions &middot; 6 lenses &middot; 5 bands (Pre-authority &rarr; Authority Finality<span class="tm">™</span> achieved). Free + unsigned in the IDE.</span>
+      </a>
+      <a class="cn-card" href="account-create.html">
+        <span class="ms">vpn_key</span>
+        <strong>2. Get a free key</strong>
+        <span>One email + one organisation name. API key shown ONCE. 3 signed envelopes per calendar month.</span>
+      </a>
+      <a class="cn-card" href="#report-gallery">
+        <span class="ms">picture_as_pdf</span>
+        <strong>3. See the eight views</strong>
+        <span>Same evidence pack &rarr; eight stakeholder-tuned report renderings (CISO, DPO, Auditor, Board, Regulator, Customer, Partner, Consultant). All linked above.</span>
+      </a>
+    </div>
+    <div class="cn-card-grid" style="margin-top:18px">
+      <a class="cn-card" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/kye-claude-code-plugin">
+        <span class="ms">extension</span>
+        <strong>Claude Code plugin</strong>
+        <span><code>/kye:diagnose</code> &middot; <code>/kye:score</code> &middot; <code>/kye:report</code> &middot; <code>/kye:verify</code> &middot; <code>/kye:framework-map</code>. Apache 2.0.</span>
+      </a>
+      <a class="cn-card" href="https://github.com/KYE-Protocol/app/tree/main/public/oss/kye-mcp-server">
+        <span class="ms">hub</span>
+        <strong>MCP server</strong>
+        <span>One server &rarr; Claude Desktop, Cursor, Windsurf, Cline, Zed. Same five tools. Apache 2.0.</span>
+      </a>
+      <a class="cn-card" href="compliance/nist-800-53-hub.html">
+        <span class="ms">device_hub</span>
+        <strong>NIST 800-53 Rev 5 hub</strong>
+        <span><span data-canonical-count="frameworks">164</span> frameworks crosswalk INTO one canonical taxonomy. <em>"Do you map to X?"</em> = one hop, deterministic.</span>
+      </a>
+    </div>
+    <p class="lede" style="margin-top:14px">When you're ready to <strong>close</strong> the gaps the diagnostic finds (not just measure them): <a href="pilot-apply.html?sku=KYE-DISCOVERY-001">apply for a paid pilot</a> &mdash; unlimited signed envelopes + the runtime that turns gaps into enforced policy.</p>
+  </div>
+</section>
+
+<section id="adopt" class="section alt" aria-labelledby="h-adopt">
   <div class="container">
     <span class="eyebrow">Adopt KYE™ incrementally</span>
     <h2 id="h-adopt" class="h-section">Six rungs &mdash; <span class="accent">you pick how far you go.</span></h2>
@@ -887,7 +2014,7 @@
   <div class="container">
     <span class="eyebrow">Built above your existing stack</span>
     <h2 id="h-stack" class="h-section">Eleven read-only Stack Bindings &mdash; <span class="accent">no migration required.</span></h2>
-      <p class="lede">You get a canonical, signed projection of Eleven read-only Stack Bindings &mdash; no migration required — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
     <div class="cn-card-grid" style="margin-top:18px">
       <div class="cn-card"><span class="ms">vpn_key</span><strong>IAM / SSO</strong><span>Okta, Entra ID, Ping, Auth0, Keycloak</span></div>
       <div class="cn-card"><span class="ms">key</span><strong>OAuth / OIDC</strong><span>Scopes, tokens, claims, refresh chains</span></div>
@@ -909,7 +2036,7 @@
   <div class="container">
     <span class="eyebrow">Why this exists</span>
     <h2 id="h-why" class="h-section">AI-agent accountability is now a <span class="accent">board-level liability</span>.</h2>
-      <p class="lede">You get a canonical, signed projection of AI-agent accountability is now a board-level liability — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
     <div class="vl-grid" style="grid-template-columns:1fr 1fr;gap:14px;margin-top:14px">
       <div class="vl-card"><h4>The gap</h4><p>An AI agent calls five services with five different identities. Stop signals don&rsquo;t cross system boundaries. Auditors can&rsquo;t reconstruct what happened. Regulators (EU AI Act, DORA, NIS2, PSD3, ISO 42001, NIST AI RMF) want a <em>chain of authority</em> &mdash; not an OAuth token.</p></div>
       <div class="vl-card"><h4>The contract</h4><p>One URN format. One delegation chain. One decision vocabulary. One cascading bus. One signed proof. The same answer in every system to <em>who acted, on whose behalf, with what authority, under what scope, with what evidence?</em></p></div>
@@ -1004,7 +2131,8 @@
       <a href="discoverability.html" class="btn btn-secondary"><span class="ms">search</span> Discoverability Profile™</a>
     </div>
 
-    <script data-cfasync="false" src="assets/index-tabs.js?v=1779503354" defer></script>
+    <script data-cfasync="false" src="assets/index-tabs.js?v=1781900000" defer></script>
+    <script data-cfasync="false" src="assets/report-tabs.js?v=1781900000" defer></script>
   </div>
 </section>
 
@@ -1015,7 +2143,7 @@
     <h2 id="h-iam" class="h-section">Why IAM is not enough for <span class="accent">agentic systems</span>.</h2>
     <p class="lede">IAM answers <em>who logged in</em>. Agentic systems require a deeper runtime question: <em>what was actually acting through the chain?</em></p>
     <div class="vl-grid" style="grid-template-columns:1fr 1fr;gap:14px;margin-top:14px">
-      <div class="vl-card" style="border-left:3px solid #8E24AA">
+      <div class="vl-card" style="border-left:3px solid var(--connector)">
         <h4>IAM asks</h4>
         <p>Who logged in? What permissions were assigned at issuance?</p>
       </div>
@@ -1032,7 +2160,7 @@
   <div class="container">
     <span class="eyebrow">KYE™ does &middot; does not</span>
     <h2 id="h-ddn" class="h-section">Honest about the boundary.</h2>
-      <p class="lede">You get a canonical, signed projection of Honest about the boundary — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
     <div class="bd-grid">
       <article class="bd-card bd-card--yes" aria-label="What KYE does">
         <header class="bd-card-head">
@@ -1083,7 +2211,7 @@
   <div class="container">
     <span class="eyebrow">Six protocol primitives</span>
     <h2 id="h-prim" class="h-section">Click into <span class="accent">any primitive</span> for schema, endpoint, example.</h2>
-      <p class="lede">You get a canonical, signed projection of Click into any primitive for schema, endpoint, example — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
     <div class="cn-card-grid" style="margin-top:14px">
       <a href="concepts.html#identity"     class="cn-card"><span class="ms">person</span><strong>Identity</strong><span>One URN per actor.</span></a>
       <a href="concepts.html#on-behalf-of" class="cn-card"><span class="ms">link</span><strong>On-behalf-of</strong><span>Actor &harr; principal binding.</span></a>
@@ -1137,7 +2265,7 @@
     <span class="eyebrow">FAQ</span>
     <h2 id="h-faq-c" class="h-section">The <span class="accent">three most-asked questions</span>.</h2>
     <details class="faq-item" open><summary>What is Authority Finality™ and how is KYE™ different from IAM?</summary><p>Identity tells you the front door &mdash; KYE Protocol™ tells you what happened on the other side. We call this <strong>Authority Finality™</strong>: a replayable proof layer for AI-agent actions. Every action carries a delegation chain back to a human or business, attenuable scope, signed evidence, and standardised reason codes that any auditor can verify with public keys alone.</p></details>
-    <details class="faq-item"><summary>Is this production ready?</summary><p>The v1.0 contract is bank-grade and frozen as of April 2026 (10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries, 174 OpenAPI operations, 276 schemas, 289 control mappings, 133 conformance fixtures all passing). Reference implementations are pilot-grade (correctness-first, not throughput-tuned).</p></details>
+    <details class="faq-item"><summary>Is this production ready?</summary><p>The v1.0 contract is bank-grade and frozen as of April 2026 (10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries, <span data-canonical-count="openapi_operations">550</span> OpenAPI operations, 276 schemas, 289 control mappings, <span data-canonical-count="fixtures">133</span> conformance fixtures all passing). Reference implementations are pilot-grade (correctness-first, not throughput-tuned).</p></details>
     <details class="faq-item"><summary>How is KYE™ different from KYA / MCP / SPIFFE / OAuth?</summary><p>KYE™ composes with all of them. OAuth issues credentials; MCP gives agents tool access; SPIFFE handles workload identity; KYA vendors issue agent passports. KYE™ binds these into one open contract that carries delegation, scope, state, decision, and signed audit across every layer.</p></details>
     <p class="lede" style="margin-top:18px;font-size: var(--type-14)"><a href="faq.html" style="text-decoration:underline">25 more &mdash; full FAQ &rarr;</a></p>
   </div>
@@ -1152,11 +2280,31 @@
     <h2 id="h-selfgov" class="h-section">The protocol's own engines run on the <span class="accent">protocol itself</span>.</h2>
     <p class="lede">Every release of KYE Protocol™ runs <code>scripts/self-govern-kye-on-kye.mjs</code> — eight engines (Identity, Authority, Admissibility, Continuity, Meaning Continuity™, Formal Rules, Obligations, Evidence) evaluate the project as a governed entity and emit eight Ed25519-signed artefacts.</p>
     <p class="lede" style="margin-top:6px"><strong>The honest part:</strong> the engines correctly classify the project as <code>obligation: breached</code> and <code>admissibility: require_human_review</code> when consistency-drift, missing SOC&nbsp;2, or stat-mismatches surface. Most "trust" pages claim a green checkmark; KYE™&rsquo;s signs an honest red one and routes itself to human review.</p>
+    <!-- Landing uplift wave (2026-05-28): the first three cards in this
+         section narrate Evidence Pack → Authority Chain → Replay
+         Proof — the same three trademarked primitives the customer
+         buys. Each carries an animated SVG diagram that loops on a
+         4-second cycle (CSS-only animation; respects
+         prefers-reduced-motion). The next two cards stay text-only —
+         they describe operational properties, not visual artefacts. -->
     <div class="prim-grid" style="margin-top:18px">
-      <div class="prim-card"><span class="ms">verified</span><strong>Signed evidence pack</strong><span>8 artefacts per run: entity-authority-record, proposed-action, admissibility-decision, formal-rule, obligation-state, provenance-evidence, assurance-card, adoption-evidence-pack. Ed25519 over RFC 8785 canonical JSON.</span></div>
-      <div class="prim-card"><span class="ms">link</span><strong>Append-only transparency log</strong><span>Each run hash-chains to the previous. Retention configurable (default 12 runs); chain integrity is independently verifiable.</span></div>
-      <div class="prim-card"><span class="ms">offline_pin</span><strong>Anyone-can-verify</strong><span>The verifier ships in <code>scripts/verify-self-audit.mjs</code> with zero dependencies. Defaults to offline (against on-disk fixtures); pass <code>--base</code> for live verification.</span></div>
+      <div class="prim-card prim-card--diagram">
+        <div data-kye-diagram="evidence-pack" aria-hidden="true"></div>
+        <strong>Signed Evidence Pack™</strong>
+        <span>8 artefacts per run: entity-authority-record, proposed-action, admissibility-decision, formal-rule, obligation-state, provenance-evidence, assurance-card, adoption-evidence-pack. Ed25519 over RFC 8785 canonical JSON.</span>
+      </div>
+      <div class="prim-card prim-card--diagram">
+        <div data-kye-diagram="authority-chain" aria-hidden="true"></div>
+        <strong>Authority Chain™</strong>
+        <span>Every action carries a delegation chain back to a human: human &rarr; CEO &rarr; CFO &rarr; agent. Each link is signed, scope-bound, and revocable; the chain hash-links to the previous run for tamper-evidence.</span>
+      </div>
+      <div class="prim-card prim-card--diagram">
+        <div data-kye-diagram="replay-proof" aria-hidden="true"></div>
+        <strong>Replay Proof™</strong>
+        <span>The verifier ships in <code>scripts/verify-self-audit.mjs</code> with zero dependencies. Defaults to offline (against on-disk fixtures); anyone with the publisher's JWKS can re-derive the decision &mdash; no vendor server in the path.</span>
+      </div>
       <div class="prim-card"><span class="ms">policy</span><strong>Honest by construction</strong><span>The decision values, drift codes, and obligations the engines produce on KYE™ itself are exactly the same ones a customer's actions go through. No special-cased self-governance.</span></div>
+      <div class="prim-card"><span class="ms">notifications_active</span><strong>Wake-up contract</strong><span>Every failure signal — workflow_run completions, hourly liveness probes, deployment snapshots — has at least one wake-up path with bounded latency. Three layers: live webhook (seconds), post-push verifier (≤ 90s), session-resume ingest (next resume). Silence is not a state.</span></div>
     </div>
     <div class="hero-cta" style="margin-top:18px">
       <a href="trust-self-audit.html" class="btn btn-primary"><span class="ms">verified</span>See the latest signed self-audit &rarr;</a>
@@ -1182,16 +2330,9 @@
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
 
 <script data-cfasync="false" src="https://cdn.jsdelivr.net/npm/d3@7" defer></script>
-<script data-cfasync="false" type="module">
-  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/+esm";
-  mermaid.initialize({ startOnLoad: true, theme: "neutral", themeVariables: {
-    primaryColor: "var(--color-paper)", primaryTextColor: "var(--color-neutral-900)", primaryBorderColor: "#6366f1",
-    lineColor: "#6366f1", secondaryColor: "var(--color-neutral-100)", tertiaryColor: "var(--color-paper)",
-    fontSize: "13px", fontFamily: "'JetBrains Mono', ui-monospace, monospace",
-  } });
-  window.mermaid = mermaid;
-</script>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script type="module" data-cfasync="false" src="./assets/inline/b-c4f0abb1feaa.js?v=1781900000"></script>
+<script src="./assets/inline/hz-retry.js?v=1781900000"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>
 

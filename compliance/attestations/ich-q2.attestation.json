@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ich-q2:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ich-q2",
+  "framework_display_name": "ICH Q2(R2) — Validation of Analytical Procedures",
+  "framework_version": "ICH Q2(R2) (2023)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ich-q2",
+    "framework_version": "ICH Q2(R2) (2023)",
+    "source": "ICH Q2(R2) provides guidance on the validation of analytical procedures, defining the validation characteristics (specificity / selectivity, accuracy, precision, range, detection / quantitation limits, robustness) and the data to be reported to demonstrate a procedure is fit for its intended purpose. KYE Protocol™ governs whether an AI-generated analytical-method-validation package may PROCEED to a consequential action — Quality-Unit approval or reliance in a dossier — under a named authority, with the validation conclusion's justification recorded before the action and replay-provable provenance. KYE does not run the analytical method, compute the validation statistics, or judge whether the method is fit for purpose.",
+    "license": "ICH guidelines are published by the International Council for Harmonisation; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Validation-package authority at the action boundary": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Validation-conclusion justification recorded before the action": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Replay-provable validation-package provenance": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Analytical-method science & validation statistics": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "d2a48690fcb6c37c9b6b947658addf70d266259e10ee35d4b8c7fdf79b3a481a",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

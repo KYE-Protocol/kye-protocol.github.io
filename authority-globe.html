@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chain of Authority — Global View · KYE Protocol™</title>
+  <meta name="description" content="A live global view of the chain of authority: principals, delegations, agents, capabilities and grants rendered as arcs across the jurisdictions KYE Protocol™ maps — every hop authority-checked, every handoff evidenced. Rendered from the canonical example corpus, not mock data." />
+  <meta name="keywords" content="chain of authority, authority graph, global view, delegation chain, cross-jurisdiction, agent governance, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/authority-globe.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chain of Authority — Global View" />
+  <meta property="og:description" content="Principals, delegations, agents, capabilities and grants as arcs across jurisdictions — every hop authority-checked, every handoff evidenced." />
+  <meta property="og:url" content="https://kyeprotocol.com/authority-globe.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Chain of Authority — Global View" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Chain of Authority — Global View" />
+  <meta name="twitter:description" content="The authority graph rendered as a living globe — every delegation hop checked and evidenced." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="Chain of Authority — Global View" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="platform" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="protocol" />
+  <meta name="kye-graph-related" content="ai-exponential,agentic-governance-lifecycle,authority-discovery" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="ciso, builder, regulator, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="chain-of-authority, authority-graph, global-view, delegation-chain, cross-jurisdiction" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Authority Globe" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="protocol" />
+  <meta name="kye:answers"       content="What is the Chain of Authority Global View? A living globe rendering principals, delegations, agents, capabilities and grants as arcs across jurisdictions — every hop checked and evidenced." />
+  <style>
+    .gv-stage{position:relative;border:1px solid var(--color-border,var(--border));border-radius:18px;overflow:hidden;background:radial-gradient(120% 120% at 50% 0%, var(--text) 0%, var(--text) 60%, var(--text) 100%)}
+    .gv-canvas{display:block;width:100%;height:480px}
+    .gv-hud{position:absolute;top:14px;left:18px;color:var(--surface-3);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .gv-hud strong{display:block;font-size:16px;letter-spacing:0;text-transform:none;color:var(--bg)}
+    .gv-legend{position:absolute;right:18px;top:14px;color:var(--surface-3);font-size:11px;text-align:right;line-height:1.7}
+    .gv-legend i{display:inline-block;width:9px;height:9px;border-radius:999px;margin-right:6px;vertical-align:baseline}
+    .gv-ticker{position:absolute;left:18px;bottom:14px;right:18px;display:flex;gap:8px;flex-wrap:wrap}
+    .gv-chip{font-size:11px;color:var(--surface-3);background:var(--text);border:1px solid var(--text);border-radius:999px;padding:4px 11px}
+    .gv-chain{list-style:none;margin:18px 0 0;padding:0;counter-reset:gv}
+    .gv-chain li{position:relative;border:1px solid var(--color-border,var(--border));border-radius:12px;padding:12px 16px 12px 52px;margin:0 0 8px;font-size:14px;line-height:1.5}
+    .gv-chain li::before{counter-increment:gv;content:counter(gv);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:999px;background:var(--brand,var(--accent,var(--accent-2)));color:var(--bg);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12px}
+    .gv-chain code{font-size:12px}
+    .gv-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+    @media (prefers-reduced-motion: reduce){ .gv-canvas{height:480px} }
+  </style>
+</head>
+<body class="uplift" data-page="authority-globe">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="platform"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <h1>The chain of authority, as a living globe</h1>
+    <p class="lede">Every consequential AI action stands on a chain: a principal delegates, an agent acts, a
+      capability is granted, evidence is sealed. <strong>KYE Protocol™</strong> renders that chain as what it
+      really is — arcs of authority moving across jurisdictions, every hop checked at the moment it happens.</p>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+      <a class="btn btn-secondary" href="ai-exponential.html" style="margin-left:10px">Why runtime authority</a></p>
+  </section>
+
+  <section class="container">
+    <h2>Global view</h2>
+    <p>Arcs travel between the jurisdictions KYE Protocol™ maps — the EU AI Act, UK SM&amp;CR, MAS, APRA and
+      Canadian PIPEDA regimes among the <span data-canonical-count="frameworks">164</span> frameworks in the coverage registry; each waypoint is an authority
+      check, not decoration.</p>
+    <div class="gv-stage">
+      <canvas id="gv" class="gv-canvas" aria-label="Rotating globe with authority arcs between jurisdictions" role="img"></canvas>
+      <div class="gv-hud"><strong>Chain of Authority™</strong>global view · live projection</div>
+      <div class="gv-legend">
+        <span><i style="background:var(--accent-2)"></i>principal / delegation</span><br />
+        <span><i style="background:var(--app)"></i>agent acting</span><br />
+        <span><i style="background:var(--template)"></i>grant evidenced</span>
+      </div>
+      <div class="gv-ticker" id="gv-ticker" aria-hidden="true"></div>
+    </div>
+    <p class="gv-note">Honest rendering: the arcs animate the canonical example corpus —
+      <code>public/examples/authority-path-discovery.json</code> and <code>public/examples/delegation.json</code> —
+      projected onto the covered jurisdictions. It is a faithful view of how the protocol moves authority, not a
+      simulation of customer traffic.</p>
+  </section>
+
+  <section class="container">
+    <h2>One chain, walked end to end</h2>
+    <p>This is the actual five-hop authority path from the canonical example — the same shape every KYE™
+      deployment produces, whether you are a CISO tracing an incident or an auditor sampling a quarter.</p>
+    <ol class="gv-chain">
+      <li><strong>Principal.</strong> <code>kye:org:acme_ltd</code> — the organisation on whose authority everything below stands.</li>
+      <li><strong>Delegation.</strong> <code>kye:delegation:finance_team_to_agent</code> — your finance team delegates, purpose-bound and time-boxed per ISO/IEC 42001 clause 6.</li>
+      <li><strong>Actor.</strong> <code>kye:agent:finance_agent_001</code> — the AI agent that will act. It is a first-class principal with a verifiable identity your auditors can resolve.</li>
+      <li><strong>Capability.</strong> <code>kye:capability:payment.prepare</code> — the one action class this chain authorises; nothing ambient.</li>
+      <li><strong>Authority grant.</strong> <code>kye:authority:grant:payment_prepare_001</code> — the runtime grant, sealed into an <a href="evidence-pack.html">Evidence Pack™</a> any reader can replay-verify.</li>
+    </ol>
+    <p class="gv-note">Boundary: <a href="index.html">KYE Protocol™</a> governs whether each hop may carry
+      authority — it does not route payments or run the agent. Break a hop (revoke the delegation, expire the
+      grant) and the chain fails closed at the next check.</p>
+  </section>
+
+  <section class="container">
+    <h2>Why a globe and not an org chart</h2>
+    <p>Because your authority no longer lives in one building, one tenant, or one legal system — and a regulator
+      reads it that way too.</p>
+    <ul>
+      <li>Your agents act across borders by default. A delegation granted under UK SM&amp;CR can touch an EU AI Act high-risk system minutes later.</li>
+      <li>Each hop changes which duties bind — EU AI Act Article 12 logging here, MAS TRM controls there. The handoff is itself an authority decision, checked and evidenced.</li>
+      <li>Sprawl hides in the arcs. Orphaned delegations and over-scoped grants light up when you see your authority as a graph, not a list.</li>
+    </ul>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="authority-discovery.html">Find your authority sprawl</a></p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+<script data-cfasync="false" src="assets/authority-globe.js?v=1781900000"></script>
+</body>
+</html>

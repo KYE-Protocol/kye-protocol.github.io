@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:visa-ce30:2026-06-11T01-07-26-181Z",
+  "framework_ref": "visa-ce30",
+  "framework_display_name": "Visa Compelling Evidence 3.0 (CE3.0)",
+  "framework_version": "Visa Compelling Evidence 3.0 (CE3.0) — remedied-dispute evidence requirements (Visa Rules, fraud reason code 10.4)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "visa-ce30",
+    "framework_version": "Visa Compelling Evidence 3.0 (CE3.0) — remedied-dispute evidence requirements (Visa Rules, fraud reason code 10.4)",
+    "source": "Visa Compelling Evidence 3.0 (effective April 2023) defines the qualifying evidence a merchant must present to remedy a card-absent fraud dispute (reason code 10.4): two or more prior undisputed transactions on the same payment credential within a window, with at least two matching core data elements between the disputed and prior transactions (device ID / fingerprint, IP address, shipping address, customer account / login ID), plus supporting evidence such as delivery confirmation and product / service description. KYE Protocol™ governs whether the representment may PROCEED — under a named owner's recorded authority, with the qualifying evidence captured as evidence events at transaction time, and with the representment bundle sealed as a signed, hash-bound, WORM-retained, replay-verifiable Evidence Pack — which is exactly the provable evidence set CE3.0 representments turn on. KYE does not decide whether to fight the dispute, generate the dispute narrative, or judge the dispute outcome (the issuer and Visa do).",
+    "license": "The Visa Rules and Compelling Evidence 3.0 requirements are Visa's own publications; the KYE registry paraphrases each requirement's intent and cites the programme name for mapping purposes only. No Visa text is reproduced.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Qualifying evidence set captured at transaction time": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Representment bundle integrity (signed · hash-bound · WORM)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Named-authority on the representment decision": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Dispute outcome adjudication & narrative on the merits": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "0ae6721c0ede1fa4878200ba1ab1a240d6369f321b38d591e0443b96053fc9e6",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

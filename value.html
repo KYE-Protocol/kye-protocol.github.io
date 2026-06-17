@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety</title>
@@ -9,42 +9,37 @@
   <meta name="keywords" content="KYE value, AI authority value chain, KYE lifecycle, KYE safety, AI agent accountability, replayable proof, cascade revocation, blast radius" />
   <link rel="canonical" href="https://kyeprotocol.com/value.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Value across people, chain, lifecycle, safety" />
-  <meta property="og:description" content="Interactive view: who benefits, where it composes, when it engages, and what it prevents." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/value.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Value","item":"https://kyeprotocol.com/value.html"}]}</script>
   <style>
     /* ============== Persona switcher ============== */
-    .vl-persona-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); }
-    .vl-persona-tab { appearance: none; background: transparent; border: 0; padding: 10px 14px; font: inherit; font-size: var(--type-13); color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 8px 8px 0 0; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .12s, border-color .12s, background .12s; }
-    .vl-persona-tab:hover { color: var(--text, #111); background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 6%, transparent); }
+    .vl-persona-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 22%, transparent); }
+    .vl-persona-tab { appearance: none; background: transparent; border: 0; padding: 10px 14px; font: inherit; font-size: var(--type-13); color: var(--text-muted, var(--text-dim)); cursor: pointer; border-radius: 8px 8px 0 0; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: color .12s, border-color .12s, background .12s; }
+    .vl-persona-tab:hover { color: var(--text, var(--text)); background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 6%, transparent); }
     .vl-persona-tab[aria-selected="true"] { color: var(--accent, var(--color-brand-500)); border-bottom-color: var(--accent, var(--color-brand-500)); font-weight: 600; }
     .vl-persona-panel { display: none; padding-top: 14px; }
     .vl-persona-panel[data-active] { display: block; }
     .vl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     @media (max-width: 720px) { .vl-grid { grid-template-columns: 1fr; } }
-    .vl-card { background: var(--paper, var(--color-paper)); border-radius: 10px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .vl-card { background: var(--paper, var(--color-paper)); border-radius: 10px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); }
     .vl-card h4 { margin: 0 0 6px; font-size: var(--type-13); text-transform: uppercase; letter-spacing: 0.5px; color: var(--accent, var(--color-brand-500)); font-weight: 700; }
-    .vl-card p { margin: 0; font-size: var(--type-14); line-height: 1.55; color: var(--text, #111); }
+    .vl-card p { margin: 0; font-size: var(--type-14); line-height: 1.55; color: var(--text, var(--text)); }
 
     /* ============== Value-chain SVG diagram (radial, animated) ============== */
-    .vc-toggle { display: inline-flex; gap: 0; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); border-radius: 8px; padding: 2px; margin: 12px 0; }
-    .vc-toggle-btn { appearance: none; background: transparent; border: 0; padding: 8px 16px; font: inherit; font-size: var(--type-13); color: var(--text-muted, #6b7280); cursor: pointer; border-radius: 6px; transition: background .2s, color .2s; }
+    .vc-toggle { display: inline-flex; gap: 0; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 22%, transparent); border-radius: 8px; padding: 2px; margin: 12px 0; }
+    .vc-toggle-btn { appearance: none; background: transparent; border: 0; padding: 8px 16px; font: inherit; font-size: var(--type-13); color: var(--text-muted, var(--text-dim)); cursor: pointer; border-radius: 6px; transition: background .2s, color .2s; }
     .vc-toggle-btn[aria-selected="true"] { background: var(--accent, var(--color-brand-500)); color: var(--color-paper); font-weight: 600; }
-    .vc-stage { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .vc-stage { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 16px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); }
     .vc-svg { width: 100%; height: auto; max-width: 760px; aspect-ratio: 800 / 540; margin: 0 auto; display: block; }
     .vc-node { cursor: pointer; transition: transform .25s ease; transform-origin: center; }
     .vc-node:hover { transform: scale(1.06); }
-    .vc-node-rect { fill: var(--paper-2, var(--color-neutral-100)); stroke: color-mix(in srgb, var(--text-muted, #888) 28%, transparent); stroke-width: 1.5; transition: fill .25s, stroke .25s, stroke-width .25s; }
-    .vc-node[data-active="true"] .vc-node-rect { fill: color-mix(in srgb, var(--accent, var(--color-brand-500)) 22%, transparent); stroke: var(--accent, var(--color-brand-500)); stroke-width: 2.5; }
-    .vc-node-label { font-size: var(--type-12); font-weight: 600; font-family: var(--font, system-ui, sans-serif); fill: var(--text, #111); pointer-events: none; }
-    .vc-edge { stroke: color-mix(in srgb, var(--text-muted, #888) 26%, transparent); stroke-width: 1; fill: none; transition: stroke .25s, stroke-width .25s, opacity .35s; }
+    .vc-node-rect { fill: var(--color-surface, var(--paper-2)); stroke: var(--color-border, var(--border)); stroke-width: 1.5; transition: fill .25s, stroke .25s, stroke-width .25s; }
+    .vc-node[data-active="true"] .vc-node-rect { fill: var(--color-accent-soft, var(--accent)); stroke: var(--accent, var(--color-brand-500)); stroke-width: 2.5; }
+    .vc-node-label { font-size: var(--type-12); font-weight: 600; font-family: var(--font, system-ui, sans-serif); fill: var(--text, var(--text)); pointer-events: none; }
+    .vc-edge { stroke: var(--color-border, var(--border)); stroke-width: 1; fill: none; transition: stroke .25s, stroke-width .25s, opacity .35s; }
     .vc-edge[data-active="true"] { stroke: var(--accent, var(--color-brand-500)); stroke-width: 2.5; }
     .vc-edges-group { transition: opacity .4s ease; }
     .vc-edges-group[data-hidden="true"] { opacity: 0; pointer-events: none; }
@@ -60,7 +55,7 @@
     .vc-detail h4 { margin: 0 0 4px; font-size: var(--type-14); color: var(--accent, var(--color-brand-500)); }
     .vc-detail dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 8px 0 0; }
     .vc-detail dt { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.5px; padding-top: 2px; }
-    .vc-detail dt.before { color: #C5221F; font-weight: 600; }
+    .vc-detail dt.before { color: var(--danger); font-weight: 600; }
     .vc-detail dt.after  { color: var(--accent, var(--color-brand-500)); font-weight: 600; }
     .vc-detail dd { margin: 0; font-size: var(--type-14); line-height: 1.55; }
     /* Mobile: shrink labels so they fit inside the rounded boxes when SVG scales down. */
@@ -71,29 +66,29 @@
 
     /* ============== Lifecycle stepper ============== */
     .lc-steps { display: flex; gap: 0; overflow-x: auto; padding: 6px 0 16px; scrollbar-width: thin; }
-    .lc-step { flex: 0 0 auto; appearance: none; background: transparent; border: 0; padding: 12px 16px 16px; font: inherit; cursor: pointer; color: var(--text-muted, #6b7280); border-bottom: 3px solid color-mix(in srgb, var(--text-muted, #888) 22%, transparent); white-space: nowrap; }
-    .lc-step:hover { color: var(--text, #111); }
+    .lc-step { flex: 0 0 auto; appearance: none; background: transparent; border: 0; padding: 12px 16px 16px; font: inherit; cursor: pointer; color: var(--text-muted, var(--text-dim)); border-bottom: 3px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 22%, transparent); white-space: nowrap; }
+    .lc-step:hover { color: var(--text, var(--text)); }
     .lc-step[aria-selected="true"] { color: var(--accent, var(--color-brand-500)); border-bottom-color: var(--accent, var(--color-brand-500)); font-weight: 600; }
     .lc-step-num { display: inline-block; font-family: var(--font-mono, ui-monospace, monospace); font-size: var(--type-11); opacity: 0.7; }
     .lc-step-name { display: block; font-size: var(--type-14); }
-    .lc-detail { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 18px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); }
+    .lc-detail { background: var(--paper, var(--color-paper)); border-radius: 12px; padding: 18px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); }
     .lc-detail h3 { margin: 0 0 6px; font-size: var(--type-16); }
     .lc-detail .lc-prim { display: inline-block; background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 14%, transparent); color: var(--accent, var(--color-brand-500)); font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.4px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
     .lc-detail p { margin: 0; font-size: var(--type-14); line-height: 1.6; }
 
     /* ============== Safety property accordion ============== */
-    .sf-item { background: var(--paper, var(--color-paper)); border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, #888) 18%, transparent); margin-bottom: 8px; overflow: hidden; }
+    .sf-item { background: var(--paper, var(--color-paper)); border-radius: 10px; border: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 18%, transparent); margin-bottom: 8px; overflow: hidden; }
     .sf-summary { display: flex; align-items: center; padding: 14px 16px; cursor: pointer; gap: 12px; list-style: none; }
     .sf-summary::-webkit-details-marker { display: none; }
     .sf-icon { font-size: var(--type-22); color: var(--accent, var(--color-brand-500)); flex-shrink: 0; }
     .sf-name { flex: 1; font-weight: 600; font-size: var(--type-14); }
     .sf-chip { font-size: var(--type-11); padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent, var(--color-brand-500)) 14%, transparent); color: var(--accent, var(--color-brand-500)); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
-    .sf-arrow { font-size: var(--type-18); color: var(--text-muted, #6b7280); transition: transform .2s; }
+    .sf-arrow { font-size: var(--type-18); color: var(--text-muted, var(--text-dim)); transition: transform .2s; }
     .sf-item[open] .sf-arrow { transform: rotate(180deg); }
     .sf-body { padding: 0 16px 16px; }
-    .sf-body .row { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--text-muted, #888) 14%, transparent); }
-    .sf-body .row dt { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted, #6b7280); align-self: start; padding-top: 2px; }
-    .sf-body .row.before dt { color: #C5221F; }
+    .sf-body .row { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--text-muted, var(--text-dim)) 14%, transparent); }
+    .sf-body .row dt { font-size: var(--type-11); text-transform: uppercase; letter-spacing: 0.4px; color: var(--text-muted, var(--text-dim)); align-self: start; padding-top: 2px; }
+    .sf-body .row.before dt { color: var(--danger); }
     .sf-body .row.after  dt { color: var(--accent, var(--color-brand-500)); }
     .sf-body .row dd { margin: 0; font-size: var(--type-14); line-height: 1.55; }
   </style>
@@ -105,13 +100,38 @@
   <meta name="kye-graph-depth"   content="2" />
   <meta name="kye:answers" content="who benefits when AI agents come under one open authority and evidence standard, and what does that look like for each role in society?" />
 
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="cfo, ciso, general" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="value, roi" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Value" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety" />
+  <meta property="og:description" content="The added value of KYE Protocol™ across five lenses: people (end user, citizen, employee, agent, developer), value chain (buyer / vendor / merchant /…" />
+  <meta property="og:url" content="https://kyeprotocol.com/value.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Value across people, chain, lifecycle, safety" />
-  <meta name="twitter:description" content="Interactive view: who benefits, where it composes, when it engages, and what it prevents." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety" />
+  <meta name="twitter:description" content="The added value of KYE Protocol™ across five lenses: people (end user, citizen, employee, agent, developer), value chain (buyer / vendor / merchant /…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Value · what KYE adds across people, value chain, lifecycle, safety" />
+
 </head>
-<body data-page="value">
+<body class="uplift" data-page="value">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="value"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -121,7 +141,7 @@
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Value &middot; people · value chain · lifecycle · safety</span>
     <h1 id="hero-title" style="margin-top:18px">What KYE Protocol™ <span class="accent">actually adds</span> &mdash; and who benefits in society.</h1>
-    <p class="lede">What you get in 30 days: signed evidence on every call, OSCAL for your auditor, a pilot you can extend or kill.</p>
+    <p class="lede">In 30 days: a signed Evidence Pack™ on every privileged AI agent call, an OSCAL bundle your auditor can ingest directly, and a pilot you can extend or kill on the strength of the bytes you receive.</p>
     <div class="cn-quick" style="margin-top:18px">
       <a href="#people"      class="cn-pill"><span class="ms">groups</span> People</a>
       <a href="#value-chain" class="cn-pill"><span class="ms">hub</span> Value chain</a>
@@ -130,7 +150,7 @@
       <a href="#continuity-discoverability" class="cn-pill"><span class="ms">timeline</span> Continuity + Discoverability</a>
     </div>
     <div class="hero-cta" style="margin-top:18px">
-        <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+        <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
         <a class="btn btn-secondary" href="docs.html"><span class="ms">menu_book</span> Read the docs</a>
       </div>
   </div>
@@ -174,7 +194,7 @@
 
     <div class="vl-persona-panel" id="vl-agency">
       <div class="vl-grid">
-        <div class="vl-card"><h4>Agency-as-actor, not just regulator</h4><p>A ministry authorises a programme. The programme delegates to caseworkers. Caseworkers delegate to AI assistants. Every step is a signed delegation in the chain &mdash; <em>not</em> a role in an LDAP group.</p></div>
+        <div class="vl-card"><h4>Agency-as-actor, not just regulator</h4><p>A ministry authorises a program. The program delegates to caseworkers. Caseworkers delegate to AI assistants. Every step is a signed delegation in the chain &mdash; <em>not</em> a role in an LDAP group.</p></div>
         <div class="vl-card"><h4>Maps to sovereign profiles</h4><p>KYE Sovereign AI Profile™, KYE Public Sector Profile™, KYE Cross-Agency Delegation Profile™, KYE Government API Authority Profile™ &mdash; the four profiles that turn agency decision flow into replayable evidence.</p></div>
         <div class="vl-card"><h4>Cross-agency without LDAP merging</h4><p>Inter-agency delegations work via the Federation Profile. Trust domains stay sovereign; chains attenuate across them. No central directory required.</p></div>
         <div class="vl-card"><h4>Citizen-impacting decisions, replayable</h4><p>For benefits / housing / healthcare / justice, the decision <em>and</em> the chain that authorised it are signed and replayable end-to-end. Public-sector accountability stops depending on operator cooperation.</p></div>
@@ -211,12 +231,12 @@
     <div class="vl-persona-panel" id="vl-builder">
       <div class="vl-grid">
         <div class="vl-card"><h4>One contract</h4><p><code>POST /v1/runtime/authorize</code> instead of bespoke gates per vendor. Three SDKs (TypeScript / Python / Go).</p></div>
-        <div class="vl-card"><h4>Schema-first everything</h4><p>338 JSON Schemas, 174 OpenAPI ops, 133 conformance fixtures. Every entity, decision, audit event, evidence pack &mdash; canonical.</p></div>
+        <div class="vl-card"><h4>Schema-first everything</h4><p><span data-canonical-count="schemas">556</span> JSON Schemas, 174 OpenAPI ops, <span data-canonical-count="fixtures">133</span> conformance fixtures. Every entity, decision, audit event, evidence pack &mdash; canonical.</p></div>
         <div class="vl-card"><h4>Policy questions answered</h4><p>You don&rsquo;t need to invent a decision shape, a reason-code dictionary, or an audit format. KYE™ has them.</p></div>
         <div class="vl-card"><h4>Verifiable with public keys</h4><p>Webhook verifier, evidence-pack viewer, Decision Map™ renderer &mdash; all ship.</p></div>
-        <div class="vl-card"><h4>KYE Native Search Engine&trade;</h4><p>Signed search result envelope, replayable offline from public keys alone. Construction is part of the patent track and is not disclosed in this repository.</p></div>
-        <div class="vl-card"><h4>KYE Memory Engine&trade;</h4><p>Classification-coupled retention; per-record signed receipts; cron sweep enforces retention. Construction is part of the patent track and is not disclosed in this repository.</p></div>
-        <div class="vl-card"><h4>KYE Reporting Engine&trade;</h4><p>Per-framework compliance report synthesis. Signed report envelope, replayable offline. Auto-delivery via <code>reports@kyeprotocol.com</code> on opt-in. Construction is part of the patent track and is not disclosed in this repository.</p></div>
+        <div class="vl-card"><h4>KYE Native Search Engine™</h4><p>Signed search result envelope, replayable offline from public keys alone. Construction is proprietary and is not disclosed in this repository.</p></div>
+        <div class="vl-card"><h4>KYE Memory Engine™</h4><p>Classification-coupled retention; per-record signed receipts; cron sweep enforces retention. Construction is proprietary and is not disclosed in this repository.</p></div>
+        <div class="vl-card"><h4>KYE Reporting Engine™</h4><p>Per-framework compliance report synthesis. Signed report envelope, replayable offline. Auto-delivery via <code>reports@kyeprotocol.com</code> on opt-in. Construction is proprietary and is not disclosed in this repository.</p></div>
       </div>
     </div>
 
@@ -513,8 +533,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -523,7 +543,7 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
-<script data-cfasync="false" src="assets/value-personas.js?v=1779503354" defer></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+<script data-cfasync="false" src="assets/value-personas.js?v=1781900000" defer></script>
 </body>
 </html>

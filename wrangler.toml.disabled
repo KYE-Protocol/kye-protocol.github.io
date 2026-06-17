@@ -35,3 +35,18 @@ pages_build_output_dir = "."
 #   GET  /api/expert-review → 200 { ok: true, items: [], not_provisioned: true }
 # so the published list renders empty and submissions surface a clear
 # message rather than crashing.
+#
+# /trust/self-audit/live/<date>/ (Pages Function
+# functions/trust/self-audit/live/[[path]].js) serves the PUBLIC, patent-safe,
+# production-Ed25519-signed LIVE self-audit bundles the kye-self-audit-daemon
+# Worker publishes to the kye-self-audit R2 bucket under the
+# `trust/self-audit/live/` prefix. It consumes an R2 binding named
+# KYE_SELF_AUDIT_R2 → bucket kye-self-audit (the SAME bucket the daemon writes
+# to — §0 one bucket). Attach it at the Pages project level (dashboard / API),
+# NOT declared here (same unverified-binding lesson as KYE_DB above). To wire:
+#   # the bucket already exists (created for the daemon)
+#   # then attach KYE_SELF_AUDIT_R2 → kye-self-audit on the kye-protocol Pages project
+# Until attached the function returns an honest 503
+# { error: "r2_binding_unavailable", … } — never a synthesised bundle. The
+# §0.3 self-governance-on-production proof is read by anyone via
+# `node scripts/verify-self-audit.mjs --base https://kyeprotocol.com`.

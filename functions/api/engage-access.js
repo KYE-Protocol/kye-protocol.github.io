@@ -33,8 +33,8 @@
  *   Each SKU is bound to a bundle of agents × engines × rails × demos
  *   declared in public/site/governed-ui/pricing.html. The same logic
  *   reused by:
- *     - audit-pilot.js  (KYE-AP-PILOT-001 binding)
- *     - consultant-lead.js (KYE-CONSULT-LEAD-001 binding)
+ *     - audit-pilot.js  (KYE-AUDIT-PILOT-001 binding)
+ *     - consultant-lead.js (KYE-CONSULTANT-LISTING-001 binding)
  *   so adding a new SKU requires only a row in SKU_REGISTRY below.
  */
 

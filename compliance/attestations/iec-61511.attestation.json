@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:iec-61511:2026-06-11T01-07-26-181Z",
+  "framework_ref": "iec-61511",
+  "framework_display_name": "IEC 61511:2016 — Functional safety: Safety instrumented systems for the process industry sector",
+  "framework_version": "2016",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "iec-61511",
+    "framework_version": "2016",
+    "source": "IEC 61511:2016 Parts 1-3 — the process-sector application of IEC 61508 defining safety instrumented systems (SIS), the safety lifecycle for process plant, and proof-test / management requirements. KYE governs the authority, evidence and finality of an AI-recommended physical-safety action (turbine trip, unit shutdown, derate) against a SIL-validated model-authority claim and the §25 safety floor. Starter requirement set (Wave-Ralph-Industrial); deepen by graft.",
+    "license": "IEC — standard text is copyrighted; KYE registry paraphrases each requirement's intent and cites the official clause identifier for mapping purposes only.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 45,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 1,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Clause 8 — Process hazard and risk assessment": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      },
+      "Clause 9 — Allocation of safety functions": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 11 — SIS design and engineering": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 16 — SIS operation and maintenance": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "003330f229adb53464fa0487d7e477390f3cb3ea44fd85312d074ee90130b53a",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

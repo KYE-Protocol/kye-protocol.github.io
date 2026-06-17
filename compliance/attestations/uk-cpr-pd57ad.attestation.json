@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:uk-cpr-pd57ad:2026-06-11T01-07-26-181Z",
+  "framework_ref": "uk-cpr-pd57ad",
+  "framework_display_name": "UK CPR Part 31 + PD 57AD — Disclosure & the Disclosure Certificate",
+  "framework_version": "CPR Part 31 + Practice Direction 57AD (Disclosure in the Business and Property Courts, 2022)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "uk-cpr-pd57ad",
+    "framework_version": "CPR Part 31 + Practice Direction 57AD (Disclosure in the Business and Property Courts, 2022)",
+    "source": "The Civil Procedure Rules Part 31 and Practice Direction 57AD govern disclosure in English civil litigation (PD 57AD applying in the Business and Property Courts). They require parties to undertake a reasonable and proportionate search, to certify disclosure through a signed Disclosure Certificate, and to preserve documents — with the disclosing party's legal representatives responsible for the process. KYE Protocol™ governs whether an AI-assisted disclosure determination may PROCEED to a consequential litigation action — under a named responsible legal representative's authority, with chain-of-custody recorded, with a signed Evidence Pack, and a contestability record so a disclosure challenge can be reconstructed. KYE does not conduct the legal review or judge whether disclosure is substantively adequate.",
+    "license": "The Civil Procedure Rules and Practice Directions are UK Crown copyright, reproduced under the Open Government Licence for mapping purposes; KYE registry paraphrases each requirement's intent and cites the official identifier.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 67,
+    "status_counts": {
+      "enforced": 2,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Named-authority on the disclosure determination & certificate": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Contestability & reconstruction of a disclosure challenge": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Substantive disclosure review & adequacy judgment": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "3ae6bdf48f36b2a4854248a90e4b146845a114d5494e952dde14b74626df713d",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

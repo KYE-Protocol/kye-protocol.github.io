@@ -1,0 +1,86 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:nerc-cip:2026-06-11T01-07-26-181Z",
+  "framework_ref": "nerc-cip",
+  "framework_display_name": "NERC CIP — Critical Infrastructure Protection Reliability Standards (North American bulk electric system)",
+  "framework_version": "2024",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "nerc-cip",
+    "framework_version": "2024",
+    "source": "NERC Critical Infrastructure Protection (CIP) reliability standards governing cyber security of the North American bulk electric system (BES Cyber Systems). KYE governs the authority, evidence and finality of an AI-recommended physical-safety action on grid/power assets and the scope boundary of the AI's authority; KYE does not replace the registered entity's CIP compliance program. Starter requirement set (Wave-Ralph-Industrial); deepen by graft.",
+    "license": "NERC standards are public; KYE registry cites the standard + requirement identifier for mapping purposes.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 40,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 3,
+      "advisory": 2,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "CIP-002 — BES Cyber System Categorization": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      },
+      "CIP-004 — Personnel & Training": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "CIP-007 — System Security Management": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "CIP-008 — Incident Reporting and Response": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "CIP-011 — Information Protection": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      }
+    }
+  },
+  "evidence_hash": "24fdad6d098ba5a9fbe5c0c534a2976cb4da7f0811ca160d6dfb6cd0eb420f7b",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

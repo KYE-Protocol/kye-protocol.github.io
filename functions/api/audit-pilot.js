@@ -174,7 +174,6 @@ const TEST_EMAIL_DOMAINS = new Set([
   "10minutemail.com", "yopmail.com", "tempmail.com",
   "dispostable.com", "throwawaymail.com", "fakemailgenerator.com",
   "kyeprotocol.com", "kye-protocol.com", // first-party = test
-  "regunav.com", "softwareconstitution.com",
 ]);
 const TEST_NAME_PATTERNS = [
   /^test\b/i, /\btest\b.*\btest\b/i, /^demo\b/i, /^acme\b/i,
@@ -215,7 +214,7 @@ function asArray(v) {
   return [];
 }
 
-// Schema authority: private/runtime/d1/migrations/010_audit_pilot_applications.sql
+// Schema authority: internal
 // applied before every Pages deploy (deploy-cloudflare-pages.yml).
 // Constitution §0 — migrations are the only schema source; handlers do
 // not CREATE TABLE at runtime.
@@ -488,7 +487,7 @@ export async function onRequestPost(context) {
   // sku_id validation — must be one of the 6 pilot SKUs or the
   // UNDECIDED sentinel (form value: "Not sure — help me choose").
   // Resolves gap 1 from the 2026-05-15 flow audit. Canonical source
-  // for this enum: private/specs/skus/sku_manifest.json#pilot_skus
+  // for this enum: internal#pilot_skus
   // + constitution §26-COMMERCIAL.md §2.
   const VALID_SKU_IDS = new Set([
     "KYE-DISCOVERY-001",

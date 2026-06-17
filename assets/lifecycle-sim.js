@@ -1,5 +1,5 @@
 /* Lifecycle simulator. */
-import { LIFECYCLE_TRANSITIONS } from "../data/lifecycle.js";
+import { LIFECYCLE_TRANSITIONS } from "../data/lifecycle.js?v=1781900000";
 
 // Demo status + signal + cascade tables for the simulator UI only.
 // The production status-derivation rule, signal-emission map, and

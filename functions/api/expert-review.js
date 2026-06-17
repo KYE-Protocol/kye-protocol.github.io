@@ -32,7 +32,7 @@
  * When the D1 binding is absent (preview env / not yet provisioned), the
  * function falls back to "501 not_provisioned" with a clear hint — same
  * pattern as the email binding in contact.js. Real wiring lives in
- * `private/runtime/d1/migrations/009_expert_reviews.sql`.
+ * `internal`.
  */
 
 const RATE = { window_h: 24, max: 3 };
@@ -203,13 +203,13 @@ export async function onRequestPost(context) {
       {
         ok: false,
         error: "not_provisioned",
-        hint: "D1 binding KYE_DB is not yet attached. Run private/runtime/d1/migrations/009_expert_reviews.sql against the kye-protocol D1 instance, then attach as KYE_DB in wrangler.toml / Pages project settings.",
+        hint: "D1 binding KYE_DB is not yet attached. Run internal against the kye-protocol D1 instance, then attach as KYE_DB in wrangler.toml / Pages project settings.",
       },
       503,
     );
   }
 
-  // Schema authority: `private/runtime/d1/migrations/009_expert_reviews.sql`
+  // Schema authority: `internal`
   // is the SINGLE source of truth for the `expert_reviews` and
   // `expert_review_audit` tables. The previous runtime CREATE TABLE
   // self-heal was a competing definition — removed as part of the

@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE Protocol, Authority Graph, Decision Map, state model, profiles, taxonomy, metadata, conformance, AI agent governance" />
   <link rel="canonical" href="https://kyeprotocol.com/protocol.html" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Protocol overview" />
-  <meta property="og:description" content="Authority Graph™, Decision Map™, runtime & state model, profile inventory, coverage matrix, and the 16 protocol-core principles." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/protocol.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Protocol overview","item":"https://kyeprotocol.com/protocol.html"}]}</script>
@@ -25,15 +20,42 @@
   <meta name="kye-graph-rail"    content="operating-model" />
   <meta name="kye-graph-related" content="concepts,operating-model,value" />
   <meta name="kye-graph-depth"   content="1" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general, builder, auditor" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="protocol, purpose-permission, evidence, replay-proof" />
+  <meta name="kye-kind"         content="landing" />
+  <meta name="kye-nav-label"    content="Protocol overview" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- §0.10 Founding organising principle — explicit tier1 macro tag. -->
+  <meta name="kye-tier1-group"  content="protocol" />
   <meta name="kye:answers" content="what is the KYE Protocol — the open standard, schemas, rails, and engines that produce signed evidence of every AI-agent action?" />
-
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture" />
+  <meta property="og:description" content="Technical overview of KYE Protocol™ — Authority Graph™, Decision Map™, taxonomy &amp; metadata, runtime &amp; state model, profile inventory, coverage matrix, 16…" />
+  <meta property="og:url" content="https://kyeprotocol.com/protocol.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Protocol overview" />
-  <meta name="twitter:description" content="Authority Graph™, Decision Map™, runtime & state model, profile inventory, coverage matrix, and the 16 protocol-core principles." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture" />
+  <meta name="twitter:description" content="Technical overview of KYE Protocol™ — Authority Graph™, Decision Map™, taxonomy &amp; metadata, runtime &amp; state model, profile inventory, coverage matrix, 16…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Protocol overview | Authority Graph™, Decision Map™, state model, profiles, architecture" />
+
+
 </head>
-<body data-page="protocol">
+<body class="uplift" data-page="protocol">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="protocol"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -42,6 +64,7 @@
 <section id="top" class="hero">
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Protocol overview &middot; technical layer</span>
+    <p class="positioning-tagline" data-positioning-variant="primary" style="margin:14px 0 0;font-weight:600;letter-spacing:.01em" aria-label="Positioning tagline">Agentic Governance<span class="tm">™</span> with Authority Finality<span class="tm">™</span>.</p>
     <h1 id="hero-title" style="margin-top:18px">The <span class="accent">technical layer</span> behind KYE Protocol™ &mdash; schemas, rails, and engines.</h1>
     <p class="lede">Authority Graph™, Decision Map™, taxonomy &amp; metadata, runtime &amp; state model, profile inventory, coverage matrix, and the 16 protocol-core principles. Each section links back to the JSON Schemas, OpenAPI, and conformance fixtures that ship in <code>github.com/KYE-Protocol</code>.</p>
     <div class="cn-quick" style="margin-top:18px">
@@ -143,7 +166,7 @@
         </tbody>
       </table>
     </div>
-    <p class="af-foot" style="margin-top:24px"><strong>KYE™ Payload Trust Profile™</strong> &mdash; payloads are signed, hashed, replay-resistant <em>artefacts</em>. The runtime verifies them, binds the resulting decision back to the artefact, and emits replayable audit evidence. <a href="#profiles">See profile inventory &rarr;</a></p>
+    <p class="af-foot" style="margin-top:24px"><strong>KYE Payload Trust Profile™</strong> &mdash; payloads are signed, hashed, replay-resistant <em>artefacts</em>. The runtime verifies them, binds the resulting decision back to the artefact, and emits replayable audit evidence. <a href="#profiles">See profile inventory &rarr;</a></p>
     <p class="lede" style="margin-top:8px">KYE™ binds signed payloads to entity authority, capability state, policy decisions, and replayable audit evidence.</p>
   </div>
   </div>
@@ -265,7 +288,7 @@
 
     <h3 class="arch-tier-h" style="margin-top:26px">Delivery guarantees</h3>
     <ul class="eg-pilot-deliv" style="margin-top:8px">
-      <li><strong>Signed</strong> &mdash; over the canonical envelope, with JWKS-based verification and no shared secrets. Conformance test vectors verified in CI; the signing construction itself is part of the patent track.</li>
+      <li><strong>Signed</strong> &mdash; over the canonical envelope, with JWKS-based verification and no shared secrets. Conformance test vectors verified in CI; the signing construction itself is proprietary.</li>
       <li><strong>Idempotent</strong> &mdash; subscribers dedup by <code data-code="field">event_id</code>; replays carry the same id.</li>
       <li><strong>Retried</strong> &mdash; exponential backoff under a publisher-configured budget; per-subscriber retry policy.</li>
       <li><strong>Dead-lettered</strong> &mdash; exhausted retries land in DLQ for operator-initiated replay.</li>
@@ -400,14 +423,14 @@
     <h2 id="h-profiles" class="h-section">Banking, healthcare, custody &mdash; <span class="accent">no rewrites required</span>.</h2>
   <div class="section-body" id="profiles-body">
     <div class="container">
-    <p class="lede"><strong>10 canonical profiles</strong> &#43; <strong>23 rule packs</strong> &#43; <strong>17 sector packs</strong> &#43; <strong>27 dictionaries</strong> + <strong>5 manifests</strong>, structured by responsibility. The 10 profiles define conformance modes (core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay) and never shift. Rule packs &middot; sector packs &middot; dictionaries layer on top deterministically through <a href="rules-gateway.html">KYE Rules Gateway&trade;</a>.</p>
+    <p class="lede"><strong>10 canonical profiles</strong> &#43; <strong><span data-canonical-count="rule_packs">57</span> rule packs</strong> &#43; <strong><span data-canonical-count="sector_packs">49</span> sector packs</strong> &#43; <strong><span data-canonical-count="dictionaries">185</span> dictionaries</strong> + <strong>5 manifests</strong>, structured by responsibility. The 10 profiles define conformance modes (core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay) and never shift. Rule packs &middot; sector packs &middot; dictionaries layer on top deterministically through <a href="rules-gateway.html">KYE Rules Gateway™</a>.</p>
     <div class="cta-callout" style="margin-top:18px; padding:18px; border:1px solid var(--kye-color-line); border-radius:var(--kye-radius-3)">
-      <strong>Tier-1 evaluation path:</strong> read the 10 canonical profiles end-to-end before deciding to pilot &mdash; <a href="profiles.html"><code>core</code> &middot; <code>connector</code> &middot; <code>manifest</code> &middot; <code>conformance</code> &middot; <code>pdp</code> &middot; <code>epdp</code> &middot; <code>spdp</code> &middot; <code>pep</code> &middot; <code>runtime-authority</code> &middot; <code>evidence-replay</code></a>. Then layer the rule packs your sector needs from <a href="rule-packs.html">23 rule packs</a> (eu-ai-act, financial-services, cargo-routing, compliance-evidence, &hellip;) and the sector pack overlays for your jurisdiction. The 12 canonical <a href="dictionaries.html">dictionaries</a> and <a href="manifests.html">5 manifests</a> compose on top. <a href="rules-gateway.html">KYE Rules Gateway&trade;</a> evaluates the chosen stack deterministically.
+      <strong>Tier-1 evaluation path:</strong> read the 10 canonical profiles end-to-end before deciding to pilot &mdash; <a href="profiles.html"><code>core</code> &middot; <code>connector</code> &middot; <code>manifest</code> &middot; <code>conformance</code> &middot; <code>pdp</code> &middot; <code>epdp</code> &middot; <code>spdp</code> &middot; <code>pep</code> &middot; <code>runtime-authority</code> &middot; <code>evidence-replay</code></a>. Then layer the rule packs your sector needs from <a href="rule-packs.html"><span data-canonical-count="rule_packs">57</span> rule packs</a> (eu-ai-act, financial-services, cargo-routing, compliance-evidence, &hellip;) and the sector pack overlays for your jurisdiction. The 12 canonical <a href="dictionaries.html">dictionaries</a> and <a href="manifests.html">5 manifests</a> compose on top. <a href="rules-gateway.html">KYE Rules Gateway™</a> evaluates the chosen stack deterministically.
     </div>
     <div id="profile-tabs" class="profile-tabs" role="tablist" aria-label="Profile inventory tabs"></div>
     <div id="profile-detail" class="profile-detail" role="tabpanel" aria-live="polite"></div>
     <noscript>
-      <p class="lede" style="margin-top:14px">Canonical inventory: <strong>core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay</strong> &mdash; 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries in total. The interactive tabbed inventory requires JavaScript; the canonical inventory lives at <a href="profiles.html">profiles.html</a> &middot; <a href="rule-packs.html">rule-packs.html</a> &middot; <a href="dictionaries.html">dictionaries.html</a> &middot; <a href="manifests.html">manifests.html</a>.</p>
+      <p class="lede" style="margin-top:14px">Canonical inventory: <strong>core, connector, manifest, conformance, pdp, epdp, spdp, pep, runtime-authority, evidence-replay</strong> &mdash; 10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries in total. The interactive tabbed inventory requires JavaScript; the canonical inventory lives at <a href="profiles.html">profiles.html</a> &middot; <a href="rule-packs.html">rule-packs.html</a> &middot; <a href="dictionaries.html">dictionaries.html</a> &middot; <a href="manifests.html">manifests.html</a>.</p>
     </noscript>
     <div class="cta-callout" style="margin-top:24px; padding:18px; border:1px solid var(--kye-color-line); border-radius:var(--kye-radius-3)">
       <strong>Run the 129-fixture conformance pack:</strong>
@@ -598,7 +621,7 @@
         <div class="arch-num">12</div>
         <h3 class="arch-h">Profile-first</h3>
         <p class="arch-b">Core stays small. Domain extensions live in profiles &mdash; Capability, Recovery, Healthcare, Payments, Payload Trust, Taxonomy &amp; Metadata, Graph, EU AI Act, ISO 42001, Defence, Energy, Manufacturing, and more. Profiles never modify Core; they add vocabulary, schemas, endpoints, and conformance fixtures. Adopt only what you need.</p>
-        <code class="arch-path">kye-*-v1 profile specs &middot; 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries</code>
+        <code class="arch-path">kye-*-v1 profile specs &middot; 10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries</code>
       </article>
 
       <article class="arch-card">
@@ -612,7 +635,7 @@
         <div class="arch-num">14</div>
         <h3 class="arch-h">Conformance-first</h3>
         <p class="arch-b">A protocol without conformance is marketing language. KYE™ publishes a black-box fixture pack that any conformant Gateway must pass &mdash; the same pack tests vendor stacks, internal stacks, and the reference Gateway, byte-for-byte the same.</p>
-        <code class="arch-path">133 conformance fixtures &middot; 133/133 pass &middot; conformance-report.json normative</code>
+        <code class="arch-path"><span data-canonical-count="fixtures">133</span> conformance fixtures &middot; 133/133 pass &middot; conformance-report.json normative</code>
       </article>
     </div>
 
@@ -622,7 +645,7 @@
         <div class="arch-num">15</div>
         <h3 class="arch-h">API-first</h3>
         <p class="arch-b">Validation happens at runtime. The headline endpoint <code>POST /v1/runtime/authorize</code> answers <em>can this entity perform this action, on behalf of this principal, using this capability, under this scope, in this state?</em> &mdash; in milliseconds, with a signed decision. Graph queries (authority path, delegation path, capability dependencies, blast radius) are first-class.</p>
-        <code class="arch-path">174 OpenAPI operations &middot; 87+ runtime endpoints &middot; redocly-lint clean</code>
+        <code class="arch-path"><span data-canonical-count="openapi_operations">550</span> OpenAPI operations &middot; 87+ runtime endpoints &middot; redocly-lint clean</code>
       </article>
 
       <article class="arch-card">
@@ -659,8 +682,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -669,6 +692,6 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

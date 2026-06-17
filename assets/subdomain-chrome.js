@@ -86,13 +86,13 @@
     { heading: "Engage", items: [
       { href: ax("expert-wall.html"),                  label: "Expert wall" },
       { href: ax("deck.html"),                         label: "Sales deck" },
-      { href: ax("engage.html"),                       label: "Engagement programme" },
+      { href: ax("engage.html"),                       label: "Engagement program" },
       { href: ax("partners.html"),                     label: "Partners" },
       { href: ax("training.html"),                     label: "Training" },
       { href: ax("certification.html"),                label: "Certification" },
       { href: ax("working-groups.html"),               label: "Working groups" },
       { href: ax("partner-rail.html"),                 label: "Partner Rail" },
-      { href: ax("solutions/consultants.html"),        label: "Consultant Programme™" },
+      { href: ax("solutions/consultants.html"),        label: "Consultant Program™" },
       { href: ax("marketplace/consultants.html"),      label: "Consultant Marketplace™" }
     ]},
     { heading: "Protocol", items: [

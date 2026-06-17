@@ -1,11 +1,11 @@
 {
   "schema": "kye.compliance.attestation.v1",
-  "attestation_id": "kye:compliance:attestation:haarf:2026-05-24T13-26-17-129Z",
+  "attestation_id": "kye:compliance:attestation:haarf:2026-06-11T01-07-26-181Z",
   "framework_ref": "haarf",
   "framework_display_name": "HAARF — Healthcare AI Agents Regulatory Framework",
   "framework_version": "1.0",
-  "issued_at": "2026-05-24T13:26:17.129Z",
-  "expires_at": "2026-08-22T13:26:17.129Z",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
   "issuer": {
     "entity_id": "kye:org:kye_protocol",
     "display_name": "KYE Protocol™ Ltd"
@@ -16,10 +16,10 @@
     "source": "medrxiv 10.64898/2026.04.09.26350519v1",
     "license": "CC-BY-SA-4.0",
     "total_requirements": 279,
-    "coverage_pct_weighted": 88,
+    "coverage_pct_weighted": 97,
     "status_counts": {
-      "enforced": 213,
-      "designed": 64,
+      "enforced": 262,
+      "designed": 15,
       "advisory": 0,
       "deferred": 2,
       "out-of-scope": 0
@@ -27,79 +27,79 @@
     "by_category": {
       "C1 Unified Risk & Lifecycle Assessment": {
         "total": 30,
-        "enforced": 23,
-        "designed": 7,
+        "enforced": 29,
+        "designed": 1,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 88
+        "coverage_pct": 98
       },
       "C2 Model Passport & Provenance": {
         "total": 34,
-        "enforced": 23,
-        "designed": 11,
+        "enforced": 34,
+        "designed": 0,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 84
+        "coverage_pct": 100
       },
       "C3 Cybersecurity for AI Agents": {
         "total": 35,
-        "enforced": 27,
-        "designed": 8,
+        "enforced": 33,
+        "designed": 2,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 89
+        "coverage_pct": 97
       },
       "C4 Human Oversight & Accountability": {
         "total": 38,
-        "enforced": 30,
-        "designed": 7,
+        "enforced": 33,
+        "designed": 4,
         "advisory": 0,
         "deferred": 1,
-        "out-of-scope": 0,
-        "coverage_pct": 88
-      },
-      "C5 Agent Registration & Identity": {
-        "total": 30,
-        "enforced": 25,
-        "designed": 5,
-        "advisory": 0,
-        "deferred": 0,
         "out-of-scope": 0,
         "coverage_pct": 92
       },
-      "C6 Autonomy Governance": {
-        "total": 35,
-        "enforced": 32,
-        "designed": 3,
+      "C5 Agent Registration & Identity": {
+        "total": 30,
+        "enforced": 26,
+        "designed": 4,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 96
+        "coverage_pct": 93
+      },
+      "C6 Autonomy Governance": {
+        "total": 35,
+        "enforced": 35,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
       },
       "C7 Bias, Equity & Fairness": {
         "total": 35,
-        "enforced": 16,
-        "designed": 18,
+        "enforced": 32,
+        "designed": 2,
         "advisory": 0,
         "deferred": 1,
         "out-of-scope": 0,
-        "coverage_pct": 71
+        "coverage_pct": 94
       },
       "C8 Tool Use & Integration Security": {
         "total": 42,
-        "enforced": 37,
-        "designed": 5,
+        "enforced": 40,
+        "designed": 2,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 94
+        "coverage_pct": 98
       }
     }
   },
-  "evidence_hash": "2ed9c2c6a10097b174f3e6a1a54f8ecafdb491283e3626d75c577bb4aaee4230",
+  "evidence_hash": "1fa70beaec426486bf4740ecfaee0cab45d66bb082399ad2dc8651bbc642d963",
   "constitution_refs": [
     "constitution/00-INDEX.md#0.3-self-governance",
     "constitution/45-SELF-DESCRIPTION-GATE.md"

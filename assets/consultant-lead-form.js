@@ -50,7 +50,7 @@
     if (!payload.sectors || !payload.sectors.length) return 'Please select at least one sector you serve.';
     if (!payload.jurisdictions || !payload.jurisdictions.length) return 'Please select at least one jurisdiction.';
     if (!payload.message || payload.message.length < 20) return 'Please tell us a little more about your practice (at least 20 characters).';
-    if (!payload.accept) return 'Please accept the programme terms + privacy policy to continue.';
+    if (!payload.accept) return 'Please accept the program terms + privacy policy to continue.';
     return null;
   }
 
@@ -73,7 +73,7 @@
       wrap.innerHTML =
         '<div class="cp-thanks-icon"><span class="ms">check_circle</span></div>' +
         '<h3 class="cp-thanks-title">Application received&hellip;</h3>' +
-        '<p class="cp-thanks-lede">A programme manager will reply within 2 business days. ' +
+        '<p class="cp-thanks-lede">A program manager will reply within 2 business days. ' +
         'Check your inbox for the welcome pack and kick-off invite.</p>';
       form.parentNode.replaceChild(wrap, form);
     }

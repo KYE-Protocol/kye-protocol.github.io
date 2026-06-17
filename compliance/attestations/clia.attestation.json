@@ -1,0 +1,86 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:clia:2026-06-11T01-07-26-181Z",
+  "framework_ref": "clia",
+  "framework_display_name": "CLIA — US Clinical Laboratory Improvement Amendments (42 CFR Part 493)",
+  "framework_version": "42 CFR Part 493",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "clia",
+    "framework_version": "42 CFR Part 493",
+    "source": "The Clinical Laboratory Improvement Amendments (CLIA), implemented at 42 CFR Part 493, set US federal quality standards for laboratory testing performed on human specimens for diagnosis, prevention or treatment. KYE Protocol™ governs the test-record and result-reporting integrity slices (Subpart J recordkeeping), the audit-trail/electronic-records slice, and the authority slice where an AI-supported algorithm contributes to a reportable result. KYE™ does not perform testing, run proficiency testing, validate analytical performance, or assess personnel competency.",
+    "license": "42 CFR Part 493 is US federal regulation in the public domain; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 6,
+    "coverage_pct_weighted": 58,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 1,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 2
+    },
+    "by_category": {
+      "Test records & result-report integrity (Subpart J, 493.1105/1291)": {
+        "total": 2,
+        "enforced": 1,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 75
+      },
+      "Audit trail for electronic test records": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Authority & oversight of AI-supported result generation (Subpart M)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Analytic systems quality & validation (Subpart K)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      },
+      "Proficiency testing & personnel competency (Subparts H, M)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "ed4013773692750c83ff5d719dddef67c7417ee8c671b3fb5fca98ec3e543874",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

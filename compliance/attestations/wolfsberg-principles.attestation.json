@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:wolfsberg-principles:2026-06-11T01-07-26-181Z",
+  "framework_ref": "wolfsberg-principles",
+  "framework_display_name": "Wolfsberg Group AML Principles & Guidance",
+  "framework_version": "current",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "wolfsberg-principles",
+    "framework_version": "current",
+    "source": "The Wolfsberg Group is an association of global banks that publishes industry standards and guidance for AML, sanctions screening, and correspondent banking due diligence. Its principles set good-practice expectations for risk-based KYC/CDD, correspondent-banking due diligence, and the effectiveness, tuning, and governance of sanctions / transaction screening. KYE Protocol(TM) governs WHETHER an AI agent's AML or sanctions-screening action may proceed at the action boundary under a named compliance officer's authority, with due diligence recorded before the action and replay-provable provenance, and section-36 two-person sign-off on consequential filings. KYE does not run the screening engine, does not decide whether a name is a true sanctions match, and does not replace the institution's AML / sanctions program.",
+    "license": "The Wolfsberg Principles are published by the Wolfsberg Group; KYE registry cites them for mapping purposes.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 3,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Risk-based KYC / CDD": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Sanctions & transaction screening governance": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Correspondent-banking due diligence": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "8f25f66e27d70d85761008e65fd263b755a8d036f3a09d10d5162c2fbb64f259",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

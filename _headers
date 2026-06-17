@@ -1,6 +1,6 @@
 /*
   X-Content-Type-Options: nosniff
-  X-Frame-Options: DENY
+  X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
@@ -18,7 +18,7 @@
   # because index.html loads Material Symbols Outlined from Google Fonts CDN.
   # TODO: self-host the Material Symbols woff2 (matches existing Inter +
   # JetBrains Mono pattern in assets/css/fonts.css) and revoke this entry.
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.kyeprotocol.com https://schemas.kyeprotocol.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.kyeprotocol.com https://schemas.kyeprotocol.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
   Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </whitepaper.html>; rel="service-doc"; type="text/html", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json", </.well-known/oauth-authorization-server>; rel="oauth-authorization-server"; type="application/json", </.well-known/oauth-protected-resource>; rel="oauth-protected-resource"; type="application/json", </.well-known/openid-configuration>; rel="openid-configuration"; type="application/json", </sitemap.xml>; rel="sitemap"; type="application/xml", </llms.txt>; rel="llms-txt"; type="text/plain"
 
 /
@@ -35,11 +35,11 @@
 # the pre-2026-05 landing's service worker is keeping a user pinned
 # to stale HTML out of Cache Storage.
 /reset
-  Clear-Site-Data: "cache", "storage", "executionContexts"
+  Clear-Site-Data: "cache", "storage"
   Cache-Control: no-store
 
 /reset.html
-  Clear-Site-Data: "cache", "storage", "executionContexts"
+  Clear-Site-Data: "cache", "storage"
   Cache-Control: no-store
 
 /whitepaper.html
@@ -122,6 +122,23 @@
 /*.png
   Cache-Control: public, max-age=31536000, immutable
 
+# Social-card images are FIXED filenames (not content-hashed), so they must
+# NOT be immutable — Telegram/Twitter/Slack/WhatsApp cache the og:image hard
+# and an immutable 1-year header makes a card update (or a first broken fetch)
+# stick forever, which shows as "URL only, no card". Short cache + explicit
+# image/png content-type (X-Content-Type-Options: nosniff is global, so the
+# type must be declared, not sniffed) so crawlers always get a fresh, valid
+# image. Re-share after a card change still needs a one-time purge via each
+# platform's debugger (Telegram: @WebpageBot; Facebook/LinkedIn: their
+# sharing debuggers) because they cache server-side too.
+/og.png
+  Content-Type: image/png
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/og.svg
+  Content-Type: image/svg+xml; charset=utf-8
+  Cache-Control: public, max-age=3600, must-revalidate
+
 /*.jpg
   Cache-Control: public, max-age=31536000, immutable
 
@@ -139,7 +156,7 @@
 # --- Embeddable widgets: allow iframe from any origin ---
 # The Expert Review embed widget is meant to be pasted on partner blogs,
 # LinkedIn articles, university pages, etc. Override the site-wide
-# X-Frame-Options DENY + frame-ancestors 'none' for this specific path.
+# X-Frame-Options DENY + frame-ancestors 'self' for this specific path.
 # The widget's own CSP (set inline via <meta>) still restricts what it
 # can connect to (only kyeprotocol.com API), so this widening of the
 # frame policy is safe.
@@ -147,3 +164,20 @@
   X-Frame-Options: ALLOWALL
   Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://kyeprotocol.com https://api.kyeprotocol.com; img-src 'self' data:; frame-ancestors *
   Cache-Control: public, max-age=300, must-revalidate
+
+# --- Apply-pilot modal: allow same-origin framing for the pilot-apply page ---
+# 2026-05-28 production bug: every sector page renders an "Apply for a
+# pilot" CTA that opens public/site/assets/pilot-modal.js, which sets
+# <iframe src="pilot-apply.html?embed=1"> inside the parent document.
+# The site-wide X-Frame-Options: SAMEORIGIN + frame-ancestors 'self' blocked
+# the same-origin embed, so the modal rendered an empty 🚫 page with
+# the "Form not loading? Open the full application page" fallback —
+# the user-reported "apply modal not displayed" root cause.
+#
+# Path scoped to /pilot-apply.html only; SAMEORIGIN keeps the page
+# unembeddable from any other origin. The form-action 'self' + script-
+# src 'self' from the site-wide CSP still apply (frame-ancestors is the
+# only directive overridden here).
+/pilot-apply.html
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://api.kyeprotocol.com https://schemas.kyeprotocol.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests

@@ -1,22 +1,52 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KYE GovernedUI&trade; &mdash; Seven governance modules</title>
-  <meta name="description" content="The seven OPS-suite modules of KYE GovernedUI&trade;: Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval…" />
+  <title>KYE GovernedUI™ &mdash; Seven governance modules</title>
+  <meta name="description" content="The seven OPS-suite modules of KYE GovernedUI™: Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval…" />
   <link rel="canonical" href="https://kyeprotocol.com/governed-ui/modules.html" />
   <meta name="kye:answers" content="Buyers — what are the seven KYE GovernedUI™ modules? Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval Queue, Authority Drift." />
-  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
   <meta name="kye-graph-parent"  content="governed-ui" />
   <meta name="kye-graph-surface" content="protocol" />
   <meta name="kye-graph-rail"    content="governed-ui" />
   <meta name="kye-graph-related" content="governed-ui,pricing,whitepaper" />
   <meta name="kye-graph-depth"   content="2" />
   <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE GovernedUI™, GovernedUI" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, ciso" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="governed-ui, modules" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="GovernedUI™ Modules" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE GovernedUI™ &amp;mdash; Seven governance modules" />
+  <meta property="og:description" content="The seven OPS-suite modules of KYE GovernedUI™: Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval…" />
+  <meta property="og:url" content="https://kyeprotocol.com/governed-ui/modules.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — KYE GovernedUI™ &amp;mdash; Seven governance modules" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE GovernedUI™ &amp;mdash; Seven governance modules" />
+  <meta name="twitter:description" content="The seven OPS-suite modules of KYE GovernedUI™: Action Approval, Entity Passport, Authority Scope, Critical Point Review, Evidence Timeline, Approval…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — KYE GovernedUI™ &amp;mdash; Seven governance modules" />
+
 </head>
-<body data-page="governed-ui-modules">
+<body class="uplift" data-page="governed-ui-modules">
 <header class="top-bar" role="banner" data-kye-header data-active="governed-ui"></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
 <main id="main" role="main">
@@ -25,7 +55,7 @@
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Seven OPS modules &middot; Four GTM surfaces</span>
     <h1 style="margin-top:18px">Every consequential AI-agent action passes through one of these.</h1>
-    <p class="lede">All eleven KYE GovernedUI&trade; modules are declared canonically in <code>private/specs/governedui/manifest.json</code> and verified by the <code>governedui-manifest-alive</code> blocking reconciler. Constitution §36 locks the contract every module MUST satisfy.</p>
+    <p class="lede">All eleven KYE GovernedUI™ modules are declared canonically in <code>internal</code> and verified by the <code>governedui-manifest-alive</code> blocking reconciler. Constitution locks the contract every module MUST satisfy.</p>
   </div>
 </section>
 
@@ -42,22 +72,22 @@
   .mod-vis .row { display: flex; justify-content: space-between; padding: 3px 0; color: var(--text); }
   .mod-vis .row .l { color: var(--text-muted); }
   .mod-vis .pill { display: inline-block; padding: 1px 6px; border-radius: 999px; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
-  .mod-vis .pill.ok { background: color-mix(in srgb, #10b981 18%, transparent); color: #34d399; }
-  .mod-vis .pill.warn { background: color-mix(in srgb, #f59e0b 18%, transparent); color: #fbbf24; }
-  .mod-vis .pill.bad { background: color-mix(in srgb, #ef4444 18%, transparent); color: #fca5a5; }
+  .mod-vis .pill.ok { background: color-mix(in srgb, var(--template) 18%, transparent); color: var(--template); }
+  .mod-vis .pill.warn { background: color-mix(in srgb, var(--jurisdiction) 18%, transparent); color: var(--jurisdiction); }
+  .mod-vis .pill.bad { background: color-mix(in srgb, var(--sector) 18%, transparent); color: var(--surface-3); }
   .mod-vis .btns { display:flex; gap: 4px; margin-top: auto; padding-top: 6px; }
   .mod-vis .btns span { flex:1; text-align:center; padding: 4px 6px; border-radius: 6px; font-size: 10px; font-weight: 700; }
-  .mod-vis .btns .approve { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
-  .mod-vis .btns .reject { background: color-mix(in srgb, #ef4444 18%, transparent); color: #fca5a5; border: 1px solid color-mix(in srgb, #ef4444 35%, transparent); }
+  .mod-vis .btns .approve { background: linear-gradient(135deg, var(--template), var(--workflow)); color: var(--bg); }
+  .mod-vis .btns .reject { background: color-mix(in srgb, var(--sector) 18%, transparent); color: var(--surface-3); border: 1px solid color-mix(in srgb, var(--sector) 35%, transparent); }
   .mod-vis .step { display: flex; align-items: center; gap: 6px; }
   .mod-vis .step .dot { width: 10px; height: 10px; border-radius: 50%; background: color-mix(in srgb, currentColor 18%, transparent); flex-shrink: 0; }
-  .mod-vis .step.done .dot { background: linear-gradient(135deg, #10b981, #059669); }
+  .mod-vis .step.done .dot { background: linear-gradient(135deg, var(--template), var(--workflow)); }
   .mod-vis .step.pending { color: var(--text-muted); }
   .mod-vis .bar { height: 6px; border-radius: 3px; background: color-mix(in srgb, currentColor 12%, transparent); overflow: hidden; }
-  .mod-vis .bar > i { display: block; height: 100%; background: linear-gradient(90deg, #6366f1, #10b981); }
-  .mod-vis .chip-can { background: color-mix(in srgb, #10b981 14%, transparent); color: #34d399; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
-  .mod-vis .chip-need { background: color-mix(in srgb, #f59e0b 14%, transparent); color: #fbbf24; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
-  .mod-vis .chip-no { background: color-mix(in srgb, #ef4444 14%, transparent); color: #fca5a5; padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+  .mod-vis .bar > i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent-2), var(--template)); }
+  .mod-vis .chip-can { background: color-mix(in srgb, var(--template) 14%, transparent); color: var(--template); padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+  .mod-vis .chip-need { background: color-mix(in srgb, var(--jurisdiction) 14%, transparent); color: var(--jurisdiction); padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
+  .mod-vis .chip-no { background: color-mix(in srgb, var(--sector) 14%, transparent); color: var(--surface-3); padding: 1px 6px; border-radius: 4px; margin: 1px 2px 1px 0; display: inline-block; font-size: 9px; }
 </style>
 
 <section class="section">
@@ -140,16 +170,16 @@
 
 <section class="section">
   <div class="container">
-    <h2>Approval modes (LOCKED, constitution §36 §6)</h2>
+    <h2>Approval modes (LOCKED, constitution )</h2>
     <table class="kye-table" style="width:100%">
       <thead><tr><th>Mode</th><th>When</th><th>Constitution</th></tr></thead>
       <tbody>
-        <tr><td><code>none</code></td><td>Policy auto-allowed, no human gate</td><td>§12 PDP admission</td></tr>
-        <tr><td><code>single_approver</code></td><td>Default for <code>risk_level: medium</code></td><td>§27 §4</td></tr>
-        <tr><td><code>two_person</code></td><td><code>risk_level: high</code> (SR 11-7 four-eyes)</td><td>§0.4 banking-grade</td></tr>
-        <tr><td><code>two_person_with_legal</code></td><td><code>risk_level: critical</code> + regulated data</td><td>§0.4 + §31 Data Governance</td></tr>
-        <tr><td><code>delegated</code></td><td>Approval delegated to a downstream role</td><td>§14 delegations</td></tr>
-        <tr><td><code>auto</code></td><td>Reserved; forbidden at <code>risk_level: high</code>+</td><td>§12</td></tr>
+        <tr><td><code>none</code></td><td>Policy auto-allowed, no human gate</td><td>PDP admission</td></tr>
+        <tr><td><code>single_approver</code></td><td>Default for <code>risk_level: medium</code></td><td></td></tr>
+        <tr><td><code>two_person</code></td><td><code>risk_level: high</code> (SR 11-7 four-eyes)</td><td>banking-grade</td></tr>
+        <tr><td><code>two_person_with_legal</code></td><td><code>risk_level: critical</code> + regulated data</td><td>+ Data Governance</td></tr>
+        <tr><td><code>delegated</code></td><td>Approval delegated to a downstream role</td><td>delegations</td></tr>
+        <tr><td><code>auto</code></td><td>Reserved; forbidden at <code>risk_level: high</code>+</td><td></td></tr>
       </tbody>
     </table>
   </div>
@@ -157,7 +187,7 @@
 
 <section class="section alt">
   <div class="container">
-    <h2>Meta-governance gate (§36 §9, LOCKED)</h2>
+    <h2>Meta-governance gate (, LOCKED)</h2>
     <p>Any <code>action_proposal</code> with <code>action_type</code> in <code>{delegate_authority, modify_own_authority}</code> where <code>actor_id == grantee_id</code> (or the target authority profile is the actor's own) is rejected at the PDP gate with <code>reason_code: meta_governance_violation</code>. No human approval can override this; the operator must invoke the explicit break-glass flow which is itself audited separately.</p>
   </div>
 </section>
@@ -168,13 +198,13 @@
     <ul class="biz-list">
       <li><a href="../pilot-apply.html">Apply for a paid pilot &rarr;</a></li>
       <li><a href="pricing.html">See the five-tier pricing ladder &rarr;</a></li>
-      <li><a href="../governed-ui.html">Back to KYE GovernedUI&trade; overview &rarr;</a></li>
+      <li><a href="../governed-ui.html">Back to KYE GovernedUI™ overview &rarr;</a></li>
     </ul>
   </div>
 </section>
 
 </main>
 <footer class="footer" role="contentinfo" data-kye-footer></footer>
-<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
 </body>
 </html>

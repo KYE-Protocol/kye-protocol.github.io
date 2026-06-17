@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Changelog · dated release notes for v1.0 and v1.1 preview</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE Protocol changelog, KYE release notes, v1.0 v1.1 roadmap, conformance fixtures changelog, breaking changes" />
   <link rel="canonical" href="https://kyeprotocol.com/changelog.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Changelog" />
-  <meta property="og:description" content="Dated release notes for KYE Protocol™ v1.0 and v1.1 preview, with per-release scope and breaking-change disclosure." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/changelog.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Changelog","item":"https://kyeprotocol.com/changelog.html"}]}</script>
@@ -27,13 +22,38 @@
   <meta name="kye-graph-depth"   content="1" />
 
   <meta name="kye:answers" content="Upgrade your build here s what s new — KYE Protocol™ chronological release notes. v1.0.0 frozen April 2026; rolling v1.0.x patch series; v1.1 preview profiles in flight. Per-release scope, breaking-ch" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="builder, general" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="changelog, release-notes" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Changelog" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Changelog · dated release notes for v1.0 and v1.1 preview" />
+  <meta property="og:description" content="KYE Protocol™ chronological release notes. v1.0.0 frozen April 2026; rolling v1.0.x patch series; v1.1 preview profiles in flight" />
+  <meta property="og:url" content="https://kyeprotocol.com/changelog.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Changelog · dated release notes for v1.0 and v1.1 preview" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Changelog" />
-  <meta name="twitter:description" content="Dated release notes for KYE Protocol™ v1.0 and v1.1 preview, with per-release scope and breaking-change disclosure." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Changelog · dated release notes for v1.0 and v1.1 preview" />
+  <meta name="twitter:description" content="KYE Protocol™ chronological release notes. v1.0.0 frozen April 2026; rolling v1.0.x patch series; v1.1 preview profiles in flight" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Changelog · dated release notes for v1.0 and v1.1 preview" />
+
 </head>
-<body data-page="changelog">
+<body class="uplift" data-page="changelog">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="changelog"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -57,24 +77,24 @@
 <section id="unreleased" class="section" aria-labelledby="h-un">
         <span class="eyebrow">Unreleased &middot; on the main branch</span>
     <h2 id="h-un" class="h-section">In flight.</h2>
-      <p class="lede">You get a canonical, signed projection of In flight — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <ul class="biz-list">
-      <li><strong>KYE Data Mapping Agent&trade;</strong> <em>(no action &mdash; new regulator-walkthrough surface)</em>: per-tenant data-flow graphs derived from the &sect;0.3 audit chain. Signed <code>kye.data_flow_graph.v1</code> envelope. <code>kye data-flow build/get</code> CLI. Mechanism is part of the patent track and is not disclosed in this repository.</li>
-      <li><strong>KYE Native Search Engine&trade;</strong> <em>(action: opt in via the <code>search.read</code> SKU)</em>: signed <code>kye.search_result.v1</code> envelope. <code>kye search</code> CLI. Mechanism is part of the patent track and is not disclosed in this repository.</li>
-      <li><strong>KYE Memory Engine&trade;</strong> <em>(action: opt in via the <code>memory.read</code> / <code>memory.write</code> SKUs)</em>: signed agent-memory records with classification-coupled retention. <code>kye memory put/recall</code> CLI. Mechanism is part of the patent track and is not disclosed in this repository.</li>
-      <li><strong>KYE Reporting Engine&trade;</strong> <em>(action: opt in via the <code>reports.read</code> / <code>reports.write</code> SKUs)</em>: per-framework compliance report synthesis; signed report envelope; opt-in auto-delivery via <code>reports@kyeprotocol.com</code>. <code>kye report</code> CLI. Mechanism is part of the patent track and is not disclosed in this repository.</li>
+      <li><strong>KYE Data Mapping Agent™</strong> <em>(no action &mdash; new regulator-walkthrough surface)</em>: per-tenant data-flow graphs derived from the &sect;0.3 audit chain. Signed <code>kye.data_flow_graph.v1</code> envelope. <code>kye data-flow build/get</code> CLI. Mechanism is proprietary and is not disclosed in this repository.</li>
+      <li><strong>KYE Native Search Engine™</strong> <em>(action: opt in via the <code>search.read</code> SKU)</em>: signed <code>kye.search_result.v1</code> envelope. <code>kye search</code> CLI. Mechanism is proprietary and is not disclosed in this repository.</li>
+      <li><strong>KYE Memory Engine™</strong> <em>(action: opt in via the <code>memory.read</code> / <code>memory.write</code> SKUs)</em>: signed agent-memory records with classification-coupled retention. <code>kye memory put/recall</code> CLI. Mechanism is proprietary and is not disclosed in this repository.</li>
+      <li><strong>KYE Reporting Engine™</strong> <em>(action: opt in via the <code>reports.read</code> / <code>reports.write</code> SKUs)</em>: per-framework compliance report synthesis; signed report envelope; opt-in auto-delivery via <code>reports@kyeprotocol.com</code>. <code>kye report</code> CLI. Mechanism is proprietary and is not disclosed in this repository.</li>
       <li><strong>Phase 6 &mdash; Manifest-First</strong> <em>(no action &mdash; new master proof object)</em>:
         <ul>
           <li><code data-code="schema">kye.authority_proof_bundle.v1</code> &mdash; master portable proof object binding a privileged action to its full evidence chain (purpose manifest, scope snapshot, state snapshot, runtime decision, decision map, evidence pack, replay proof, rule-pack refs, conformance profiles).</li>
-          <li>Authority Proof Bundle&trade; Engine&trade; and its HTTP Worker (POST /v1/bundles/assemble &middot; POST /v1/bundles/verify) ship signed bundles + 10-check signed verification results.</li>
+          <li>Authority Proof Bundle™ Engine™ and its HTTP Worker (POST /v1/bundles/assemble &middot; POST /v1/bundles/verify) ship signed bundles + 10-check signed verification results.</li>
           <li>5 new canonical manifest schemas: kye.purpose_manifest.v1, kye.scope_snapshot.v1, kye.state_snapshot.v1, kye.runtime_decision.v1, kye.delegation_chain.v1 &mdash; every ref in the bundle now resolves to a canonical declaration.</li>
         </ul>
       </li>
-      <li><strong>Phase 9 &mdash; KYE Rule Pack Marketplace&trade;</strong> <em>(optional &mdash; browse the catalogue)</em>: signed listings carrying deterministic trust scores (5-component, 0..100 range, explainable), filter by sector / regime / jurisdiction / pricing model / publisher tier. Library (@kye/marketplace-registry), HTTP Worker (GET /v1/listings/search), and 6 seed listings (financial-services-eu, cargo-routing, eu-ai-act, payments-eu-psd2, transparency, pension-uk-tpr).</li>
-      <li><strong>Phase 30 &mdash; Audit WORM + Retention</strong> <em>(no action &mdash; tamper-impossible audit trail)</em>: D1 BEFORE UPDATE / BEFORE DELETE triggers on 9 protected tables (audit_events, evidence_packs, audit_chain_entries, etc.); R2 Object Lock COMPLIANCE archival with per-table retention years (10y / 7y / 50y) framework-justified against SEC 17a-4, FINRA 4511, EU AI Act Art 12, DORA Art 28. kye-audit-archiver (cron) + kye-audit-chain-worker (POST /append &middot; GET /verify) + @kye/audit-chain hash-chain library closes the three-tier immutability stack.</li>
-      <li><strong>Phase 28 &mdash; CKAN Open Data connector</strong> <em>(optional &mdash; data-portal operators)</em>: V1 read-only connector (@kye/ckan-connector) and hourly harvester Worker (kye-ckan-connector-worker) project CKAN portals / datasets / resources / activity onto canonical kye.ckan_*.v1 entities. Constitution &sect;28 platform-inside-sector lock preserved: KYE&trade; integrates with CKAN, never replaces it.</li>
-      <li><strong>Phase 29 &mdash; Profiles-Lite</strong> <em>(action: opt in to the 10-profile model on your next conformance run)</em>: 60 legacy profile files reclassified as 10 canonical profiles + 23 rule packs + 17 sector packs + 27 dictionaries, with KYE Rules Gateway&trade; as the runtime. The cargo-routing rule pack is the portability proof &mdash; same evaluator, different rule pack, financial-services + maritime sectors simultaneously.</li>
+      <li><strong>Phase 9 &mdash; KYE Rule Pack Marketplace™</strong> <em>(optional &mdash; browse the catalogue)</em>: signed listings carrying deterministic trust scores (5-component, 0..100 range, explainable), filter by sector / regime / jurisdiction / pricing model / publisher tier. Library (@kye/marketplace-registry), HTTP Worker (GET /v1/listings/search), and 6 seed listings (financial-services-eu, cargo-routing, eu-ai-act, payments-eu-psd2, transparency, pension-uk-tpr).</li>
+      <li><strong>Phase 30 &mdash; Audit WORM + Retention</strong> <em>(no action &mdash; tamper-impossible audit trail)</em>: D1 BEFORE UPDATE / BEFORE DELETE triggers on 9 protected tables (audit_events, evidence_packs, audit_chain_entries, etc.); R2 Object Lock COMPLIANCE archival with per-table retention years (10y / 7y / 50y) framework-justified against SEC 17a-4, FINRA 4511, EU AI Act Art 12, DORA Art 28. kye-audit-archiver (cron) + kye-audit-chain-worker (POST /append &middot; GET /verify) close the immutability stack. The audit-chain construction and verification algorithm are proprietary and are not disclosed in this repository.</li>
+      <li><strong>Phase 28 &mdash; CKAN Open Data connector</strong> <em>(optional &mdash; data-portal operators)</em>: V1 read-only connector (@kye/ckan-connector) and hourly harvester Worker (kye-ckan-connector-worker) project CKAN portals / datasets / resources / activity onto canonical kye.ckan_*.v1 entities. Constitution &sect;28 platform-inside-sector lock preserved: KYE™ integrates with CKAN, never replaces it.</li>
+      <li><strong>Phase 29 &mdash; Profiles-Lite</strong> <em>(action: opt in to the 10-profile model on your next conformance run)</em>: 60 legacy profile files reclassified as 10 canonical profiles + <span data-canonical-count="rule_packs">57</span> rule packs + <span data-canonical-count="sector_packs">49</span> sector packs + <span data-canonical-count="dictionaries">185</span> dictionaries, with KYE Rules Gateway™ as the runtime. The cargo-routing rule pack is the portability proof &mdash; same evaluator, different rule pack, financial-services + maritime sectors simultaneously.</li>
       <li><strong>Tier-1 readiness pass</strong> <em>(optional &mdash; turn on the new env vars to harden your deployment)</em>:
         <ul>
           <li>CI supply-chain: dependency-review, gitleaks, signed-commit check, SBOM retention.</li>
@@ -85,8 +105,8 @@
         </ul>
       </li>
       <li><strong>Sovereign AI build-out</strong> <em>(action: optional &mdash; only if you adopt the v1.1 preview profile)</em> &mdash; Sovereign AI Profile™ + 9 sub-profiles + 5 planned apps; <code data-code="path">sovereign-ai-authority.json</code> schema + example + conformance fixture + SDK types.</li>
-      <li><strong>Numeric ledger reconciled</strong> <em>(no action)</em> &mdash; site claims now match repo counts line-for-line: 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries, 133 conformance fixtures (133/133 pass), 338 JSON Schemas, 286 validated examples, 50 reference connectors (now served by GET /v1/connectors), 24 event families × 79 types, 289 control mappings across 13 frameworks.</li>
-      <li><strong>Trademark family unified</strong> <em>(no action)</em> &mdash; open-source / spec surface continues as Reference Gateway / Runtime Gateway / KYE-Gateway v1 without the &trade;; protected marks documented in <a href="legal.html#trademarks">legal.html</a>.</li>
+      <li><strong>Numeric ledger reconciled</strong> <em>(no action)</em> &mdash; site claims now match repo counts line-for-line: 10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries, <span data-canonical-count="fixtures">133</span> conformance fixtures (133/133 pass), <span data-canonical-count="schemas">556</span> JSON Schemas, 286 validated examples, 50 reference connectors (now served by GET /v1/connectors), 24 event families × 79 types, 289 control mappings across 20 frameworks.</li>
+      <li><strong>Trademark family unified</strong> <em>(no action)</em> &mdash; open-source / spec surface continues as Reference Gateway / Runtime Gateway / KYE-Gateway v1 without the ™; protected marks documented in <a href="legal.html#trademarks">legal.html</a>.</li>
     </ul>
   </div></div>
 </section>
@@ -95,13 +115,13 @@
         <span class="eyebrow">v1.0.0 &middot; April 2026</span>
     <h2 id="h-v100" class="h-section">First frozen public release.</h2>
   <div class="section-body"><div class="container">
-    <p class="lede">The frozen v1.0 contract: 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries, 174 OpenAPI operations, 338 JSON Schemas, three SDKs, 133 conformance fixtures (133/133 pass), 266 compliance control mappings. Apache License 2.0.</p>
+    <p class="lede">The frozen v1.0 contract: 10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries, <span data-canonical-count="openapi_operations">550</span> OpenAPI operations, <span data-canonical-count="schemas">556</span> JSON Schemas, three SDKs, <span data-canonical-count="fixtures">133</span> conformance fixtures (133/133 pass), 266 compliance control mappings. Apache License 2.0.</p>
     <h3 class="arch-tier-h" style="margin-top:18px">Highlights</h3>
     <ul class="biz-list">
       <li><strong>Apache License 2.0</strong> across the protocol-adoption layer (vocabulary, ID format, schemas, examples, SDKs, reference Gateway, conformance suite).</li>
       <li><strong>KYE Compliance Mapping Rail™</strong> shipped with control bindings for SOC 2 TSC 2017, ISO/IEC 27001:2022, PCI DSS 4.0, PSD2 / PSD3, DORA, NIS2, EU AI Act, NIST SP 800-207, HIPAA.</li>
-      <li><strong>Patent-safety scan</strong> wired into CI; 0 violations across all six public org repos.</li>
-      <li><strong>KYE Self-Audit &amp; Attestation Profile™</strong> normative spec; 7 SQL tables; 9 schemas; 9 examples; 74 OpenAPI operations under <code data-code="path">/v1/conformance/*</code>, <code data-code="path">/v1/certification/*</code>, <code data-code="path">/v1/self-audit/*</code>.</li>
+      <li><strong>IP-safety scan</strong> wired into CI; 0 violations across all six public org repos.</li>
+      <li><strong>KYE Self-Audit &amp; Attestation Profile™</strong> normative spec; 7 SQL tables; 9 schemas; 9 examples; <span data-canonical-count="openapi_operations">550</span> OpenAPI operations under <code data-code="path">/v1/conformance/*</code>, <code data-code="path">/v1/certification/*</code>, <code data-code="path">/v1/self-audit/*</code>.</li>
       <li><strong>Webhook signing</strong> profiles: three profiles (shared-secret, asymmetric, and binary CBOR). Test vectors run on every CI build via <code data-code="path">scripts/verify-webhook-vectors.js</code>; signing profile names + canonical encoding live in the normative spec.</li>
       <li><strong>Five interactive widgets</strong> shipped under <a href="https://widgets.kyeprotocol.com/">widgets.html</a>: Choose-Your-Role router, Agent-Purchase Simulator, Decision Map™ Viewer, Blast Radius Map™, Evidence Pack™ Viewer. Pure JS, no signup, no install.</li>
     </ul>
@@ -116,9 +136,9 @@
   <div class="section-body"><div class="container">
     <p class="lede">The preview profiles are gated until each one ships its own conformance suite and at least one runtime fixture passes against the reference Gateway. Until then, they live on the main branch as <em>preview</em> normative drafts; implementations following them carry no official Conformance badge.</p>
     <ul class="biz-list">
-      <li><strong>Conformance Certification Programme</strong> &mdash; programme-level badge issuance + verification record schema, landing as the <code>conformance-certification</code> rule pack + <code>badge-levels</code> dictionary. Powers the <a href="certification.html#ladder">capability-scoped ladder</a>.</li>
-      <li><strong>Authority Graph&trade; normative model</strong> &mdash; <code>graph_node</code> + <code>graph_edge</code> + <code>decision_map</code> schemas + a graph-query endpoint surface, landing as the <code>graph</code> dictionary + graph-traversal additions to the <code>runtime-authority</code> profile.</li>
-      <li><strong>Payload Trust&trade; lifecycle</strong> &mdash; payload-artefact lifecycle + trust binding (verified / rejected / executed states + signed payload references), landing in the <code>action-admissibility</code> rule pack + <code>pep</code> profile.</li>
+      <li><strong>Conformance Certification Program</strong> &mdash; program-level badge issuance + verification record schema, landing as the <code>conformance-certification</code> rule pack + <code>badge-levels</code> dictionary. Powers the <a href="certification.html#ladder">capability-scoped ladder</a>.</li>
+      <li><strong>Authority Graph™ normative model</strong> &mdash; <code>graph_node</code> + <code>graph_edge</code> + <code>decision_map</code> schemas + a graph-query endpoint surface, landing as the <code>graph</code> dictionary + graph-traversal additions to the <code>runtime-authority</code> profile.</li>
+      <li><strong>Payload Trust™ lifecycle</strong> &mdash; payload-artefact lifecycle + trust binding (verified / rejected / executed states + signed payload references), landing in the <code>action-admissibility</code> rule pack + <code>pep</code> profile.</li>
       <li><strong>Self-Audit Attestation</strong> &mdash; self-attestation envelope (signed Ed25519 / JWS) covering the L2 ladder rung, landing in the <code>evidence-replay</code> profile + <code>compliance-evidence</code> rule pack.</li>
       <li><strong>Cross-rule-pack taxonomy + metadata-binding</strong> &mdash; cross-pack metadata-binding schema for sector-overlay mapping; consolidates into the 12 canonical <a href="dictionaries.html">dictionaries</a>.</li>
     </ul>
@@ -129,7 +149,7 @@
 <section id="policy" class="section alt" aria-labelledby="h-policy">
         <span class="eyebrow">Versioning policy</span>
     <h2 id="h-policy" class="h-section">SemVer + change classification.</h2>
-      <p class="lede">You get a canonical, signed projection of SemVer + change classification — verifiable end-to-end against the open KYE Protocol™ contracts using only the publisher's JWKS.</p>
+      <p class="lede">Every claim here is backed by the open KYE Protocol™ contracts and verifiable end-to-end from the publisher's JWKS — you check it yourself, you don't take our word for it.</p>
   <div class="section-body"><div class="container">
     <ul class="biz-list">
       <li><strong>Major (v2.0)</strong> &mdash; breaking change to a normative schema, OpenAPI operation, or decision code. 12 months minimum between majors; 6 months overlap window for migration.</li>
@@ -147,8 +167,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -156,6 +176,6 @@
 </main>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

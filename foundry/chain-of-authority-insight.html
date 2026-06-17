@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Chain of Authority™ for Iron Mountain InSight DXP — custody-to-authority governance · KYE Sector Pack Foundry™ · KYE Protocol™</title>
+  <meta name="description" content="The KYE Chain of Authority for Iron Mountain InSight DXP governs whether a record custodied or classified in InSight DXP may drive a consequential AI action — under whose named authority, with the custody context bound into the decision, due-diligenced, sign-off-gated, and replay-provable. Iron Mountain proves where information travelled; KYE proves who was authorised to act on it. KYE does not do IDP, store records, classify records, or run records-retention." />
+  <meta name="keywords" content="KYE Protocol, KYE Sector Pack Foundry, Iron Mountain InSight DXP, chain of authority, chain of custody, records management, ISO 15489, ISO 16175, ISO 23081, DoD 5015.2, MoReq2010, named authority, classification-driven action, authority-ready AI, Authority Finality, Evidence Pack, Replay-Proof" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/foundry/chain-of-authority-insight.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- Open Graph / Twitter — canonical social-card block -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Chain of Authority for Iron Mountain InSight DXP — custody-to-authority governance" />
+  <meta property="og:description" content="Iron Mountain proves where information travelled; KYE proves who was authorised to act on it. AI-ready data is not enough — you need authority-ready AI." />
+  <meta property="og:url" content="https://kyeprotocol.com/foundry/chain-of-authority-insight.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Chain of Authority for Iron Mountain InSight DXP — custody-to-authority, authority-bound and replay-provable" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Chain of Authority for Iron Mountain InSight DXP" />
+  <meta name="twitter:description" content="Custody-to-authority at the action boundary: authority-bound, due-diligenced, sign-off-gated, replay-provable AI governance over InSight-custodied records." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Chain of Authority for Iron Mountain InSight DXP — custody to authority" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <!-- Content-graph + §50 discoverability -->
+  <meta name="kye-graph-parent"  content="sector-pack-foundry" />
+  <meta name="kye-graph-surface" content="program" />
+  <meta name="kye-graph-rail"    content="partner" />
+  <meta name="kye-graph-related" content="sector-pack-foundry,sectors,frameworks" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye-audience"      content="regulator, counsel, ciso, auditor" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="chain-of-authority, chain-of-custody, iron-mountain-insight-dxp, records-management, iso-15489, iso-16175, iso-23081, dod-5015-2, moreq-2010, named-authority, classification-driven-action, authority-ready-ai, authority-finality, evidence-pack" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Chain of Authority" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="solutions" />
+  <meta name="kye:answers"       content="How is AI governed when it acts on a record in Iron Mountain InSight DXP? KYE Chain of Authority binds the action to a named authority — InSight proves custody, KYE proves who may act." />
+
+  <!-- AIEO / SEO structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "image": "https://kyeprotocol.com/og.png?v=1781900000",
+    "name": "KYE Chain of Authority for Iron Mountain InSight DXP",
+    "brand": { "@type": "Brand", "name": "KYE Protocol" },
+    "category": "AI governance / records-management action-authority",
+    "description": "Governs whether a record custodied or classified in Iron Mountain InSight DXP may drive a consequential AI action — under a named human's authority, with the InSight custody/classification context bound into the decision (Chain of Custody to Chain of Authority), due diligence recorded before the action, named-human sign-off on the irreversible action, and a replay-provable evidence pack. Iron Mountain governs INFORMATION; KYE governs ACTION. KYE does not do IDP, store records, classify records, or run records-retention.",
+    "isBasedOn": ["ISO 15489", "ISO 16175", "ISO 23081", "DoD 5015.02", "MoReq2010"],
+    "audience": { "@type": "Audience", "audienceType": "CISO, Compliance Officer, Counsel, Regulator, Auditor" }
+  }
+  </script>
+</head>
+<body class="uplift" data-page="foundry-chain-of-authority-insight">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="sector-pack-foundry"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Sector Pack Foundry<span class="tm">™</span> &middot; Chain of Custody &rarr; Chain of Authority</span>
+    <h1 id="hero-title" style="margin-top:18px">KYE Chain of Authority<span class="tm">™</span> <span class="accent">for Iron Mountain InSight DXP.</span></h1>
+    <p class="lede">Iron Mountain InSight DXP governs your <strong>information</strong> &mdash; records, custody, retention, classification, intelligent document processing, AI-ready data. The moment an AI agent acts on one of those records &mdash; pays the invoice, releases the record, actions the regulated case &mdash; a different question arrives: <em>who was authorised to act on it?</em> The KYE Chain of Authority<span class="tm">™</span> governs that action boundary. It binds every consequential action to a named human&rsquo;s authority, binds the InSight custody and classification context into the decision, records the due diligence before the action (the classification raises the authority bar), holds the irreversible action advisory until a named human signs off, and seals it into a replay-provable evidence pack. <strong>Iron Mountain proves where information travelled; KYE Protocol<span class="tm">™</span> proves who was authorised to act on it.</strong></p>
+    <p class="lede"><strong>AI-ready data is not enough &mdash; you need authority-ready AI.</strong></p>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="../sector-pack-foundry/apply.html" class="btn btn-primary"><span class="ms">rocket_launch</span> Apply via the Foundry</a>
+      <a href="#how" class="btn btn-secondary"><span class="ms">menu_book</span> See how it works</a>
+      <a href="#wedge" class="btn btn-ghost"><span class="ms">flag</span> Custody &rarr; authority</a>
+    </div>
+  </div>
+</section>
+
+<section id="wedge" class="section" aria-labelledby="h-wedge">
+  <div class="container">
+    <span class="eyebrow">The wedge</span>
+    <h2 id="h-wedge" class="h-section">From Chain of Custody to <span class="accent">Chain of Authority.</span></h2>
+    <p class="lede">Records platforms have spent decades proving the chain of custody &mdash; where a record came from, who held it, how it was classified and retained. AI changes the question. Once an agent can read a custodied record and take an action on it, the governance gap is no longer custody; it is authority. Three facts converge:</p>
+    <ul class="biz-list">
+      <li><strong>The consequential moment is the action, not the record.</strong> A record sitting in InSight DXP is inert; an invoice paid, a record released, a pharmacovigilance case actioned because of that record is consequential. Accountability attaches at the moment the action proceeds &mdash; exactly where AI governance is weakest.</li>
+      <li><strong>Classification should drive authority.</strong> InSight DXP already classifies records by sensitivity. KYE Protocol<span class="tm">™</span> consumes that classification at the action boundary &mdash; a restricted or regulated-records classification raises the authority bar required before an AI action may proceed (the classification-driven-action specialization). The classification you already have becomes the authority control you need.</li>
+      <li><strong>Custody is the evidence; authority is the decision.</strong> The InSight chain-of-custody (mapped from the ISO 23081 records-metadata standard) is bound into the KYE Protocol<span class="tm">™</span> authority decision as evidence input. KYE Protocol<span class="tm">™</span> proves <em>which</em> custodied record, with <em>which</em> custody history, drove the action &mdash; and under whose authority. That is the custody&rarr;authority binding.</li>
+      <li><strong>This is a governance wedge, not a records platform.</strong> KYE Protocol<span class="tm">™</span> does not compete with InSight DXP. It governs the action boundary InSight feeds &mdash; the named-authority + custody-binding + due-diligence + sign-off + evidence layer the AI-on-records ecosystem currently lacks.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="value" class="section alt" aria-labelledby="h-value">
+  <div class="container">
+    <span class="eyebrow">Why an information-governance / controls owner buys this</span>
+    <h2 id="h-value" class="h-section">Survives an auditor or a regulator spot check &mdash; <span class="accent">authority-bound, custody-evidenced, and derivable from public keys alone.</span></h2>
+    <ul class="biz-list">
+      <li><strong>Authority-bound.</strong> Every consequential AI action on an InSight-custodied record maps to a recorded named-authority decision &mdash; the agent, the record, the intended action, and the named human under whose authority it proceeds. An AI authorised for one purpose cannot proceed under another.</li>
+      <li><strong>Custody-evidenced.</strong> The InSight custody and classification context is bound into the decision and its evidence pin before the action proceeds &mdash; the Chain of Custody becomes the Chain of Authority. An action whose decision does not carry the custody binding is refused at the action-admissibility gate.</li>
+      <li><strong>Due-diligenced, classification-aware.</strong> A recorded due-diligence result &mdash; competence / authority-scope, permitted-use, and the classification-driven authority bar &mdash; is required before the action. A higher InSight sensitivity classification raises the threshold; an unscreened or classification-bar-failing action is refused and routed dual-channel.</li>
+      <li><strong>Sign-off-gated on the irreversible action.</strong> An irreversible or high-impact action stays advisory until a named human records sign-off (&sect;36 GovernedUI); a regulated/restricted InSight classification additionally requires two-person sign-off. The accountable human remains personally accountable.</li>
+      <li><strong>Replay-provable evidence.</strong> A signed evidence pack binds the agent, the record reference, the bound custody context, the due-diligence result, and the Authority Finality<span class="tm">™</span> outcome &mdash; verifiable offline, against published keys alone (the &sect;13 Resilience Loop).</li>
+    </ul>
+  </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="h-how">
+  <div class="container">
+    <span class="eyebrow">How it works</span>
+    <h2 id="h-how" class="h-section">Every consequential action on an InSight-custodied record &mdash; <span class="accent">authority-bound at the action boundary.</span></h2>
+    <p class="lede">One coherent spine governs four specializations &mdash; invoice-action, records-action, pharmacovigilance-records, and classification-driven-action &mdash; with no parallel packs. Each AI action that moves toward a consequence flows through the same four rules, on the canonical KYE Protocol<span class="tm">™</span> envelopes.</p>
+    <ol class="biz-list">
+      <li><strong>1 &mdash; InSight custody event imported.</strong> The connector maps the InSight DXP record identity, classification, agent, and chain-of-custody event history (named against the ISO 23081 records-metadata standard) onto the KYE Protocol<span class="tm">™</span> entity / evidence model. KYE Protocol<span class="tm">™</span> consumes the metadata as an input signal; it does not store or classify the record.</li>
+      <li><strong>2 &mdash; Custody bound + authority + due-diligence check.</strong> When the record drives a consequential action, the Action Admissibility<span class="tm">™</span> Gate binds the custody/classification context, verifies the named authority, and verifies the due-diligence result (including the classification-raised authority bar), under the &sect;25 Edge Governance Safety Floor. No custody binding, no authority, or a failing classification bar = no action.</li>
+      <li><strong>3 &mdash; Advisory pending sign-off.</strong> An irreversible action is advisory until a named human records sign-off &mdash; with two-person sign-off on regulated/restricted InSight classifications. Unreviewed actions are refused and routed dual-channel.</li>
+      <li><strong>4 &mdash; Evidence pack sealed.</strong> The runtime emits kye.purpose.request.v1 + kye.purpose.admissibility.v1 + kye.evidence.decision_map.v1 + kye.evidence.pack.v1 in lockstep, binding the record reference, the bound custody context, the due-diligence result, the named acting authority, and the Authority Finality<span class="tm">™</span> outcome &mdash; signed and replay-derivable.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="framework" class="section alt" aria-labelledby="h-framework">
+  <div class="container">
+    <span class="eyebrow">Framework binding</span>
+    <h2 id="h-framework" class="h-section">Bound to <span class="accent">the records-management standards perimeter.</span></h2>
+    <p class="lede">The pack binds the canonical KYE<span class="tm">™</span> artefact set to the records-management standards spine. The records standards are consumed by the rule pack, never re-mapped. The honest split is the credibility core: the chain-of-authority overlay (the action boundary) is KYE Protocol<span class="tm">™</span>&rsquo;s job and maps <strong>enforced</strong>; the records storage, capture, retention, and disposition requirements are Iron Mountain&rsquo;s job and map <strong>out-of-scope</strong> &mdash; KYE Protocol<span class="tm">™</span> never claims to enforce records storage.</p>
+    <table class="comparison-table" style="margin-top:12px">
+      <thead>
+        <tr><th scope="col">Standard</th><th scope="col">KYE Protocol<span class="tm">™</span> (action authority) — enforced</th><th scope="col">Iron Mountain (records) — out-of-scope</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ISO 15489 (Records Management)</td><td>Authenticity / access at the action boundary</td><td>Records capture, retention schedule, storage</td></tr>
+        <tr><td>ISO 16175 (Digital records)</td><td>Access-control decision + action-decision audit</td><td>Capture / classification / retention functions</td></tr>
+        <tr><td>ISO 23081 (Records metadata)</td><td>Classification-driven authority + custody binding</td><td>Records-metadata creation &amp; management</td></tr>
+        <tr><td>DoD 5015.02 (RMA criteria)</td><td>Access-control + named-authority + decision audit</td><td>Record declaration, file plan, disposition</td></tr>
+        <tr><td>MoReq2010 (Records systems)</td><td>Access-control service + entity-event decision audit</td><td>Classification, search, retention, disposition</td></tr>
+      </tbody>
+    </table>
+    <p class="lede" style="margin-top:18px"><strong>Honest scope (the &sect;0 boundary, absolute).</strong> KYE Protocol<span class="tm">™</span> governs <strong>whether</strong> an InSight-custodied record may drive a consequential action and <strong>under whose authority</strong>, and proves the basis &mdash; whether the action may proceed. KYE Protocol<span class="tm">™</span> does not do IDP, store records, classify records, or run records-retention. KYE Protocol<span class="tm">™</span> retains proof-of-governance (its own evidence chain), not Iron Mountain&rsquo;s records; KYE Protocol<span class="tm">™</span> audit-retention is not the customer&rsquo;s records-retention. No Iron Mountain infrastructure or credentials are claimed. The live InSight DXP connector runtime is a declared external dependency (Iron Mountain InSight API credentials), never faked.</p>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container">
+    <span class="eyebrow">Apply via the Foundry</span>
+    <h2 id="h-cta" class="h-section">Qualified records-management &amp; information-governance partners &mdash; <span class="accent">apply through the Foundry.</span></h2>
+    <p class="lede">The KYE Chain of Authority<span class="tm">™</span> for Iron Mountain InSight DXP is a &sect;68 sector product productised through the KYE Sector Pack Foundry<span class="tm">™</span> Build tier, with Starter / Enterprise / Regulated deployment tiers; commercial distribution is value-based, qualification-gated, and disclosed under NDA to qualified applicants.</p>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="../sector-pack-foundry/apply.html" class="btn btn-primary"><span class="ms">rocket_launch</span> Apply via the Foundry</a>
+      <a href="../sector-pack-foundry.html" class="btn btn-secondary"><span class="ms">layers</span> See the three Foundry tiers</a>
+      <a href="../frameworks.html" class="btn btn-ghost"><span class="ms">menu_book</span> Bound records standards</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
+</body>
+</html>

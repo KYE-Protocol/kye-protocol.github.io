@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:eu-ai-act-chatbot-transparency:2026-06-11T01-07-26-181Z",
+  "framework_ref": "eu-ai-act-chatbot-transparency",
+  "framework_display_name": "EU AI Act — Article 50 chatbot transparency (Regulation (EU) 2024/1689)",
+  "framework_version": "2024/1689",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "eu-ai-act-chatbot-transparency",
+    "framework_version": "2024/1689",
+    "source": "Article 50 of Regulation (EU) 2024/1689 (the EU AI Act) requires that natural persons are informed they are interacting with an AI system unless it is obvious, and imposes related transparency / record-keeping obligations on providers and deployers of AI systems intended to interact directly with natural persons. KYE Protocol(TM) governs the ENFORCEMENT AUTHORITY + EVIDENCE of the Article 50 chatbot disclosure at the action boundary: whether the AI-interaction disclosure was shown and the interaction's transparency evidence captured & replay-provable. KYE does NOT provide the chatbot / LLM, the disclosure UX, or the GRC program.",
+    "license": "EU Open Data — Regulation (EU) 2024/1689 is published in the Official Journal of the EU (public). KYE registry cites the Article 50 chatbot-transparency obligation for mapping purposes.",
+    "total_requirements": 3,
+    "coverage_pct_weighted": 67,
+    "status_counts": {
+      "enforced": 2,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Art 50 — AI-interaction disclosure": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Art 50 — transparency record-keeping": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Disclosure UX & AI Act conformity program (out of scope)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "e1bc4d8e054e7c51890a84e3a75f65a23bafff87f35c7a78e0e7eb74483d9dea",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

@@ -539,6 +539,61 @@ code, pre { overflow-wrap: break-word; }
      which would give 3.65:1 on white. */
   --color-accent:   #4338CA;
   --color-accent-2: #4F46E5;
+
+  /* Per-family taxonomy palette (light) — §55 amendment 2026-06-11.
+     One distinguishable WCAG-AA hue per top-level component family.
+     Source of truth: design-system/tokens/color.json. Bindings:
+     the canonical taxonomy color registry. Legend:
+     /design-system/color-taxonomy.html. stakeholder=accent,
+     sku=success, page=text are reused; the rest are dedicated. */
+  --sector: #E58A6C;
+  --rail-soft: rgba(229, 108, 138, 0.16);
+  --rail: #E56C8A;
+  --industry-soft: rgba(229, 108, 168, 0.16);
+  --industry: #E56CA8;
+  --adopter-soft: rgba(229, 108, 199, 0.16);
+  --adopter: #E56CC7;
+  --connector-soft: rgba(229, 108, 229, 0.16);
+  --connector: #E56CE5;
+  --role-soft: rgba(199, 108, 229, 0.16);
+  --role: #C76CE5;
+  --region-soft: rgba(168, 108, 229, 0.16);
+  --region: #A86CE5;
+  --regulatory-regime-soft: rgba(138, 108, 229, 0.16);
+  --regulatory-regime: #8A6CE5;
+  --foundry-soft: rgba(108, 108, 229, 0.16);
+  --foundry: #6C6CE5;
+  --page-soft: rgba(108, 138, 229, 0.16);
+  --page: #6C8AE5;
+  --sku-soft: rgba(108, 229, 108, 0.16);
+  --sku: #6CE56C;
+  --stakeholder-soft: rgba(229, 108, 108, 0.16);
+  --stakeholder: #E56C6C;   /* market blue */
+  --sector-soft: rgba(229, 138, 108, 0.16);
+  --framework: #E5A86C;   /* governance violet */
+  --framework-soft: rgba(229, 168, 108, 0.16);
+  --jurisdiction: #E5C76C;   /* reference slate */
+  --jurisdiction-soft: rgba(229, 199, 108, 0.16);
+  --report: #E5E56C;   /* evidence cyan */
+  --report-soft: rgba(229, 229, 108, 0.16);
+  --agent: #C7E56C;   /* runtime amber */
+  --agent-soft: rgba(199, 229, 108, 0.16);
+  --tool: #A8E56C;   /* side-effect orange */
+  --tool-soft: rgba(168, 229, 108, 0.16);
+  --program: #8AE56C;   /* program/foundry teal */
+  --program-soft: rgba(138, 229, 108, 0.16);
+  --engine: #6CE58A;   /* runtime rose */
+  --engine-soft: rgba(108, 229, 138, 0.16);
+  --workflow: #6CE5A8;   /* sequence indigo */
+  --workflow-soft: rgba(108, 229, 168, 0.16);
+  --template: #6CE5C7;   /* generative fuchsia */
+  --template-soft: rgba(108, 229, 199, 0.16);
+  --profile: #6CE5E5;   /* protocol sky */
+  --profile-soft: rgba(108, 229, 229, 0.16);
+  --app: #6CC7E5;   /* product grass-green */
+  --app-soft: rgba(108, 199, 229, 0.16);
+  --feature: #6CA8E5;   /* capability gold */
+  --feature-soft: rgba(108, 168, 229, 0.16);
 }
 /* Authority Indigo palette — adopted 2026-05-16 per design review.
    Five-layer elevation (bg → navy → card → panel → border) gives
@@ -615,6 +670,37 @@ code, pre { overflow-wrap: break-word; }
   --danger: #EF4444;          /* revocation red */
   --danger-soft: rgba(239, 68, 68, 0.16);
   --danger-line: rgba(239, 68, 68, 0.30);
+
+  /* Per-family taxonomy palette (dark) — §55 amendment 2026-06-11.
+     Dark-theme twins of the light family hues above. Source of truth:
+     design-system/tokens/color.json. Each clears WCAG AA on the
+     #070A12 dark background. Legend: /design-system/color-taxonomy.html. */
+  --sector:           #3B82F6;
+  --sector-soft:      rgba(59, 130, 246, 0.16);
+  --framework:        #A78BFA;
+  --framework-soft:   rgba(167, 139, 250, 0.16);
+  --jurisdiction:     #94A3B8;
+  --jurisdiction-soft:rgba(148, 163, 184, 0.16);
+  --report:           #22D3EE;
+  --report-soft:      rgba(34, 211, 238, 0.16);
+  --agent:            #F59E0B;
+  --agent-soft:       rgba(245, 158, 11, 0.16);
+  --tool:             #FB923C;
+  --tool-soft:        rgba(251, 146, 60, 0.16);
+  --program:          #2DD4BF;
+  --program-soft:     rgba(45, 212, 191, 0.16);
+  --engine:           #F472B6;
+  --engine-soft:      rgba(244, 114, 182, 0.16);
+  --workflow:         #818CF8;
+  --workflow-soft:    rgba(129, 140, 248, 0.16);
+  --template:         #E879F9;
+  --template-soft:    rgba(232, 121, 249, 0.16);
+  --profile:          #38BDF8;
+  --profile-soft:     rgba(56, 189, 248, 0.16);
+  --app:              #4ADE80;
+  --app-soft:         rgba(74, 222, 128, 0.16);
+  --feature:          #FACC15;
+  --feature-soft:     rgba(250, 204, 21, 0.16);
 
   /* Semantic decision colours — Authority Indigo, 2026-05-16.
      These attach to KYE Protocol authority states. Every Decision

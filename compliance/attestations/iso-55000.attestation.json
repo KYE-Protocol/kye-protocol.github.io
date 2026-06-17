@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:iso-55000:2026-06-11T01-07-26-181Z",
+  "framework_ref": "iso-55000",
+  "framework_display_name": "ISO 55000 / ISO 55001:2014 — Asset management — Management systems",
+  "framework_version": "2014",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "iso-55000",
+    "framework_version": "2014",
+    "source": "ISO 55000:2014 (overview, principles, terminology) + ISO 55001:2014 (asset-management system requirements). KYE governs the authority, evidence and finality of AI-recommended asset-management actions (inspect/repair/replace/derate/shutdown) and the scope of the AI's authority over the asset portfolio; KYE does not run the asset-management system itself. Starter requirement set (Wave-Ralph-Industrial); deepen by graft.",
+    "license": "ISO — standard text is copyrighted; KYE registry paraphrases each requirement's intent and cites the official clause identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 44,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 3,
+      "advisory": 1,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Clause 6 — Planning": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Clause 7 — Support": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 25
+      },
+      "Clause 9 — Performance evaluation": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "1baa3d63a5c051eb2c1c482a867a7c9dc4cae19369c60898fa80feb369c9409a",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

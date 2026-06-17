@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE Protocol™ — Status · operational targets, SLA tiers, incident severity</title>
@@ -9,13 +9,8 @@
   <meta name="keywords" content="KYE Protocol SLA, KYE incident response, RTO RPO targets, KYE service tiers, operational targets" />
   <link rel="canonical" href="https://kyeprotocol.com/status.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol™ — Status" />
-  <meta property="og:description" content="Operational targets: SLA tiers, RTO/RPO per component, incident severity, customer-notification cadence, escalation channels." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/status.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Status","item":"https://kyeprotocol.com/status.html"}]}</script>
@@ -27,13 +22,38 @@
   <meta name="kye-graph-depth"   content="1" />
 
   <meta name="kye:answers" content="Honest status spec, implementation, and the service that doesn t exist — Operational targets KYE Protocol™ services run under. SLA tiers (99.9% / 99.95% / 99.99%), RTO/RPO per component, incident seve" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general, builder, ciso" />
+  <meta name="kye-stage"        content="operate" />
+  <meta name="kye-topic"        content="status, uptime" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Status" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Status · operational targets, SLA tiers, incident severity" />
+  <meta property="og:description" content="Operational targets KYE Protocol™ services run under. SLA tiers (99.9% / 99.95% / 99.99%), RTO/RPO per component, incident severity (Sev-0 to Sev-3)…" />
+  <meta property="og:url" content="https://kyeprotocol.com/status.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Status · operational targets, SLA tiers, incident severity" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol™ — Status" />
-  <meta name="twitter:description" content="Operational targets: SLA tiers, RTO/RPO per component, incident severity, customer-notification cadence, escalation channels." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Status · operational targets, SLA tiers, incident severity" />
+  <meta name="twitter:description" content="Operational targets KYE Protocol™ services run under. SLA tiers (99.9% / 99.95% / 99.99%), RTO/RPO per component, incident severity (Sev-0 to Sev-3)…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Status · operational targets, SLA tiers, incident severity" />
+
 </head>
-<body data-page="status">
+<body class="uplift" data-page="status">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="status"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -65,18 +85,18 @@
     <table class="cmp-table" style="margin-top:14px">
       <thead><tr><th>Component</th><th>Status</th><th>Reproduce (public mirror)</th></tr></thead>
       <tbody>
-        <tr><td>v1.0 contract (spec)</td><td><strong>frozen</strong> &middot; 10 canonical profiles &#43; 23 rule packs &#43; 17 sector packs &#43; 27 dictionaries</td><td>published in the public mirror repos</td></tr>
-        <tr><td>JSON Schemas</td><td><strong>276 / 276</strong> validate against 286 example payloads</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/schemas &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
-        <tr><td>OpenAPI</td><td><strong>174</strong> operations across Core / Payments / Extensions, redocly-clean</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/openapi &amp;&amp; npm ci &amp;&amp; npm run lint</code></td></tr>
-        <tr><td>Conformance pack</td><td><strong>133 / 133</strong> black-box fixtures pass</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/private/specs/conformance &amp;&amp; npm ci &amp;&amp; npm run run</code></td></tr>
-        <tr><td>KYE Data Governance Pack&trade; (&sect;31)</td><td><strong>V1 build complete</strong> &middot; 18 / 18 artefacts shipped 2026-05-16 &middot; SKU <code>KYE-DGP-001</code></td><td>see <a href="data-governance.html">data-governance.html</a> + <a href="dsar.html">dsar.html</a></td></tr>
+        <tr><td>v1.0 contract (spec)</td><td><strong>frozen</strong> &middot; 10 canonical profiles &#43; <span data-canonical-count="rule_packs">57</span> rule packs &#43; <span data-canonical-count="sector_packs">49</span> sector packs &#43; <span data-canonical-count="dictionaries">185</span> dictionaries</td><td>published in the public mirror repos</td></tr>
+        <tr><td>JSON Schemas</td><td><strong>276 / 276</strong> validate against <span data-canonical-count="example_payloads">708</span> example payloads</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
+        <tr><td>OpenAPI</td><td><strong>174</strong> operations across Core / Payments / Extensions, redocly-clean</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm run lint</code></td></tr>
+        <tr><td>Conformance pack</td><td><strong>133 / 133</strong> black-box fixtures pass</td><td><code>git clone https://github.com/KYE-Protocol/app &amp;&amp; cd app/internal &amp;&amp; npm ci &amp;&amp; npm run run</code></td></tr>
+        <tr><td>KYE Data Governance Pack™ (&sect;31)</td><td><strong>V1 build complete</strong> &middot; 18 / 18 artefacts shipped 2026-05-16 &middot; SKU <code>KYE-DGP-001</code></td><td>see <a href="data-governance.html">data-governance.html</a> + <a href="dsar.html">dsar.html</a></td></tr>
         <tr><td>KYE Reference Gateway™</td><td><strong>217 / 217</strong> unit + integration tests pass</td><td>commercial reference implementation &mdash; <a href="engage.html#procurement-pack">procurement pack</a></td></tr>
         <tr><td>SDK (TypeScript)</td><td><strong>67 / 67</strong> tests</td><td><code>git clone https://github.com/KYE-Protocol/sdk-typescript &amp;&amp; cd sdk-typescript &amp;&amp; npm ci &amp;&amp; npm test</code></td></tr>
         <tr><td>SDK (Python)</td><td><strong>51 passed</strong>, 2 skipped (async/network)</td><td><code>git clone https://github.com/KYE-Protocol/sdk-python &amp;&amp; cd sdk-python &amp;&amp; python3 -m pip install -e . &amp;&amp; pytest -q</code></td></tr>
         <tr><td>SDK (Go)</td><td>core surface pass</td><td><code>git clone https://github.com/KYE-Protocol/sdk-go &amp;&amp; cd sdk-go &amp;&amp; go test ./...</code></td></tr>
         <tr><td>Control mappings</td><td><strong>289</strong> across 13 horizontal frameworks</td><td>published in the conformance mirror; full register in the procurement pack</td></tr>
         <tr><td>Trademark audit</td><td><strong>0 gaps</strong> across 53 pages &times; 40 marks</td><td><code>node scripts/audit-trademarks.mjs</code></td></tr>
-        <tr><td>Patent-safety scan</td><td>clean (no positive-form mechanism in <code>public/</code>)</td><td><code>bash scripts/patent-safety-scan.sh</code></td></tr>
+        <tr><td>IP-safety scan</td><td>clean (no positive-form mechanism in <code>public/</code>)</td><td><code>bash scripts/ip-safety-scan.sh</code></td></tr>
         <tr><td>Consistency audit</td><td>0 drifts across 53 pages</td><td><code>node scripts/audit-consistency.mjs</code></td></tr>
       </tbody>
     </table>
@@ -89,11 +109,11 @@
     <span class="eyebrow">What is NOT live today</span>
     <h2 id="h-not-today" class="h-section">No hosted service. <span class="accent">No measured uptime.</span> No production deployments.</h2>
     <ul class="biz-list" style="margin-top:14px">
-      <li><strong>Hosted KYE Cloud Gateway™ service</strong> &mdash; not running. The reference Gateway runs on your machine via <code>npx wrangler dev</code> (in <code>private/runtime/gateway-worker/</code>). The hosted commercial offering is on the v1.1 track.</li>
+      <li><strong>Hosted KYE Cloud Gateway™ service</strong> &mdash; not running. The reference Gateway runs on your machine via <code>npx wrangler dev</code> (in <code>internal</code>). The hosted commercial offering is on the v1.1 track.</li>
       <li><strong>Live measured uptime / latency / throughput</strong> &mdash; none. The targets in the SLA tier table below are the <em>commitments</em> a KYE™-bearing service operates under once deployed; they are not historical performance.</li>
       <li><strong>Tier-1 bank deployments</strong> &mdash; none yet. &ldquo;Tier-1 readiness hardening&rdquo; is the v1.0.x roadmap track (CI supply-chain, governance docs, Gateway runtime hardening, signing-suite construction) &mdash; not a present-tense claim. <a href="roadmap.html#wallet" style="text-decoration:underline">See roadmap &rarr;</a></li>
       <li><strong>Public adopter logos / customer references</strong> &mdash; none yet. <em>References will land here when each Customer publishes their own.</em> See the engagement model.</li>
-      <li><strong>L3 KYE Conformant™ / L4 KYE Certified™ programmes</strong> &mdash; in development; open with v1.1. L1 KYE Self-Tested™ + L2 KYE Self-Attested™ available today.</li>
+      <li><strong>L3 KYE Conformant™ / L4 KYE Certified™ programs</strong> &mdash; in development; open with v1.1. L1 KYE Self-Tested™ + L2 KYE Self-Attested™ available today.</li>
       <li><strong>KYE Authority Wallet Pro™</strong> (the production Wallet with real Gateway integration + push approvals) &mdash; v1.1 commercial track. The <a href="apps.html#wallet">Authority Wallet Demo™</a> source is built; APK build pending Google Play Console access.</li>
     </ul>
   </div>
@@ -183,8 +203,8 @@
     <h2>Ready to see your AI agents flagged?</h2>
     <p>Start in shadow mode. We&rsquo;ll deliver your first Evidence Pack™ in 4&ndash;8 weeks.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
-      <a class="btn btn-secondary" href="/sandbox/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-DISCOVERY-001"><span class="ms">rocket_launch</span> Apply for pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
     </div>
   </div>
 </section>
@@ -192,6 +212,6 @@
 </main>
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

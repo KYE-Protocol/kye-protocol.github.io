@@ -1,47 +1,1637 @@
 {
   "schema": "kye.compliance.attestation_index.v1",
-  "generated_at": "2026-05-24T13:26:17.129Z",
-  "total": 4,
+  "generated_at": "2026-06-11T01:07:26.181Z",
+  "total": 163,
   "attestations": [
+    {
+      "framework_ref": "ai-caiq",
+      "framework_version": "1.0",
+      "attestation_id": "kye:compliance:attestation:ai-caiq:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d9cf539854baba5d7df3702e126be0e6e747c890d2ac15ec9b0bae3aac0b9a4f",
+      "signed": false,
+      "path": "attestations/ai-caiq.attestation.json"
+    },
+    {
+      "framework_ref": "ai-solutions-framework",
+      "framework_version": "1.0",
+      "attestation_id": "kye:compliance:attestation:ai-solutions-framework:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "217297611b1a2ff76a66e2d04deaa52dc2e404635c637b3040c1c17b63766341",
+      "signed": false,
+      "path": "attestations/ai-solutions-framework.attestation.json"
+    },
+    {
+      "framework_ref": "aicm",
+      "framework_version": "1.0",
+      "attestation_id": "kye:compliance:attestation:aicm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "2484e7d4cde98f829f11a60bb29364e641304e46e0c5a6d22b51a5d2b33aa41d",
+      "signed": false,
+      "path": "attestations/aicm.attestation.json"
+    },
+    {
+      "framework_ref": "aicpa-ssts",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:aicpa-ssts:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "e92b0488e06b05c163364ab846178e770a3b9ebbe201f47df9f4f18f6911df78",
+      "signed": false,
+      "path": "attestations/aicpa-ssts.attestation.json"
+    },
+    {
+      "framework_ref": "aida",
+      "framework_version": "AIDA — Artificial Intelligence and Data Act, Part 3 of Bill C-27 (44th Parliament). Tabled; lapsed on prorogation Jan 2025. Mapped as a forward-looking design anchor, not enacted law.",
+      "attestation_id": "kye:compliance:attestation:aida:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "cd5bfe83e9f3232a79a0a51a60e2fdaed1fd97735134d6d18b2f08eac9d1688b",
+      "signed": false,
+      "path": "attestations/aida.attestation.json"
+    },
+    {
+      "framework_ref": "aifmd-ucits",
+      "framework_version": "Directive 2011/61/EU & Directive 2009/65/EC",
+      "attestation_id": "kye:compliance:attestation:aifmd-ucits:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5420756c1bba7fc4f230474461f192c1cc49f59b3c0b153433c3c10ca97cdab6",
+      "signed": false,
+      "path": "attestations/aifmd-ucits.attestation.json"
+    },
+    {
+      "framework_ref": "alberta-pipa",
+      "framework_version": "Alberta PIPA — Personal Information Protection Act, S.A. 2003, c. P-6.5 (Alberta)",
+      "attestation_id": "kye:compliance:attestation:alberta-pipa:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "28c0770926e4c3a7c3078d58a7212287826e51a6fe2a076f7c3a040dccdd8310",
+      "signed": false,
+      "path": "attestations/alberta-pipa.attestation.json"
+    },
+    {
+      "framework_ref": "api-580-581",
+      "framework_version": "2016",
+      "attestation_id": "kye:compliance:attestation:api-580-581:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "bbcf42ffe360c5efa84e3eaf8081dd5ab6d0d49b0dfc2c218fdf75b68eba5570",
+      "signed": false,
+      "path": "attestations/api-580-581.attestation.json"
+    },
+    {
+      "framework_ref": "apra-cps-230",
+      "framework_version": "CPS 230 (effective 1 July 2025)",
+      "attestation_id": "kye:compliance:attestation:apra-cps-230:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "734c72fd94f3c753c3b1e37d0ce6881fc1c8ae53d87906f4dce05d736c71bbce",
+      "signed": false,
+      "path": "attestations/apra-cps-230.attestation.json"
+    },
+    {
+      "framework_ref": "asd-essential-eight",
+      "framework_version": "ASD Essential Eight Maturity Model (Nov 2023) + ASD AI guidance (2024)",
+      "attestation_id": "kye:compliance:attestation:asd-essential-eight:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9030fd9cab213a7933b178de77f1b61de22033a9b26d10afd997c9ceabf78de7",
+      "signed": false,
+      "path": "attestations/asd-essential-eight.attestation.json"
+    },
+    {
+      "framework_ref": "at-dsg",
+      "framework_version": "BGBl. I Nr. 165/1999 (as amended 2018)",
+      "attestation_id": "kye:compliance:attestation:at-dsg:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3cc0c3668d7242cf266ffa61a44432337958d6b29b413ef3d4481b3415d5468d",
+      "signed": false,
+      "path": "attestations/at-dsg.attestation.json"
+    },
+    {
+      "framework_ref": "au-ai-guardrails",
+      "framework_version": "Voluntary AI Safety Standard / Proposals Paper (DISR, September 2024)",
+      "attestation_id": "kye:compliance:attestation:au-ai-guardrails:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d8f2363a38b2e5232e16c648ad0e696ea3a1ab76fef654d6bda2c40198304393",
+      "signed": false,
+      "path": "attestations/au-ai-guardrails.attestation.json"
+    },
+    {
+      "framework_ref": "australia-group",
+      "framework_version": "2023",
+      "attestation_id": "kye:compliance:attestation:australia-group:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "7272ac1b315a20e5cb63e231d7b6c36758427575396977b72db0b4f6bd1e354d",
+      "signed": false,
+      "path": "attestations/australia-group.attestation.json"
+    },
+    {
+      "framework_ref": "bc-pipa",
+      "framework_version": "BC PIPA — Personal Information Protection Act, S.B.C. 2003, c. 63 (British Columbia)",
+      "attestation_id": "kye:compliance:attestation:bc-pipa:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ef32f28f14375c9d9a218363800280b302e29525d4fef93dbca2abbe172f4a7e",
+      "signed": false,
+      "path": "attestations/bc-pipa.attestation.json"
+    },
+    {
+      "framework_ref": "bcbs-239",
+      "framework_version": "BCBS 239 (Principles for effective risk data aggregation and risk reporting, January 2013)",
+      "attestation_id": "kye:compliance:attestation:bcbs-239:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ee23c8cba6fb1e402c7329a7911ad31a1aefc7cfbd3de1d76fe05f57bb287fcb",
+      "signed": false,
+      "path": "attestations/bcbs-239.attestation.json"
+    },
+    {
+      "framework_ref": "be-dpa-2018",
+      "framework_version": "Loi du 30 juillet 2018 relative à la protection des personnes physiques à l’égard des traitements de données à caractère personnel",
+      "attestation_id": "kye:compliance:attestation:be-dpa-2018:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "349c8909eabcc66e9ba5546b80e6d37839337d977a7adbbbffbf504797eb8744",
+      "signed": false,
+      "path": "attestations/be-dpa-2018.attestation.json"
+    },
+    {
+      "framework_ref": "bg-pdpa",
+      "framework_version": "PDPA (amended 2019)",
+      "attestation_id": "kye:compliance:attestation:bg-pdpa:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "77c55f3460b21888ed92051d1960ce5e970798442f14ece51dd03487477fac6e",
+      "signed": false,
+      "path": "attestations/bg-pdpa.attestation.json"
+    },
+    {
+      "framework_ref": "bsi-aic4",
+      "framework_version": "2021",
+      "attestation_id": "kye:compliance:attestation:bsi-aic4:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "583981f4b6978a36e5cad90392d81023f4d08945c1843432f7ebbc8f56ed8def",
+      "signed": false,
+      "path": "attestations/bsi-aic4.attestation.json"
+    },
+    {
+      "framework_ref": "canada-cdb",
+      "framework_version": "Consumer-Driven Banking Framework — Consumer-Driven Banking Act (enacted via Budget Implementation Act, 2024, No. 1), framework being stood up by the Financial Consumer Agency of Canada",
+      "attestation_id": "kye:compliance:attestation:canada-cdb:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8221422a210fc4044e5514bc1690b589d3df44ee9fb222f53b3f2eac0f656341",
+      "signed": false,
+      "path": "attestations/canada-cdb.attestation.json"
+    },
+    {
+      "framework_ref": "ch-nfadp",
+      "framework_version": "nFADP (in force 2023)",
+      "attestation_id": "kye:compliance:attestation:ch-nfadp:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ba4550262d5b3f5c357c07d9f2f0e745dc40ddd9472a1cfc9d6c3db94bd0d1d9",
+      "signed": false,
+      "path": "attestations/ch-nfadp.attestation.json"
+    },
+    {
+      "framework_ref": "cisa-cdm",
+      "framework_version": "CISA CDM Program — DEFEND capability areas A–D",
+      "attestation_id": "kye:compliance:attestation:cisa-cdm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8c27dd7eaffa580d506f26807f10fd22024089a71c8082803af48c46c579119c",
+      "signed": false,
+      "path": "attestations/cisa-cdm.attestation.json"
+    },
+    {
+      "framework_ref": "clia",
+      "framework_version": "42 CFR Part 493",
+      "attestation_id": "kye:compliance:attestation:clia:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ed4013773692750c83ff5d719dddef67c7417ee8c671b3fb5fca98ec3e543874",
+      "signed": false,
+      "path": "attestations/clia.attestation.json"
+    },
+    {
+      "framework_ref": "colorado-sb21-169",
+      "framework_version": "Colorado SB21-169 (Restrict Insurers' Use of External Consumer Data; C.R.S. §10-3-1104.9) + Division of Insurance regulations",
+      "attestation_id": "kye:compliance:attestation:colorado-sb21-169:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "43e09f15fa5e60b98dffebb0fb448607086464b419a47df3c4b33ddc4eaec455",
+      "signed": false,
+      "path": "attestations/colorado-sb21-169.attestation.json"
+    },
+    {
+      "framework_ref": "companies-act-2006",
+      "framework_version": "2006",
+      "attestation_id": "kye:compliance:attestation:companies-act-2006:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "cda3f00e9808abaaf0f728d779baeecd50e428d3baac6b008f9b259b1f48e262",
+      "signed": false,
+      "path": "attestations/companies-act-2006.attestation.json"
+    },
+    {
+      "framework_ref": "coshh",
+      "framework_version": "2002",
+      "attestation_id": "kye:compliance:attestation:coshh:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "233182b7ff6512fce55f8b65850c96224cdac4e059ccf21707aaaec841add2d3",
+      "signed": false,
+      "path": "attestations/coshh.attestation.json"
+    },
+    {
+      "framework_ref": "cwc-bwc",
+      "framework_version": "1997-2024",
+      "attestation_id": "kye:compliance:attestation:cwc-bwc:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a24175d73c0379300c95bb93c253828aecfd00f50ebbff34b144172b79254779",
+      "signed": false,
+      "path": "attestations/cwc-bwc.attestation.json"
+    },
+    {
+      "framework_ref": "cy-law-125-2018",
+      "framework_version": "Law 125(I)/2018",
+      "attestation_id": "kye:compliance:attestation:cy-law-125-2018:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6826944f88918c89382cf8fb75b8aafd07698b28f05c48bb7b098368d8ed449d",
+      "signed": false,
+      "path": "attestations/cy-law-125-2018.attestation.json"
+    },
+    {
+      "framework_ref": "cz-zakon-110-2019",
+      "framework_version": "Act 110/2019 Sb.",
+      "attestation_id": "kye:compliance:attestation:cz-zakon-110-2019:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8ae4dc31d6cb8ef3545718ce29734de8ff12072e2e1a866eab354e3dcd594b87",
+      "signed": false,
+      "path": "attestations/cz-zakon-110-2019.attestation.json"
+    },
+    {
+      "framework_ref": "de-bdsg",
+      "framework_version": "BDSG 2018",
+      "attestation_id": "kye:compliance:attestation:de-bdsg:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5ce9cba39b89fa0e3abc85e092f5d478b200e9cf9c543ca307c6e35593f28878",
+      "signed": false,
+      "path": "attestations/de-bdsg.attestation.json"
+    },
+    {
+      "framework_ref": "dk-databeskyttelsesloven",
+      "framework_version": "Lov nr. 502 (2018)",
+      "attestation_id": "kye:compliance:attestation:dk-databeskyttelsesloven:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "c0d48c6983dabde1b1fc5019a117d2301bdcaa71b78290e7c112d78a9d9b20b2",
+      "signed": false,
+      "path": "attestations/dk-databeskyttelsesloven.attestation.json"
+    },
+    {
+      "framework_ref": "dod-5015-2",
+      "framework_version": "2007",
+      "attestation_id": "kye:compliance:attestation:dod-5015-2:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0410470c82f060ee8bd906c6d07f3f8fd71eaa9d3de26cc77b9f9e0cfaaa9a0f",
+      "signed": false,
+      "path": "attestations/dod-5015-2.attestation.json"
+    },
+    {
+      "framework_ref": "dodd-frank-whistleblower",
+      "framework_version": "Dodd-Frank Act §922 (15 U.S.C. §78u-6) + SEC Rules 21F (whistleblower programme)",
+      "attestation_id": "kye:compliance:attestation:dodd-frank-whistleblower:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "fa48d4f42affcf1ed0c8b75b00b9b8be3d450f95f8ac6f566efd5c89f4516a17",
+      "signed": false,
+      "path": "attestations/dodd-frank-whistleblower.attestation.json"
+    },
+    {
+      "framework_ref": "dora",
+      "framework_version": "Regulation (EU) 2022/2554",
+      "attestation_id": "kye:compliance:attestation:dora:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "db82f9b5f04b5cf63b67aa49452dc074b8f4da080bdfb2b0c0cbb1cef4d6f1d9",
+      "signed": false,
+      "path": "attestations/dora.attestation.json"
+    },
+    {
+      "framework_ref": "dora-ict-incident",
+      "framework_version": "DORA — Regulation (EU) 2022/2554, Article 19 (ICT-related incident reporting) + RTS/ITS on incident classification and reporting",
+      "attestation_id": "kye:compliance:attestation:dora-ict-incident:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "b206540f06d1d2fe9b5f4dda6c6eaecf436bd0a7d610c1f0e5422074b5d977c8",
+      "signed": false,
+      "path": "attestations/dora-ict-incident.attestation.json"
+    },
+    {
+      "framework_ref": "ec-council-adg",
+      "framework_version": "2026",
+      "attestation_id": "kye:compliance:attestation:ec-council-adg:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f21b018fba0fddc8e0eccd4e4f4ffe3d93b94ad0ccb43638b83b0dd4a10c83b7",
+      "signed": false,
+      "path": "attestations/ec-council-adg.attestation.json"
+    },
+    {
+      "framework_ref": "eeoc",
+      "framework_version": "Uniform Guidelines on Employee Selection Procedures (1978, 29 CFR Part 1607)",
+      "attestation_id": "kye:compliance:attestation:eeoc:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9d563cac98dd16ad292778e0a287ae452ff00e9c7b15cf368431d65762226b92",
+      "signed": false,
+      "path": "attestations/eeoc.attestation.json"
+    },
+    {
+      "framework_ref": "es-lopdgdd",
+      "framework_version": "Ley Orgánica 3/2018",
+      "attestation_id": "kye:compliance:attestation:es-lopdgdd:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "e0fe74af8b07fe48e0a0bd62ac7c79c9720aff9635114f52d7d72a0de24be3ba",
+      "signed": false,
+      "path": "attestations/es-lopdgdd.attestation.json"
+    },
+    {
+      "framework_ref": "eu-6amld",
+      "framework_version": "Directive (EU) 2018/1673",
+      "attestation_id": "kye:compliance:attestation:eu-6amld:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d9ad23d577abd93f30d3d70c0bfc08dac25f95b6f9089080048f216db6a8a13f",
+      "signed": false,
+      "path": "attestations/eu-6amld.attestation.json"
+    },
+    {
+      "framework_ref": "eu-ai-act",
+      "framework_version": "2024/1689",
+      "attestation_id": "kye:compliance:attestation:eu-ai-act:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "52a237985756a41f8996cc2cc9fdaa96d733b116c600a5650f86e2f1e7398737",
+      "signed": false,
+      "path": "attestations/eu-ai-act.attestation.json"
+    },
+    {
+      "framework_ref": "eu-ai-act-chatbot-transparency",
+      "framework_version": "2024/1689",
+      "attestation_id": "kye:compliance:attestation:eu-ai-act-chatbot-transparency:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "e1bc4d8e054e7c51890a84e3a75f65a23bafff87f35c7a78e0e7eb74483d9dea",
+      "signed": false,
+      "path": "attestations/eu-ai-act-chatbot-transparency.attestation.json"
+    },
+    {
+      "framework_ref": "eu-ai-act-insurance",
+      "framework_version": "Regulation (EU) 2024/1689 (EU AI Act) — Annex III high-risk insurance use-cases (life & health risk assessment / pricing)",
+      "attestation_id": "kye:compliance:attestation:eu-ai-act-insurance:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "358bc96b04695eae1029d107006a9814b63cc67114d15327922467a78fa4a551",
+      "signed": false,
+      "path": "attestations/eu-ai-act-insurance.attestation.json"
+    },
+    {
+      "framework_ref": "eu-dac",
+      "framework_version": "dac6-dac7",
+      "attestation_id": "kye:compliance:attestation:eu-dac:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f21001b787511dec6156636d65e155b7e9e4128f0b5815aaa954ec60f3ed7db4",
+      "signed": false,
+      "path": "attestations/eu-dac.attestation.json"
+    },
+    {
+      "framework_ref": "eu-evidence-regulation",
+      "framework_version": "Regulation (EU) 2020/1783 (taking of evidence in civil/commercial matters) + eIDAS Regulation (EU) 910/2014 (electronic evidence integrity)",
+      "attestation_id": "kye:compliance:attestation:eu-evidence-regulation:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "10f3d42cdc1cbe08cae83c1ee14bac4e7cae9cb623a28a1a3f33c9be2b939406",
+      "signed": false,
+      "path": "attestations/eu-evidence-regulation.attestation.json"
+    },
+    {
+      "framework_ref": "eu-whistleblower-directive",
+      "framework_version": "Directive (EU) 2019/1937 (protection of persons who report breaches of Union law)",
+      "attestation_id": "kye:compliance:attestation:eu-whistleblower-directive:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "00243538bc0541f62876a5c014937aab98f0c665a3915b666c5eddc01d31dbf7",
+      "signed": false,
+      "path": "attestations/eu-whistleblower-directive.attestation.json"
+    },
+    {
+      "framework_ref": "fatf-40-recommendations",
+      "framework_version": "2012 (as amended)",
+      "attestation_id": "kye:compliance:attestation:fatf-40-recommendations:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1ed2eee76f67406d8438d539c9e0f61a0c05fd29927b6064bee53c98938a3aaa",
+      "signed": false,
+      "path": "attestations/fatf-40-recommendations.attestation.json"
+    },
+    {
+      "framework_ref": "fca-cobs",
+      "framework_version": "FCA Handbook COBS",
+      "attestation_id": "kye:compliance:attestation:fca-cobs:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6c2872372b40dd65d5d5bbfd19cbf926595fdb5b774c7f2c4cc175cba34bb3d0",
+      "signed": false,
+      "path": "attestations/fca-cobs.attestation.json"
+    },
+    {
+      "framework_ref": "fda-ema",
+      "framework_version": "2024-2025",
+      "attestation_id": "kye:compliance:attestation:fda-ema:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "65668de21e0ccdd93b01ddb4da5a2e9683121956679b2c28b49e2c63c5f6c40d",
+      "signed": false,
+      "path": "attestations/fda-ema.attestation.json"
+    },
+    {
+      "framework_ref": "fed-sr-11-7",
+      "framework_version": "SR 11-7 / OCC 2011-12 (Supervisory Guidance on Model Risk Management, April 2011)",
+      "attestation_id": "kye:compliance:attestation:fed-sr-11-7:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ffecdbe270927d4f8a674449549d1dbc34b40d08bea27a1c0ee97deeb0728a29",
+      "signed": false,
+      "path": "attestations/fed-sr-11-7.attestation.json"
+    },
+    {
+      "framework_ref": "fedramp",
+      "framework_version": "Rev 5",
+      "attestation_id": "kye:compliance:attestation:fedramp:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ec2b066e02cc1cf27e2f3527fd92d23eafb98bf9e2252e23d4ab1071707a060b",
+      "signed": false,
+      "path": "attestations/fedramp.attestation.json"
+    },
+    {
+      "framework_ref": "fi-tietosuojalaki",
+      "framework_version": "1050/2018",
+      "attestation_id": "kye:compliance:attestation:fi-tietosuojalaki:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d21548937457681c23dd0d3e90d08f2574904f64e4471c322d22a1633ae291c5",
+      "signed": false,
+      "path": "attestations/fi-tietosuojalaki.attestation.json"
+    },
+    {
+      "framework_ref": "fr-lil",
+      "framework_version": "Act No. 78-17 (as amended)",
+      "attestation_id": "kye:compliance:attestation:fr-lil:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f6df591ba181b77487edfbadbb68adcff63ef8a6b6c4b6514043170305b7f9d4",
+      "signed": false,
+      "path": "attestations/fr-lil.attestation.json"
+    },
+    {
+      "framework_ref": "frc-ethical-standard",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:frc-ethical-standard:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0a98c1227ad68a0ab1818e8138431501c965e651181f2da76e4313e8f2d51af1",
+      "signed": false,
+      "path": "attestations/frc-ethical-standard.attestation.json"
+    },
+    {
+      "framework_ref": "frcp-ediscovery",
+      "framework_version": "FRCP (2015 e-discovery amendments; Rules 26 / 34 / 37 + FRE 502)",
+      "attestation_id": "kye:compliance:attestation:frcp-ediscovery:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f1c0c7283668dcc86e7deac1b5e2346f8d41f5f1f132ea00260c516c5041bc4e",
+      "signed": false,
+      "path": "attestations/frcp-ediscovery.attestation.json"
+    },
+    {
+      "framework_ref": "fre-authentication",
+      "framework_version": "FRE 901 / 902 (Authentication & Self-Authentication; 2017 ESI amendments)",
+      "attestation_id": "kye:compliance:attestation:fre-authentication:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ce71b792d700fb73bcb49e3d5347ecf4c4c66a7fe5a11efef0a898a4777b9df6",
+      "signed": false,
+      "path": "attestations/fre-authentication.attestation.json"
+    },
+    {
+      "framework_ref": "gdpr",
+      "framework_version": "Regulation (EU) 2016/679",
+      "attestation_id": "kye:compliance:attestation:gdpr:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "efb2884cff19397f41ccf9bf28d1f880eab6d5db35555addcd0f0bf7c10aa3bb",
+      "signed": false,
+      "path": "attestations/gdpr.attestation.json"
+    },
+    {
+      "framework_ref": "gdpr-automated-decision",
+      "framework_version": "Regulation (EU) 2016/679 (GDPR) — Article 22 (automated individual decision-making, including profiling) + Articles 13–15 / Recital 71",
+      "attestation_id": "kye:compliance:attestation:gdpr-automated-decision:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "4ad068cac666ead4c9c19d53778e75c35484269e05880d6fe255306b3e7e5a63",
+      "signed": false,
+      "path": "attestations/gdpr-automated-decision.attestation.json"
+    },
+    {
+      "framework_ref": "gdpr-whistleblower",
+      "framework_version": "Regulation (EU) 2016/679 (GDPR) — whistleblowing data-protection slice (Art. 5, 6, 9, 15, 21)",
+      "attestation_id": "kye:compliance:attestation:gdpr-whistleblower:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "839d2c6e44ad6c2ad8369f7957f536711e6bf21a62de41d84da49a2bdaeeaa98",
+      "signed": false,
+      "path": "attestations/gdpr-whistleblower.attestation.json"
+    },
+    {
+      "framework_ref": "google-sre-change-management",
+      "framework_version": "SRE Book",
+      "attestation_id": "kye:compliance:attestation:google-sre-change-management:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6d4b9196da81934694c7a950e638b9192b72ab7805744108119824c42b71f2c7",
+      "signed": false,
+      "path": "attestations/google-sre-change-management.attestation.json"
+    },
+    {
+      "framework_ref": "gr-law-4624-2019",
+      "framework_version": "Law 4624/2019",
+      "attestation_id": "kye:compliance:attestation:gr-law-4624-2019:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "b0b2efd26de0127ee0e07711314693de244bc2fba852ef7c28b52523f8ecfebe",
+      "signed": false,
+      "path": "attestations/gr-law-4624-2019.attestation.json"
+    },
     {
       "framework_ref": "haarf",
       "framework_version": "1.0",
-      "attestation_id": "kye:compliance:attestation:haarf:2026-05-24T13-26-17-129Z",
-      "issued_at": "2026-05-24T13:26:17.129Z",
-      "expires_at": "2026-08-22T13:26:17.129Z",
-      "evidence_hash": "2ed9c2c6a10097b174f3e6a1a54f8ecafdb491283e3626d75c577bb4aaee4230",
+      "attestation_id": "kye:compliance:attestation:haarf:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1fa70beaec426486bf4740ecfaee0cab45d66bb082399ad2dc8651bbc642d963",
       "signed": false,
       "path": "attestations/haarf.attestation.json"
     },
     {
+      "framework_ref": "hu-info-act",
+      "framework_version": "Act CXII of 2011",
+      "attestation_id": "kye:compliance:attestation:hu-info-act:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "16213e3c8c0f9dc2d4ffc7c38964bac8a921c17ac6cc0676d0fa38e852502034",
+      "signed": false,
+      "path": "attestations/hu-info-act.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q1",
+      "framework_version": "ICH Q1A(R2) (2003)",
+      "attestation_id": "kye:compliance:attestation:ich-q1:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "737f9bd7e5a2c3094cc14f38cc0f79236810753c26eae1fed99b873813e4185d",
+      "signed": false,
+      "path": "attestations/ich-q1.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q10",
+      "framework_version": "ICH Q10 (2008)",
+      "attestation_id": "kye:compliance:attestation:ich-q10:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "620687aab2b4eda710faddf91c745ae13c4e62f182e1ab3f25222ec03b1ec55d",
+      "signed": false,
+      "path": "attestations/ich-q10.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q2",
+      "framework_version": "ICH Q2(R2) (2023)",
+      "attestation_id": "kye:compliance:attestation:ich-q2:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d2a48690fcb6c37c9b6b947658addf70d266259e10ee35d4b8c7fdf79b3a481a",
+      "signed": false,
+      "path": "attestations/ich-q2.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q3",
+      "framework_version": "ICH Q3A(R2)/Q3B(R2)/Q3C(R8)/Q3D(R2)",
+      "attestation_id": "kye:compliance:attestation:ich-q3:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0ecc682512e4e5c99580c4b6825d2c14c7eee778ec89e4c874af50ce50723e9d",
+      "signed": false,
+      "path": "attestations/ich-q3.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q5",
+      "framework_version": "ICH Q5A(R2)/Q5B/Q5C/Q5D/Q5E",
+      "attestation_id": "kye:compliance:attestation:ich-q5:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f8b2965bc261647a76d5f083d73b2b98651c43d63d1e8a0ab9dfa2faeeef61bd",
+      "signed": false,
+      "path": "attestations/ich-q5.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q6",
+      "framework_version": "ICH Q6A/Q6B",
+      "attestation_id": "kye:compliance:attestation:ich-q6:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "cb7194b89a5acdda493cd1c9152741d86cc21d59fdd7e51d5632b49af8dd439f",
+      "signed": false,
+      "path": "attestations/ich-q6.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q7",
+      "framework_version": "ICH Q7 (2000)",
+      "attestation_id": "kye:compliance:attestation:ich-q7:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "220da34456ed3531fbe31d0c067c41e4cbcd047e3cdf3110bc11d148e1163efc",
+      "signed": false,
+      "path": "attestations/ich-q7.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q8",
+      "framework_version": "ICH Q8(R2) (2009)",
+      "attestation_id": "kye:compliance:attestation:ich-q8:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "2af5c778e27ada395df1ca2b05ec99120241804dd1fa610c8d6b43e2a205ea43",
+      "signed": false,
+      "path": "attestations/ich-q8.attestation.json"
+    },
+    {
+      "framework_ref": "ich-q9",
+      "framework_version": "ICH Q9(R1) (2023)",
+      "attestation_id": "kye:compliance:attestation:ich-q9:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8c8ecbeb8b7f46a66f8164cd8f6e2a4fefce259b9d8468198fe3d3a638a05f71",
+      "signed": false,
+      "path": "attestations/ich-q9.attestation.json"
+    },
+    {
+      "framework_ref": "ie-dpa-2018",
+      "framework_version": "DPA 2018",
+      "attestation_id": "kye:compliance:attestation:ie-dpa-2018:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a47cdbe082235d4a49378dc29e1ed69583ef62e433e591bc362d91006dbc2a1d",
+      "signed": false,
+      "path": "attestations/ie-dpa-2018.attestation.json"
+    },
+    {
+      "framework_ref": "iec-61508",
+      "framework_version": "2010",
+      "attestation_id": "kye:compliance:attestation:iec-61508:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "069ef92bb95a9223bf09192a3174cc6e3032f6a638bd551938f6deb6ddfbe59f",
+      "signed": false,
+      "path": "attestations/iec-61508.attestation.json"
+    },
+    {
+      "framework_ref": "iec-61511",
+      "framework_version": "2016",
+      "attestation_id": "kye:compliance:attestation:iec-61511:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "003330f229adb53464fa0487d7e477390f3cb3ea44fd85312d074ee90130b53a",
+      "signed": false,
+      "path": "attestations/iec-61511.attestation.json"
+    },
+    {
+      "framework_ref": "imda-ai-verify",
+      "framework_version": "AI Verify (IMDA / AI Verify Foundation)",
+      "attestation_id": "kye:compliance:attestation:imda-ai-verify:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "2801e51c443a7e596241cee9dc47163c76d2bc0f8005cbed96a54c2a200966d7",
+      "signed": false,
+      "path": "attestations/imda-ai-verify.attestation.json"
+    },
+    {
+      "framework_ref": "investment-mandate-ips",
+      "framework_version": "2026",
+      "attestation_id": "kye:compliance:attestation:investment-mandate-ips:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "b88159cd5f183d02d9183a9b64f48ce64b996b0dd98a99c2c2cd5448aad45c57",
+      "signed": false,
+      "path": "attestations/investment-mandate-ips.attestation.json"
+    },
+    {
+      "framework_ref": "irs-circular-230",
+      "framework_version": "2014-rev",
+      "attestation_id": "kye:compliance:attestation:irs-circular-230:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8539dc65ab255e2776f4a21505aacdbc5108b9a7352319936b9cd92a109d4c08",
+      "signed": false,
+      "path": "attestations/irs-circular-230.attestation.json"
+    },
+    {
+      "framework_ref": "isa-uk",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:isa-uk:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ca5defd5f5ea80cbd6d9ef9e6c6321e77e215a19ac148ca73cc1e9e2f39e26d7",
+      "signed": false,
+      "path": "attestations/isa-uk.attestation.json"
+    },
+    {
+      "framework_ref": "iso-14001",
+      "framework_version": "2015",
+      "attestation_id": "kye:compliance:attestation:iso-14001:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a058388c45e674f7d2a78adf51d8dce319c0d9eca1b39c247398e7f91ec86c4e",
+      "signed": false,
+      "path": "attestations/iso-14001.attestation.json"
+    },
+    {
+      "framework_ref": "iso-15189",
+      "framework_version": "2022",
+      "attestation_id": "kye:compliance:attestation:iso-15189:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "c27f41c5cec4410e2238c4b8d320ca3257b2136951e5d45f60573ce12828cb3a",
+      "signed": false,
+      "path": "attestations/iso-15189.attestation.json"
+    },
+    {
+      "framework_ref": "iso-15489",
+      "framework_version": "2016",
+      "attestation_id": "kye:compliance:attestation:iso-15489:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9f7650dddf4f852a668319cba6bd7a95fb99e53d00982fb18c4a8095d9211278",
+      "signed": false,
+      "path": "attestations/iso-15489.attestation.json"
+    },
+    {
+      "framework_ref": "iso-16175",
+      "framework_version": "2020",
+      "attestation_id": "kye:compliance:attestation:iso-16175:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "eaedc6c83ebee0d5958f544644ab13a94158ae346a4ba14e9cbc8f6b31e5dcff",
+      "signed": false,
+      "path": "attestations/iso-16175.attestation.json"
+    },
+    {
+      "framework_ref": "iso-17025",
+      "framework_version": "2017",
+      "attestation_id": "kye:compliance:attestation:iso-17025:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "90008d18ff0900b7e2c29c2fea765b37e2258d5db2f50d809b54d175095fc178",
+      "signed": false,
+      "path": "attestations/iso-17025.attestation.json"
+    },
+    {
+      "framework_ref": "iso-23081",
+      "framework_version": "2017",
+      "attestation_id": "kye:compliance:attestation:iso-23081:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ae271e855eed6def008226e774b12d312e8c19cf8024cb881e3604de65ace3f2",
+      "signed": false,
+      "path": "attestations/iso-23081.attestation.json"
+    },
+    {
+      "framework_ref": "iso-27001",
+      "framework_version": "2022",
+      "attestation_id": "kye:compliance:attestation:iso-27001:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6794225ecb88280b7e167ac5b4ab0ce31ce6fcc85652de2d2b5791170f9ceda4",
+      "signed": false,
+      "path": "attestations/iso-27001.attestation.json"
+    },
+    {
+      "framework_ref": "iso-27035",
+      "framework_version": "ISO/IEC 27035 — Information security incident management (Parts 1–3)",
+      "attestation_id": "kye:compliance:attestation:iso-27035:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3d1739fc940b61c5fac48e11ec1dcb9831749d589df310f028bcd0207d76cab8",
+      "signed": false,
+      "path": "attestations/iso-27035.attestation.json"
+    },
+    {
+      "framework_ref": "iso-42001",
+      "framework_version": "2023",
+      "attestation_id": "kye:compliance:attestation:iso-42001:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9a69fc9fcafc369b0439abd00915c34d54cca3d41a4cf09bd3bbc418ef93c64b",
+      "signed": false,
+      "path": "attestations/iso-42001.attestation.json"
+    },
+    {
+      "framework_ref": "iso-45001",
+      "framework_version": "2018",
+      "attestation_id": "kye:compliance:attestation:iso-45001:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3c84b59587c6c7f718a06496f67e882c7e934008b51808e9121658c09aede825",
+      "signed": false,
+      "path": "attestations/iso-45001.attestation.json"
+    },
+    {
+      "framework_ref": "iso-55000",
+      "framework_version": "2014",
+      "attestation_id": "kye:compliance:attestation:iso-55000:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1baa3d63a5c051eb2c1c482a867a7c9dc4cae19369c60898fa80feb369c9409a",
+      "signed": false,
+      "path": "attestations/iso-55000.attestation.json"
+    },
+    {
+      "framework_ref": "iso-iec-20000-1",
+      "framework_version": "2018",
+      "attestation_id": "kye:compliance:attestation:iso-iec-20000-1:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5e07006e5223c238e80cccf866ea966b395763c54cdc4dd2b7a0b2fbb5d9fe55",
+      "signed": false,
+      "path": "attestations/iso-iec-20000-1.attestation.json"
+    },
+    {
+      "framework_ref": "it-codice-privacy",
+      "framework_version": "D.Lgs. 196/2003 (am. 101/2018)",
+      "attestation_id": "kye:compliance:attestation:it-codice-privacy:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "fd28c17cd3e1a53d0968a36e78a8fb21b5a8412500afe68228ca3a736c643638",
+      "signed": false,
+      "path": "attestations/it-codice-privacy.attestation.json"
+    },
+    {
+      "framework_ref": "itil-4-change-enablement",
+      "framework_version": "4",
+      "attestation_id": "kye:compliance:attestation:itil-4-change-enablement:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "756f25c53466be1f90b6f54236e11dc574ea46a49b68149dbd7e9ed2c8f1f664",
+      "signed": false,
+      "path": "attestations/itil-4-change-enablement.attestation.json"
+    },
+    {
+      "framework_ref": "lu-cnpd",
+      "framework_version": "Loi du 1er août 2018",
+      "attestation_id": "kye:compliance:attestation:lu-cnpd:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0fa7d84e944bbd34a92d01eb257d4ceeeefd90953c01a22e662106b528b245c1",
+      "signed": false,
+      "path": "attestations/lu-cnpd.attestation.json"
+    },
+    {
+      "framework_ref": "mas-feat",
+      "framework_version": "MAS FEAT Principles (2018) + Veritas",
+      "attestation_id": "kye:compliance:attestation:mas-feat:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "4a04089bb56bc046f6991bd1f55f28cfdc46ac93c7a1b46161fa691e21990b5d",
+      "signed": false,
+      "path": "attestations/mas-feat.attestation.json"
+    },
+    {
+      "framework_ref": "mas-trm",
+      "framework_version": "MAS Technology Risk Management Guidelines (Jan 2021)",
+      "attestation_id": "kye:compliance:attestation:mas-trm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0a7f9c66742637fa372e0ed1d78a9c34b3d495e26a0bc693cc05051e6290bd11",
+      "signed": false,
+      "path": "attestations/mas-trm.attestation.json"
+    },
+    {
+      "framework_ref": "mastercard-dispute-rules",
+      "framework_version": "Mastercard Chargeback Standards — Dispute Resolution & Arbitration (Chargeback Guide)",
+      "attestation_id": "kye:compliance:attestation:mastercard-dispute-rules:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d98682a982280efa588b4c4a814dfc2851e1fc683f080427854772aed1645f29",
+      "signed": false,
+      "path": "attestations/mastercard-dispute-rules.attestation.json"
+    },
+    {
       "framework_ref": "mhra-mdr-2002",
       "framework_version": "2002-as-amended-2024",
-      "attestation_id": "kye:compliance:attestation:mhra-mdr-2002:2026-05-24T13-26-17-129Z",
-      "issued_at": "2026-05-24T13:26:17.129Z",
-      "expires_at": "2026-08-22T13:26:17.129Z",
-      "evidence_hash": "32b6f129f9af0e9ddff13204ea95814d7ae8d95b4f2ce1915257565806c591f7",
+      "attestation_id": "kye:compliance:attestation:mhra-mdr-2002:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3051160f903ef0c81fec02797bd8f32ee3800e31eaa8024eb6a4df16d4903f36",
       "signed": false,
       "path": "attestations/mhra-mdr-2002.attestation.json"
     },
     {
       "framework_ref": "mhra-pms-2025",
       "framework_version": "2025-06",
-      "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-05-24T13-26-17-129Z",
-      "issued_at": "2026-05-24T13:26:17.129Z",
-      "expires_at": "2026-08-22T13:26:17.129Z",
-      "evidence_hash": "5c120c074e181341021a105f4979db88975cdfacecf991faa73808b6ae2dffda",
+      "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "4274547a2413eaa84ba5ec1f302d816a30dab3858a9e0e035a868f460fca0961",
       "signed": false,
       "path": "attestations/mhra-pms-2025.attestation.json"
     },
     {
       "framework_ref": "mhra-samd-change-programme",
       "framework_version": "2023",
-      "attestation_id": "kye:compliance:attestation:mhra-samd-change-programme:2026-05-24T13-26-17-129Z",
-      "issued_at": "2026-05-24T13:26:17.129Z",
-      "expires_at": "2026-08-22T13:26:17.129Z",
-      "evidence_hash": "81c9b53ba5187cd8412dfba23d9937738794f54c0a78c4112549222e2877eda7",
+      "attestation_id": "kye:compliance:attestation:mhra-samd-change-programme:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "78b76a1390211e4341c2441fa40f5540a98b0b73b1ea215190fd1d5df54de921",
       "signed": false,
       "path": "attestations/mhra-samd-change-programme.attestation.json"
+    },
+    {
+      "framework_ref": "mifid-ii",
+      "framework_version": "Directive 2014/65/EU",
+      "attestation_id": "kye:compliance:attestation:mifid-ii:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f7602042c1f34e6ffc57f9b5111a6ea9e00dffa72e2f47ae0ecefa3bfe0df62a",
+      "signed": false,
+      "path": "attestations/mifid-ii.attestation.json"
+    },
+    {
+      "framework_ref": "moreq-2010",
+      "framework_version": "2011",
+      "attestation_id": "kye:compliance:attestation:moreq-2010:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0ac695067d251deccb9148f511cba0fba4c92bc2e35134e343fe4eb28f3ed1a0",
+      "signed": false,
+      "path": "attestations/moreq-2010.attestation.json"
+    },
+    {
+      "framework_ref": "msha",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:msha:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6ebdcddb3780507979dc6c2b121caa5dd1b7c515265c32a804804d143a5fed9e",
+      "signed": false,
+      "path": "attestations/msha.attestation.json"
+    },
+    {
+      "framework_ref": "naic-model-bulletin-ai",
+      "framework_version": "NAIC Model Bulletin on the Use of Artificial Intelligence Systems by Insurers (adopted December 2023)",
+      "attestation_id": "kye:compliance:attestation:naic-model-bulletin-ai:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "07fc41e8b793c8b866c24578b74be413badba095bab6943a21d5f36228897882",
+      "signed": false,
+      "path": "attestations/naic-model-bulletin-ai.attestation.json"
+    },
+    {
+      "framework_ref": "nerc-cip",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:nerc-cip:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "24fdad6d098ba5a9fbe5c0c534a2976cb4da7f0811ca160d6dfb6cd0eb420f7b",
+      "signed": false,
+      "path": "attestations/nerc-cip.attestation.json"
+    },
+    {
+      "framework_ref": "nis2",
+      "framework_version": "Directive (EU) 2022/2555",
+      "attestation_id": "kye:compliance:attestation:nis2:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "77bbd0c6da649d0a4f801f7a16d1d5649b78e70c0e6e766ac7a0b62abdd02a19",
+      "signed": false,
+      "path": "attestations/nis2.attestation.json"
+    },
+    {
+      "framework_ref": "nis2-incident",
+      "framework_version": "NIS2 — Directive (EU) 2022/2555, Article 23 (incident reporting: 24h early warning / 72h notification / final report)",
+      "attestation_id": "kye:compliance:attestation:nis2-incident:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "7a473e1aaefc89a8517c5d4aec1875d848b4e011afe4a871232c212d72e1bc7e",
+      "signed": false,
+      "path": "attestations/nis2-incident.attestation.json"
+    },
+    {
+      "framework_ref": "nist-800-207",
+      "framework_version": "1.0 (August 2020)",
+      "attestation_id": "kye:compliance:attestation:nist-800-207:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "b8f086e05cf2a009871bc2812aae770defe250aca9b596d2bb4219b4139341df",
+      "signed": false,
+      "path": "attestations/nist-800-207.attestation.json"
+    },
+    {
+      "framework_ref": "nist-800-53-cm",
+      "framework_version": "Rev 5",
+      "attestation_id": "kye:compliance:attestation:nist-800-53-cm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d124d7bd92bd3d5f8a6a7e770422eeb29d125fea4dcd91a07fb645c82a0f964f",
+      "signed": false,
+      "path": "attestations/nist-800-53-cm.attestation.json"
+    },
+    {
+      "framework_ref": "nist-ai-rmf",
+      "framework_version": "1.0",
+      "attestation_id": "kye:compliance:attestation:nist-ai-rmf:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "7c6d0f6037ea685cb6b1097197dfdee800a6ad6bcbdcbade6cfeb71698591a0c",
+      "signed": false,
+      "path": "attestations/nist-ai-rmf.attestation.json"
+    },
+    {
+      "framework_ref": "nist-csf",
+      "framework_version": "2.0 (February 2024)",
+      "attestation_id": "kye:compliance:attestation:nist-csf:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "adc482bdcbb3cd5b0de7867fd550570b59c4a5a3d1a4b7364f7c31e794044ba9",
+      "signed": false,
+      "path": "attestations/nist-csf.attestation.json"
+    },
+    {
+      "framework_ref": "nist-csf-2-respond-recover",
+      "framework_version": "NIST Cybersecurity Framework 2.0 (2024) — RESPOND (RS) + RECOVER (RC) Functions",
+      "attestation_id": "kye:compliance:attestation:nist-csf-2-respond-recover:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d8aaffce216c083704ffd18c8a581fd792fd98d8634dc67ead05eb65d572a930",
+      "signed": false,
+      "path": "attestations/nist-csf-2-respond-recover.attestation.json"
+    },
+    {
+      "framework_ref": "nl-uavg",
+      "framework_version": "UAVG 2018",
+      "attestation_id": "kye:compliance:attestation:nl-uavg:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a08569497246d16d5b839325d0fa5e677167020bab990ee113b4831105dcd186",
+      "signed": false,
+      "path": "attestations/nl-uavg.attestation.json"
+    },
+    {
+      "framework_ref": "no-personopplysningsloven",
+      "framework_version": "LOV-2018-06-15-38",
+      "attestation_id": "kye:compliance:attestation:no-personopplysningsloven:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "b5ad78cac09fa124e2a93b17212ef36000aa46859c0dc336a986af264fec6592",
+      "signed": false,
+      "path": "attestations/no-personopplysningsloven.attestation.json"
+    },
+    {
+      "framework_ref": "nucleic-acid-synthesis-screening",
+      "framework_version": "2023",
+      "attestation_id": "kye:compliance:attestation:nucleic-acid-synthesis-screening:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "641ba0dfd5c698d2d70d86478ebc6c9f8e3d0e848587c06847461db1989ba5e6",
+      "signed": false,
+      "path": "attestations/nucleic-acid-synthesis-screening.attestation.json"
+    },
+    {
+      "framework_ref": "nyc-ll144",
+      "framework_version": "2023 (in force 2023-07-05)",
+      "attestation_id": "kye:compliance:attestation:nyc-ll144:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "39aa98701e99e517734c3f4c4557f2c8d3aa24d8d663d35ba8d193366accb17e",
+      "signed": false,
+      "path": "attestations/nyc-ll144.attestation.json"
+    },
+    {
+      "framework_ref": "nydfs-insurance-circular-ai",
+      "framework_version": "NYDFS Insurance Circular Letter No. 7 (2024) — Use of AI Systems and External Consumer Data in Underwriting and Pricing",
+      "attestation_id": "kye:compliance:attestation:nydfs-insurance-circular-ai:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ae2207dcda8f98cabc7a1023a0e3051b3a9e6b93da1b84ad15f2b903b5477e5b",
+      "signed": false,
+      "path": "attestations/nydfs-insurance-circular-ai.attestation.json"
+    },
+    {
+      "framework_ref": "nz-algorithm-charter",
+      "framework_version": "Algorithm Charter for Aotearoa New Zealand (2020)",
+      "attestation_id": "kye:compliance:attestation:nz-algorithm-charter:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1817a59470bf7a8bf457c3b7c36891f96d45141fafe57f46cde27cde7aa191c4",
+      "signed": false,
+      "path": "attestations/nz-algorithm-charter.attestation.json"
+    },
+    {
+      "framework_ref": "nz-privacy-act-2020",
+      "framework_version": "Privacy Act 2020 (NZ)",
+      "attestation_id": "kye:compliance:attestation:nz-privacy-act-2020:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "f89a128b6038e4682c55e47d15343f58492151a37ee27b0b595b67325b411b5d",
+      "signed": false,
+      "path": "attestations/nz-privacy-act-2020.attestation.json"
+    },
+    {
+      "framework_ref": "oecd-glp",
+      "framework_version": "1998 (No. 1) + FDA 21 CFR 58",
+      "attestation_id": "kye:compliance:attestation:oecd-glp:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "c781265b61218d6999d97aa30faddef83a9f5da7d6f6286118b70681ee8561ab",
+      "signed": false,
+      "path": "attestations/oecd-glp.attestation.json"
+    },
+    {
+      "framework_ref": "oecd-pillar-two",
+      "framework_version": "2023-globe",
+      "attestation_id": "kye:compliance:attestation:oecd-pillar-two:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1c910656b7e7f48620853969a4e13a904fee9ced95b741061a46816f7d8ad3a3",
+      "signed": false,
+      "path": "attestations/oecd-pillar-two.attestation.json"
+    },
+    {
+      "framework_ref": "osfi-b-10",
+      "framework_version": "OSFI Guideline B-10 — Third-Party Risk Management (effective 1 May 2024)",
+      "attestation_id": "kye:compliance:attestation:osfi-b-10:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8f3d05b2139223590aab7733c322707afcebb0e993c29ec8038b61a446e7e0a9",
+      "signed": false,
+      "path": "attestations/osfi-b-10.attestation.json"
+    },
+    {
+      "framework_ref": "osfi-b-13",
+      "framework_version": "OSFI Guideline B-13 — Technology and Cyber Risk Management (effective 1 January 2024)",
+      "attestation_id": "kye:compliance:attestation:osfi-b-13:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "af137f2da116da34f17b1d578f312b389e139d55ad4cd0b2350442f2e6cce09f",
+      "signed": false,
+      "path": "attestations/osfi-b-13.attestation.json"
+    },
+    {
+      "framework_ref": "osfi-e-23",
+      "framework_version": "OSFI Guideline E-23 — Model Risk Management (revised, effective 1 May 2027; applies to all federally regulated financial institutions, model definition expanded to include AI/ML)",
+      "attestation_id": "kye:compliance:attestation:osfi-e-23:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5badb417d3120e8f871289fc1d9fe0c769f2dd0d0e01fcab3d1f7557ecac60ea",
+      "signed": false,
+      "path": "attestations/osfi-e-23.attestation.json"
+    },
+    {
+      "framework_ref": "osha-psm",
+      "framework_version": "1992",
+      "attestation_id": "kye:compliance:attestation:osha-psm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "75e35ed9dbccdb187760c388970a182f9294ccd1edcafed1901e1626ae269f60",
+      "signed": false,
+      "path": "attestations/osha-psm.attestation.json"
+    },
+    {
+      "framework_ref": "pci-dss",
+      "framework_version": "4.0",
+      "attestation_id": "kye:compliance:attestation:pci-dss:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "bd69f6261eab2029055a195904634562608eb2f941c1b61509458ea46fcd4a63",
+      "signed": false,
+      "path": "attestations/pci-dss.attestation.json"
+    },
+    {
+      "framework_ref": "pcmltfa-fintrac",
+      "framework_version": "PCMLTFA — Proceeds of Crime (Money Laundering) and Terrorist Financing Act, S.C. 2000, c. 17, and its Regulations (consolidated current-to-2024), administered by FINTRAC",
+      "attestation_id": "kye:compliance:attestation:pcmltfa-fintrac:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d19ae59fcbffbef2970b5577bcf5a7d12a222f1386f2b148130ff43b44584d48",
+      "signed": false,
+      "path": "attestations/pcmltfa-fintrac.attestation.json"
+    },
+    {
+      "framework_ref": "permit-to-work",
+      "framework_version": "HSG250",
+      "attestation_id": "kye:compliance:attestation:permit-to-work:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "2fb90ae700d8d385fcde48e120701220ada8bfa8c24a8e06413ef5c08827a997",
+      "signed": false,
+      "path": "attestations/permit-to-work.attestation.json"
+    },
+    {
+      "framework_ref": "phipa-ontario",
+      "framework_version": "PHIPA — Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A (consolidated current-to-2024, incl. electronic-audit-log + de-identification amendments)",
+      "attestation_id": "kye:compliance:attestation:phipa-ontario:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "6b7f77060dc0323dd3f9200c4a59b648bc2d930858f8f366f33ba2bf04010d8b",
+      "signed": false,
+      "path": "attestations/phipa-ontario.attestation.json"
+    },
+    {
+      "framework_ref": "pipeda",
+      "framework_version": "PIPEDA — S.C. 2000, c. 5 (Schedule 1 fair-information principles, consolidated current-to-2024)",
+      "attestation_id": "kye:compliance:attestation:pipeda:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "38ee2276952b6625aa9bdc270a5d90c15bc74392061a6bea949acd7d74405b84",
+      "signed": false,
+      "path": "attestations/pipeda.attestation.json"
+    },
+    {
+      "framework_ref": "pl-uodo",
+      "framework_version": "Ustawa z 10 maja 2018",
+      "attestation_id": "kye:compliance:attestation:pl-uodo:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8fdaf9bfac085eb0f264024cac26905db68b2c7c812cbed063a771cbbd8246f7",
+      "signed": false,
+      "path": "attestations/pl-uodo.attestation.json"
+    },
+    {
+      "framework_ref": "pra-ss1-23",
+      "framework_version": "PRA SS1/23 (Model risk management principles for banks, May 2023; effective May 2024)",
+      "attestation_id": "kye:compliance:attestation:pra-ss1-23:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "35ba9819de0665bfc1094991b9c2ac6e4550c29f04b5f2e8c54dc42058a28526",
+      "signed": false,
+      "path": "attestations/pra-ss1-23.attestation.json"
+    },
+    {
+      "framework_ref": "privacy-act-1988",
+      "framework_version": "Privacy Act 1988 (Cth) — ADM transparency amendments + Australian Privacy Principles",
+      "attestation_id": "kye:compliance:attestation:privacy-act-1988:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a8318fbc015573ce8ea89075656d81761539f58b0946b3143ea5efe5d5ec5692",
+      "signed": false,
+      "path": "attestations/privacy-act-1988.attestation.json"
+    },
+    {
+      "framework_ref": "psd2",
+      "framework_version": "2015/2366 + RTS (EU) 2018/389 + PSD3 proposal COM(2023)366",
+      "attestation_id": "kye:compliance:attestation:psd2:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3d44475263e59c0701b90fed3a1d50379eebe58ceab1418e2ab1c2cfe36b788e",
+      "signed": false,
+      "path": "attestations/psd2.attestation.json"
+    },
+    {
+      "framework_ref": "psd2-sca-disputes",
+      "framework_version": "PSD2 — Directive (EU) 2015/2366, Arts. 72-74 + 97 (SCA & unauthorised-transaction liability)",
+      "attestation_id": "kye:compliance:attestation:psd2-sca-disputes:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "c2e7fe494d302506b8d7b07b4d42592537d1cf1c19762e1b5f4849e80c7df9ca",
+      "signed": false,
+      "path": "attestations/psd2-sca-disputes.attestation.json"
+    },
+    {
+      "framework_ref": "pt-lei-58-2019",
+      "framework_version": "Lei n.º 58/2019",
+      "attestation_id": "kye:compliance:attestation:pt-lei-58-2019:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "373c9eb253cd7ef7b05a9742abf3bedec4a326aecd5e04dc47b711909b1661ca",
+      "signed": false,
+      "path": "attestations/pt-lei-58-2019.attestation.json"
+    },
+    {
+      "framework_ref": "quebec-law-25",
+      "framework_version": "Quebec Law 25 — Act to modernize legislative provisions as regards the protection of personal information (2021, c.25), amending the Private Sector Act (CQLR c. P-39.1), fully in force 22 Sept 2024",
+      "attestation_id": "kye:compliance:attestation:quebec-law-25:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "d09b954cff065484425f3d288bf659b1c52c56e337ebe1c6a529024a9049bb27",
+      "signed": false,
+      "path": "attestations/quebec-law-25.attestation.json"
+    },
+    {
+      "framework_ref": "rbnz-bs11",
+      "framework_version": "RBNZ BS11 Outsourcing Policy",
+      "attestation_id": "kye:compliance:attestation:rbnz-bs11:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ad2849d54ea144d29c517902258d220f60ddadc6cd38635c838d484ef27f7b9b",
+      "signed": false,
+      "path": "attestations/rbnz-bs11.attestation.json"
+    },
+    {
+      "framework_ref": "reg-e",
+      "framework_version": "EFTA / Regulation E — 12 CFR Part 1005 (error resolution, §1005.11)",
+      "attestation_id": "kye:compliance:attestation:reg-e:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3647f6e354cd11a0a508938c4a49f9f37d83cc687b152c17eafa3c58522d83a5",
+      "signed": false,
+      "path": "attestations/reg-e.attestation.json"
+    },
+    {
+      "framework_ref": "reg-z",
+      "framework_version": "TILA / Regulation Z — 12 CFR Part 1026 (billing-error resolution, §1026.13)",
+      "attestation_id": "kye:compliance:attestation:reg-z:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9daba331d29a88f13b0645efc66a78608aa9fe82cbd0bd236687aada06e94559",
+      "signed": false,
+      "path": "attestations/reg-z.attestation.json"
+    },
+    {
+      "framework_ref": "riddor",
+      "framework_version": "2013",
+      "attestation_id": "kye:compliance:attestation:riddor:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "be7ee3ac5b1d6f806a023c1c54a3bec8bf627da89c22bc38d27389e9b5c6052e",
+      "signed": false,
+      "path": "attestations/riddor.attestation.json"
+    },
+    {
+      "framework_ref": "ro-law-190-2018",
+      "framework_version": "Law No. 190/2018",
+      "attestation_id": "kye:compliance:attestation:ro-law-190-2018:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "7f48113010e382ea50d0e6173a5ca69e851d3920ec5a5f84765c2bd21bd8160f",
+      "signed": false,
+      "path": "attestations/ro-law-190-2018.attestation.json"
+    },
+    {
+      "framework_ref": "se-dpa",
+      "framework_version": "Lag (2018:218)",
+      "attestation_id": "kye:compliance:attestation:se-dpa:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "db5487d4b4f0857658dbe7df0c658357e529c6f61828a7ff0fd0ba16d88ed408",
+      "signed": false,
+      "path": "attestations/se-dpa.attestation.json"
+    },
+    {
+      "framework_ref": "sec-cyber-disclosure",
+      "framework_version": "SEC Cybersecurity Disclosure Rules (2023) — Regulation S-K Item 1.05 (material incident, 8-K, four business days) + Item 106",
+      "attestation_id": "kye:compliance:attestation:sec-cyber-disclosure:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "79037cd104b86522e424fa13b19dee1def9a01b8b5b1cbac6ecd061740f65e53",
+      "signed": false,
+      "path": "attestations/sec-cyber-disclosure.attestation.json"
+    },
+    {
+      "framework_ref": "sec-ia-fiduciary",
+      "framework_version": "Investment Advisers Act of 1940",
+      "attestation_id": "kye:compliance:attestation:sec-ia-fiduciary:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "e562b1c0714dd903feb5d5723f4f385d3143ee2a2cc515ca216b82960924da9f",
+      "signed": false,
+      "path": "attestations/sec-ia-fiduciary.attestation.json"
+    },
+    {
+      "framework_ref": "sedona-principles",
+      "framework_version": "The Sedona Principles, Third Edition (2018)",
+      "attestation_id": "kye:compliance:attestation:sedona-principles:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0bb26d9d3c23860e2c8cf6e277bae23903c38e4ec384b7105be9d96efada5d68",
+      "signed": false,
+      "path": "attestations/sedona-principles.attestation.json"
+    },
+    {
+      "framework_ref": "sk-act-18-2018",
+      "framework_version": "Act No. 18/2018 Coll.",
+      "attestation_id": "kye:compliance:attestation:sk-act-18-2018:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "a513b3377e5a95289fe45b2457fb307502894d7248db2497b5c75d28d3eac740",
+      "signed": false,
+      "path": "attestations/sk-act-18-2018.attestation.json"
+    },
+    {
+      "framework_ref": "soc2",
+      "framework_version": "TSC 2017 (revised 2022)",
+      "attestation_id": "kye:compliance:attestation:soc2:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "965e658dc3c9bccd9c33714d4030339c9a80598b1d9feb11a6bb82d31fdc20d8",
+      "signed": false,
+      "path": "attestations/soc2.attestation.json"
+    },
+    {
+      "framework_ref": "soc2-cc8-change-management",
+      "framework_version": "2017 TSC",
+      "attestation_id": "kye:compliance:attestation:soc2-cc8-change-management:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "ad68544dffb98fbcfa543c6f7e1d9f31c1e2c28a8d7bb1c58af735358153f0a3",
+      "signed": false,
+      "path": "attestations/soc2-cc8-change-management.attestation.json"
+    },
+    {
+      "framework_ref": "sox-404",
+      "framework_version": "2002",
+      "attestation_id": "kye:compliance:attestation:sox-404:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5cf5c3f7746094d66532a6f858b85db834a55d70f49d9ff3568594d50da569c5",
+      "signed": false,
+      "path": "attestations/sox-404.attestation.json"
+    },
+    {
+      "framework_ref": "sox-806",
+      "framework_version": "Sarbanes-Oxley Act §806 (18 U.S.C. §1514A) — whistleblower anti-retaliation",
+      "attestation_id": "kye:compliance:attestation:sox-806:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "96a06ade2ad93408397d81ea2af7da7aa943210a87d0ee78be7a650312c7462e",
+      "signed": false,
+      "path": "attestations/sox-806.attestation.json"
+    },
+    {
+      "framework_ref": "tbs-directive-adm",
+      "framework_version": "Treasury Board Directive on Automated Decision-Making (in force; latest amendments effective 2023)",
+      "attestation_id": "kye:compliance:attestation:tbs-directive-adm:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "1aab7bdc09a585f9ffbec8f3ad7497634fc63beed953f6ad56bc98b40a6da025",
+      "signed": false,
+      "path": "attestations/tbs-directive-adm.attestation.json"
+    },
+    {
+      "framework_ref": "uk-ai-assurance",
+      "framework_version": "2024-11 roadmap",
+      "attestation_id": "kye:compliance:attestation:uk-ai-assurance:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "80d1c39825e049810add2b24a03f70f794ae5f06442400eaf39ea94ce6eb28b0",
+      "signed": false,
+      "path": "attestations/uk-ai-assurance.attestation.json"
+    },
+    {
+      "framework_ref": "uk-ai-framework",
+      "framework_version": "2023-03 white paper / 2024-02 response",
+      "attestation_id": "kye:compliance:attestation:uk-ai-framework:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "5db1a3110297c31684eddaf2c408213f6818161abd05629d7a3a14036d9cf749",
+      "signed": false,
+      "path": "attestations/uk-ai-framework.attestation.json"
+    },
+    {
+      "framework_ref": "uk-cpr-pd57ad",
+      "framework_version": "CPR Part 31 + Practice Direction 57AD (Disclosure in the Business and Property Courts, 2022)",
+      "attestation_id": "kye:compliance:attestation:uk-cpr-pd57ad:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "3ae6bdf48f36b2a4854248a90e4b146845a114d5494e952dde14b74626df713d",
+      "signed": false,
+      "path": "attestations/uk-cpr-pd57ad.attestation.json"
+    },
+    {
+      "framework_ref": "uk-equality-act",
+      "framework_version": "2010",
+      "attestation_id": "kye:compliance:attestation:uk-equality-act:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "76418263fd85d230cc9cf66111e1901e6a91e8a02027a3fa8871f932f1ee030d",
+      "signed": false,
+      "path": "attestations/uk-equality-act.attestation.json"
+    },
+    {
+      "framework_ref": "uk-gaap-frs102",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:uk-gaap-frs102:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "094d8e7c9691043d1056dc576fb59b71534f9291ac22041829c993a3664978ff",
+      "signed": false,
+      "path": "attestations/uk-gaap-frs102.attestation.json"
+    },
+    {
+      "framework_ref": "uk-mtd",
+      "framework_version": "2024",
+      "attestation_id": "kye:compliance:attestation:uk-mtd:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9deb035ecfc6094ce43694b5f66e8f49072e17f5779bc7604809fa02cdace78a",
+      "signed": false,
+      "path": "attestations/uk-mtd.attestation.json"
+    },
+    {
+      "framework_ref": "uk-pida",
+      "framework_version": "UK Public Interest Disclosure Act 1998 (Employment Rights Act 1996, Part IVA)",
+      "attestation_id": "kye:compliance:attestation:uk-pida:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "c04cbbcc027b0050638dcea5ae319e8949bd967597c3e4cf8a2e4c347c932cd7",
+      "signed": false,
+      "path": "attestations/uk-pida.attestation.json"
+    },
+    {
+      "framework_ref": "us-bsa-fincen",
+      "framework_version": "31 U.S.C. 5311 et seq.; 31 CFR Chapter X",
+      "attestation_id": "kye:compliance:attestation:us-bsa-fincen:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "be168a9b7ee0be3b3629669bb54504aeaa8ce74af25b1a80430168ab2d6de57e",
+      "signed": false,
+      "path": "attestations/us-bsa-fincen.attestation.json"
+    },
+    {
+      "framework_ref": "us-eo-14110",
+      "framework_version": "2023",
+      "attestation_id": "kye:compliance:attestation:us-eo-14110:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "9cbcb1b9265361c0439b51deb838a253ef4efefe41f76a54e13b378b6e80a7dc",
+      "signed": false,
+      "path": "attestations/us-eo-14110.attestation.json"
+    },
+    {
+      "framework_ref": "us-state-chatbot-laws",
+      "framework_version": "2024-2026",
+      "attestation_id": "kye:compliance:attestation:us-state-chatbot-laws:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "fcc97d61c7c134ca8b449eb72615e3166d0140b5d4ab3fffbaab3fa943c3c8ae",
+      "signed": false,
+      "path": "attestations/us-state-chatbot-laws.attestation.json"
+    },
+    {
+      "framework_ref": "visa-ce30",
+      "framework_version": "Visa Compelling Evidence 3.0 (CE3.0) — remedied-dispute evidence requirements (Visa Rules, fraud reason code 10.4)",
+      "attestation_id": "kye:compliance:attestation:visa-ce30:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "0ae6721c0ede1fa4878200ba1ab1a240d6369f321b38d591e0443b96053fc9e6",
+      "signed": false,
+      "path": "attestations/visa-ce30.attestation.json"
+    },
+    {
+      "framework_ref": "voluntary-code-genai",
+      "framework_version": "Voluntary Code of Conduct on the Responsible Development and Management of Advanced Generative AI Systems (ISED, September 2023)",
+      "attestation_id": "kye:compliance:attestation:voluntary-code-genai:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "25fca8e4257cc289f4e5294388c2c2217529ca80cb2baaa4ead99f5c2e2a4a01",
+      "signed": false,
+      "path": "attestations/voluntary-code-genai.attestation.json"
+    },
+    {
+      "framework_ref": "wolfsberg-principles",
+      "framework_version": "current",
+      "attestation_id": "kye:compliance:attestation:wolfsberg-principles:2026-06-11T01-07-26-181Z",
+      "issued_at": "2026-06-11T01:07:26.181Z",
+      "expires_at": "2026-09-09T01:07:26.181Z",
+      "evidence_hash": "8f25f66e27d70d85761008e65fd263b755a8d036f3a09d10d5162c2fbb64f259",
+      "signed": false,
+      "path": "attestations/wolfsberg-principles.attestation.json"
     }
   ]
 }

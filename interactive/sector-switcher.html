@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+<script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>One protocol, every sector — KYE Protocol™ Sector Switcher</title>
 <meta name="description" content="Click any sector — banking, payments, healthcare, pharma, maritime, energy, defense, RegTech, AI governance" />
 <link rel="canonical" href="https://kyeprotocol.com/interactive/sector-switcher.html" />
-<meta name="theme-color" content="#6366f1" />
-<link rel="stylesheet" href="../styles.css?v=1779503354" />
+<meta name="theme-color" content="#FFFFFF" />
+<link rel="stylesheet" href="../styles.css?v=1781900000" />
 <style>
   /* Opaque surface for sector-switcher panels — using var(--surface) bleeds
      the page background + adjacent content through, making chip labels
@@ -34,10 +34,10 @@
   }
   .ss-chip:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--text); }
   .ss-chip[aria-pressed="true"] {
-    background: var(--accent); color: #fff; border-color: var(--accent);
+    background: var(--accent); color: var(--bg); border-color: var(--accent);
     box-shadow: var(--shadow-1);
   }
-  .ss-chip[aria-pressed="true"] small { color: rgba(255,255,255,0.92); }
+  .ss-chip[aria-pressed="true"] small { color: var(--text); }
   .ss-chip small { display: block; opacity: 0.92; font-weight: 500; font-size: 11px; margin-top: 3px; color: var(--text-muted); }
   .ss-stage {
     border: 1px solid var(--line);
@@ -55,7 +55,7 @@
     padding: 16px; border-radius: 10px; border: 1px solid var(--line);
     background: var(--surface-solid); color: var(--text); min-width: 0;
   }
-  :root[data-theme="dark"] .ss-card { background: rgba(255,255,255,0.03); }
+  :root[data-theme="dark"] .ss-card { background: var(--text); }
   .ss-card h3 { font-size: 11px; font-weight: 700; text-transform: uppercase;
                 letter-spacing: 0.08em; margin: 0 0 12px; color: var(--text-muted); }
   #ss-resources { line-height: 1.9; color: var(--text); font-size: 13px; font-weight: 500; }
@@ -68,7 +68,7 @@
   }
   .ss-machine-pick button:hover { background: var(--accent-soft); border-color: var(--accent); }
   .ss-machine-pick button[aria-pressed="true"] {
-    background: var(--accent-2); color: #fff; border-color: var(--accent-2);
+    background: var(--accent-2); color: var(--bg); border-color: var(--accent-2);
   }
   .ss-states { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .ss-state {
@@ -82,7 +82,7 @@
   .ss-state.kind-transient { border-color: var(--warning); color: var(--warning); }
   .ss-state.kind-stable    { border-color: var(--accent);  color: var(--accent); }
   .ss-state.is-active {
-    background: var(--accent); color: #fff; border-color: var(--accent);
+    background: var(--accent); color: var(--bg); border-color: var(--accent);
     box-shadow: 0 0 0 4px var(--accent-soft);
   }
   .ss-arrow { opacity: 0.5; font-size: 12px; color: var(--text-muted); font-weight: 700; }
@@ -117,21 +117,51 @@
     font-weight: 600; font-size: 14px; display: inline-flex; align-items: center; gap: 6px;
     transition: background .15s, color .15s, border-color .15s, filter .15s;
   }
-  .ss-cta .primary { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+  .ss-cta .primary { background: var(--accent); color: var(--bg); border: 1px solid var(--accent); }
   .ss-cta .primary:hover { filter: brightness(1.08); }
   .ss-cta .secondary { border: 1px solid var(--line-strong); color: var(--text); background: var(--surface-solid); }
   .ss-cta .secondary:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 </style>
   <meta name="kye:answers" content="Click any sector — banking, payments, healthcare, pharma, maritime, energy, defense, RegTech" />
   <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance, KYE Protocol™" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general, cfo, ciso" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="sector-switcher, interactive" />
+  <meta name="kye-kind"         content="sample" />
+  <meta name="kye-nav-label"    content="Sector Switcher" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="One protocol, every sector — KYE Protocol™ Sector Switcher" />
+  <meta property="og:description" content="Click any sector — banking, payments, healthcare, pharma, maritime, energy, defense, RegTech, AI governance" />
+  <meta property="og:url" content="https://kyeprotocol.com/interactive/sector-switcher.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — One protocol, every sector" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="One protocol, every sector — KYE Protocol™ Sector Switcher" />
+  <meta name="twitter:description" content="Click any sector — banking, payments, healthcare, pharma, maritime, energy, defense, RegTech, AI governance" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — One protocol, every sector" />
+
 </head>
-<body data-page="sector-switcher">
+<body class="uplift" data-page="sector-switcher">
 <header class="top-bar" role="banner" data-kye-header data-active="protocol"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
 
 <main class="ss-wrap" id="main">
   <header class="ss-hero">
     <h1>One protocol. Every sector.</h1>
-    <p>The KYE Protocol&trade; core is the same shape everywhere — Tenant&nbsp;&middot;&nbsp;Workspace&nbsp;&middot;&nbsp;Project&nbsp;&middot;&nbsp;State Registry&trade;&nbsp;&middot;&nbsp;PDP. Click a sector to see <em>your</em> entities and <em>your</em> state machines light up, pulled live from the open <a href="../state-library.html">State Library&trade;</a>.</p>
+    <p>The KYE Protocol™ core is the same shape everywhere — Tenant&nbsp;&middot;&nbsp;Workspace&nbsp;&middot;&nbsp;Project&nbsp;&middot;&nbsp;State Registry™&nbsp;&middot;&nbsp;PDP. Click a sector to see <em>your</em> entities and <em>your</em> state machines light up, pulled live from the open <a href="../state-library.html">State Library™</a>.</p>
   </header>
 
   <section class="ss-grid">
@@ -163,8 +193,8 @@
       </div>
 
       <div class="ss-cta">
-        <a class="primary" href="../state-library.html">Browse the full State Library&trade; &rarr;</a>
-        <a class="secondary" id="ss-gh-link" href="https://github.com/KYE-Protocol/app/tree/main/private/specs/state-library" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="primary" href="../state-library.html">Browse the full State Library™ &rarr;</a>
+        <a class="secondary" id="ss-gh-link" href="https://github.com/KYE-Protocol/app/tree/main/internal" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </section>
 
@@ -179,8 +209,8 @@
 <footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
 
-<script type="module" src="../assets/components.js?v=1779503354"></script>
-<script type="module" src="../assets/sector-switcher.js?v=1779503354"></script>
-<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+<script type="module" src="../assets/components.js?v=1781900000"></script>
+<script type="module" src="../assets/sector-switcher.js?v=1781900000"></script>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
 </body>
 </html>

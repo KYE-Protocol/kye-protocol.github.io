@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:alberta-pipa:2026-06-11T01-07-26-181Z",
+  "framework_ref": "alberta-pipa",
+  "framework_display_name": "Alberta PIPA — Personal Information Protection Act (Alberta)",
+  "framework_version": "Alberta PIPA — Personal Information Protection Act, S.A. 2003, c. P-6.5 (Alberta)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "alberta-pipa",
+    "framework_version": "Alberta PIPA — Personal Information Protection Act, S.A. 2003, c. P-6.5 (Alberta)",
+    "source": "Personal Information Protection Act, S.A. 2003, c. P-6.5 (Alberta), recognised as substantially similar to PIPEDA for the Alberta private sector, and notable as the first Canadian private-sector law to require mandatory breach notification to the Commissioner (s.34.1). Consent (ss.7-8), protection of personal information (s.34), and breach notification (s.34.1).",
+    "license": null,
+    "total_requirements": 3,
+    "coverage_pct_weighted": 100,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Consent (ss.7-8)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Protection of personal information (s.34)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Breach notification (s.34.1)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "28c0770926e4c3a7c3078d58a7212287826e51a6fe2a076f7c3a040dccdd8310",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

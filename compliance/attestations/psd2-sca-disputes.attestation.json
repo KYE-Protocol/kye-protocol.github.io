@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:psd2-sca-disputes:2026-06-11T01-07-26-181Z",
+  "framework_ref": "psd2-sca-disputes",
+  "framework_display_name": "PSD2 SCA & Unauthorised-Transaction Liability (Arts. 72-74, 97)",
+  "framework_version": "PSD2 — Directive (EU) 2015/2366, Arts. 72-74 + 97 (SCA & unauthorised-transaction liability)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "psd2-sca-disputes",
+    "framework_version": "PSD2 — Directive (EU) 2015/2366, Arts. 72-74 + 97 (SCA & unauthorised-transaction liability)",
+    "source": "PSD2 (Directive (EU) 2015/2366) governs payment-service disputes in the EU: Article 97 mandates strong customer authentication (SCA); Article 72 places the burden of proof on the payment service provider to prove the transaction was authenticated, accurately recorded, and not affected by a deficiency; Article 73 requires an immediate refund of an unauthorised transaction; Article 74 allocates liability between payer and PSP. KYE Protocol™ governs whether a refund / liability allocation in the SCA-dispute flow may PROCEED — under a named owner's recorded authority, with the authentication evidence (SCA result, exemption applied) captured as evidence events at transaction time, and with the dispute bundle sealed as a signed, integrity-bound Evidence Pack the PSP can produce to meet the Article 72 burden of proof. KYE does not adjudicate whether the transaction was in fact authorised, decide whether to contest, or do fraud scoring.",
+    "license": "Directive (EU) 2015/2366 is an EU legislative text; the KYE registry paraphrases each requirement's intent and cites the official article identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "SCA / authentication evidence captured at transaction time": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Named-authority on the unauthorised-transaction refund": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Burden-of-proof evidence integrity for liability allocation": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Substantive fraud / authorisation determination on the merits": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "c2e7fe494d302506b8d7b07b4d42592537d1cf1c19762e1b5f4849e80c7df9ca",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

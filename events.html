@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Events — webinars, workshops & report launches · KYE Protocol™</title>
+  <meta name="description" content="The KYE Protocol™ events hub: conferences, workshops, webinars, office-hours, and governed-research report launches — one canonical calendar, generated from the registry, never hand-curated. Subscribe to be notified." />
+  <meta name="keywords" content="KYE Protocol events, webinars, workshops, conferences, report launch, office hours, AI governance events" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/events.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Events — webinars, workshops & report launches · KYE Protocol™" />
+  <meta property="og:description" content="One canonical calendar, generated from the registry: conferences, workshops, webinars, office-hours, and governed-research report launches. Subscribe to be notified." />
+  <meta property="og:url" content="https://kyeprotocol.com/events.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ events hub" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="Events — KYE Protocol™" />
+  <meta name="twitter:description" content="One canonical calendar, generated from the registry. Subscribe to be notified." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ events hub" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="platform" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="governance" />
+  <meta name="kye-graph-related" content="updates,library,partner-overview" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="general, builder, partner" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="events, webinars, workshops, report-launch" />
+  <meta name="kye-kind"          content="reference" />
+  <meta name="kye-nav-label"     content="Events" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="governance" />
+  <meta name="kye:answers"       content="Where do I see KYE Protocol events? The /events hub — conferences, workshops, webinars, office-hours, and report launches, generated from one canonical calendar. Subscribe to be notified." />
+  <style>
+    .ev-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+    .ev-row{display:grid;grid-template-columns:128px 1fr auto;gap:14px;align-items:center;
+      border:1px solid var(--color-border,var(--border));border-radius:10px;padding:12px 14px;
+      background:var(--color-surface,var(--surface));transition:transform .15s ease,box-shadow .15s ease}
+    .ev-row:hover{transform:translateX(3px);box-shadow:var(--shadow-2)}
+    .ev-kind{display:inline-flex;align-items:center;justify-content:center;text-transform:capitalize;
+      font-size:11px;font-weight:700;letter-spacing:.02em;border-radius:999px;padding:3px 10px;
+      border:1px solid var(--accent);color:var(--accent);background:transparent;white-space:nowrap}
+    .ev-title{font-size:15px;font-weight:600;text-decoration:none;color:var(--color-ink,var(--ink))}
+    .ev-title:hover{color:var(--accent)}
+    .ev-date{font-size:12px;color:var(--color-muted,var(--muted));font-variant-numeric:tabular-nums;white-space:nowrap}
+    .ev-empty{border:1px dashed var(--color-border,var(--border));border-radius:12px;padding:26px 22px;
+      background:var(--color-surface,var(--surface));text-align:center}
+    .ev-empty h3{margin:0 0 6px;font-size:17px}
+    .ev-empty p{margin:0 auto 14px;max-width:52ch;color:var(--color-muted,var(--muted));font-size:14px}
+    .ev-cal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0 0 14px}
+    .ev-cal-card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--color-border,var(--border));
+      border-radius:12px;padding:16px 18px;background:var(--color-surface,var(--surface));
+      transition:transform .15s ease,box-shadow .15s ease}
+    .ev-cal-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+    .ev-cal-card h3{margin:0;font-size:16px;display:flex;align-items:center;gap:8px}
+    .ev-cal-card p{margin:0;color:var(--color-muted,var(--muted));font-size:13px;flex:1}
+    .ev-cal-card .btn{align-self:flex-start;margin-top:4px}
+    @media (max-width:640px){
+      .ev-row{grid-template-columns:auto 1fr;gap:8px 10px}
+      .ev-date{grid-column:1 / -1;order:3}
+    }
+  </style>
+</head>
+<body class="uplift" data-page="events">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="resources"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <h1>Events</h1>
+    <p class="lede">KYE Protocol™ is building a practitioner-led forum for agentic governance in the
+      runtime era — bringing together AI-governance specialists, lawyers, compliance leaders,
+      engineers, founders, researchers, auditors, and regulated-sector practitioners.</p>
+    <p class="lede">This is where you see what is coming up — the conferences, workshops, webinars,
+      office-hours, and governed-research report launches. Every event here is one dated entry you can
+      register for, generated from one canonical calendar, so a session appears the moment it is
+      scheduled — never typed in by hand.</p>
+    <p>
+      <button type="button" class="btn btn-primary" data-report-subscribe-open><span class="ms" aria-hidden="true">notifications_active</span> Subscribe to be notified</button>
+      <a class="btn btn-ghost" href="updates.html"><span class="ms" aria-hidden="true">rss_feed</span> See the updates feed</a>
+    </p>
+  </section>
+
+  <section class="container">
+    <h2>Join the conversation</h2>
+    <p class="lede">We host two calendars: a broad, neutral one for the whole AI-governance ecosystem,
+      and a focused one for KYE Protocol™ sessions. Follow either to get notified when sessions are
+      scheduled, or propose a topic you would like to see — or speak on.</p>
+    <div data-events-community>
+      <p class="muted">Loading the community calendars…</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>What lands here</h2>
+    <p class="lede">Each entry is one scheduled event with a real date, a mode, and a place. The
+      calendar mixes several kinds, and every kind comes from the same registry.</p>
+    <ul>
+      <li><strong>Webinar</strong> — a live online session on a governance topic, recorded for later.</li>
+      <li><strong>Workshop</strong> — a hands-on working session, often sector- or jurisdiction-specific.</li>
+      <li><strong>Conference</strong> — an in-person or hybrid gathering where KYE Protocol™ presents or hosts.</li>
+      <li><strong>Office hours</strong> — open time with the team to work through your own governance questions.</li>
+      <li><strong>Report launch</strong> — the publication moment for a KYE Governed Research™ report.</li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>Generated, never hand-written</h2>
+    <p class="lede">No one edits this calendar by hand. A builder reads the canonical event registry
+      and writes the page, so an event appears the moment its source is scheduled.</p>
+    <ul>
+      <li>Schedule an event in the calendar, and it shows up here on the next build.</li>
+      <li>Each entry carries a real date in its timezone and links straight to registration.</li>
+      <li>Sector and jurisdiction events surface on their own hubs from the same source.</li>
+      <li>The page is deterministic: the same calendar always produces the same bytes.</li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>The calendar</h2>
+    <p class="lede">Here is what is currently scheduled, soonest first. Pick any event to register.</p>
+    <div data-events-list>
+      <p class="muted">Loading the events calendar…</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

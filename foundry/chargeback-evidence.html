@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Chargeback Evidence™ — cryptographically provable representment evidence &amp; refund authority for the dispute flow · KYE Protocol™</title>
+  <meta name="description" content="KYE Chargeback Evidence™ governs the authority and evidence of the card-dispute / chargeback flow: who authorised the refund, the representment, or the liability acceptance, with the dispute evidence (order, delivery, AVS/CVV, customer comms) captured as evidence events at transaction time and the representment bundle sealed as a signed, WORM-retained, replay-verifiable Evidence Pack — the evidence set Visa Compelling Evidence 3.0 representments turn on, in cryptographically provable form. A standalone dashboard plus a Stripe App distribution wrapper. KYE does not decide whether to fight a dispute, auto-generate dispute narratives, judge the dispute outcome, or do fraud scoring." />
+  <meta name="keywords" content="KYE Protocol, KYE Chargeback Evidence, chargeback, dispute, representment, Visa Compelling Evidence 3.0, CE3.0, Mastercard chargeback standards, Reg E, Reg Z, PSD2 SCA, refund authority, liability acceptance, evidence pack, replay proof, dispute evidence, AVS CVV, delivery confirmation" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/foundry/chargeback-evidence.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- Open Graph / Twitter — canonical social-card block (11 og + 7 twitter) -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="KYE Chargeback Evidence™ — cryptographically provable representment evidence" />
+  <meta property="og:description" content="Refund / representment / liability-acceptance authority + transaction-time dispute-evidence capture + a signed, WORM-retained, replay-verifiable Evidence Pack — the Visa Compelling Evidence 3.0 evidence set in provable form. KYE proves the dispute flow; it does not decide whether to fight or score fraud." />
+  <meta property="og:url" content="https://kyeprotocol.com/foundry/chargeback-evidence.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Chargeback Evidence — authority + evidence for the card-dispute flow, cryptographically provable" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Chargeback Evidence™ — cryptographically provable representment evidence" />
+  <meta name="twitter:description" content="Who authorised the refund, the representment, the liability acceptance — with the dispute evidence captured at transaction time and sealed as a signed, replay-verifiable Evidence Pack. Standalone dashboard + Stripe App wrapper." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Chargeback Evidence — authority + evidence for the dispute flow" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <!-- Content-graph + §50 discoverability -->
+  <meta name="kye-graph-parent"  content="sector-pack-foundry" />
+  <meta name="kye-graph-surface" content="program" />
+  <meta name="kye-graph-rail"    content="partner" />
+  <meta name="kye-graph-related" content="sector-pack-foundry,sectors,frameworks" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye-audience"      content="cfo, ciso, auditor, regulator" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="chargeback-evidence, disputes, representment, visa-ce30, mastercard-dispute-rules, reg-e, reg-z, psd2-sca-disputes, refund-authority, liability-acceptance, evidence-pack, replay-proof, stripe-app" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Chargeback Evidence" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="solutions" />
+  <meta name="kye:answers"       content="How does a merchant prove its representment evidence? KYE Chargeback Evidence seals the Visa CE3.0 evidence set as a signed, WORM, replay-verifiable Evidence Pack with refund authority recorded." />
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "image": "https://kyeprotocol.com/og.png?v=1781900000",
+    "name": "KYE Chargeback Evidence™",
+    "brand": { "@type": "Brand", "name": "KYE Protocol™" },
+    "category": "Authority + evidence governance for the card-dispute / chargeback flow (refund authority, representment evidence, liability acceptance)",
+    "url": "https://kyeprotocol.com/foundry/chargeback-evidence.html",
+    "description": "KYE Chargeback Evidence™ governs the authority and evidence of the dispute / chargeback flow and makes the merchant's representment evidence cryptographically provable: refund / representment / liability-acceptance named-authority, transaction-time evidence capture (order, delivery, AVS/CVV, comms), and a signed, WORM-retained, replay-verifiable Evidence Pack — the evidence set Visa Compelling Evidence 3.0 representments turn on. KYE does not decide whether to fight a dispute, auto-generate dispute narratives, judge the dispute outcome, or do fraud scoring.",
+    "offers": { "@type": "Offer", "availability": "https://schema.org/LimitedAvailability", "priceCurrency": "GBP", "price": "0", "description": "Value-based, qualification-gated, disclosed under NDA — contact for pricing." }
+  }
+  </script>
+</head>
+<body class="uplift" data-page="foundry-chargeback-evidence">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="sector-pack-foundry"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Protocol<span class="tm">™</span> &middot; Standalone app + Stripe App distribution</span>
+    <h1 id="hero-title" style="margin-top:18px">KYE Chargeback Evidence<span class="tm">™</span> <span class="accent">— the representment evidence that wins is the evidence you can prove.</span></h1>
+    <p class="lede"><strong>Merchants lose winnable representments because the evidence was never captured when the transaction ran — and AI agents now issue refunds and accept liability with no recorded authority.</strong> KYE Chargeback Evidence<span class="tm">™</span> governs the <strong>authority and evidence</strong> of the card-dispute flow: who authorised the refund, the representment, or the liability acceptance; the dispute evidence trail (order record, delivery confirmation, AVS/CVV result, customer communications) captured as hash-bound evidence events <strong>at transaction time</strong>; and the representment bundle sealed as a signed, WORM-retained, replay-verifiable Evidence Pack<span class="tm">™</span> — the qualifying evidence set <strong>Visa Compelling Evidence 3.0</strong> representments turn on, in cryptographically provable form. KYE Protocol<span class="tm">™</span> governs <strong>whether the dispute action may proceed</strong> and proves it — it does not decide whether to fight a dispute, auto-generate dispute narratives, judge the dispute outcome, or do fraud scoring.</p>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="../sector-pack-foundry/apply.html" class="btn btn-primary"><span class="ms">rocket_launch</span> Talk to us about a deployment</a>
+      <a href="#how" class="btn btn-secondary"><span class="ms">menu_book</span> See how it works</a>
+      <a href="https://app.kyeprotocol.com/chargeback-evidence.html" class="btn btn-ghost"><span class="ms">dashboard</span> Open the dashboard demo</a>
+    </div>
+  </div>
+</section>
+
+<section id="wedge" class="section" aria-labelledby="h-wedge">
+  <div class="container">
+    <span class="eyebrow">The wedge</span>
+    <h2 id="h-wedge" class="h-section">The dispute is decided on the record &mdash; <span class="accent">and the record is made at transaction time, not after the chargeback arrives.</span></h2>
+    <p class="lede">Dispute-management tools fight chargebacks; none of them make the merchant's evidence provable. Four facts converge:</p>
+    <ul class="biz-list">
+      <li><strong>Visa Compelling Evidence 3.0 is an evidence-set standard.</strong> A CE3.0 remedy turns on recorded facts — two-plus prior undisputed transactions on the same credential, two-plus matching identifiers (device, IP, shipping address, account ID), delivery confirmation. If those facts were not captured when the transactions ran, the representment has nothing to stand on.</li>
+      <li><strong>The submitted bundle must survive challenge.</strong> In pre-arbitration and arbitration the documented record is everything. KYE Chargeback Evidence<span class="tm">™</span> seals every representment bundle as a signed, hash-bound, WORM-retained Evidence Pack<span class="tm">™</span> — verifiable offline, derivable from published keys alone.</li>
+      <li><strong>AI agents now move dispute money.</strong> Refund bots, auto-accept rules, and support copilots issue credits and accept liability. KYE<span class="tm">™</span> records the named authority on every refund above threshold, every representment, and every liability acceptance — and refuses the silent write-off.</li>
+      <li><strong>This is a governance wedge, not a dispute-management engine.</strong> KYE Protocol<span class="tm">™</span> does not compete with the dispute-management platform, the fraud engine, or the card network. It governs the action boundary they feed — the named-authority + transaction-time evidence + sealed Evidence Pack<span class="tm">™</span> + contestability layer the dispute ecosystem currently lacks (complement-not-compete).</li>
+    </ul>
+  </div>
+</section>
+
+<section id="value" class="section alt" aria-labelledby="h-value">
+  <div class="container">
+    <span class="eyebrow">Why a payments / disputes owner buys this</span>
+    <h2 id="h-value" class="h-section">Survives the issuer, the network, the arbitration panel, and the auditor &mdash; <span class="accent">captured at transaction time, sealed, and derivable from public keys alone.</span></h2>
+    <ul class="biz-list">
+      <li><strong>Evidence captured when it exists.</strong> The order record, delivery confirmation, AVS/CVV authorisation result, and customer-communication trail are captured as timestamped, hash-bound evidence events at transaction time — the CE3.0 qualifying set, with the honest gap enumerated when a field is missing.</li>
+      <li><strong>Refunds are authority-bound.</strong> Every refund or credit an AI agent issues above threshold maps to a recorded named-authority decision — the agent, the artefact, the action, and the named owner who authorised it. No recorded authority, no refund.</li>
+      <li><strong>Representment is a recorded decision.</strong> The decision to fight maps to a named authority before submission; the decision to accept liability is a recorded, contestable decision with a reconstruction route — no silent AI write-offs.</li>
+      <li><strong>Replay-provable Evidence Pack<span class="tm">™</span>.</strong> Every submitted bundle is sealed — evidence events + authority decisions + assembly basis under a context seal, hash-bound over canonical JSON, signed, WORM-retained — reconstructable and valid at T=0, verifiable offline by the issuer, the network, or a regulator.</li>
+      <li><strong>Regulatory perimeter included.</strong> Bound to Reg E (12 CFR 1005.11), Reg Z (12 CFR 1026.13), PSD2 SCA &amp; unauthorised-transaction liability (Arts. 72-74, 97), Visa Compelling Evidence 3.0, and the Mastercard Chargeback Standards — each with a 90-day attestation cadence.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="h-how">
+  <div class="container">
+    <span class="eyebrow">How it works</span>
+    <h2 id="h-how" class="h-section">A standalone dashboard plus a Stripe App wrapper &mdash; <span class="accent">every consequential dispute action authority-bound and evidenced.</span></h2>
+    <p class="lede">One coherent spine governs three specializations &mdash; refund-authority, representment-evidence, and liability-acceptance &mdash; with no parallel packs. The standalone dashboard assembles and verifies Evidence Packs; the Stripe App wrapper listens to the dispute webhooks and assembles the pack from the dispute data plus the merchant's evidence.</p>
+    <ol class="biz-list">
+      <li><strong>1 &mdash; Dispute arrives.</strong> A chargeback lands (via the Stripe App wrapper's dispute webhooks, or entered in the dashboard). The governed transaction already carries its evidence events, captured when it ran.</li>
+      <li><strong>2 &mdash; Authority check.</strong> The Action Admissibility<span class="tm">™</span> Gate verifies the named authority on the proposed action — fight (representment), refund, or accept liability — under the &sect;25 Edge Governance Safety Floor. No recorded authority = no action.</li>
+      <li><strong>3 &mdash; Evidence assembled, gaps honest.</strong> The Evidence Pack<span class="tm">™</span> assembler binds the order, delivery, AVS/CVV, and comms evidence events to the dispute, evaluates the Visa CE3.0 checklist, and enumerates exactly which qualifying fields are present and which are missing — honestly, never inflated.</li>
+      <li><strong>4 &mdash; Pack sealed + submitted.</strong> The runtime emits kye.purpose.request.v1 + kye.purpose.admissibility.v1 + kye.evidence.decision_map.v1 + kye.evidence.pack.v1 + kye.replay.context_seal.v1 in lockstep, seals the bundle with a real SHA-256 over canonical JSON, retains it WORM, and submits the evidence through the card-network channel — reconstructable when challenged.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="framework" class="section alt" aria-labelledby="h-framework">
+  <div class="container">
+    <span class="eyebrow">Framework binding</span>
+    <h2 id="h-framework" class="h-section">Bound to <span class="accent">the dispute, error-resolution, and card-network evidence perimeter.</span></h2>
+    <p class="lede">The app binds the canonical KYE<span class="tm">™</span> artefact set to the dispute / chargeback perimeter. Every claim resolves to a control row on the bound framework &mdash; the five regimes are consumed by the rule pack, never re-mapped (honest scope: KYE<span class="tm">™</span> maps only the authority / evidence slices, and cedes the dispute strategy, the narrative, the fraud scoring, and the outcome to the merchant, the dispute-management provider, and the card network).</p>
+    <table class="comparison-table" style="margin-top:12px">
+      <thead>
+        <tr><th scope="col">Framework</th><th scope="col">Control area</th><th scope="col">Coverage</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Reg E (12 CFR 1005.11)</td><td>Named-authority on the provisional credit / refund, investigation evidence record, written-determination contestability</td><td>partial</td></tr>
+        <tr><td>Reg Z (12 CFR 1026.13)</td><td>Named-authority on the account correction, billing-dispute evidence record, written-explanation reconstruction</td><td>partial</td></tr>
+        <tr><td>PSD2 Arts. 72-74 + 97</td><td>SCA evidence captured at transaction time, refund authority, Article 72 burden-of-proof bundle integrity</td><td>partial</td></tr>
+        <tr><td>Visa Compelling Evidence 3.0</td><td>Qualifying evidence set captured at transaction time, representment bundle integrity, representment authority</td><td>partial</td></tr>
+        <tr><td>Mastercard Chargeback Standards</td><td>Second-presentment evidence capture, chargeback-response authority, arbitration-grade reconstruction</td><td>partial</td></tr>
+      </tbody>
+    </table>
+    <p class="lede" style="margin-top:18px"><strong>Honest scope.</strong> KYE Protocol<span class="tm">™</span> governs the authority, evidence, integrity, and contestability of the dispute flow at the action boundary &mdash; whether the refund / representment / liability acceptance may proceed and how the evidence came into existence, so the submitted bundle is provable when challenged. It does not decide whether to fight a dispute, auto-generate dispute narratives, judge the dispute outcome, or do fraud scoring. Partial coverage means the bound surface satisfies the authority / evidence slice of the control area when paired with the merchant&rsquo;s own dispute judgment. KYE<span class="tm">™</span> complements the dispute-management ecosystem and the card networks &mdash; it does not compete with them.</p>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container">
+    <span class="eyebrow">Get it</span>
+    <h2 id="h-cta" class="h-section">A standalone app, distributed where the disputes are &mdash; <span class="accent">your dashboard plus the Stripe App wrapper.</span></h2>
+    <p class="lede">KYE Chargeback Evidence<span class="tm">™</span> is a &sect;68 sector product with Starter, Growth, and Enterprise commercial tiers; the Stripe App wrapper installs against the merchant&rsquo;s own payment account with dispute scopes only. Commercial distribution is value-based, qualification-gated, and disclosed under NDA to qualified applicants.</p>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="../sector-pack-foundry/apply.html" class="btn btn-primary"><span class="ms">rocket_launch</span> Talk to us about a deployment</a>
+      <a href="https://app.kyeprotocol.com/chargeback-evidence.html" class="btn btn-secondary"><span class="ms">dashboard</span> Open the dashboard demo</a>
+      <a href="../frameworks.html" class="btn btn-ghost"><span class="ms">menu_book</span> Bound regulatory frameworks</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:nist-csf:2026-06-11T01-07-26-181Z",
+  "framework_ref": "nist-csf",
+  "framework_display_name": "NIST Cybersecurity Framework 2.0 — Core + Tiers + Profiles",
+  "framework_version": "2.0 (February 2024)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "nist-csf",
+    "framework_version": "2.0 (February 2024)",
+    "source": "NIST CSF 2.0 Core (NIST CSWP 29, February 2024) — 6 functions, 22 categories, 106 subcategories — plus Implementation Tiers (§3.1) and Profiles (§4). Deep-mapping extended 2026-05-29 (Wave-Ralph-B) to cover Implementation Tiers across all three dimensions (Risk Governance, Risk Management Process, External Engagement) and Profile creation lifecycle.",
+    "license": "NIST publications are US-Government works in the public domain.",
+    "total_requirements": 130,
+    "coverage_pct_weighted": 88,
+    "status_counts": {
+      "enforced": 105,
+      "designed": 10,
+      "advisory": 15,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "DE Detect": {
+        "total": 11,
+        "enforced": 10,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 93
+      },
+      "GV Govern": {
+        "total": 31,
+        "enforced": 23,
+        "designed": 2,
+        "advisory": 6,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 82
+      },
+      "ID Identify": {
+        "total": 21,
+        "enforced": 19,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 95
+      },
+      "Implementation Tiers — Risk Governance": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 81
+      },
+      "Implementation Tiers — Risk Management Process": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 81
+      },
+      "Implementation Tiers — External Engagement": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 81
+      },
+      "Profiles & Tiers (§4)": {
+        "total": 12,
+        "enforced": 10,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 92
+      },
+      "PR Protect": {
+        "total": 22,
+        "enforced": 13,
+        "designed": 4,
+        "advisory": 5,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 74
+      },
+      "RC Recover": {
+        "total": 8,
+        "enforced": 8,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "RS Respond": {
+        "total": 13,
+        "enforced": 13,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "adc482bdcbb3cd5b0de7867fd550570b59c4a5a3d1a4b7364f7c31e794044ba9",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

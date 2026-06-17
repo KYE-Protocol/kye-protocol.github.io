@@ -1,21 +1,16 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KYE Protocol&trade; &mdash; Security &middot; responsible disclosure &middot; threat model &middot; supply chain</title>
-  <meta name="description" content="KYE Protocol&trade; responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run…" />
+  <title>KYE Protocol™ &mdash; Security &middot; responsible disclosure &middot; threat model &middot; supply chain</title>
+  <meta name="description" content="KYE Protocol™ responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run…" />
   <meta name="keywords" content="KYE security, KYE responsible disclosure, KYE vulnerability report, KYE threat model, KYE supply chain, KYE coordinated disclosure" />
   <link rel="canonical" href="https://kyeprotocol.com/security.html" />
   <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="KYE Protocol&trade; &mdash; Security &middot; responsible disclosure" />
-  <meta property="og:description" content="How you report a vulnerability and what response you get back. Plus the supply-chain controls running against every commit." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/security.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <script data-cfasync="false" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kyeprotocol.com/"},{"@type":"ListItem","position":2,"name":"Security","item":"https://kyeprotocol.com/security.html"}]}</script>
@@ -24,14 +19,39 @@
   <meta name="kye-graph-rail"    content="evidence-replay" />
   <meta name="kye-graph-related" content="trust,legal,compliance" />
   <meta name="kye-graph-depth"   content="1" />
-  <meta name="kye:answers" content="KYE Protocol&trade; responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run against the repository" />
+  <meta name="kye:answers" content="KYE Protocol™ responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run against the repository" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="ciso, dpo, auditor" />
+  <meta name="kye-stage"        content="reference" />
+  <meta name="kye-topic"        content="security, overview" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Security" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ &amp;mdash; Security &amp;middot; responsible disclosure &amp;middot; threat model &amp;middot; supply chain" />
+  <meta property="og:description" content="KYE Protocol™ responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run…" />
+  <meta property="og:url" content="https://kyeprotocol.com/security.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — KYE Protocol™ &amp;mdash; Security &amp;middot; responsible disclosure &amp;middot; threat model &amp;middot; supply chain" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE Protocol&trade; &mdash; Security &middot; responsible disclosure" />
-  <meta name="twitter:description" content="How you report a vulnerability and what response you get back. Plus the supply-chain controls running against every commit." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ &amp;mdash; Security &amp;middot; responsible disclosure &amp;middot; threat model &amp;middot; supply chain" />
+  <meta name="twitter:description" content="KYE Protocol™ responsible-disclosure page. How you report a vulnerability, what the response SLA looks like, and which supply-chain controls run…" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — KYE Protocol™ &amp;mdash; Security &amp;middot; responsible disclosure &amp;middot; threat model &amp;middot; supply chain" />
+
 </head>
-<body data-page="security">
+<body class="uplift" data-page="security">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="security"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -62,7 +82,7 @@
       <li><strong>Include:</strong> affected component, version or commit SHA, reproduction steps, observed impact, your preferred credit name (or "anonymous").</li>
       <li><strong>Encrypt sensitive details:</strong> the PGP key fingerprint is published at <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a>.</li>
       <li><strong>We coordinate.</strong> Public disclosure happens on a mutually-agreed date. The default window is 90 days from the day you reported.</li>
-      <li><strong>No bug bounty yet.</strong> Credit in the changelog is the recognition we offer today. A paid programme is on the roadmap.</li>
+      <li><strong>No bug bounty yet.</strong> Credit in the changelog is the recognition we offer today. A paid program is on the roadmap.</li>
     </ul>
   </div>
 </section>
@@ -86,9 +106,9 @@
     <h2 id="h-scope" class="h-section">Public surface. <span class="accent">Reference runtime. Official SDKs.</span></h2>
     <p class="lede">If you find a bug in our published code or running surface, we want to hear about it.</p>
     <ul class="biz-list" style="margin-top:8px">
-      <li><strong>In scope:</strong> everything under <code>public/</code> in the GitHub mirror; the reference Gateway and PDP under <code>private/runtime/</code>; the TypeScript, Python, and Go SDKs; the marketing site at <code>kyeprotocol.com</code>; the sandbox at <code>/sandbox/</code>.</li>
+      <li><strong>In scope:</strong> everything under <code>public/</code> in the GitHub mirror; the reference Gateway and PDP under <code>internal</code>; the TypeScript, Python, and Go SDKs; the marketing site at <code>kyeprotocol.com</code>; the sandbox at <code>/sandbox/</code>.</li>
       <li><strong>Out of scope:</strong> our internal tooling, third-party services we do not operate, social-engineering attempts against staff, denial-of-service or rate-limit probing against the live perimeter.</li>
-      <li><strong>Patent-track mechanism content under <code>private/mechanisms/</code> is intentionally not published.</strong> Speculative attacks against undisclosed mechanisms cannot be assessed and will be closed without action.</li>
+      <li><strong>Proprietary mechanism content under <code>internal</code> is intentionally not published.</strong> Speculative attacks against undisclosed mechanisms cannot be assessed and will be closed without action.</li>
     </ul>
   </div>
 </section>
@@ -104,8 +124,8 @@
       <li><strong>Secret scan (gitleaks).</strong> Runs on every push and PR, plus a weekly scheduled scan.</li>
       <li><strong>Signed-commit check.</strong> Every commit between PR base and head must carry a valid signature. Unsigned commits block the merge.</li>
       <li><strong>SBOM (CycloneDX JSON).</strong> Generated on every push to <code>main</code>. SHA-256 hashed and retained for 90 days.</li>
-      <li><strong>Patent-safety scan.</strong> Blocks mechanism keywords from leaking into <code>public/</code>.</li>
-      <li><strong>Webhook signing test vectors.</strong> Verify the public, vendor-documented primitives (HMAC, JWS (JSON Web Signature), COSE) round-trip on every PR. The KYE&trade; mechanism construction is part of the patent track and is not disclosed in this repository.</li>
+      <li><strong>IP-safety scan.</strong> Blocks mechanism keywords from leaking into <code>public/</code>.</li>
+      <li><strong>Webhook signing test vectors.</strong> Verify the public, vendor-documented primitives (HMAC, JWS (JSON Web Signature), COSE) round-trip on every PR. The KYE™ mechanism construction is proprietary and is not disclosed in this repository.</li>
     </ul>
   </div>
 </section>
@@ -114,9 +134,9 @@
   <div class="container">
     <span class="eyebrow">5 &middot; Cryptography</span>
     <h2 id="h-crypto" class="h-section">What we sign with. <span class="accent">And how often we rotate.</span></h2>
-    <p class="lede">You verify every webhook with the standard, vendor-documented HMAC recipe. Every signed envelope verifies with Ed25519 over the canonical bytes. KYE&trade;-specific signing constructions are part of the patent track and are not disclosed in this repository.</p>
+    <p class="lede">You verify every webhook with the standard, vendor-documented HMAC recipe. Every signed envelope verifies with Ed25519 over the canonical bytes. KYE™-specific signing constructions are proprietary and are not disclosed in this repository.</p>
     <ul class="biz-list" style="margin-top:8px">
-      <li><strong>Webhook signing.</strong> Standard HMAC-SHA-256 (RFC 2104), 256-bit shared secret per publisher &mdash; the KYE&trade; mechanism construction is part of the patent track and is not disclosed in this repository. Use a constant-time comparison; the official SDKs ship a <code>verifyWebhookSignature(...)</code> helper that does so.</li>
+      <li><strong>Webhook signing.</strong> Standard HMAC-SHA-256 (RFC 2104), 256-bit shared secret per publisher &mdash; the KYE™ mechanism construction is proprietary and is not disclosed in this repository. Use a constant-time comparison; the official SDKs ship a <code>verifyWebhookSignature(...)</code> helper that does so.</li>
       <li><strong>Envelope signing.</strong> Ed25519 (Edwards-curve Digital Signature Algorithm) over JCS (JSON Canonicalization Scheme, RFC 8785) canonical bytes.</li>
       <li><strong>Key rotation.</strong> Annual to monthly depending on key class. Compromise-driven rotations follow the post-compromise variant in the internal key-rotation runbook.</li>
       <li><strong>Public registry.</strong> Per-tenant signing public keys are published at the publisher's <code>/.well-known/jwks.json</code>. Any third party can verify any envelope without contacting us.</li>
@@ -131,11 +151,11 @@
     <p class="lede">The protocol surface threat model is maintained internally and reviewed each release. Six named threats &mdash; spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege &mdash; each map to a named mitigation in the runtime.</p>
     <ul class="biz-list" style="margin-top:8px">
       <li><strong>Spoofing &rarr;</strong> per-tenant Ed25519 signing keys; canonical bytes; offline verification from public registry.</li>
-      <li><strong>Tampering &rarr;</strong> append-only D1 with WORM (Write-Once-Read-Many) triggers; R2 Object Lock in compliance mode for every audit chain.</li>
-      <li><strong>Repudiation &rarr;</strong> signed Evidence Pack&trade; per privileged action; replayable from public keys alone.</li>
-      <li><strong>Information disclosure &rarr;</strong> tenant-scoped row keys; mTLS / OAuth2 client-credentials on every privileged surface; patent-safety scan against public mirror.</li>
-      <li><strong>Denial of service &rarr;</strong> Cloudflare native rate limiting on every public endpoint; kill-switches per surface.</li>
-      <li><strong>Elevation of privilege &rarr;</strong> Purpose Permission&trade; gate in front of every irreversible operation; two-person rule for the highest-impact actions.</li>
+      <li><strong>Tampering &rarr;</strong> append-only D1 with WORM (Write-Once-Read-Many) triggers; object-store immutability in compliance mode for every audit chain.</li>
+      <li><strong>Repudiation &rarr;</strong> signed Evidence Pack™ per privileged action; replayable from public keys alone.</li>
+      <li><strong>Information disclosure &rarr;</strong> tenant-scoped row keys; mTLS / OAuth2 client-credentials on every privileged surface; IP-safety scan against public mirror.</li>
+      <li><strong>Denial of service &rarr;</strong> edge-native rate limiting on every public endpoint; kill-switches per surface.</li>
+      <li><strong>Elevation of privilege &rarr;</strong> Purpose Permission™ gate in front of every irreversible operation; two-person rule for the highest-impact actions.</li>
     </ul>
   </div>
 </section>
@@ -155,6 +175,6 @@
 <aside class="container" data-kye-related></aside>
 <footer class="footer" role="contentinfo" data-kye-footer></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
-<script data-cfasync="false" type="module" src="main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
 </body>
 </html>

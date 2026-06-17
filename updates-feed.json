@@ -1,0 +1,373 @@
+{
+  "schema": "kye.update_feed.v1",
+  "registry_id": "kye:registry:update-feed",
+  "generator": "scripts/build-update-feed.mjs",
+  "constitution_ref": "constitution/65-UPDATES-RAIL.md",
+  "entry_count": 36,
+  "kind_counts": {
+    "certificate": 1,
+    "sku": 35
+  },
+  "entries": [
+    {
+      "update_id": "kye:update:sku:kye-authdisc-free-001",
+      "kind": "sku",
+      "title": "KYE Authority Discovery™",
+      "date": "2026-06-11",
+      "source_id": "products",
+      "ref_id": "KYE-AUTHDISC-FREE-001",
+      "url": "/authority-discovery.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-authority-risk-signal-001",
+      "kind": "sku",
+      "title": "KYE Authority Risk Signal™",
+      "date": "2026-06-11",
+      "source_id": "products",
+      "ref_id": "KYE-AUTHORITY-RISK-SIGNAL-001",
+      "url": "/authority-risk-signal.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-chargeback-evidence-001",
+      "kind": "sku",
+      "title": "KYE Chargeback Evidence™",
+      "date": "2026-06-11",
+      "source_id": "products",
+      "ref_id": "KYE-CHARGEBACK-EVIDENCE-001",
+      "url": "/foundry/chargeback-evidence.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-model-risk-data-001",
+      "kind": "sku",
+      "title": "KYE Model & Risk-Data Governance Pack™",
+      "date": "2026-06-11",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-MODEL-RISK-DATA-001",
+      "url": "/foundry/model-risk-data-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-oaa-standard-001",
+      "kind": "sku",
+      "title": "KYE Open Access Authority™",
+      "date": "2026-06-11",
+      "source_id": "products",
+      "ref_id": "KYE-OAA-STANDARD-001",
+      "url": "/open-access-authority.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-chatbot-authority-001",
+      "kind": "sku",
+      "title": "KYE Chatbot Authority Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-CHATBOT-AUTHORITY-001",
+      "url": "/foundry/chatbot-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-cyber-resilience-incident-001",
+      "kind": "sku",
+      "title": "KYE Cyber Resilience & Incident Authority Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-CYBER-RESILIENCE-INCIDENT-001",
+      "url": "/foundry/cyber-resilience-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-insurance-uw-claims-001",
+      "kind": "sku",
+      "title": "KYE Insurance Underwriting & Claims Authority Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-INSURANCE-UW-CLAIMS-001",
+      "url": "/foundry/insurance-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-litigation-evidence-discovery-001",
+      "kind": "sku",
+      "title": "KYE Litigation Evidence & Discovery Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-LITIGATION-EVIDENCE-DISCOVERY-001",
+      "url": "/foundry/litigation-evidence-discovery-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-production-action-authority-001",
+      "kind": "sku",
+      "title": "KYE Production Action Authority Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-PRODUCTION-ACTION-AUTHORITY-001",
+      "url": "/foundry/production-action-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-production-action-authority-enterprise-001",
+      "kind": "sku",
+      "title": "KYE Production Action Authority Pack™ — Enterprise tier",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-PRODUCTION-ACTION-AUTHORITY-ENTERPRISE-001",
+      "url": "/foundry/production-action-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-production-action-authority-regulated-001",
+      "kind": "sku",
+      "title": "KYE Production Action Authority Pack™ — Regulated tier",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-PRODUCTION-ACTION-AUTHORITY-REGULATED-001",
+      "url": "/foundry/production-action-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-production-action-authority-starter-001",
+      "kind": "sku",
+      "title": "KYE Production Action Authority Pack™ — Starter tier",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-PRODUCTION-ACTION-AUTHORITY-STARTER-001",
+      "url": "/foundry/production-action-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-whistleblower-speakup-001",
+      "kind": "sku",
+      "title": "KYE Whistleblower & Speak-Up Authority Pack™",
+      "date": "2026-06-10",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-WHISTLEBLOWER-SPEAKUP-001",
+      "url": "/foundry/whistleblower-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-ai-solutions-framework-authority-001",
+      "kind": "sku",
+      "title": "KYE AI Solutions Framework Authority Pack™",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-AI-SOLUTIONS-FRAMEWORK-AUTHORITY-001",
+      "url": "/foundry/ai-solutions-framework-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-ai-solutions-framework-authority-002",
+      "kind": "sku",
+      "title": "KYE AI Solutions Framework Authority Pack™ — Starter",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-AI-SOLUTIONS-FRAMEWORK-AUTHORITY-002",
+      "url": "/foundry/ai-solutions-framework-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-ai-solutions-framework-authority-003",
+      "kind": "sku",
+      "title": "KYE AI Solutions Framework Authority Pack™ — Enterprise",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-AI-SOLUTIONS-FRAMEWORK-AUTHORITY-003",
+      "url": "/foundry/ai-solutions-framework-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-ai-solutions-framework-authority-004",
+      "kind": "sku",
+      "title": "KYE AI Solutions Framework Authority Pack™ — Regulated",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-AI-SOLUTIONS-FRAMEWORK-AUTHORITY-004",
+      "url": "/foundry/ai-solutions-framework-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-aml-financial-crimes-001",
+      "kind": "sku",
+      "title": "KYE AML & Financial-Crimes Governance Pack™",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-AML-FINANCIAL-CRIMES-001",
+      "url": "/foundry/aml-financial-crimes-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-chain-of-authority-insight-001",
+      "kind": "sku",
+      "title": "KYE Chain of Authority™ for Iron Mountain InSight DXP",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-CHAIN-OF-AUTHORITY-INSIGHT-001",
+      "url": "/foundry/chain-of-authority-insight.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-ich-authority-001",
+      "kind": "sku",
+      "title": "KYE ICH Authority Pack™",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-ICH-AUTHORITY-001",
+      "url": "/foundry/ich-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-investment-decision-authority-001",
+      "kind": "sku",
+      "title": "KYE Investment Decision Authority Pack™",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-INVESTMENT-DECISION-AUTHORITY-001",
+      "url": "/foundry/investment-decision-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-public-sector-governance-001",
+      "kind": "sku",
+      "title": "KYE Public Sector Governance Pack™",
+      "date": "2026-06-09",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-PUBLIC-SECTOR-GOVERNANCE-001",
+      "url": "/foundry/public-sector-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-accounting-governance-001",
+      "kind": "sku",
+      "title": "KYE Accounting Governance Pack™",
+      "date": "2026-06-08",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-ACCOUNTING-GOVERNANCE-001",
+      "url": "/foundry/accounting-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-bio-chem-governance-001",
+      "kind": "sku",
+      "title": "KYE AI Bio-Chem Governance Pack™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-BIO-CHEM-GOVERNANCE-001",
+      "url": "/foundry/bio-chem-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-clinical-ai-eu-uk-001",
+      "kind": "sku",
+      "title": "KYE Clinical AI Governance Pack™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-CLINICAL-AI-EU-UK-001",
+      "url": "/foundry/clinical-ai-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-hse-safety-001",
+      "kind": "sku",
+      "title": "KYE HSE Authority Pack™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-HSE-SAFETY-001",
+      "url": "/foundry/hse-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-tax-governance-001",
+      "kind": "sku",
+      "title": "KYE Tax Governance Pack™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-TAX-GOVERNANCE-001",
+      "url": "/foundry/tax-governance-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-knowledge-assistant-free-001",
+      "kind": "sku",
+      "title": "KYE Governed Knowledge Assistant™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-KNOWLEDGE-ASSISTANT-FREE-001",
+      "url": "/governed-knowledge-assistant.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-navigator-diagnostic-001",
+      "kind": "sku",
+      "title": "KYE AI Adoption Navigator™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-NAVIGATOR-DIAGNOSTIC-001",
+      "url": "/ai-adoption-navigator.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-pilot-hr-recruitment-001",
+      "kind": "sku",
+      "title": "KYE Hiring Governance Pack™",
+      "date": "2026-06-07",
+      "source_id": "products",
+      "ref_id": "KYE-PILOT-HR-RECRUITMENT-001",
+      "url": "/products/hr-recruitment.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-digital-pathology-001",
+      "kind": "sku",
+      "title": "KYE Digital Pathology Authority Pack™",
+      "date": "2026-06-06",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-DIGITAL-PATHOLOGY-001",
+      "url": "/foundry/digital-pathology-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-insurance-claims-001",
+      "kind": "sku",
+      "title": "KYE Claims Authority Pack™",
+      "date": "2026-06-06",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-INSURANCE-CLAIMS-001",
+      "url": "/foundry/insurance-claims-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-medical-device-samd-001",
+      "kind": "sku",
+      "title": "KYE Medical Device SaMD Authority Pack™",
+      "date": "2026-06-06",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-MEDICAL-DEVICE-SAMD-001",
+      "url": "/foundry/medical-device-samd-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:sku:kye-foundry-pack-medical-imaging-001",
+      "kind": "sku",
+      "title": "KYE Medical Imaging Authority Pack™",
+      "date": "2026-06-06",
+      "source_id": "products",
+      "ref_id": "KYE-FOUNDRY-PACK-MEDICAL-IMAGING-001",
+      "url": "/foundry/medical-imaging-authority-pack.html",
+      "audience": "buyer"
+    },
+    {
+      "update_id": "kye:update:certificate:kye:certificate:agentic-governance-builder",
+      "kind": "certificate",
+      "title": "KYE Agentic Governance™ Builder Certificate",
+      "date": "2026-06-05",
+      "source_id": "certificates",
+      "ref_id": "kye:certificate:agentic-governance-builder",
+      "url": "/certification.html",
+      "audience": "all"
+    }
+  ]
+}

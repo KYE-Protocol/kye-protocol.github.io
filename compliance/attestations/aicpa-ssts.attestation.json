@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:aicpa-ssts:2026-06-11T01-07-26-181Z",
+  "framework_ref": "aicpa-ssts",
+  "framework_display_name": "AICPA SSTS — Statements on Standards for Tax Services",
+  "framework_version": "2024",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "aicpa-ssts",
+    "framework_version": "2024",
+    "source": "The AICPA Statements on Standards for Tax Services (SSTS, revised effective 2024) are the enforceable ethical standards for AICPA members in tax practice. They set the standard for recommending or signing a tax-return position (reasonable basis / realistic possibility of success, with disclosure where appropriate), require reasonable inquiry and reliance only on reasonable information, address the form and content of advice to taxpayers, and require members to maintain competence. KYE Protocol™ governs whether an AI-generated tax position / advice may PROCEED to a consequential action under a named member's authority, with the SSTS reasonable-basis and inquiry standards recorded before the action. KYE does not determine the correct treatment or judge whether the standard is met.",
+    "license": "AICPA SSTS are published professional standards; KYE registry cites the statements for mapping purposes and reproduces no standard text.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Tax-return positions (SSTS No. 1)": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Data & reasonable inquiry (SSTS No. 3)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Form & content of advice (SSTS No. 7)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "e92b0488e06b05c163364ab846178e770a3b9ebbe201f47df9f4f18f6911df78",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

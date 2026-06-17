@@ -1,0 +1,95 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:nist-800-207:2026-06-11T01-07-26-181Z",
+  "framework_ref": "nist-800-207",
+  "framework_display_name": "NIST SP 800-207 — Zero Trust Architecture",
+  "framework_version": "1.0 (August 2020)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "nist-800-207",
+    "framework_version": "1.0 (August 2020)",
+    "source": "NIST Special Publication 800-207, Zero Trust Architecture (August 2020). §2.1 — seven tenets; §3.1 — four deployment variants; §3.2 — ZTA logical components (PE, PA, PEP + supporting); §3.3 — use cases; §4 — ZTA threats; §7 — migration to ZTA. Deep-mapping expanded 2026-05-29 (Wave-Ralph-B) from 11 to the full §§2-7 surface.",
+    "license": "NIST publications are US-Government works in the public domain.",
+    "total_requirements": 40,
+    "coverage_pct_weighted": 94,
+    "status_counts": {
+      "enforced": 36,
+      "designed": 2,
+      "advisory": 2,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "ZTA Logical Components (§3.2)": {
+        "total": 11,
+        "enforced": 11,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Deployment models (§3.1)": {
+        "total": 4,
+        "enforced": 3,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 88
+      },
+      "Migration to ZTA (§7)": {
+        "total": 7,
+        "enforced": 6,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 89
+      },
+      "ZTA Use cases (§3.3)": {
+        "total": 5,
+        "enforced": 4,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 90
+      },
+      "ZTA Threats (§4)": {
+        "total": 6,
+        "enforced": 5,
+        "designed": 0,
+        "advisory": 1,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 88
+      },
+      "Tenets (§2.1)": {
+        "total": 7,
+        "enforced": 7,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      }
+    }
+  },
+  "evidence_hash": "b8f086e05cf2a009871bc2812aae770defe250aca9b596d2bb4219b4139341df",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

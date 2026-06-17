@@ -302,7 +302,7 @@ export async function onRequestPost(context) {
     const ackHtml =
       `<div style="font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0b0f1c;line-height:1.55;max-width:600px;margin:0 auto;padding:24px;background:#fbfbfd">` +
       `<div style="background:#0b0f1c;color:#fff;padding:18px 22px;border-radius:12px 12px 0 0;display:flex;align-items:center;justify-content:space-between">` +
-        `<div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol&trade;</div>` +
+        `<div style="font-weight:700;font-size:18px;letter-spacing:-0.01em">KYE Protocol™</div>` +
         `<div style="font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a5b4fc">Contact</div>` +
       `</div>` +
       `<div style="background:#fff;padding:24px 22px;border:1px solid #e8eaed;border-top:0;border-radius:0 0 12px 12px">` +
@@ -311,7 +311,7 @@ export async function onRequestPost(context) {
 
         `<h3 style="margin:0 0 12px;font-size:13px;letter-spacing:0.04em;color:#0b0f1c">While you wait</h3>` +
         `<ul style="margin:0 0 22px;padding-left:22px;font-size:14px;line-height:1.7;color:#0b0f1c">` +
-          `<li><a href="https://kyeprotocol.com/pilot-apply.html" style="color:#6366f1;text-decoration:none">Apply for an Audit Pilot&trade;</a></li>` +
+          `<li><a href="https://kyeprotocol.com/pilot-apply.html" style="color:#6366f1;text-decoration:none">Apply for an Audit Pilot™</a></li>` +
           `<li><a href="https://kyeprotocol.com/evidence-pack-demo.html" style="color:#6366f1;text-decoration:none">Browse the Evidence Pack demo</a></li>` +
           `<li><a href="https://kyeprotocol.com/whitepaper.html" style="color:#6366f1;text-decoration:none">Read the whitepaper</a></li>` +
           `<li><a href="https://kyeprotocol.com/deck.html" style="color:#6366f1;text-decoration:none">Download the investor deck</a></li>` +
@@ -330,7 +330,7 @@ export async function onRequestPost(context) {
         `</table>` +
         `<p style="margin:18px 0 0;font-size:11.5px;color:#8993b0;line-height:1.5">If you didn't submit this, reply to this email and we'll void the entry. Replies go to <a href="mailto:info@kyeprotocol.com" style="color:#6366f1">info@kyeprotocol.com</a>.</p>` +
       `</div>` +
-      `<p style="margin:14px 0 0;font-size:11px;color:#8993b0;text-align:center">KYE Protocol&trade; &middot; <a href="https://kyeprotocol.com" style="color:#6366f1">kyeprotocol.com</a></p>` +
+      `<p style="margin:14px 0 0;font-size:11px;color:#8993b0;text-align:center">KYE Protocol™ &middot; <a href="https://kyeprotocol.com" style="color:#6366f1">kyeprotocol.com</a></p>` +
       `</div>`;
 
     // §38 Comms Engine — canonical template contact.applicant-ack.v1.
@@ -350,7 +350,7 @@ export async function onRequestPost(context) {
   // sending mail.
   if (env.KYE_DB) {
     try {
-      // Schema authority: private/runtime/d1/migrations/011_contact_submissions.sql
+      // Schema authority: internal
       // applied before every Pages deploy (deploy-cloudflare-pages.yml).
       const ipHash = await sha256Hex(ip + ":" + acceptedAt.slice(0, 10));
       const uaHash = await sha256Hex(request.headers.get("user-agent") || "");

@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:eu-6amld:2026-06-11T01-07-26-181Z",
+  "framework_ref": "eu-6amld",
+  "framework_display_name": "EU Sixth Anti-Money Laundering Directive (6AMLD)",
+  "framework_version": "Directive (EU) 2018/1673",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "eu-6amld",
+    "framework_version": "Directive (EU) 2018/1673",
+    "source": "The EU Sixth Anti-Money Laundering Directive (Directive (EU) 2018/1673) harmonises the definition of money-laundering criminal offences across the EU, sets out 22 predicate offences, extends criminal liability to legal persons and to aiding, abetting and inciting money laundering, and raises minimum sanctions. KYE Protocol(TM) governs WHETHER an AI agent's AML action may proceed at the action boundary under a named compliance officer's authority, with due diligence recorded before the action and replay-provable provenance, and section-36 two-person sign-off on consequential filings. KYE does not run transaction-monitoring models, does not decide whether conduct is criminal money-laundering, and does not replace the institution's AML program or legal advice.",
+    "license": "Directive (EU) 2018/1673 is EU legislation published in the Official Journal of the European Union; KYE registry cites its articles for mapping purposes.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Predicate offences & scope": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Aiding, abetting & inciting": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Corporate / legal-person liability": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Sanctions & competent-authority cooperation": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "d9ad23d577abd93f30d3d70c0bfc08dac25f95b6f9089080048f216db6a8a13f",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

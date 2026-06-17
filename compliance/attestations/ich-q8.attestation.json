@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:ich-q8:2026-06-11T01-07-26-181Z",
+  "framework_ref": "ich-q8",
+  "framework_display_name": "ICH Q8(R2) — Pharmaceutical Development",
+  "framework_version": "ICH Q8(R2) (2009)",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "ich-q8",
+    "framework_version": "ICH Q8(R2) (2009)",
+    "source": "ICH Q8(R2) describes the contents of the pharmaceutical development section (P.2) of a regulatory submission and the principles of Quality by Design — the quality target product profile, critical quality attributes, the design space, and the control strategy. KYE Protocol™ governs whether AI-generated development-report content (a QbD justification, a design-space rationale, a CQA-linkage narrative) may PROCEED to a consequential action — Quality-Unit approval or reliance in a dossier — under a named authority, with the development justification recorded before the action and replay-provable provenance. KYE does not perform the development science, define the design space, or judge whether the justification is scientifically sound.",
+    "license": "ICH guidelines are published by the International Council for Harmonisation; KYE registry paraphrases each requirement's intent and cites the official identifier for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 75,
+    "status_counts": {
+      "enforced": 3,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Development-content authority at the action boundary": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Development justification recorded before the action": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Replay-provable development-content provenance": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Development science (QbD / design space / control strategy)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "2af5c778e27ada395df1ca2b05ec99120241804dd1fa610c8d6b43e2a205ea43",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

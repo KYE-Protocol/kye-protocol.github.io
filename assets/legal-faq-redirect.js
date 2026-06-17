@@ -6,7 +6,7 @@
       var map = {
         "#trademark-faq":   "#trademarks",
         "#licence-faq":     "#license",
-        "#patent-faq":      "#patents",
+        "#patent-faq":      "#ip-licensing",
         "#conformance-faq": "#conformance-faq",
         "#terms-faq":       "#terms",
         "#privacy-faq":     "#privacy",

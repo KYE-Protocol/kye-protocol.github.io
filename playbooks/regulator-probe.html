@@ -1,20 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1779503354"></script>
+  <script data-cfasync="false" src="../assets/theme-bootstrap.js?v=1781900000"></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KYE regulator probe &mdash; verifier playbook</title>
   <meta name="description" content="A regulator / auditor / dispute-panel playbook for verifying a KYE-anchored decision offline using only the publisher's JWKS" />
   <link rel="canonical" href="https://kyeprotocol.com/playbooks/regulator-probe.html" />
   <meta name="robots" content="index, follow, max-snippet:-1" />
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="KYE regulator probe &mdash; verifier playbook" />
-  <meta property="og:description" content="Verify a KYE-anchored decision offline using only the publisher's JWKS." />
-  <meta property="og:image" content="https://kyeprotocol.com/og.png" />
-  <meta property="og:url" content="https://kyeprotocol.com/playbooks/regulator-probe.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231A73E8'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="../styles.css?v=1779503354" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../styles.css?v=1781900000" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
   <meta name="kye-graph-parent"  content="playbooks" />
@@ -23,14 +18,39 @@
   <meta name="kye-graph-related" content="playbooks,regulators,trust,frameworks" />
   <meta name="kye-graph-depth"   content="2" />
   <meta name="kye:answers" content="A regulator / auditor / dispute-panel playbook for verifying a KYE-anchored decision offline using only the publisher's JWKS. No vendor cooperation, no NDA, no replay tooling beyond the open SDKs." />
+  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="regulator, auditor" />
+  <meta name="kye-stage"        content="operate" />
+  <meta name="kye-topic"        content="playbook, regulator-probe" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="KYE regulator probe" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE regulator probe &amp;mdash; verifier playbook" />
+  <meta property="og:description" content="A regulator / auditor / dispute-panel playbook for verifying a KYE-anchored decision offline using only the publisher" />
+  <meta property="og:url" content="https://kyeprotocol.com/playbooks/regulator-probe.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — KYE regulator probe &amp;mdash; verifier playbook" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kyeprotocol" />
-  <meta name="twitter:title" content="KYE regulator probe &mdash; verifier playbook" />
-  <meta name="twitter:description" content="Verify a KYE-anchored decision offline using only the publisher's JWKS." />
-  <meta name="twitter:image" content="https://kyeprotocol.com/og.png" />
-  <meta name="keywords" content="KYE Protocol, AI governance, agentic AI compliance" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE regulator probe &amp;mdash; verifier playbook" />
+  <meta name="twitter:description" content="A regulator / auditor / dispute-panel playbook for verifying a KYE-anchored decision offline using only the publisher" />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — KYE regulator probe &amp;mdash; verifier playbook" />
+
 </head>
-<body data-page="playbook-regulator-probe">
+<body class="uplift" data-page="playbook-regulator-probe">
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="top-bar" role="banner" data-kye-header data-active="playbooks"><!-- canonical chrome injected --></header>
 <nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
@@ -40,7 +60,7 @@
   <div class="container hero-inner">
     <span class="hero-pill"><span class="dot"></span> Playbook 3 &middot; regulator probe</span>
     <h1 id="hero-title" style="margin-top:18px">One <code>decision_id</code>. <span class="accent">A full offline replay.</span></h1>
-    <p class="lede">If you are a regulator, an auditor, a dispute panel, or any third party verifying a KYE-anchored decision, you can replay it offline using only the publisher's JWKS &mdash; no NDA, no vendor cooperation, no proprietary tooling. The protocol's open contract guarantees that an Evidence Pack&trade; bound to a <code>decision_id</code> is independently verifiable by anyone holding the publisher's public keys.</p>
+    <p class="lede">If you are a regulator, an auditor, a dispute panel, or any third party verifying a KYE-anchored decision, you can replay it offline using only the publisher's JWKS &mdash; no NDA, no vendor cooperation, no proprietary tooling. The protocol's open contract guarantees that an Evidence Pack™ bound to a <code>decision_id</code> is independently verifiable by anyone holding the publisher's public keys.</p>
   </div>
 </section>
 
@@ -50,8 +70,8 @@
     <ul class="biz-list">
       <li>The <code>decision_id</code> in dispute or under review &mdash; a URN like <code data-code="urn">kye:decision:&lt;tenant&gt;:&lt;sha-prefix&gt;</code>. The party being probed must furnish this; it appears in every audit record they emit.</li>
       <li>The publisher's <code data-code="endpoint">/.well-known/jwks.json</code> &mdash; their public key set. Always discoverable; the URL never changes.</li>
-      <li>One of: the open KYE&trade; SDK (<a href="https://github.com/KYE-Protocol/sdk-typescript" rel="noopener" target="_blank">TypeScript</a>, <a href="https://github.com/KYE-Protocol/sdk-python" rel="noopener" target="_blank">Python</a>, or Go) installed, OR <code>curl</code> + <code>jq</code> + an Ed25519 verifier (the SDK is the easy path).</li>
-      <li>No KYE Protocol&trade; Ltd. cooperation. We name the verifier capability deliberately: there is no field where the protocol publisher can insert itself into a verification.</li>
+      <li>One of: the open KYE™ SDK (<a href="https://github.com/KYE-Protocol/sdk-typescript" rel="noopener" target="_blank">TypeScript</a>, <a href="https://github.com/KYE-Protocol/sdk-python" rel="noopener" target="_blank">Python</a>, or Go) installed, OR <code>curl</code> + <code>jq</code> + an Ed25519 verifier (the SDK is the easy path).</li>
+      <li>No KYE Protocol™ Ltd. cooperation. We name the verifier capability deliberately: there is no field where the protocol publisher can insert itself into a verification.</li>
     </ul>
   </div>
 </section>
@@ -60,23 +80,23 @@
   <div class="container">
     <h2>The 6-step probe</h2>
 
-    <h3 style="margin-top:22px">Step 1 &middot; Fetch the Decision Map&trade;</h3>
+    <h3 style="margin-top:22px">Step 1 &middot; Fetch the Decision Map™</h3>
     <pre><code>curl -s https://gateway.subject.example/v1/decisions/&lt;decision_id&gt;/map \
   | jq . &gt; decision-map.json</code></pre>
-    <p>The Decision Map&trade; is a deterministic projection of one decision: actor &rarr; principal &rarr; delegation &rarr; capability &rarr; authority &rarr; scope &rarr; state &rarr; policy &rarr; decision &rarr; audit &rarr; evidence. Every node has a URN; every URN resolves to a signed source artefact. The map is open-format and never edited after first write.</p>
+    <p>The Decision Map™ is a deterministic projection of one decision: actor &rarr; principal &rarr; delegation &rarr; capability &rarr; authority &rarr; scope &rarr; state &rarr; policy &rarr; decision &rarr; audit &rarr; evidence. Every node has a URN; every URN resolves to a signed source artefact. The map is open-format and never edited after first write.</p>
 
-    <h3 style="margin-top:22px">Step 2 &middot; Fetch the Evidence Pack&trade;</h3>
+    <h3 style="margin-top:22px">Step 2 &middot; Fetch the Evidence Pack™</h3>
     <pre><code>EVIDENCE_PACK_ID=$(jq -r '.evidence_pack_id' decision-map.json)
 curl -s https://gateway.subject.example/v1/evidence-packs/$EVIDENCE_PACK_ID \
   &gt; evidence-pack.json</code></pre>
-    <p>The Evidence Pack&trade; is the signed bundle that backs the decision. Schema <code data-code="schema">kye.evidence.pack.v1</code>. The bundle includes: the canonical Decision Map&trade;, the authority-grant chain at decision-time, the capability invocation record, the relevant rule pack(s) loaded, the obligation set emitted, and any signal-bus events bound to the decision.</p>
+    <p>The Evidence Pack™ is the signed bundle that backs the decision. Schema <code data-code="schema">kye.evidence.pack.v1</code>. The bundle includes: the canonical Decision Map™, the authority-grant chain at decision-time, the capability invocation record, the relevant rule pack(s) loaded, the obligation set emitted, and any signal-bus events bound to the decision.</p>
 
     <h3 style="margin-top:22px">Step 3 &middot; Fetch the publisher's JWKS</h3>
     <pre><code>curl -s https://gateway.subject.example/.well-known/jwks.json \
   &gt; subject-jwks.json</code></pre>
     <p>The JWKS lists every key the publisher's gateway has used to sign Evidence Packs, rotated and revoked entries included. The signing KID in the pack header MUST resolve to a non-revoked entry whose <code>not_before</code> &le; pack timestamp &le; <code>not_after</code>.</p>
 
-    <h3 style="margin-top:22px">Step 4 &middot; Verify the Evidence Pack&trade; signature</h3>
+    <h3 style="margin-top:22px">Step 4 &middot; Verify the Evidence Pack™ signature</h3>
     <pre><code># Easy path with the open KYE SDK
 npx @kye-protocol/sdk verify-evidence-pack \
   --pack evidence-pack.json \
@@ -100,11 +120,11 @@ jq -r '.content_hash'       evidence-pack.json &gt; hash.hex
 
     <h3 style="margin-top:22px">Step 6 &middot; Cross-walk against the regulatory framework</h3>
     <pre><code>jq '.compliance_mappings[]' evidence-pack.json
-# Each row maps a KYE&trade; control to a regulatory framework row, e.g.
+# Each row maps a KYE™ control to a regulatory framework row, e.g.
 #   {"framework":"SR 11-7","section":"III.A","control":"runtime authority"}
 #   {"framework":"DORA","article":"Art 6","control":"ICT risk control"}
 #   {"framework":"EU AI Act","article":"Art 12","control":"automatic logging"}</code></pre>
-    <p>289 control mappings across 13 horizontal frameworks (SOC 2, ISO 27001, PCI DSS, PSD3, DORA, NIS2, EU AI Act, ISO 42001, NIST AI RMF, NIST 800-207, NIST CSF, GDPR, FedRAMP) plus 5 sectoral frameworks (HIPAA, MiCA, FFIEC, IEC 62443, 42 CFR Part 2). The compliance-mappings table is part of the protocol; KYE Protocol&trade; Ltd. does not edit it case-by-case &mdash; the cross-walk is deterministic.</p>
+    <p>289 control mappings across 13 horizontal frameworks (SOC 2, ISO 27001, PCI DSS, PSD3, DORA, NIS2, EU AI Act, ISO 42001, NIST AI RMF, NIST 800-207, NIST CSF, GDPR, FedRAMP) plus 5 sectoral frameworks (HIPAA, MiCA, FFIEC, IEC 62443, 42 CFR Part 2). The compliance-mappings table is part of the protocol; KYE Protocol™ Ltd. does not edit it case-by-case &mdash; the cross-walk is deterministic.</p>
   </div>
 </section>
 
@@ -113,8 +133,8 @@ jq -r '.content_hash'       evidence-pack.json &gt; hash.hex
     <h2>What you get</h2>
     <p class="lede">After a 6-step probe, you hold:</p>
     <ul class="biz-list">
-      <li>A signed Decision Map&trade; you can introduce into a regulatory record.</li>
-      <li>A signed Evidence Pack&trade; you can attach to a finding, a dispute filing, or an audit working paper.</li>
+      <li>A signed Decision Map™ you can introduce into a regulatory record.</li>
+      <li>A signed Evidence Pack™ you can attach to a finding, a dispute filing, or an audit working paper.</li>
       <li>A signature-verification result independent of the subject &mdash; you signed it; the subject didn't sign your verdict.</li>
       <li>A framework cross-walk that maps the decision to the rows in the framework you supervise (SR 11-7 / DORA / EU AI Act / &hellip;).</li>
       <li>Everything is byte-stable. Re-running the probe a year later against the same artefacts produces the same verdict, modulo key rotation.</li>
@@ -143,8 +163,8 @@ jq -r '.content_hash'       evidence-pack.json &gt; hash.hex
   <div class="container">
     <h2>Honest limits</h2>
     <ul class="biz-list">
-      <li><strong>We don't tell you the verdict.</strong> KYE Protocol&trade; gives you the evidence and the deterministic verification of that evidence. Whether a particular decision satisfies SR 11-7 III.A or DORA Art 6 remains for you (the regulator) to decide.</li>
-      <li><strong>We don't run the probe for you.</strong> The probe is fully offline by design. KYE Protocol&trade; Ltd. has no role in the verification path. If we ran the probe, we'd be in the loop &mdash; we deliberately are not.</li>
+      <li><strong>We don't tell you the verdict.</strong> KYE Protocol™ gives you the evidence and the deterministic verification of that evidence. Whether a particular decision satisfies SR 11-7 III.A or DORA Art 6 remains for you (the regulator) to decide.</li>
+      <li><strong>We don't run the probe for you.</strong> The probe is fully offline by design. KYE Protocol™ Ltd. has no role in the verification path. If we ran the probe, we'd be in the loop &mdash; we deliberately are not.</li>
       <li><strong>We don't compel the subject.</strong> The subject must hand over the <code>decision_id</code> and their JWKS URL. Refusal to do either is a regulatory matter; we don't have an enforcement role.</li>
       <li><strong>We don't gate the SDKs.</strong> The verifier SDKs (TypeScript / Python / Go) are Apache 2.0. You can fork them, audit them, or rebuild them line by line.</li>
     </ul>
@@ -168,6 +188,6 @@ jq -r '.content_hash'       evidence-pack.json &gt; hash.hex
 </main>
 <footer class="footer" role="contentinfo" data-kye-footer></footer>
 <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
-<script data-cfasync="false" type="module" src="../main.js?v=1779503354"></script>
+<script data-cfasync="false" type="module" src="../main.js?v=1781900000"></script>
 </body>
 </html>

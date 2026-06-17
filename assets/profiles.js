@@ -1,5 +1,5 @@
 /* Profiles tabs. */
-import { PROFILES } from "../data/profiles.js";
+import { PROFILES } from "../data/profiles.js?v=1781900000";
 
 export function initProfiles() {
   const tabs = document.getElementById("profile-tabs");

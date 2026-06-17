@@ -2,7 +2,7 @@
   "payload": {
     "schema_version": "kye.engine_health.v1",
     "implementation_id": "kye:implementation:kye-protocol:reference-gateway",
-    "checked_at": "2026-05-09T00:00:00Z",
+    "checked_at": "2026-06-08T13:05:55.954Z",
     "status": "healthy",
     "engines": {
       "schema_validator": "healthy",
@@ -23,8 +23,8 @@
   },
   "signature": {
     "alg": "EdDSA",
-    "kid": "kye:key:self-audit-fixture-2026-05",
-    "sig": "CCGWdAwZwqSKTC6uWsvnvze_ErBoDmUcg2M-vcru4KG6YktWIVUo_J4_Kk7QjB6wPjiWfYdXUI1md-GFPBpUBQ",
+    "kid": "kye:key:self-audit-fixture-2026-06",
+    "sig": "ituXfJbay8WFVKG-cO_klxpxnYleztW3QsMqOWDr9HgJDIrJg-hMtwSIhN5gUSKKIrUYqPIF3rO3D2YKObFiCw",
     "canonicalisation": "rfc8785-style/sorted-keys-no-ws"
   }
 }

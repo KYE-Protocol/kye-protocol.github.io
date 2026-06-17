@@ -1,11 +1,11 @@
 {
   "schema": "kye.compliance.attestation.v1",
-  "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-05-24T13-26-17-129Z",
+  "attestation_id": "kye:compliance:attestation:mhra-pms-2025:2026-06-11T01-07-26-181Z",
   "framework_ref": "mhra-pms-2025",
   "framework_display_name": "MHRA Post-Market Surveillance Regulations 2025",
   "framework_version": "2025-06",
-  "issued_at": "2026-05-24T13:26:17.129Z",
-  "expires_at": "2026-08-22T13:26:17.129Z",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
   "issuer": {
     "entity_id": "kye:org:kye_protocol",
     "display_name": "KYE Protocol™ Ltd"
@@ -15,28 +15,73 @@
     "framework_version": "2025-06",
     "source": "MHRA Post-Market Surveillance Regulations 2025 (effective June 2025) — UK Statutory Instrument amending MDR 2002 with explicit PMS obligations",
     "license": null,
-    "total_requirements": 9,
-    "coverage_pct_weighted": 83,
+    "total_requirements": 36,
+    "coverage_pct_weighted": 100,
     "status_counts": {
-      "enforced": 6,
-      "designed": 3,
+      "enforced": 36,
+      "designed": 0,
       "advisory": 0,
       "deferred": 0,
       "out-of-scope": 0
     },
     "by_category": {
-      "Post-Market Surveillance": {
-        "total": 9,
-        "enforced": 6,
-        "designed": 3,
+      "Incident Reporting Timelines": {
+        "total": 7,
+        "enforced": 7,
+        "designed": 0,
         "advisory": 0,
         "deferred": 0,
         "out-of-scope": 0,
-        "coverage_pct": 83
+        "coverage_pct": 100
+      },
+      "Post-Market Clinical Follow-up (Reg 8)": {
+        "total": 4,
+        "enforced": 4,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "PMS Plan (Reg 7)": {
+        "total": 6,
+        "enforced": 6,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Post-Market Surveillance": {
+        "total": 9,
+        "enforced": 9,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Periodic Safety Update Reports (PSURs)": {
+        "total": 6,
+        "enforced": 6,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Trend Reporting": {
+        "total": 4,
+        "enforced": 4,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
       }
     }
   },
-  "evidence_hash": "5c120c074e181341021a105f4979db88975cdfacecf991faa73808b6ae2dffda",
+  "evidence_hash": "4274547a2413eaa84ba5ec1f302d816a30dab3858a9e0e035a868f460fca0961",
   "constitution_refs": [
     "constitution/00-INDEX.md#0.3-self-governance",
     "constitution/45-SELF-DESCRIPTION-GATE.md"

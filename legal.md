@@ -26,7 +26,7 @@ Apache 2.0 and intended to remain royalty-free for conformant
 implementations.
 
 Specific mechanism designs sit in a separate patent track. They are
-intentional placeholders pre-filing in `private/mechanisms/` and are not
+intentional placeholders pre-filing in `internal` and are not
 published in this repository (algorithm details for decision evaluation,
 audit-chain construction, signal propagation, scope attenuation, and
 signing-suite construction are deliberately omitted). v2.0 moves the patent track to a

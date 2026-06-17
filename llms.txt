@@ -341,7 +341,7 @@ packs mapped to them.
 ## Sector profiles
 
 KYE supports the following sector profiles (each a normative draft v1.0
-in `private/specs/`):
+in `internal`):
 
 - KYE Defence Profile™
 - KYE Critical Infrastructure Profile™

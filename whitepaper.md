@@ -188,7 +188,7 @@ on its own:
 | `recovery_state` | healthy, recovery_requested, recovery_decided, compromised, rotated |
 | `risk_state` | nominal, elevated, watch, denylisted |
 
-A composition matrix in `private/specs/state/state-composition-matrix.md`
+A composition matrix in `internal`
 publishes the legal/illegal composed states and break-glass entry
 conditions.
 
@@ -205,10 +205,10 @@ loop, the system is not conformant.
 
 v1.0 publishes:
 
-- 112 OpenAPI operations across 87+ runtime endpoints
-- 272 JSON Schemas (JSON Schema 2020-12, absolute `$id`)
-- 31 validated example payloads
-- 37 black-box conformance fixtures
+- 550 OpenAPI operations across 87+ runtime endpoints
+- 556 JSON Schemas (JSON Schema 2020-12, absolute `$id`)
+- 708 example payloads (validated in CI)
+- 133 conformance fixtures (black-box)
 
 Resource families: Entities, Delegations, Scopes, Purpose Permissions,
 Access Rights, Credentials, Attestations, Capabilities, Capability
@@ -235,14 +235,14 @@ public sector & defence; marketplaces & platforms.
 
 ## 12. Compliance
 
-`private/specs/compliance/control-mappings.md` ships **289 control
+`internal` ships **289 control
 mappings** across SOC 2, ISO 27001:2022, PCI DSS 4.0, PSD2/PSD3,
 DORA, NIS2, EU AI Act, NIST 800-207, HIPAA. Each row points to the
 specific KYE™ artefact (endpoint, schema, profile section, fixture).
 
 ## 13. Conformance & certification
 
-37 black-box fixtures speak only HTTP; any conformant implementation
+133 conformance fixtures speak only HTTP; any conformant implementation
 can be tested with the same pack. The conformance reporter emits
 machine-readable evidence (`schemas/conformance-report.json`) and
 ships as the **KYE Conformance Pack™**.
@@ -291,7 +291,7 @@ signed, compiled Operating Model upstream.
 The public Partner surface is **two engines sharing one kernel**:
 
 - **KYE Partner Engine™** — operator-side. Runs the partner
-  programme: registration, certification, scope, deal registration,
+  program: registration, certification, scope, deal registration,
   widget licensing, revenue share.
 - **KYE Partner Governance Rail™** — customer-side. Governs partners
   acting on the customer's behalf.
@@ -353,7 +353,7 @@ must not use the marks to identify themselves.
 
 - **v1.1:** sector overlays for healthcare (clinical / payer / research,
   42 CFR Part 2); extended signal-bus durability options.
-- **v1.2:** certification programme + independent test-vector runners;
+- **v1.2:** certification program + independent test-vector runners;
   vendor self-attestation portal.
 - **v2.0:** Federation v2 with multi-hop attenuation; patent-track
   algorithms move to royalty-free open standard.

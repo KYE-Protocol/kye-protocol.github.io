@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Open Access Authority™ — admissibility for agentic access · KYE Protocol™</title>
+  <meta name="description" content="KYE Open Access Authority™ answers, at the action boundary, whether an agent may legitimately access, rely upon, invoke, cite, or transact with a resource — under its rights and the applicable jurisdiction. The missing layer for agentic systems is not discovery or routing. It is governed admissibility." />
+  <meta name="keywords" content="agentic access, access admissibility, agent authority, jurisdiction, MCP server governance, OAuth for agents, agent governance, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/open-access-authority.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Open Access Authority™ — admissibility for agentic access" />
+  <meta property="og:description" content="May this agent legitimately access, rely upon, invoke, cite, or transact with this resource? The missing layer for agentic systems is governed admissibility, not discovery. Every verdict is evidenced and Replay-Proof™." />
+  <meta property="og:url" content="https://kyeprotocol.com/open-access-authority.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Open Access Authority™" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Open Access Authority™ — admissibility for agentic access" />
+  <meta name="twitter:description" content="May this agent legitimately access, rely upon, invoke, cite, or transact with this resource? Governed admissibility — evidenced and Replay-Proof™." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Open Access Authority™" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="products" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="solutions" />
+  <meta name="kye-graph-related" content="risk-profiler,pilot-overview,learn/index" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="ciso, builder, partner, cfo, general" />
+  <meta name="kye-stage"         content="evaluate" />
+  <meta name="kye-topic"         content="agentic-access, access-admissibility, jurisdiction, agent-authority, governed-ai" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Open Access Authority" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="solutions" />
+  <meta name="kye:answers"       content="May an agent access, rely upon, invoke, cite, or transact with a resource — under its rights and jurisdiction? KYE Open Access Authority decides at the action boundary and evidences every decision." />
+  <style>
+    .oaa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 0}
+    .oaa-card{border:1px solid var(--color-border,var(--border));border-radius:14px;padding:18px 20px;background:var(--color-surface,var(--surface))}
+    .oaa-card h3{margin:0 0 6px;font-size:16px}
+    .oaa-card p{margin:0;font-size:14px;line-height:1.5;color:var(--color-muted,var(--muted))}
+    .oaa-verb{font-variant-numeric:tabular-nums;font-weight:800;color:var(--brand,var(--accent,var(--accent-2)))}
+    .oaa-flow{list-style:none;margin:18px 0 0;padding:0;counter-reset:oaa}
+    .oaa-flow li{position:relative;border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 18px 14px 56px;margin:0 0 10px;font-size:14px;line-height:1.5}
+    .oaa-flow li::before{counter-increment:oaa;content:counter(oaa);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:999px;background:var(--brand,var(--accent,var(--accent-2)));color:var(--bg);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+    .oaa-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+    .oaa-tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 0}
+    .oaa-tier{border:1px solid var(--color-border,var(--border));border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+    .oaa-tier h3{margin:0;font-size:16px}
+    .oaa-tier .price{font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--brand,var(--accent,var(--accent-2)))}
+    .oaa-tier ul{margin:6px 0 0;padding-left:18px;font-size:13.5px;line-height:1.5;color:var(--color-muted,var(--muted))}
+    .oaa-badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+    .oaa-badge{font-size:12px;font-weight:700;border:1px solid var(--color-border,var(--border));border-radius:999px;padding:5px 12px}
+  </style>
+</head>
+<body class="uplift" data-page="open-access-authority">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="products"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <h1>Authority for agentic access</h1>
+    <p class="lede"><strong>KYE Open Access Authority™</strong> answers the one question that decides whether an
+      autonomous agent should be let through the door: <em>may this agent legitimately access, rely upon, invoke,
+      cite, or transact with this resource — under its rights, and the jurisdiction that applies?</em></p>
+    <p class="lede">As agents operate across APIs, <a href="mcp.html">MCP (Model Context Protocol) servers</a>,
+      datasets, services and marketplaces — across borders — the hard problem stops being <em>discovery</em> or
+      <em>routing</em>. The missing layer is <strong>governed admissibility</strong>: deciding whether the access
+      <em>should</em> be allowed, and proving it afterwards.</p>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+      <a class="btn btn-secondary" href="mcp.html" style="margin-left:10px">See the MCP server</a></p>
+  </section>
+
+  <section class="container">
+    <h2>The five access verbs</h2>
+    <p>Every agent-to-resource interaction reduces to exactly one of five access actions. Whether you are a CISO, a
+      regulator, or a developer wiring an agent, the question is the same: Open Access Authority™ adjudicates each one
+      against the requesting principal's rights and the applicable jurisdiction.</p>
+    <div class="oaa-grid">
+      <div class="oaa-card"><h3><span class="oaa-verb">Access</span></h3><p>Reach or read the resource at all —
+        an API, dataset, knowledge base, or service endpoint.</p></div>
+      <div class="oaa-card"><h3><span class="oaa-verb">Rely upon</span></h3><p>Depend on the resource's output as an
+        authority for a downstream consequential action.</p></div>
+      <div class="oaa-card"><h3><span class="oaa-verb">Invoke</span></h3><p>Call the resource as a tool that performs
+        work — an MCP server, an action endpoint, a paid API.</p></div>
+      <div class="oaa-card"><h3><span class="oaa-verb">Cite</span></h3><p>Reproduce, quote, or attribute the
+        resource's content in the agent's own output — licence-sensitive by nature.</p></div>
+      <div class="oaa-card"><h3><span class="oaa-verb">Transact</span></h3><p>Exchange value — purchase, subscribe,
+        or settle against a marketplace or service. The most jurisdiction-sensitive verb.</p></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Not a router. An adjudicator.</h2>
+    <p>Open Access Authority™ does not discover content, route connections, or proxy bytes. It is a
+      <strong>projection of KYE™'s governed admissibility decision</strong> onto the agent-to-resource
+      access question — the same governed decision, scoped to an access action. Think of it as <em>OAuth for
+      agentic admissibility</em>: a standard checkpoint a system calls to ask "is this access authorised?" — and
+      one that frequently, and legitimately, answers <strong>no</strong>.</p>
+    <ol class="oaa-flow">
+      <li><strong>Identify the principal.</strong> Resolve the requesting agent to exactly one principal in one
+        tenant — agents are first-class principals with their own identity and authority bindings.</li>
+      <li><strong>Resolve the rights.</strong> What delegation does the principal hold over this class of resource?
+        What contractual or licensing regime governs it?</li>
+      <li><strong>Resolve the jurisdiction.</strong> Which jurisdiction applies to this principal-and-resource pair,
+        and what happens when the request crosses a border?</li>
+      <li><strong>Evaluate admissibility.</strong> The decision returns a verdict — allow, deny, or allow only with
+        notice, consent, or minimisation â through KYE™'s existing decision engine, not a parallel one.</li>
+      <li><strong>Evidence it.</strong> Every decision emits an <a href="evidence-pack.html">Evidence Pack™</a> that
+        is Replay-Proof™ — independently verifiable from public keys alone, so a regulator or counterparty can
+        re-derive the verdict without trusting you.</li>
+    </ol>
+    <p class="oaa-note">Boundary: KYE™ governs <em>whether an agent may access a resource</em>. It does not run the
+      agent, build the agent, or route its traffic — that is the job of agent frameworks and networks. Open Access
+      Authority™ is the authority layer they call, not a competitor to them. It is part of the
+      <a href="index.html">KYE Protocol™</a> platform.</p>
+  </section>
+
+  <section class="container">
+    <h2>Why this matters across borders</h2>
+    <p>The moment agentic access expands beyond convenience into regulated services — financial products,
+      telemedicine, legal advice, education, pharmaceutical access, insurance, government services — cross-border
+      execution turns into a jurisdiction-conflict and authority problem. The EU AI Act, GDPR, and your sector's
+      regulators each attach obligations to <em>who may act, where</em>. An agent that can reach a service in
+      another country is not the same as an agent that is <em>authorised</em> to use it there. Open Access
+      Authority™ is where that distinction is enforced, and evidenced, at the action boundary — not discovered after
+      the fact. For your auditor or regulator, that evidence is the difference between a claim and a proof.</p>
+    <ul>
+      <li>The EU AI Act, GDPR, DORA and NIST AI RMF each bind <em>who may act</em>, not just what is stored.</li>
+      <li>Every access decision emits a signed Evidence Pack™ in JSON, replay-verifiable from public keys alone.</li>
+      <li>Exactly one jurisdiction resolves per request; cross-border handoffs are evidenced, never silent.</li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>The Resource Authority Badge™</h2>
+    <p>A resource earns an authority state as it becomes governable for agentic access:</p>
+    <div class="oaa-badges">
+      <span class="oaa-badge">Unverified</span>
+      <span class="oaa-badge">Authority asserted</span>
+      <span class="oaa-badge">Authority evidenced</span>
+      <span class="oaa-badge">Suspended</span>
+    </div>
+    <p class="oaa-note">"Authority evidenced" is the full state: access decisions against the resource emit Evidence
+      Packs™ and are Replay-Proof™ from public keys alone. A change of rights or jurisdiction, or an upstream
+      revocation, moves a resource to "suspended" pending re-assessment.</p>
+  </section>
+
+  <section class="container">
+    <h2>Tiers</h2>
+    <p>Start free with a Resource Authority Badge™, or talk to us about a governed pilot — whether you are a security
+      team, a regulator, or a developer, the free tier gives you the access-verb matrix in minutes.</p>
+    <div class="oaa-tiers">
+      <div class="oaa-tier">
+        <h3>Resource Authority Badge™</h3>
+        <span class="price">Free</span>
+        <ul>
+          <li>Declare a resource's access terms</li>
+          <li>Access-verb × resource-class matrix</li>
+          <li>Jurisdiction applicability summary</li>
+          <li>Badge in "authority-asserted" state</li>
+        </ul>
+      </div>
+      <div class="oaa-tier">
+        <h3>Standard</h3>
+        <span class="price">Annual · by application</span>
+        <ul>
+          <li>Per-action admissibility across all five verbs</li>
+          <li>Jurisdiction-aware decisioning</li>
+          <li>Evidence Pack™ per decision</li>
+          <li>Badge in "authority-evidenced" state</li>
+        </ul>
+      </div>
+      <div class="oaa-tier">
+        <h3>Enterprise</h3>
+        <span class="price">Annual · by application</span>
+        <ul>
+          <li>Multi-tenant, multi-region, cross-border</li>
+          <li>Contestability + revocation on access authority</li>
+          <li>Regulator-grade replay export</li>
+          <li>SLA + named authority owner</li>
+        </ul>
+      </div>
+    </div>
+    <p class="oaa-note">Pricing for the paid tiers is shared with qualified applicants on request, in line with KYE™'s
+      closed-registration policy. Start with the free Resource Authority Badge™, or talk to us about a governed
+      pilot.</p>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a></p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

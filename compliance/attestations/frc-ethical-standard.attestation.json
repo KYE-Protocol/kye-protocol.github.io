@@ -1,0 +1,77 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:frc-ethical-standard:2026-06-11T01-07-26-181Z",
+  "framework_ref": "frc-ethical-standard",
+  "framework_display_name": "FRC Ethical Standard — Integrity, Objectivity & Independence for Auditors & Accountants",
+  "framework_version": "2024",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "frc-ethical-standard",
+    "framework_version": "2024",
+    "source": "The Financial Reporting Council's Ethical Standard sets the ethical requirements for auditors and (through the overarching principles) the broader expectations for professional accountants. It is built on the fundamental principles of integrity, objectivity, independence, professional competence and due care, and confidentiality, supported by a framework of threats (self-interest, self-review, advocacy, familiarity, intimidation) and safeguards. KYE Protocol™ governs whether an AI-generated entry / statement / audit conclusion may PROCEED to a consequential action under a named professional's authority, with the objectivity / independence / competence basis recorded before the action and replay-provable. KYE does not perform the professional judgement, resolve the ethical threat, or judge whether the work is correct.",
+    "license": "The FRC Ethical Standard is issued by the Financial Reporting Council; KYE registry cites its principles for mapping purposes only.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Integrity": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Objectivity & independence": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Professional competence & due care": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Threats & safeguards framework": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "0a98c1227ad68a0ab1818e8138431501c965e651181f2da76e4313e8f2d51af1",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

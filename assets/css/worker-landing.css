@@ -1,15 +1,15 @@
 /* KYE Worker landing — shared stylesheet for every Worker's HTML root.
  *
  * Loaded cross-origin from https://kyeprotocol.com/assets/css/
- * worker-landing.css by every Worker landing in private/runtime/*. The
+ * worker-landing.css by every Worker landing in internal*. The
  * CSP `style-src 'self' https://kyeprotocol.com` allows it.
  *
  * Replaces the ~8.6 KB of inline `<style>` previously duplicated across:
- *   • private/runtime/edge-arbiter/src/index.ts
- *   • private/runtime/kye-gateway-worker/src/index.ts
- *   • private/runtime/kye-mcp-server-worker/src/index.ts
- *   • private/runtime/kye-pdp-worker/src/index.ts
- *   • private/runtime/kye-reporting-agent-worker/src/index.ts
+ *   • internal
+ *   • internal
+ *   • internal
+ *   • internal
+ *   • internal
  *
  * §0 lock: this is the canonical Worker-landing visual contract. Any
  * future Worker landing MUST @link it; do not inline a replacement.

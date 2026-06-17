@@ -14,11 +14,11 @@ Single-page static site (no build step). Tailwind via CDN, Mermaid via CDN, vani
 | `data/vocab.js` | Public vocabulary entries (entity types, actions, lifecycle states, decisions, signals, obligations, stop conditions, reason codes) |
 | `data/profiles.js` | Profile inventory shown on the Profiles section |
 | `data/flows.js` | Scenarios for the live decision walkthrough |
-| `data/lifecycle.js` | Lifecycle transition table mirrored from `private/runtime/gateway/src/vocab.ts` |
+| `data/lifecycle.js` | Lifecycle transition table mirrored from `internal` |
 
 ## Patent safety
 
-Patent-safe content only. The page is at the same disclosure level as the rest of `public/`: vocabulary, ID format, examples. Mechanism specifications are not published in this repository — see `private/mechanisms/` placeholders.
+Patent-safe content only. The page is at the same disclosure level as the rest of `public/`: vocabulary, ID format, examples. Mechanism specifications are not published in this repository — see `internal` placeholders.
 
 ## Mirrored to `kye-protocol.github.io`
 

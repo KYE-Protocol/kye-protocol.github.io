@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE × Weights & Biases — govern agents by model provenance · KYE Protocol™</title>
+  <meta name="description" content="Connect your Weights & Biases model registry to KYE™. When the model behind a production agent silently changes, regresses on an eval, or is promoted without approval, the agent's authority is automatically suspended and evidenced. Provenance becomes a precondition of authority." />
+  <meta name="keywords" content="Weights and Biases, W&B, model provenance, model registry, agent governance, authority, model drift, KYE Protocol" />
+  <meta name="author" content="KYE Protocol" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://kyeprotocol.com/weights-and-biases.html" />
+  <meta name="theme-color" content="#6366f1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE × Weights & Biases — govern agents by model provenance" />
+  <meta property="og:description" content="When an agent's model silently changes or regresses, its authority is suspended and evidenced. Provenance becomes a precondition of authority." />
+  <meta property="og:url" content="https://kyeprotocol.com/weights-and-biases.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE × Weights & Biases" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE × Weights & Biases — govern agents by model provenance" />
+  <meta name="twitter:description" content="An agent's model silently changed → its authority is suspended and evidenced. Provenance as a precondition of authority." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE × Weights & Biases" />
+  <link rel="image_src" href="https://kyeprotocol.com/og.png?v=1781900000" />
+
+  <meta name="kye-graph-parent"  content="products" />
+  <meta name="kye-graph-surface" content="site" />
+  <meta name="kye-graph-rail"    content="developers" />
+  <meta name="kye-graph-related" content="open-access-authority,nvidia-nim,authority-discovery" />
+  <meta name="kye-graph-depth"   content="1" />
+  <meta name="kye-audience"      content="ciso, builder, cfo, general" />
+  <meta name="kye-stage"         content="build" />
+  <meta name="kye-topic"         content="model-provenance, integration, agent-governance, model-drift, authority" />
+  <meta name="kye-kind"          content="landing" />
+  <meta name="kye-nav-label"     content="Weights & Biases" />
+  <meta name="kye-discoverable"  content="true" />
+  <meta name="kye-tier1-group"   content="protocol" />
+  <meta name="kye:answers"       content="How does KYE work with Weights & Biases? Connect your W&B registry; when an agent's model silently changes, regresses, or is promoted without approval, its authority is suspended and evidenced." />
+  <style>
+    .wb-flow{list-style:none;margin:18px 0 0;padding:0;counter-reset:wb}
+    .wb-flow li{position:relative;border:1px solid var(--color-border,var(--border));border-radius:12px;padding:14px 18px 14px 56px;margin:0 0 10px;font-size:14px;line-height:1.5}
+    .wb-flow li::before{counter-increment:wb;content:counter(wb);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:999px;background:var(--brand,var(--accent,var(--accent-2)));color:var(--bg);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+    .wb-note{font-size:13px;color:var(--color-muted,var(--muted));border:1px dashed var(--color-border,var(--border));border-radius:10px;padding:12px 16px;margin:18px 0 0}
+  </style>
+</head>
+<body class="uplift" data-page="weights-and-biases">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="products"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+  <section class="hero container">
+    <h1>Govern agents by model provenance</h1>
+    <p class="lede">Weights &amp; Biases owns the record of how a model was built — versions, evaluations, dataset
+      lineage, who promoted what. <strong>KYE™</strong> decides whether an agent running that model may still act.
+      Connecting the two makes provenance a precondition of authority.</p>
+    <p class="lede">An agent whose model silently changed to an unapproved version is an agent acting on authority no
+      one granted. This integration catches exactly that — at the action boundary, with evidence.</p>
+    <p style="margin-top:18px"><a class="btn btn-primary" href="poc.html">Start a governed pilot</a>
+      <a class="btn btn-secondary" href="open-access-authority.html" style="margin-left:10px">See runtime enforcement</a></p>
+  </section>
+
+  <section class="container">
+    <h2>How it works</h2>
+    <p>This is an integration you wire up, not an app you open: a W&amp;B registry webhook flows into KYE™, which
+      turns each provenance event into an authority decision.</p>
+    <ol class="wb-flow">
+      <li><strong>Connect.</strong> Point your W&amp;B model-registry webhooks at KYE™ — version changed, eval
+        regressed, unapproved promotion, unregistered model in use.</li>
+      <li><strong>Convert.</strong> KYE™ normalises each event into a governed drift signal, reusing the same
+        vendor-neutral contract as behavioural-drift and inference telemetry.</li>
+      <li><strong>Decide.</strong> The signal runs through the authority decision: an unapproved promotion to a
+        production model revokes the agent's authority; a regressed eval escalates for review.</li>
+      <li><strong>Evidence.</strong> Every decision emits an <a href="evidence-pack.html">Evidence Pack™</a>,
+        replay-verifiable to an auditor or regulator from public keys alone.</li>
+    </ol>
+  </section>
+
+  <section class="container">
+    <h2>Why it matters</h2>
+    <p>For a CISO or an MLOps lead, this closes a gap that access controls cannot.</p>
+    <ul>
+      <li>The EU AI Act and NIST AI RMF both expect you to govern the AI behind a decision, not just the login that reached it.</li>
+      <li>Exactly one finding recurs: a model quietly swapped under a live agent, with no authority re-check.</li>
+      <li>KYE™ converts W&amp;B provenance into authority; it is not an MLOps tracker and stores no experiments.</li>
+    </ul>
+    <p class="wb-note">Boundary: W&amp;B records how the model was built; KYE™ governs whether an agent running it may
+      act. Part of the <a href="index.html">KYE Protocol™</a> platform; pairs with the
+      <a href="nvidia-nim.html">inference-boundary PEP</a>.</p>
+  </section>
+</main>
+<footer class="site-footer" data-kye-footer></footer>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

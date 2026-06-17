@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Federated Directory Query™ — one query, eleven indices, tenant-masked</title>
+  <meta name="description" content="KYE Federated Directory Query™ is the fan-out query that hits all eleven Directory indices in one round-trip and merges results under a deterministic ranking rule with per-tenant masking." />
+  <meta name="keywords" content="KYE Federated Directory Query, federated directory query, federated search, multi-index search, directory rail, tenant-scoped query, KYE Protocol" />
+  <link rel="canonical" href="https://kyeprotocol.com/federated-directory-query.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <!-- KYE Content Graph Contract -->
+  <meta name="kye-graph-parent"  content="directory" />
+  <meta name="kye-graph-surface" content="directory" />
+  <meta name="kye-graph-rail"    content="directory-assurance" />
+  <meta name="kye-graph-related" content="directory,discoverability,governance" />
+  <meta name="kye-graph-depth"   content="2" />
+  <meta name="kye:answers" content="KYE Federated Directory Query is the fan-out query that hits all eleven Directory indices in one round-trip and merges results under a deterministic ranking rule with per-tenant masking." />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="ciso, counsel, builder, partner, general" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="federated, directory, search, query, multi-tenant" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Federated Query" />
+  <meta name="kye-discoverable" content="true" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"KYE Federated Directory Query™ — one query, eleven indices, tenant-masked","item":"https://kye-protocol.github.io/federated-directory-query.html"}]}</script>
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Federated Directory Query™ — one query, eleven indices, tenant-masked" />
+  <meta property="og:description" content="KYE Federated Directory Query™ is the fan-out query that hits all eleven Directory indices in one round-trip and merges results under a deterministic ranking rule with per-tenant masking." />
+  <meta property="og:url" content="https://kyeprotocol.com/federated-directory-query.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — KYE Federated Directory Query™ — one query, eleven indices, tenant-masked" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Federated Directory Query™ — one query, eleven indices, tenant-masked" />
+  <meta name="twitter:description" content="KYE Federated Directory Query™ is the fan-out query that hits all eleven Directory indices in one round-trip and merges results under a deterministic ranking rule with per-tenant masking." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — KYE Federated Directory Query™ — one query, eleven indices, tenant-masked" />
+
+</head>
+<body class="uplift" data-page="federated-directory-query">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="directory"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Federated Directory Query<span class="tm">™</span> &middot; one fan-out, eleven indices</span>
+    <h1 id="hero-title" style="margin-top:14px">One query. <span class="accent">Eleven indices. Tenant-masked.</span></h1>
+    <p class="lede">KYE Federated Directory Query<span class="tm">™</span> is the canonical fan-out query for the Directory rail. Ask one question and get one answer: which entries, across which of the eleven indices, match what you are looking for under your own permission. You get one round-trip. Masking is applied for you at the edge. Results are merged under a fixed ranking rule. Any index your token cannot reach comes back as denied, never as a bare error.</p>
+    <div class="cn-quick" style="margin-top:14px">
+      <a href="#what"     class="cn-pill"><span class="ms">help</span> What</a>
+      <a href="#problem"  class="cn-pill"><span class="ms">warning</span> Problem</a>
+      <a href="#how"      class="cn-pill"><span class="ms">bolt</span> How</a>
+      <a href="#indices"  class="cn-pill"><span class="ms">grid_view</span> 11 indices</a>
+      <a href="#tier"     class="cn-pill"><span class="ms">payments</span> Tier</a>
+      <a href="#related"  class="cn-pill"><span class="ms">link</span> Related</a>
+    </div>
+  </div>
+</section>
+
+<section id="what" class="section" aria-labelledby="h-what">
+  <div class="container">
+    <span class="eyebrow">1 &middot; What it is</span>
+    <h2 id="h-what" class="h-section">The Directory's <span class="accent">cross-index fan-out</span>.</h2>
+    <p class="lede">The Directory rail maintains eleven logical FTS5 indices &mdash; one per artefact class: entity, engines, rails, surfaces, profiles, schemas, vocabulary, registries, templates, evidence-headers, audit. A normal Directory query targets one index by name. A federated query targets <em>all</em> eleven in one round-trip, applies the caller's tenant-token mask per-index, and returns a single merged result envelope keyed by index name.</p>
+    <p>The endpoint is <code>POST /v1/directory/search</code> with <code>indices: ["*"]</code> in the request body. Every other shape is the same as a single-index query. The deterministic ranking rule is locked in the index descriptors under <code>internal</code>; fan-out does not change ranking, it merges per-index hit arrays into one response. Federated query is one rail of the wider <a href="index.html">KYE Protocol<span class="tm">™</span></a> platform.</p>
+  </div>
+</section>
+
+<section id="problem" class="section alt" aria-labelledby="h-problem">
+  <div class="container">
+    <span class="eyebrow">2 &middot; What it solves</span>
+    <h2 id="h-problem" class="h-section">Find anything <span class="accent">without knowing which index it lives in</span>.</h2>
+    <p class="lede">When you investigate an incident, you rarely know upfront which index holds the answer. You want every reference to a counterparty, across every artefact class, in one place. You want to see what the platform actually surfaces for your purpose &mdash; without guessing which index to ask first.</p>
+    <p>Without a federated query, you have to issue eleven separate requests, stitch the results together yourself, and re-build masking and ranking by hand. The federated query collapses all of that into one signed, audited, masked round-trip. Your tenant boundary is enforced for you on the server, and the audit event records the full index set, the indices you were denied, and how many results were filtered out.</p>
+  </div>
+</section>
+
+<section id="how" class="section" aria-labelledby="h-how">
+  <div class="container">
+    <span class="eyebrow">3 &middot; How it works</span>
+    <h2 id="h-how" class="h-section">One request. <span class="accent">Eleven indices. One audit event.</span></h2>
+    <ol class="biz-list" style="margin-top:8px">
+      <li><strong>Tenant token check</strong> &mdash; The Directory Engine validates the caller's Ed25519-signed scoped tenant token. The token carries the set of indices the caller is permitted to read. Indices outside that set are added to <code>denied_indices</code>; the request is never rejected with 403 on this axis.</li>
+      <li><strong>Per-index fan-out</strong> &mdash; The KYE Native Search Engine<span class="tm">™</span> (lexical + semantic substrates inside the tenant boundary) issues one query against each admitted index in parallel. Per-index ranking rules from the locked index descriptors apply unchanged.</li>
+      <li><strong>Mask + filter</strong> &mdash; Per-row classification-floor and risk-tier-max filters are applied. Filtered rows are counted (not returned) into <code>filtered_out.by_classification_floor</code> and <code>filtered_out.by_risk_tier_max</code>.</li>
+      <li><strong>Merge</strong> &mdash; Results are returned as <code>hits[]</code> arrays keyed by index name, plus a top-level <code>denied_indices</code> array. Cross-index joins follow the <code>links</code> field on each entry &mdash; the Directory is denormalised by design; no relational join happens server-side.</li>
+      <li><strong>Audit emission</strong> &mdash; A single directory-audit event in the Directory Engine's declared evidence-event family is emitted under the tenant scope, carrying the query string, the admitted indices, the denied indices, the filtered-out counts, the result size per index, and the caller's purpose binding. This is self-governance: every privileged read across the Directory leaves a hash-chained event behind.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="indices" class="section alt" aria-labelledby="h-indices">
+  <div class="container">
+    <span class="eyebrow">4 &middot; The 11 indices (locked)</span>
+    <h2 id="h-indices" class="h-section">Every queryable artefact lives in <span class="accent">exactly one</span> of these.</h2>
+    <p class="lede">No index may be added without a naming amendment and an index-descriptor entry under <code>internal</code>. The split between free and paid tiers is locked: nine public indices, two tenant-scoped indices.</p>
+    <ul class="biz-list" style="margin-top:8px">
+      <li><code>kye_entity</code> &mdash; every entity record (org, person, agent, partner, connector) &middot; Public &middot; Free</li>
+      <li><code>kye_engines</code> &mdash; all ten core engines + named sub-engines &middot; Public &middot; Free</li>
+      <li><code>kye_rails</code> &mdash; all seven rails &middot; Public &middot; Free</li>
+      <li><code>kye_surfaces</code> &mdash; all eight surfaces (admin marked tenant-only) &middot; Public &middot; Free</li>
+      <li><code>kye_profiles</code> &mdash; the public profiles + registered extensions &middot; Public &middot; Free</li>
+      <li><code>kye_schemas</code> &mdash; every schema across the namespaces &middot; Public &middot; Free</li>
+      <li><code>kye_vocabulary</code> &mdash; controlled dictionaries (actions, lifecycle, purposes, &hellip;) &middot; Public &middot; Free</li>
+      <li><code>kye_registries</code> &mdash; Partner / Connector / Widget / Certification / Operating Model registries &middot; Public &middot; Free</li>
+      <li><code>kye_templates</code> &mdash; Operating Model / Behaviour / Decision-rule / Widget / Report / <a href="compliance.html">Conformance Pack</a> templates &middot; Public &middot; Free</li>
+      <li><code>kye_evidence</code> &mdash; <a href="evidence-pack.html">Evidence Pack<span class="tm">™</span></a> / Decision Map<span class="tm">™</span> / Replay Proof / Context Seal / Call Ledger headers (bodies stay in the source rail) &middot; <strong>Tenant-scoped &middot; Paid</strong></li>
+      <li><code>kye_audit</code> &mdash; every privileged action across the platform &middot; <strong>Tenant-scoped &middot; Paid</strong></li>
+    </ul>
+  </div>
+</section>
+
+<section id="tier" class="section" aria-labelledby="h-tier">
+  <div class="container">
+    <span class="eyebrow">5 &middot; Pricing tier</span>
+    <h2 id="h-tier" class="h-section">Free across nine public indices. <span class="accent">Paid across all eleven.</span></h2>
+    <p class="lede">A federated query whose <code>indices: ["*"]</code> resolves to a token-admitted set of the nine public indices is free and anonymous-safe. A federated query whose admitted set includes either <code>kye_evidence</code> or <code>kye_audit</code> is paid &mdash; the tenant token must be minted under an invoice-paid, non-suspended subscription, and the audit emission carries the billing surface binding.</p>
+    <p>The split is enforced at the tenant-token mint step: tokens with <code>kye_evidence</code> or <code>kye_audit</code> in their <code>indices</code> claim only mint under an active paid subscription. The federated endpoint itself does not enforce billing &mdash; it enforces the token; the token enforces the subscription. See the <a href="pricing-model.html">pricing model</a> for canonical SKU bindings.</p>
+  </div>
+</section>
+
+<section id="related" class="section alt" aria-labelledby="h-related">
+  <div class="container">
+    <span class="eyebrow">6 &middot; Related canonical pages</span>
+    <h2 id="h-related" class="h-section">Where this fits.</h2>
+    <ul class="biz-list" style="margin-top:8px">
+      <li><a href="directory.html"><strong>KYE Directory</strong><span class="tm">™</span></a> &mdash; the public search surface that hosts this query as one of its six lenses.</li>
+      <li><a href="self-governance.html"><strong>Self-Governance</strong></a> &mdash; the binding that emits the audit event for every federated query.</li>
+      <li><a href="discoverability.html"><strong>Discoverability Profile</strong></a> &mdash; the broader profile that includes federated query as the cross-tenant scope mode.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-block" aria-label="Apply or continue exploring">
+  <div class="container">
+    <h2>See it in your tenant.</h2>
+    <p>Federated query unlocks once your tenant token admits more than one index. Start in shadow mode and add indices as your audit readiness grows.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html"><span class="ms">rocket_launch</span> Apply for a pilot &rarr;</a>
+      <a class="btn btn-secondary" href="https://sandbox.kyeprotocol.com/" target="_blank" rel="noopener"><span class="ms">science</span> Try the sandbox &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!--
+  KYE Protocol Self-Governance Binding (constitution §0.3):
+
+  This page is the canonical landing for the "Federated Directory Query"
+  concept declared in constitution chapter 17. The meta-registry binds this
+  URL to the Directory Engine, the search-modes dictionary, and the
+  directorySearch OpenAPI operation. Edits to the concept route to the
+  constitution chapter first; this page is a projection of that
+  source-of-truth (constitution §0.10).
+-->
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer><!-- canonical chrome injected --></footer>
+<button class="scroll-top" data-kye-scroll-top type="button" aria-label="Scroll to top"></button>
+<script data-cfasync="false" type="module" src="assets/components.js"></script>
+<script data-cfasync="false" type="module" src="main.js"></script>
+</body>
+</html>

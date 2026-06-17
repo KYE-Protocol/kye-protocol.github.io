@@ -1,13 +1,32 @@
 {
-  "_note": "Public JWKS for verifying the KYE Protocol self-audit fixture artefacts published at /trust/self-audit/. The private half of this key signs the deterministic test-fixture run produced by `scripts/build-self-audit-snapshot.mjs`. Production self-audit runs (the live ones inside the KYE Reference Gateway) sign with a key whose private half lives in HSM/KMS — see /protocol#self-govern. Anyone can verify the fixture using the procedure documented at /trust/self-audit.html.",
+  "_note": "Public JWKS for verifying the KYE Protocol self-audit artefacts. Two key classes, both PUBLIC halves only. (1) ci-fixture: signs the committed snapshot triple under /trust/self-audit/ whose test counts are DERIVED from a real self-audit execution (no fixture default); its private half is a non-secret test-fixture key. (2) production: signs the LIVE bundles published by the kye-self-audit-daemon Worker at /trust/self-audit/live/<date>/ on its cron/handler; its private half is a Cloudflare Worker Secret (SELF_AUDIT_SIGNING_JWK) with HSM/KMS custody — NEVER committed, NEVER printed. Anyone can verify either class using the procedure documented at /trust/self-audit.html or `node scripts/verify-self-audit.mjs`.",
   "keys": [
     {
       "kty": "OKP",
       "crv": "Ed25519",
-      "kid": "kye:key:self-audit-fixture-2026-05",
+      "kid": "kye:key:self-audit-fixture-2026-06",
       "alg": "EdDSA",
       "use": "sig",
-      "x": "vEOg9wc9MYGigQQr0Xq17eFpheeC3oVVCL3NF_hma_E"
+      "x": "N9v3DWpE0gZJVYD776dVubkoZZ9TnnKS94ZykiAE_Qw",
+      "key_class": "ci-fixture"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "kid": "kye:key:self-audit-production-2026-06",
+      "alg": "EdDSA",
+      "use": "sig",
+      "x": "D2EztMp7yKT7Qx_guoH1aZAjvsoj7mFsSsaBzOEM6lQ",
+      "key_class": "production"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "kid": "kye:key:authority-risk-signal-fixture-2026-06",
+      "alg": "EdDSA",
+      "use": "sig",
+      "x": "Zr5-Myx6RTMyvZ0Kf32wVfXF7xoGraZtmLOftoEMRzo",
+      "key_class": "ci-fixture"
     }
   ]
 }

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Protocol™ — Governance for the AI Web</title>
+  <meta name="description" content="Governance for the AI Web™: reduce Systemic Authority Risk™ across the web of humans and AI agents. KYE Lens™, KYE Site Authority™, KYE Build-Release Authority™ and KYE Production Action Authority™ — new products over the existing KYE Protocol™ rails." />
+  <link rel="canonical" href="https://kyeprotocol.com/governance-for-the-ai-web.html" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+
+  <!-- KYE Content Graph Contract (WEBSITE-CONSTITUTION.md §4) -->
+  <meta name="kye-graph-parent"  content="platform" />
+  <meta name="kye-graph-surface" content="platform" />
+  <meta name="kye-graph-rail"    content="runtime-decision" />
+  <meta name="kye-graph-related" content="agent-governance-category,directory,evidence-pack" />
+  <meta name="kye-graph-depth"   content="2" />
+
+  <meta name="kye:answers" content="Governance for the AI Web reduces Systemic Authority Risk — who authorised what across the web of humans and AI agents — via four products over the existing KYE rails." />
+  <style>
+    /* All values use canonical token variables — never hardcoded colours. */
+    .gaw-arc {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 22px;
+    }
+    .gaw-arc-step {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-1);
+    }
+    .gaw-arc-step .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .gaw-arc-step h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-ui);
+      font-size: var(--type-16);
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .gaw-arc-step p { margin: 0; color: var(--text-muted); font-size: var(--type-14); line-height: 1.55; }
+
+    .gaw-family {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      margin-top: 20px;
+    }
+    .gaw-card {
+      background: var(--surface-solid);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-1);
+    }
+    .gaw-card .chan {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: var(--type-12);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .gaw-card h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-ui);
+      font-size: var(--type-18);
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .gaw-card h3 .ms { vertical-align: middle; margin-right: 6px; color: var(--accent); }
+    .gaw-card p { margin: 0 0 8px; color: var(--text); font-size: var(--type-14); line-height: 1.6; }
+    .gaw-card .built-on { color: var(--text-muted); font-size: var(--type-13); }
+    .gaw-card .built-on code { font-size: var(--type-12); }
+
+    .gaw-redline {
+      border: 1px solid var(--line-strong);
+      background: var(--accent-soft);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 16px;
+    }
+    .gaw-redline h4 { margin: 0 0 6px; font-family: var(--font-ui); color: var(--text); font-size: var(--type-16); }
+    .gaw-redline p { margin: 0; font-size: var(--type-14); line-height: 1.6; }
+    .gaw-redline strong { color: var(--text); }
+
+    .gaw-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .gaw-fact {
+      font-family: var(--font-mono);
+      font-size: var(--type-13);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+      color: var(--text);
+    }
+    .gaw-cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+  </style>
+  <meta name="keywords" content="Governance for the AI Web, Systemic Authority Risk, KYE Protocol, web authority, agentic governance, KYE Lens™, KYE Site Authority™" />
+  <!-- Constitution §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="general" />
+  <meta name="kye-stage"        content="learn" />
+  <meta name="kye-topic"        content="governance-for-the-ai-web, systemic-authority-risk, web-authority, browser-extension, site-registry" />
+  <meta name="kye-kind"         content="landing" />
+  <meta name="kye-nav-label"    content="AI Web Governance" />
+  <meta name="kye-discoverable" content="true" />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Protocol™ — Governance for the AI Web" />
+  <meta property="og:description" content="Governance for the AI Web™: reduce Systemic Authority Risk™ across the web of humans and AI agents. KYE Lens™, KYE Site Authority™, KYE Build-Release Authority™ and KYE Production Action Authority™ — new products over the existing KYE rails." />
+  <meta property="og:url" content="https://kyeprotocol.com/governance-for-the-ai-web.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — Governance for the AI Web" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Protocol™ — Governance for the AI Web" />
+  <meta name="twitter:description" content="Governance for the AI Web™: reduce Systemic Authority Risk™ across the web of humans and AI agents — four products over the existing KYE rails." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — Governance for the AI Web" />
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"Governance for the AI Web","item":"https://kye-protocol.github.io/governance-for-the-ai-web.html"}]}</script>
+</head>
+<body class="uplift" data-page="governance-for-the-ai-web">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="platform"><!-- canonical chrome injected by assets/components.js mountKyeComponents() --></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> Category · Governance for the AI Web<span class="tm">™</span></span>
+    <h1 id="hero-title" style="margin-top:18px">Governance for the <span class="accent">AI Web</span>.</h1>
+    <p class="lede">The web is becoming a place where AI agents act on people's behalf. KYE Protocol<span class="tm">™</span> governs the <strong>authority</strong> behind those actions — who authorised what, under what delegation, relying on which models and vendors — and proves it later. The category it defines is <strong>Governance for the AI Web<span class="tm">™</span></strong>, and the risk it removes is <strong>Systemic Authority Risk<span class="tm">™</span></strong>.</p>
+    <div class="cn-quick" style="margin-top:18px">
+      <a href="#risk"    class="cn-pill"><span class="ms">policy</span> The risk</a>
+      <a href="#arc"     class="cn-pill"><span class="ms">trending_up</span> Secure → governed</a>
+      <a href="#family"  class="cn-pill"><span class="ms">apps</span> The family</a>
+      <a href="#redlines" class="cn-pill"><span class="ms">verified_user</span> Red lines</a>
+    </div>
+  </div>
+</section>
+
+<section id="risk" class="section" aria-labelledby="h-risk">
+  <div class="container">
+    <span class="eyebrow">1 · The category</span>
+    <h2 id="h-risk" class="h-section">Systemic Authority Risk<span class="tm">™</span> is the <span class="accent">accountability gap</span> of the AI web.</h2>
+    <p class="lede">Systemic Authority Risk<span class="tm">™</span> is the inability to reconstruct <em>who authorised what, under what delegation, relying on which models and vendors</em>, across a shared AI ecosystem. It is distinct from systemic financial risk and from systemic model risk: the failure is not that a model is wrong, but that accountability itself cannot be reassembled after an AI-mediated action.</p>
+    <p>KYE Protocol<span class="tm">™</span> reduces it by reusing the rails it already ships — it coins no new authority machinery:</p>
+    <ul class="biz-list" style="margin-top:8px">
+      <li><strong>Identity.</strong> Every actor — human, system, or agent — resolves to a canonical <code>kye:&lt;class&gt;:&lt;trust-domain&gt;:&lt;subclass&gt;:&lt;local&gt;</code> ID.</li>
+      <li><strong>Discovery.</strong> Authority records and registries are projections of KYE Directory Search<span class="tm">™</span> — one directory, many views.</li>
+      <li><strong>Evidence.</strong> Every governed action carries a signed Evidence Pack<span class="tm">™</span> under write-once retention, with Authority Finality<span class="tm">™</span> guaranteeing the authority that stood at the moment of the action.</li>
+      <li><strong>Delegation.</strong> Agents acting on a person's behalf are bound as first-class principals through the delegated-agent contract — the accountability evidence the EU AI Act and the NIST AI RMF expect you to produce.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="arc" class="section alt" aria-labelledby="h-arc">
+  <div class="container">
+    <span class="eyebrow">2 · The arc</span>
+    <h2 id="h-arc" class="h-section">Secure browsing → trusted browsing → <span class="accent">governed browsing</span>.</h2>
+    <p class="lede">Each era of the web added a layer of assurance. The padlock made browsing secure. Reputation and verification made it trusted. The agentic web needs the next layer: governance — provable authority and evidence behind every consequential action.</p>
+    <div class="gaw-arc">
+      <div class="gaw-arc-step">
+        <span class="num">1</span>
+        <h4>Secure browsing</h4>
+        <p>TLS proved the channel was private and the server was who it claimed. It said nothing about authority.</p>
+      </div>
+      <div class="gaw-arc-step">
+        <span class="num">2</span>
+        <h4>Trusted browsing</h4>
+        <p>Reputation, badges, and verification told a person whether a site was credible. It said nothing about who authorised an action.</p>
+      </div>
+      <div class="gaw-arc-step">
+        <span class="num">3</span>
+        <h4>Governed browsing</h4>
+        <p>Governance for the AI Web<span class="tm">™</span> resolves the authority behind every consequential action — human or agent — and makes it replay-provable from public evidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="family" class="section" aria-labelledby="h-family">
+  <div class="container">
+    <span class="eyebrow">3 · The family</span>
+    <h2 id="h-family" class="h-section">Four channels, <span class="accent">one category</span>.</h2>
+    <p class="lede">Each member is a new public-facing product built <em>over the existing KYE Protocol<span class="tm">™</span> rails</em> — they add no parallel authority machinery. One category, four surfaces of the same governance.</p>
+    <div class="gaw-family">
+      <div class="gaw-card">
+        <span class="chan">Web · consumer</span>
+        <h3><span class="ms">travel_explore</span> KYE Lens<span class="tm">™</span></h3>
+        <p>A privacy-by-design browser extension that overlays authority and evidence onto the web a person and their agents browse. Local processing, no user-browsing exfiltration, opt-in telemetry only. <a href="kye-lens.html">Learn more</a>.</p>
+        <p class="built-on">Built on: <code>kye:</code> ID · KYE Directory Search<span class="tm">™</span> · Evidence Pack<span class="tm">™</span>.</p>
+      </div>
+      <div class="gaw-card">
+        <span class="chan">Web · publisher</span>
+        <h3><span class="ms">verified</span> KYE Site Authority<span class="tm">™</span></h3>
+        <p>A site scan and badge that lets a publisher disclose a site's authority and evidence posture, with public lookup through the KYE Site Authority Registry<span class="tm">™</span>. The site UUID <em>is</em> the canonical <code>kye:</code> ID.</p>
+        <p class="built-on">Built on: KYE Directory Search<span class="tm">™</span> projection · Evidence Pack<span class="tm">™</span> · Authority Finality<span class="tm">™</span>.</p>
+      </div>
+      <div class="gaw-card">
+        <span class="chan">Software supply chain</span>
+        <h3><span class="ms">deployed_code</span> KYE Build-Release Authority<span class="tm">™</span></h3>
+        <p>A GitHub App governing the authority, evidence, and provenance of software supply-chain changes — builds, dependency updates, and releases. The actor, human or agent, resolves to a canonical principal.</p>
+        <p class="built-on">Built on: Evidence Pack<span class="tm">™</span> · write-once retention · actor binding.</p>
+      </div>
+      <div class="gaw-card">
+        <span class="chan">DevOps · runtime</span>
+        <h3><span class="ms">monitor_heart</span> KYE Production Action Authority<span class="tm">™</span></h3>
+        <p>Governs the authority of SRE, incident, and production actions — including an autoheal-partner integration acting on production. Each action proves who authorised it and on what basis.</p>
+        <p class="built-on">Built on: Evidence Pack<span class="tm">™</span> · write-once retention · Authority Finality<span class="tm">™</span>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="redlines" class="section alt" aria-labelledby="h-redlines">
+  <div class="container">
+    <span class="eyebrow">4 · The red lines</span>
+    <h2 id="h-redlines" class="h-section">Two non-negotiables hold across <span class="accent">every surface</span>.</h2>
+    <div class="gaw-redline">
+      <h4>No truth score.</h4>
+      <p>KYE Protocol<span class="tm">™</span> asserts only <strong>verifiable facts</strong> — that an action is <em>evidenced</em>, <em>governed</em>, <em>disclosed</em>, and that an <em>authority exists</em> for it. It never asserts that a claim, a page, or an output is "true" or "false". The honesty bar is definitional: the category proves the basis an action relied on, never the truth of the underlying content.</p>
+      <div class="gaw-facts">
+        <span class="gaw-fact">evidenced</span>
+        <span class="gaw-fact">governed</span>
+        <span class="gaw-fact">disclosed</span>
+        <span class="gaw-fact">authority-exists</span>
+      </div>
+    </div>
+    <div class="gaw-redline">
+      <h4>Privacy by design.</h4>
+      <p>Processing is <strong>local</strong> by default. There is <strong>no user-browsing exfiltration</strong>. Telemetry is <strong>opt-in only</strong>. A person's web is theirs; the category governs authority over actions, not surveillance over people.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section" aria-labelledby="h-cta">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">5 · Next</span>
+    <h2 id="h-cta" class="h-section">See the category <span class="accent">in context</span>.</h2>
+    <p class="lede" style="max-width:660px;margin:0 auto 8px">Governance for the AI Web<span class="tm">™</span> is the web-facing projection of the broader agentic-governance category KYE Protocol<span class="tm">™</span> defines. Read the category page, or browse the directory and evidence rails the family is built on.</p>
+    <div class="gaw-cta-row" style="justify-content:center">
+      <a href="/agent-governance-category.html" class="cta-primary"><span class="ms">category</span> Agentic governance category</a>
+      <a href="/directory.html" class="cta-secondary"><span class="ms">travel_explore</span> Directory Search</a>
+      <a href="/evidence-pack.html" class="cta-secondary"><span class="ms">inventory_2</span> Evidence Pack<span class="tm">™</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="site-footer" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top><!-- svg injected --></button>
+
+<script type="module" src="assets/components.js?v=1781900000"></script>
+<script type="module" src="main.js?v=1781900000" data-cfasync="false"></script>
+</body>
+</html>

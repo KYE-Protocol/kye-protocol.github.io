@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <script data-cfasync="false" src="assets/theme-bootstrap.js?v=1781900000"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KYE Authority Risk Register™ — board-facing inventory of open authority gaps · KYE Protocol™</title>
+  <meta name="description" content="The board-facing aggregation surface over the audit chain. One row per (subject, gap_class) tuple. Each row binds back to the signed evidence envelope that proves the gap exists — scope-exceeded · delegation-invalid · capability-envelope-violation · trace-replay-unsatisfied · cross-org-chain-broken." />
+  <link rel="canonical" href="https://kyeprotocol.com/authority-risk-register.html" />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237B5CFF'/%3E%3Ctext x='50%25' y='58%25' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-size='26' font-weight='800' fill='white' text-anchor='middle'%3EKYE%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=1781900000" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=block" />
+  <meta name="kye-graph-parent"  content="home" />
+  <meta name="kye-graph-surface" content="protocol" />
+  <meta name="kye-graph-rail"    content="risk" />
+  <meta name="kye-graph-related" content="runtime-console,evidence-pack-demo,counterparty-governance-rail" />
+  <meta name="kye-graph-depth"   content="1" />
+  <!-- §50 Discoverability Contract -->
+  <meta name="kye-audience"     content="cfo, ciso, counsel, dpo, auditor, regulator" />
+  <meta name="kye-stage"        content="evaluate" />
+  <meta name="kye-topic"        content="risk, governance, register, board, grc" />
+  <meta name="kye-kind"         content="reference" />
+  <meta name="kye-nav-label"    content="Authority Risk Register" />
+  <meta name="kye-discoverable" content="true" />
+  <meta name="kye:answers" content="What's the board-facing surface that aggregates KYE's per-action authority verdicts? The Authority Risk Register™ — every open gap, evidence-bound to the signed envelope that proves it." />
+  <!-- Open Graph / Twitter (canonical 18-tag block — §6 social card contract) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KYE Authority Risk Register™ — board-facing inventory of open authority gaps · KYE Protocol™" />
+  <meta property="og:description" content="The board-facing aggregation surface over the audit chain. One row per (subject, gap_class) tuple. Each row binds back to the signed evidence envelope that proves the gap exists — scope-exceeded · delegation-invalid · capability-envelope-violation · trace-replay-unsatisfied · cross-org-chain-broken." />
+  <meta property="og:url" content="https://kyeprotocol.com/authority-risk-register.html" />
+  <meta property="og:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:secure_url" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KYE Protocol™ — KYE Authority Risk Register™ — board-facing inventory of open authority gaps · KYE Protocol™" />
+  <meta property="og:site_name" content="KYE Protocol" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="en_AU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@kyeprotocol" />
+  <meta name="twitter:creator" content="@kyeprotocol" />
+  <meta name="twitter:title" content="KYE Authority Risk Register™ — board-facing inventory of open authority gaps · KYE Protocol™" />
+  <meta name="twitter:description" content="The board-facing aggregation surface over the audit chain. One row per (subject, gap_class) tuple. Each row binds back to the signed evidence envelope that proves the gap exists — scope-exceed..." />
+  <meta name="twitter:image" content="https://kyeprotocol.com/og.png?v=1781900000" />
+  <meta name="twitter:image:alt" content="KYE Protocol™ — KYE Authority Risk Register™ — board-facing inventory of open authority gaps · KYE Protocol™" />
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kye-protocol.github.io/"},{"@type":"ListItem","position":2,"name":"KYE Authority Risk Register™ — board-facing inventory of open authority gaps","item":"https://kye-protocol.github.io/authority-risk-register.html"}]}</script>
+</head>
+<body class="uplift" data-page="authority-risk-register">
+<a href="#main" class="skip-link">Skip to main content</a>
+<header class="top-bar" role="banner" data-kye-header data-active="authority-risk-register"></header>
+<nav class="container kye-breadcrumbs-host" data-kye-breadcrumbs></nav>
+<main id="main" role="main">
+
+<section id="top" class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <span class="hero-pill"><span class="dot"></span> KYE Authority Risk Register™ &middot; the board-facing GRC surface KYE<span class="tm">™</span> produces</span>
+    <h1 id="hero-title" style="margin-top:18px">Every open authority gap — <span class="accent">evidence-bound, board-readable, quarter-end-printable.</span></h1>
+    <p class="lede">AI governance tools tell you <em>where risk may exist.</em> KYE<span class="tm">™</span> tells you, per action, <em>whether the action was authorised at the moment it happened.</em> The Authority Risk Register<span class="tm">™</span> is the aggregation surface that turns that per-action verdict into a board-tier inventory: one row per (subject, gap_class) tuple, each row carrying a list of <code>evidence_refs[]</code> pointing at the signed envelopes that prove the gap exists. Counsel can replay any row offline from public keys alone.</p>
+    <div class="hero-cta" style="margin-top:14px">
+      <a href="pilot-apply.html?sku=KYE-PILOT-AUTHORITY-RISK-REGISTER" class="btn btn-primary"><span class="ms">rocket_launch</span> Pilot the Risk Register</a>
+      <a href="runtime-console.html" class="btn btn-secondary"><span class="ms">monitor_heart</span> See the live Runtime Console</a>
+      <a href="https://github.com/KYE-Protocol/app/blob/main/public/examples/risk/authority_register.json" class="btn btn-ghost"><span class="ms">code</span> See a sample register envelope</a>
+    </div>
+  </div>
+</section>
+
+<section id="rows" class="section" aria-labelledby="h-rows">
+  <div class="container">
+    <span class="eyebrow">The schema &middot; <code>kye.risk.authority_register.v1</code></span>
+    <h2 id="h-rows" class="h-section">Fourteen gap classes — <span class="accent">each one a signed envelope behind it.</span></h2>
+    <p class="lede">The register's gap taxonomy is the canonical list of ways a privileged AI-agent action can fall outside its declared envelope. Each open row carries the evidence-event refs that prove the gap was detected, so the auditor can navigate from a register row to the underlying signed envelope in two clicks.</p>
+    <ul class="biz-list">
+      <li><strong>Authority &middot; <code>authority-unverified / authority-expired / authority-revoked</code>.</strong> The delegation chain back to a named human principal is missing, timed out, or pulled. Each row references the relevant <code>kye.purpose.grant.revoked.v1</code> or <code>kye.purpose.admissibility.v1</code> envelope.</li>
+      <li><strong>Scope &middot; <code>scope-exceeded</code>.</strong> The agent acted outside its declared Purpose Permission<span class="tm">™</span> envelope — supplier off whitelist, amount over cap, jurisdiction off list, instrument off list. Bound to a refusal-mode admissibility envelope.</li>
+      <li><strong>Delegation &middot; <code>delegation-invalid / delegation-missing</code>.</strong> A cryptographic link in the principal → delegate → sub-delegate chain doesn't resolve under the published JWKS, or no chain exists at all. Bound to the <code>delegation_chain_valid</code> field of <code>kye.purpose.grant.v1</code>.</li>
+      <li><strong>Policy &middot; <code>policy-blocked</code>.</strong> The PDP couldn't return a deterministic verdict — rule pack missing, dictionary stale, fail-safe denied. Bound to the relevant <code>kye.evidence.decision_map.v1</code> with <code>pdp_verdict = blocked</code>.</li>
+      <li><strong>Evidence &middot; <code>evidence-missing / approval-required-unmet</code>.</strong> A required evidence envelope wasn't produced (rare, fail-safe), or a human-approval step was bypassed. Bound to a synthesised <em>missing-evidence</em> envelope signed by the supervisor.</li>
+      <li><strong>Post-facto &middot; <code>post-facto-decision</code>.</strong> An action was logged after the fact rather than admitted before execution. Banking-grade is a refusal — counsel filters for this class as a structural failure.</li>
+      <li><strong>Capability envelope &middot; <code>capability-envelope-violation</code>.</strong> The model acted outside its declared <code>kye.model.capability_profile.v1</code> — used a prohibited tool family, hit a prohibited task class, exceeded its declared risk class. v1.1 surface.</li>
+      <li><strong>Influence envelope &middot; <code>influence-envelope-drift</code>.</strong> The <code>kye.model.influence_envelope.v1</code> snapshot at decision time disagrees with the prior envelope — system prompt changed, RAG corpus rotated, tool manifest changed, adapter swapped. v1.1 surface.</li>
+      <li><strong>Federation &middot; <code>cross-org-chain-broken</code>.</strong> A <code>kye.federation.cross_org_delegation.v1</code> chain failed verification — hop signature invalid, JWKS snapshot pin failed, attenuation invariant violated. v1.1 surface.</li>
+      <li><strong>Trace replay &middot; <code>trace-replay-unsatisfied</code>.</strong> The action's evidence pack only carries a <code>decision-replayable-only</code> claim, not <code>trace-replayable</code>. Counsel filters for this when preparing a litigation-grade exhibit. v1.1 surface.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="who" class="section alt" aria-labelledby="h-who">
+  <div class="container">
+    <span class="eyebrow">Who pins it</span>
+    <h2 id="h-who" class="h-section">CFO · GC · CISO · DPO · Audit Committee — <span class="accent">same register, role-tuned filters.</span></h2>
+    <ul class="biz-list">
+      <li><strong>CFO.</strong> Default filter: <code>gap_class in (scope-exceeded, capability-envelope-violation, cross-org-chain-broken)</code> · <code>subject_class = agent OR action</code>. The financial-exposure cross-section. Refused-wires-prevented becomes a board-reportable KPI.</li>
+      <li><strong>General Counsel.</strong> Default filter: <code>gap_class in (scope-exceeded, delegation-invalid, post-facto-decision)</code> · <code>status = open OR mitigating</code>. Every row is a pre-litigation exhibit; the Register surfaces them as a queue.</li>
+      <li><strong>CISO.</strong> Default filter: <code>gap_class in (policy-blocked, delegation-invalid, authority-unverified)</code>. Structural failures surface first; lateral-movement attempts read as scope-exceeded.</li>
+      <li><strong>DPO.</strong> Default filter: <code>gap_class in (capability-envelope-violation, influence-envelope-drift, approval-required-unmet)</code> · <code>subject_class = model OR action</code>. GDPR Art 22 + EU AI Act Art 14 board-reportable counts.</li>
+      <li><strong>Audit Committee.</strong> Default filter: all open rows · <code>board_visible = true</code>. Quarter-end snapshot exports as a signed <code>kye.risk.authority_register.v1</code> envelope.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="propagation" class="section" aria-labelledby="h-prop">
+  <div class="container">
+    <span class="eyebrow">Where rows come from</span>
+    <h2 id="h-prop" class="h-section">Derived from the audit chain — <span class="accent">zero new authority surface.</span></h2>
+    <ul class="biz-list">
+      <li><strong>Source:</strong> the canonical <code>kye.evidence.decision_map.v1</code> + <code>kye.purpose.admissibility.v1</code> + <code>kye.purpose.grant.revoked.v1</code> + v1.1 surfaces (<code>kye.model.capability_profile.v1</code>, <code>kye.model.influence_envelope.v1</code>, <code>kye.federation.cross_org_delegation.v1</code>, <code>kye.evidence.trace_replay_spec.v1</code>) already emitted by every privileged action. The Register is a derived projection — no writes, no new authority.</li>
+      <li><strong>Tenant-scoped:</strong> the Register binds to your <code>tenant_id</code>; the read JWKS is your published JWKS. The Register operator does not get a new privilege; they get a window into existing decisions.</li>
+      <li><strong>Signed snapshot:</strong> each Register envelope is signed by the tenant's risk-engine key. The snapshot's <code>summary</code> object carries deterministic counts <em>by severity</em>, <em>by gap_class</em>, and <em>by owner</em> — board pages embed these counts.</li>
+      <li><strong>Evidence-bound:</strong> every row's <code>evidence_refs[]</code> list carries the schema_id + envelope_id + sha256 envelope hash. Counsel clicks any row to pull the original signed envelope for verification.</li>
+      <li><strong>IP-safe:</strong> the schema describes structure (fields, enums, refs). Algorithm internals — scoring weights, prioritisation logic, remediation suggestions — are proprietary and are not disclosed in the public spec.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta-block" aria-label="Pilot the Authority Risk Register">
+  <div class="container">
+    <h2>Turn per-action verdicts into a board-tier inventory.</h2>
+    <p>The Register pilot ships with sandbox events from day 1, real events when you flip on enforcement, and a quarter-end signed envelope your audit committee can verify offline.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="pilot-apply.html?sku=KYE-PILOT-AUTHORITY-RISK-REGISTER"><span class="ms">rocket_launch</span> Apply for an Authority Risk Register pilot →</a>
+      <a class="btn btn-secondary" href="runtime-console.html"><span class="ms">monitor_heart</span> See the live Runtime Console</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<aside class="container" data-kye-related></aside>
+<footer class="footer" role="contentinfo" data-kye-footer></footer>
+<button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" data-kye-scroll-top></button>
+<script data-cfasync="false" type="module" src="main.js?v=1781900000"></script>
+</body>
+</html>

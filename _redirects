@@ -41,3 +41,10 @@
 # 2026-05-19 to match canonical naming (constitution + whitepaper §6).
 /policy-engine.html    /decision-engine.html                    301
 /policy-engine         /decision-engine.html                    301
+/business    /buyers.html  301
+/legal-faq   /legal.html   301
+# Reports IA (2026-06-09): /library retired in favour of the canonical
+# published-reports shelf at /reports; sample reports → /stakeholders/example-reports.
+/library.html                           /reports.html                           301
+/research.html                          /reports.html                           301
+/samples/reports/*     /stakeholders/example-reports/:splat     301

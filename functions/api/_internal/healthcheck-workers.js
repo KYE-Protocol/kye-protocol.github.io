@@ -53,7 +53,7 @@ const WORKERS = [
   // authority engines, one probe → three subjects) + the audit-chain
   // transport (covers evidence engine). All carry /healthz; the Pages
   // Service bindings are added by .github/workflows/provision-high-risk-
-  // bindings.yml and declared canonically in private/specs/pages-bindings
+  // bindings.yml and declared canonically in internal
   // /registry.json (the pages-bindings-alive reconciler asserts the
   // bijection). Decay-deadline for the §45 unenforced[] entries flips
   // once the workflow runs + DNS propagates.
@@ -75,7 +75,7 @@ const WORKERS = [
   // signed-trust-assertion behavioural-gap). The worker is queue-
   // driven AND already exposed /healthz before today; the prior
   // enforcement-map "no wrangler.toml" reason was stale — the worker
-  // wrapper at private/runtime/connector-onboarding-agent-worker/
+  // wrapper at internal
   // has had a wrangler.toml + /healthz fetch handler since 2026-05-
   // 19. Registering here finally wires it into the §44 probe set.
   ["CONNECTOR_ONBOARDING_AGENT", "kye-connector-onboarding-agent", true],

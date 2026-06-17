@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:irs-circular-230:2026-06-11T01-07-26-181Z",
+  "framework_ref": "irs-circular-230",
+  "framework_display_name": "IRS Circular 230 — Regulations Governing Practice before the Internal Revenue Service",
+  "framework_version": "2014-rev",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "irs-circular-230",
+    "framework_version": "2014-rev",
+    "source": "Treasury Department Circular No. 230 (31 CFR Part 10) sets the standards of practice for attorneys, CPAs, enrolled agents, and other practitioners before the IRS. It mandates due diligence (§10.22), competence (§10.35), the standards for tax-return positions and reliance on information (§10.34), the requirements for written advice (§10.37), and procedures to ensure firm compliance (§10.36). KYE Protocol™ governs whether an AI-generated tax position/filing/advice may PROCEED to a consequential action under a named preparer's authority, with the Circular 230 due-diligence and competence obligations recorded before the action and replay-provable. KYE does not compute tax, determine the correct treatment, or judge whether a position is correct.",
+    "license": "Treasury Department Circular No. 230 (31 CFR Part 10) is US federal regulation in the public domain; KYE registry cites its sections for mapping purposes.",
+    "total_requirements": 5,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 5,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Due diligence & competence": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Tax-return positions & written advice": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Practitioner authority & sign-off": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "8539dc65ab255e2776f4a21505aacdbc5108b9a7352319936b9cd92a109d4c08",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

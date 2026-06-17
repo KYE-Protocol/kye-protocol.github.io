@@ -1,0 +1,68 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:australia-group:2026-06-11T01-07-26-181Z",
+  "framework_ref": "australia-group",
+  "framework_display_name": "Australia Group — Biological & Chemical Dual-Use Export Controls",
+  "framework_version": "2023",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "australia-group",
+    "framework_version": "2023",
+    "source": "The Australia Group is an informal multilateral export-control regime that maintains harmonised control lists for dual-use biological agents, plant/animal pathogens, toxins, dual-use biological equipment, and dual-use chemical-weapon precursors to prevent their contribution to chemical / biological weapons programmes. KYE Protocol™ governs whether an AI-generated sequence or molecule that maps to an Australia Group controlled item may PROCEED to a consequential action, binding the dual-use-list screening result. KYE does not classify items against the lists or design molecules.",
+    "license": "Australia Group control lists are published by the regime; KYE registry cites the list categories for mapping purposes and reproduces no list text.",
+    "total_requirements": 4,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 0,
+      "designed": 4,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 0
+    },
+    "by_category": {
+      "Dual-use biological control list": {
+        "total": 2,
+        "enforced": 0,
+        "designed": 2,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Dual-use chemical precursor list": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      },
+      "Controlled-item action gating": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 1,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 50
+      }
+    }
+  },
+  "evidence_hash": "7272ac1b315a20e5cb63e231d7b6c36758427575396977b72db0b4f6bd1e354d",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}

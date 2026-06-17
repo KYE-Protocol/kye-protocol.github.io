@@ -1,0 +1,59 @@
+{
+  "schema": "kye.compliance.attestation.v1",
+  "attestation_id": "kye:compliance:attestation:google-sre-change-management:2026-06-11T01-07-26-181Z",
+  "framework_ref": "google-sre-change-management",
+  "framework_display_name": "Google SRE — Change Management (progressive rollout & rollback)",
+  "framework_version": "SRE Book",
+  "issued_at": "2026-06-11T01:07:26.181Z",
+  "expires_at": "2026-09-09T01:07:26.181Z",
+  "issuer": {
+    "entity_id": "kye:org:kye_protocol",
+    "display_name": "KYE Protocol™ Ltd"
+  },
+  "evidence": {
+    "framework": "google-sre-change-management",
+    "framework_version": "SRE Book",
+    "source": "Google SRE — Change Management (progressive rollout & rollback) — Site-reliability-engineering practice framework. KYE Protocol™ governs the SUBSET that resolves at the action boundary — the moment an AI-driven production action (a rollback / hotfix / infra-change) moves toward a consequential effect — under a recorded change-authority decision, with the change-class due-diligence recorded, replay-provable provenance, and named sign-off. KYE does not detect the incident, perform RCA, monitor the system, or operate the change-management tooling.",
+    "license": "Google SRE change-management practice is described in the publicly available Google SRE Book; KYE registry references the practice descriptively for mapping purposes and asserts no ownership.",
+    "total_requirements": 2,
+    "coverage_pct_weighted": 50,
+    "status_counts": {
+      "enforced": 1,
+      "designed": 0,
+      "advisory": 0,
+      "deferred": 0,
+      "out-of-scope": 1
+    },
+    "by_category": {
+      "Change management — rollout authority & rollback readiness (enforced action-boundary subset)": {
+        "total": 1,
+        "enforced": 1,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 0,
+        "coverage_pct": 100
+      },
+      "Monitoring & rollout tooling (out-of-scope — sre / platform)": {
+        "total": 1,
+        "enforced": 0,
+        "designed": 0,
+        "advisory": 0,
+        "deferred": 0,
+        "out-of-scope": 1,
+        "coverage_pct": 0
+      }
+    }
+  },
+  "evidence_hash": "6d4b9196da81934694c7a950e638b9192b72ab7805744108119824c42b71f2c7",
+  "constitution_refs": [
+    "constitution/00-INDEX.md#0.3-self-governance",
+    "constitution/45-SELF-DESCRIPTION-GATE.md"
+  ],
+  "verification": {
+    "coverage_report": "/compliance/coverage-report.generated.json",
+    "bijection_gate": "npm:test:framework-coverage-bijection",
+    "generator_script": "scripts/build-coverage-attestation.mjs"
+  },
+  "signature": null
+}
