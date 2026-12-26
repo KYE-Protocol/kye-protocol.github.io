@@ -1,1 +1,0 @@
-(function(){try{var c=localStorage.getItem("kye-theme-user-chose")==="true";var s=localStorage.getItem("kye-theme");var t=c&&(s==="dark"||s==="light")?s:"light";document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();

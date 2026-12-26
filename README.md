@@ -1,25 +1,8 @@
-# `public/site/` — KYE Protocol™ landing page
+# kye-protocol.github.io
 
-Source for **<https://kyeprotocol.com/>**.
+KYE Protocol™ has one website: **<https://kyeprotocol.com/>**.
 
-Single-page static site (no build step). Tailwind via CDN, Mermaid via CDN, vanilla JS.
+This repository only sends old `kye-protocol.github.io` addresses to their page on that site. It holds no content.
 
-## Files
-
-| Path | Role |
-|---|---|
-| `index.html` | Page markup |
-| `styles.css` | Custom styles on top of Tailwind |
-| `main.js` | Hero canvas, URN parser, decision-flow walkthrough, profile tabs, lifecycle simulator, vocabulary search |
-| `data/vocab.js` | Public vocabulary entries (entity types, actions, lifecycle states, decisions, signals, obligations, stop conditions, reason codes) |
-| `data/profiles.js` | Profile inventory shown on the Profiles section |
-| `data/flows.js` | Scenarios for the live decision walkthrough |
-| `data/lifecycle.js` | Lifecycle transition table mirrored from `internal` |
-
-## Patent safety
-
-Patent-safe content only. The page is at the same disclosure level as the rest of `public/`: vocabulary, ID format, examples. Mechanism specifications are not published in this repository — see `internal` placeholders.
-
-## Mirrored to `kye-protocol.github.io`
-
-This directory is mirrored to the public Pages repository on every change. Do not edit the Pages repo directly.
+- `redirects.json`: each old page and its address today.
+- `build.mjs`: writes the pages from it. Run `node build.mjs`, and `node build.mjs --check` to verify.
