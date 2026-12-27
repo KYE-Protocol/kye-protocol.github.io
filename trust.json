@@ -1,8 +1,0 @@
-{
-  "schema": "kye.trust_posture.v1",
-  "as_of": "2026-06-04",
-  "trust_centre": "https://kyeprotocol.com/trust.html",
-  "posture": "Pilot-ready. Enterprise certifications (SOC 2 Type II, ISO/IEC 27001) and independent assurance are in progress.",
-  "security_contact": "security@kyeprotocol.com",
-  "note": "Detailed control attestations and procurement artefacts are shared with qualified buyers under NDA via the Trust Centre."
-}

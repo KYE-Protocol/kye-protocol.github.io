@@ -1,8 +1,0 @@
-# KYE Protocol™ — security.txt (RFC 9116)
-Contact: mailto:security@kyeprotocol.com
-Expires: 2027-05-17T00:00:00Z
-Encryption: https://kyeprotocol.com/.well-known/pgp-key.asc
-Preferred-Languages: en
-Canonical: https://kyeprotocol.com/.well-known/security.txt
-Policy: https://kyeprotocol.com/security.html
-Acknowledgments: https://kyeprotocol.com/changelog.html
